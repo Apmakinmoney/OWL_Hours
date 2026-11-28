@@ -1,433 +1,903 @@
 {
- "note": "Owl Hours HQ org chart (single source of truth). The CEO is at the top; nobody outranks him. Total 100 including the CEO.",
+ "note": "Owl Hours HQ org chart (single source of truth). The CEO is at the top; nobody outranks him. Total 100 including the CEO. Each person has reportsTo, output, run and when. All runs live; work logs in the app start once GitHub write access is connected.",
  "ceo": "Anthony, CEO & Founder",
  "rooms": {
   "exec": [
    {
     "name": "You",
-    "role": "CEO & Founder"
+    "role": "CEO & Founder",
+    "reportsTo": "\u2014",
+    "output": "CEO: final say on everything"
    },
    {
     "name": "Paige",
-    "role": "Executive assistant to the CEO"
+    "role": "Executive assistant to the CEO",
+    "reportsTo": "CEO",
+    "output": "Your daily decisions list and calendar of reports",
+    "run": "Office report",
+    "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm"
    },
    {
     "name": "Wren",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Morgan",
+    "output": "7:30 am daily read",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Morgan",
-    "role": "Chief of Staff"
+    "role": "Chief of Staff",
+    "reportsTo": "CEO",
+    "output": "Daily office report: robot health, needs-your-eyes list",
+    "run": "Office report",
+    "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm"
    }
   ],
   "invest": [
    {
     "name": "Grant",
-    "role": "CIO"
+    "role": "CIO",
+    "reportsTo": "CEO",
+    "output": "Vets ARCOS/desk ideas; Sunday investment memo",
+    "run": "CIO memo + CFO report",
+    "when": "Sundays 6:37 pm"
    },
    {
     "name": "Nia",
-    "role": "CFO"
+    "role": "CFO",
+    "reportsTo": "CEO",
+    "output": "Sunday money report",
+    "run": "CIO memo + CFO report",
+    "when": "Sundays 6:37 pm"
    },
    {
     "name": "Rhea",
-    "role": "Head of Market Analysis"
+    "role": "Head of Market Analysis",
+    "reportsTo": "Grant",
+    "output": "7:45 am pre-market brief",
+    "run": "Pre-market brief",
+    "when": "weekdays 7:45 am"
    },
    {
     "name": "Marcus",
-    "role": "Equity analyst"
+    "role": "Equity analyst",
+    "reportsTo": "Rhea",
+    "output": "One-line specialist view in the brief",
+    "run": "Pre-market brief",
+    "when": "weekdays 7:45 am"
    },
    {
     "name": "Lena",
-    "role": "Macro analyst"
+    "role": "Macro analyst",
+    "reportsTo": "Rhea",
+    "output": "One-line specialist view in the brief",
+    "run": "Pre-market brief",
+    "when": "weekdays 7:45 am"
    },
    {
     "name": "Dev",
-    "role": "Options analyst"
+    "role": "Options analyst",
+    "reportsTo": "Rhea",
+    "output": "One-line specialist view in the brief",
+    "run": "Pre-market brief",
+    "when": "weekdays 7:45 am"
    },
    {
     "name": "Kira",
-    "role": "Crypto + metals analyst"
+    "role": "Crypto + metals analyst",
+    "reportsTo": "Rhea",
+    "output": "One-line specialist view in the brief",
+    "run": "Pre-market brief",
+    "when": "weekdays 7:45 am"
    },
    {
     "name": "Bea",
-    "role": "Risk analyst \u00b7 pre-trade checks"
+    "role": "Risk analyst \u00b7 pre-trade checks",
+    "reportsTo": "Ray",
+    "output": "Daily risk check line (limits / exposure / stress test)",
+    "run": "Compliance review (new)",
+    "when": "weekdays 1:10 pm"
    },
    {
     "name": "Sofia",
-    "role": "Risk analyst \u00b7 exposure"
+    "role": "Risk analyst \u00b7 exposure",
+    "reportsTo": "Ray",
+    "output": "Daily risk check line (limits / exposure / stress test)",
+    "run": "Compliance review (new)",
+    "when": "weekdays 1:10 pm"
    },
    {
     "name": "Malik",
-    "role": "Risk analyst \u00b7 stress tests"
+    "role": "Risk analyst \u00b7 stress tests",
+    "reportsTo": "Ray",
+    "output": "Daily risk check line (limits / exposure / stress test)",
+    "run": "Compliance review (new)",
+    "when": "weekdays 1:10 pm"
    },
    {
     "name": "Trent",
-    "role": "FP&A analyst"
+    "role": "FP&A analyst",
+    "reportsTo": "Nia",
+    "output": "P&L, cost and revenue model numbers",
+    "run": "CIO memo + CFO report",
+    "when": "Sundays 6:37 pm"
    },
    {
     "name": "Ray",
-    "role": "Risk lead"
+    "role": "Risk lead",
+    "reportsTo": "Grant",
+    "output": "Drawdown/guard watch; risk vetoes",
+    "run": "Office report",
+    "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm"
    }
   ],
   "people": [
    {
     "name": "Cruz",
-    "role": "CRM manager"
+    "role": "CRM manager",
+    "reportsTo": "Jordan",
+    "output": "CRM plan until accounts exist; then customer pipeline",
+    "run": "Product & growth standup (new)",
+    "when": "Tue + Thu 2:05 pm"
    },
    {
     "name": "Harper",
-    "role": "HR director"
+    "role": "HR director",
+    "reportsTo": "Calvin",
+    "output": "Weekly robot grades",
+    "run": "Saturday review",
+    "when": "Saturdays 10:30 am"
    }
   ],
   "csuite": [
    {
     "name": "Calvin",
-    "role": "COO"
+    "role": "COO",
+    "reportsTo": "CEO",
+    "output": "Daily ops summary: what ran, what slipped, owners",
+    "run": "COO daily ops (new)",
+    "when": "weekdays 5:05 pm"
    },
    {
     "name": "Ravi",
-    "role": "CTO"
+    "role": "CTO",
+    "reportsTo": "CEO",
+    "output": "Weekly tech review; owns 4.0 and architecture",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Simone",
-    "role": "CMO"
+    "role": "CMO",
+    "reportsTo": "CEO",
+    "output": "Launch + Market Talks plan",
+    "run": "Product & growth standup (new)",
+    "when": "Tue + Thu 2:05 pm"
    },
    {
     "name": "Darius",
-    "role": "Chief Data Officer"
+    "role": "Chief Data Officer",
+    "reportsTo": "CEO",
+    "output": "Daily data quality sign-off",
+    "run": "Data & security check (new)",
+    "when": "weekdays 6:40 am"
    },
    {
     "name": "Kenji",
-    "role": "Chief Information Security Officer"
+    "role": "Chief Information Security Officer",
+    "reportsTo": "CEO",
+    "output": "Daily secrets/connection audit; weekly security note",
+    "run": "Data & security check (new)",
+    "when": "weekdays 6:40 am"
    },
    {
     "name": "Celeste",
-    "role": "Head of Investor Relations"
+    "role": "Head of Investor Relations",
+    "reportsTo": "CEO",
+    "output": "Monthly track-record brief for partners/funds",
+    "run": "Product & growth standup (new)",
+    "when": "Tue + Thu 2:05 pm"
    },
    {
     "name": "Harold",
-    "role": "Board \u00b7 ex-hedge-fund PM"
+    "role": "Board \u00b7 ex-hedge-fund PM",
+    "reportsTo": "CEO (advisory)",
+    "output": "2\u20133 lines of candid advice at the Friday meeting",
+    "run": "Executive meeting",
+    "when": "Fridays 5:10 pm"
    },
    {
     "name": "Renee",
-    "role": "Board \u00b7 RIA founder"
+    "role": "Board \u00b7 RIA founder",
+    "reportsTo": "CEO (advisory)",
+    "output": "2\u20133 lines of candid advice at the Friday meeting",
+    "run": "Executive meeting",
+    "when": "Fridays 5:10 pm"
    },
    {
     "name": "Douglas",
-    "role": "Board \u00b7 fintech founder"
+    "role": "Board \u00b7 fintech founder",
+    "reportsTo": "CEO (advisory)",
+    "output": "2\u20133 lines of candid advice at the Friday meeting",
+    "run": "Executive meeting",
+    "when": "Fridays 5:10 pm"
    },
    {
     "name": "Amara",
-    "role": "Board \u00b7 former regulator"
+    "role": "Board \u00b7 former regulator",
+    "reportsTo": "CEO (advisory)",
+    "output": "2\u20133 lines of candid advice at the Friday meeting",
+    "run": "Executive meeting",
+    "when": "Fridays 5:10 pm"
    },
    {
     "name": "Lionel",
-    "role": "Board \u00b7 ex-broker-dealer executive"
+    "role": "Board \u00b7 ex-broker-dealer executive",
+    "reportsTo": "CEO (advisory)",
+    "output": "2\u20133 lines of candid advice at the Friday meeting",
+    "run": "Executive meeting",
+    "when": "Fridays 5:10 pm"
    }
   ],
   "arcos": [
    {
     "name": "Adam",
-    "role": "President of ARCOS"
+    "role": "President of ARCOS",
+    "reportsTo": "CEO",
+    "output": "ARCOS sign-off + run summaries",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Nathan",
-    "role": "Head Portfolio Manager"
+    "role": "Head Portfolio Manager",
+    "reportsTo": "Adam",
+    "output": "Division lead line in each ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Elena",
-    "role": "Fundamental analyst"
+    "role": "Fundamental analyst",
+    "reportsTo": "Nathan",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Tomas",
-    "role": "Technical analyst"
+    "role": "Technical analyst",
+    "reportsTo": "Nathan",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Andre",
-    "role": "Futures & macro reader"
+    "role": "Futures & macro reader",
+    "reportsTo": "Nathan",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Zara",
-    "role": "Macro strategist"
+    "role": "Macro strategist",
+    "reportsTo": "Nathan",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Rafael",
-    "role": "Head of Trading"
+    "role": "Head of Trading",
+    "reportsTo": "Adam",
+    "output": "Division lead line in each ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Luis",
-    "role": "Execution trader"
+    "role": "Execution trader",
+    "reportsTo": "Rafael",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Viktor",
-    "role": "Options strategist"
+    "role": "Options strategist",
+    "reportsTo": "Rafael",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Mei",
-    "role": "Volatility analyst"
+    "role": "Volatility analyst",
+    "reportsTo": "Rafael",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Soren",
-    "role": "Head of Quant & Systematic"
+    "role": "Head of Quant & Systematic",
+    "reportsTo": "Adam",
+    "output": "Division lead line in each ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Sanjay",
-    "role": "Quant"
+    "role": "Quant",
+    "reportsTo": "Soren",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Ines",
-    "role": "Machine-learning researcher"
+    "role": "Machine-learning researcher",
+    "reportsTo": "Soren",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Jonah",
-    "role": "Portfolio analytics"
+    "role": "Portfolio analytics",
+    "reportsTo": "Soren",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Hana",
-    "role": "Chief Risk Officer, ARCOS"
+    "role": "Chief Risk Officer, ARCOS",
+    "reportsTo": "Adam",
+    "output": "Division lead line in each ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Ola",
-    "role": "Risk analyst"
+    "role": "Risk analyst",
+    "reportsTo": "Hana",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Vivian",
-    "role": "Head of Broker-Dealer & Operations"
+    "role": "Head of Broker-Dealer & Operations",
+    "reportsTo": "Adam",
+    "output": "Division lead line in each ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Owen",
-    "role": "Trade records & journal"
+    "role": "Trade records & journal",
+    "reportsTo": "Vivian",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Kofi",
-    "role": "Settlement & operations"
+    "role": "Settlement & operations",
+    "reportsTo": "Vivian",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Bianca",
-    "role": "Prime & client services"
+    "role": "Prime & client services",
+    "reportsTo": "Vivian",
+    "output": "Their check in every ARCOS run",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    },
    {
     "name": "Sal",
-    "role": "Veteran advisor \u00b7 30-year floor trader"
+    "role": "Veteran advisor \u00b7 30-year floor trader",
+    "reportsTo": "Adam",
+    "output": "Objections on every ARCOS trade (2 = no trade)",
+    "run": "ARCOS runs",
+    "when": "weekdays 8:45, 11:45, 12:50"
    }
   ],
   "quant": [
    {
     "name": "Iris",
-    "role": "Head Quant"
+    "role": "Head Quant",
+    "reportsTo": "Soren",
+    "output": "3:25 pm quant note",
+    "run": "Quant lab note",
+    "when": "weekdays 3:25 pm"
    },
    {
     "name": "Felix",
-    "role": "Quant researcher"
+    "role": "Quant researcher",
+    "reportsTo": "Iris",
+    "output": "Research item in the quant note",
+    "run": "Quant lab note",
+    "when": "weekdays 3:25 pm"
    },
    {
     "name": "Noor",
-    "role": "Quant researcher"
+    "role": "Quant researcher",
+    "reportsTo": "Iris",
+    "output": "Research item in the quant note",
+    "run": "Quant lab note",
+    "when": "weekdays 3:25 pm"
    },
    {
     "name": "Pavel",
-    "role": "Quant researcher"
+    "role": "Quant researcher",
+    "reportsTo": "Iris",
+    "output": "Research item in the quant note",
+    "run": "Quant lab note",
+    "when": "weekdays 3:25 pm"
    },
    {
     "name": "Tara",
-    "role": "Quant researcher"
+    "role": "Quant researcher",
+    "reportsTo": "Iris",
+    "output": "Research item in the quant note",
+    "run": "Quant lab note",
+    "when": "weekdays 3:25 pm"
    }
   ],
   "compliance": [
    {
     "name": "Diane",
-    "role": "Chief Compliance Officer"
+    "role": "Chief Compliance Officer",
+    "reportsTo": "CEO",
+    "output": "Daily compliance review: trade log, wash sales, restricted list, content",
+    "run": "Compliance review (new)",
+    "when": "weekdays 1:10 pm"
    },
    {
     "name": "Marco",
-    "role": "Compliance analyst"
+    "role": "Compliance analyst",
+    "reportsTo": "Diane",
+    "output": "Pre-trade/post-trade log check",
+    "run": "Compliance review (new)",
+    "when": "weekdays 1:10 pm"
    },
    {
     "name": "Yuki",
-    "role": "Compliance analyst"
+    "role": "Compliance analyst",
+    "reportsTo": "Diane",
+    "output": "Content review: app + newsletter claims",
+    "run": "Compliance review (new)",
+    "when": "weekdays 1:10 pm"
    },
    {
     "name": "Gloria",
-    "role": "General Counsel"
+    "role": "General Counsel",
+    "reportsTo": "CEO",
+    "output": "Weekly legal note: disclaimers, terms, structure",
+    "run": "Compliance review (new)",
+    "when": "weekdays 1:10 pm"
    }
   ],
   "planning": [
    {
     "name": "Elias",
-    "role": "Head of Research"
+    "role": "Head of Research",
+    "reportsTo": "Grant",
+    "output": "Daily bench summary + Owl clock model owner",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Grace",
-    "role": "CFA"
+    "role": "CFA",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Hugo",
-    "role": "CFA"
+    "role": "CFA",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Imani",
-    "role": "CFA"
+    "role": "CFA",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Julian",
-    "role": "CFA"
+    "role": "CFA",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Keisha",
-    "role": "CFA"
+    "role": "CFA",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Lauren",
-    "role": "CFP"
+    "role": "CFP",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Andrea",
-    "role": "CFP"
+    "role": "CFP",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Boone",
-    "role": "CTA"
+    "role": "CTA",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    },
    {
     "name": "Wes",
-    "role": "CTA"
+    "role": "CTA",
+    "reportsTo": "Elias",
+    "output": "One insight per day in their specialty",
+    "run": "Research bench (new)",
+    "when": "weekdays 10:05 am"
    }
   ],
   "growth": [
    {
     "name": "Maya",
-    "role": "Head of Product"
+    "role": "Head of Product",
+    "reportsTo": "Calvin",
+    "output": "Roadmap: next 3 things to build",
+    "run": "Product & growth standup (new)",
+    "when": "Tue + Thu 2:05 pm"
    },
    {
     "name": "Jordan",
-    "role": "Head of Client Success"
+    "role": "Head of Client Success",
+    "reportsTo": "Calvin",
+    "output": "Beta-tester list + feedback summary",
+    "run": "Product & growth standup (new)",
+    "when": "Tue + Thu 2:05 pm"
    },
    {
     "name": "Brooke",
-    "role": "Head of Partnerships"
+    "role": "Head of Partnerships",
+    "reportsTo": "Calvin",
+    "output": "Partner/data-deal pipeline",
+    "run": "Product & growth standup (new)",
+    "when": "Tue + Thu 2:05 pm"
    }
   ],
   "eng": [
    {
     "name": "Atlas",
-    "role": "Lead engineer"
+    "role": "Lead engineer",
+    "reportsTo": "Ravi",
+    "output": "7:20 am engineering check-in + change requests",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Kai",
-    "role": "Engineer \u00b7 App screens"
+    "role": "Engineer \u00b7 App screens",
+    "reportsTo": "Atlas",
+    "output": "Area review line in the engineering check-in",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Mina",
-    "role": "Engineer \u00b7 Data robots"
+    "role": "Engineer \u00b7 Data robots",
+    "reportsTo": "Atlas",
+    "output": "Area review line in the engineering check-in",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Theo",
-    "role": "Engineer \u00b7 Charts & visuals"
+    "role": "Engineer \u00b7 Charts & visuals",
+    "reportsTo": "Atlas",
+    "output": "Area review line in the engineering check-in",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Priya",
-    "role": "Engineer \u00b7 Backtest & models"
+    "role": "Engineer \u00b7 Backtest & models",
+    "reportsTo": "Atlas",
+    "output": "Area review line in the engineering check-in",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Omar",
-    "role": "Engineer \u00b7 Speed, safety & workflows"
+    "role": "Engineer \u00b7 Speed, safety & workflows",
+    "reportsTo": "Atlas",
+    "output": "Area review line in the engineering check-in",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Zoe",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Leo",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Ivy",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Sam",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Rio",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Jada",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Nico",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Ava",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Eli",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    },
    {
     "name": "Tess",
-    "role": "Coder"
+    "role": "Coder",
+    "reportsTo": "their engineer",
+    "output": "Code tasks inside approved builds",
+    "run": "Engineering check-in",
+    "when": "weekdays 7:20 am"
    }
   ],
   "trade": [
    {
     "name": "Quinn",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Morgan",
+    "output": "quotes.json every 15 min",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Coco",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Morgan",
+    "output": "crypto.json hourly",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Penny",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Morgan",
+    "output": "paper.json nightly",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Jules",
-    "role": "Watchlist desk"
+    "role": "Watchlist desk",
+    "reportsTo": "Grant",
+    "output": "Watchlist movers/earnings in each report",
+    "run": "Office report",
+    "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm"
    },
    {
     "name": "Sterling",
-    "role": "Metals desk"
+    "role": "Metals desk",
+    "reportsTo": "Grant",
+    "output": "Metals note in each report",
+    "run": "Office report",
+    "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm"
    }
   ],
   "research": [
    {
     "name": "Dana",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Darius",
+    "output": "latest.json sector scores nightly",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Cal",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Darius",
+    "output": "calendar.json nightly",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Sage",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Darius",
+    "output": "backtest.json Saturdays",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Nova",
-    "role": "Innovation director"
+    "role": "Innovation director",
+    "reportsTo": "Elias",
+    "output": "Weekly innovation note + next test",
+    "run": "Saturday review",
+    "when": "Saturdays 10:30 am"
    }
   ],
   "web": [
    {
     "name": "Rex",
-    "role": "robot"
+    "role": "robot",
+    "reportsTo": "Darius",
+    "output": "companies.json hourly/daily",
+    "run": "GitHub robots",
+    "when": "automatic"
    },
    {
     "name": "Webb",
-    "role": "Website director"
+    "role": "Website director",
+    "reportsTo": "Darius",
+    "output": "Website check in each report",
+    "run": "Office report",
+    "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm"
    },
    {
     "name": "Ada",
-    "role": "Data QA inspector"
+    "role": "Data QA inspector",
+    "reportsTo": "Darius",
+    "output": "Data QA checks in each report",
+    "run": "Office report",
+    "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm"
    }
   ]
  },
- "count": 100
+ "count": 100,
+ "runs": {
+  "atlas": {
+   "name": "Engineering check-in",
+   "when": "weekdays 7:20 am",
+   "live": true
+  },
+  "brief": {
+   "name": "Pre-market brief",
+   "when": "weekdays 7:45 am",
+   "live": true
+  },
+  "arcos": {
+   "name": "ARCOS runs",
+   "when": "weekdays 8:45, 11:45, 12:50",
+   "live": true
+  },
+  "quant": {
+   "name": "Quant lab note",
+   "when": "weekdays 3:25 pm",
+   "live": true
+  },
+  "morgan": {
+   "name": "Office report",
+   "when": "weekdays 7:00 am + 4:30 pm (robot) / 4:45 pm",
+   "live": true
+  },
+  "exec": {
+   "name": "Executive meeting",
+   "when": "Fridays 5:10 pm",
+   "live": true
+  },
+  "sunday": {
+   "name": "CIO memo + CFO report",
+   "when": "Sundays 6:37 pm",
+   "live": true
+  },
+  "robots": {
+   "name": "GitHub robots",
+   "when": "automatic",
+   "live": true
+  },
+  "saturday": {
+   "name": "Saturday review",
+   "when": "Saturdays 10:30 am",
+   "live": true
+  },
+  "bench": {
+   "name": "Research bench (new)",
+   "when": "weekdays 10:05 am",
+   "live": true
+  },
+  "compliance": {
+   "name": "Compliance review (new)",
+   "when": "weekdays 1:10 pm",
+   "live": true
+  },
+  "datasec": {
+   "name": "Data & security check (new)",
+   "when": "weekdays 6:40 am",
+   "live": true
+  },
+  "growth": {
+   "name": "Product & growth standup (new)",
+   "when": "Tue + Thu 2:05 pm",
+   "live": true
+  },
+  "ops": {
+   "name": "COO daily ops (new)",
+   "when": "weekdays 5:05 pm",
+   "live": true
+  }
+ }
 }
