@@ -1,0 +1,33 @@
+name: Owl HQ Discord bridge
+
+on:
+  push:
+    paths:
+      - "hq/outbox/**"
+  schedule:
+    # Every 10 minutes, 6 am to 11 pm Central: read the CEO's Discord messages.
+    - cron: "*/10 11-23,0-4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hq-bridge
+  cancel-in-progress: false
+
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Sync with Discord
+        run: python discord_hq.py all
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+      - name: Save
+        run: bash .github/push.sh "HQ - Discord sync" hq approvals.json

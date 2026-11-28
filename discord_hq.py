@@ -1,0 +1,191 @@
+"""Owl Hours HQ <-> Discord bridge (one bot, every department gets a channel).
+
+  python discord_hq.py setup    -> make sure every channel exists (category OWL HOURS HQ)
+  python discord_hq.py outbox   -> post every report waiting in hq/outbox/ to its channel, then remove it
+  python discord_hq.py inbox    -> read the CEO's new messages, answer quick ones, queue the rest in hq/inbox.json
+  python discord_hq.py all      -> setup + outbox + inbox
+
+How reports get here: any run (GitHub robot or a scheduled Claude run) writes a file
+hq/outbox/<channel>__<anything>.md  (e.g. hq/outbox/pre-market-brief__2026-11-30.md) and pushes it.
+The hq workflow fires on that push and posts it. Only the server owner (the CEO) is answered.
+"""
+import glob, json, os, re, sys, time, urllib.error, urllib.request
+from datetime import datetime, timezone
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+API = "https://discord.com/api/v10"
+STATE = os.path.join(HERE, "hq", "discord.json")
+INBOX = os.path.join(HERE, "hq", "inbox.json")
+CHANNELS = [
+    ("ceo-desk", "Your desk. Decisions waiting on you, and anything you want to tell the whole firm."),
+    ("ask-the-office", "Text the office: status, watchlist, metals, clock, risk, website, engineering, or a ticker. Anything else is routed to the right team."),
+    ("exec-meeting", "Friday 5:10 pm CT executive meeting + advisory board. Reply with decisions."),
+    ("morgan-reports", "Morgan, Chief of Staff: 7:00 am and 4:30/4:45 pm reports."),
+    ("alerts", "Robot failures, site/data problems, drawdown warnings, Owl clock phase changes."),
+    ("pre-market-brief", "Rhea + specialists, 7:45 am."),
+    ("arcos-trading", "ARCOS 2.0: Adam's runs 8:45/11:45, fills, 12:50 close-out."),
+    ("research-bench", "Elias + CFAs, CFPs, CTAs, 10:05 am."),
+    ("compliance", "Diane + risk analysts, 1:10 pm."),
+    ("quant-lab", "Iris + quants, 3:25 pm."),
+    ("data-security", "Darius + Kenji, 6:40 am."),
+    ("engineering", "Atlas 7:20 am check-in, change requests. Reply APPROVED or DENIED."),
+    ("product-growth", "Maya, Jordan, Brooke, Simone, Celeste: Tue/Thu 2:05 pm."),
+    ("ops-wrap", "Calvin, COO: 5:05 pm Mon–Thu."),
+    ("cio-cfo-sunday", "Grant + Nia, Sunday 6:37 pm."),
+]
+LISTEN = ("ask-the-office", "ceo-desk", "exec-meeting", "engineering")
+NOW = datetime.now(timezone.utc)
+
+
+def iso(): return NOW.isoformat(timespec="seconds")
+
+
+def load(p, d):
+    try: return json.load(open(p))
+    except Exception: return d
+
+
+def save(p, d):
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    json.dump(d, open(p, "w"), indent=1)
+
+
+def api(method, path, body=None):
+    tok = os.environ.get("DISCORD_BOT_TOKEN", "").strip()
+    if not tok: raise SystemExit("No DISCORD_BOT_TOKEN secret; nothing to do.")
+    for _ in range(5):
+        req = urllib.request.Request(API + path, method=method, data=json.dumps(body).encode() if body is not None else None,
+                                     headers={"Authorization": "Bot " + tok, "Content-Type": "application/json",
+                                              "User-Agent": "DiscordBot (https://github.com/Apmakinmoney/OWL_Hours, 2.0)"})
+        try:
+            r = urllib.request.urlopen(req, timeout=30).read()
+            return json.loads(r) if r else None
+        except urllib.error.HTTPError as e:
+            if e.code == 429:
+                time.sleep(float(json.loads(e.read() or b"{}").get("retry_after", 2)) + .5); continue
+            raise RuntimeError(f"Discord {method} {path}: {e.code} {e.read()[:300]}")
+    raise RuntimeError("Discord rate limit")
+
+
+def setup():
+    st = load(STATE, {})
+    gs = api("GET", "/users/@me/guilds") or []
+    if not gs: raise SystemExit("The bot isn't in a server yet. Use the invite link.")
+    g = next((x for x in gs if x.get("name", "").lower().startswith("owl")), gs[0])["id"]
+    if st.get("guild") == g and all(n in st.get("ch", {}) for n, _ in CHANNELS): return st
+    guild = api("GET", f"/guilds/{g}")
+    chans = api("GET", f"/guilds/{g}/channels") or []
+    cat = next((c for c in chans if c["type"] == 4 and c["name"].lower() == "owl hours hq"), None) or \
+        api("POST", f"/guilds/{g}/channels", {"name": "OWL HOURS HQ", "type": 4})
+    ids, new = {}, []
+    for n, topic in CHANNELS:
+        c = next((c for c in chans if c["type"] == 0 and c["name"] == n), None)
+        if not c:
+            c = api("POST", f"/guilds/{g}/channels", {"name": n, "type": 0, "topic": topic, "parent_id": cat["id"]}); new.append(n)
+        ids[n] = c["id"]
+    st = {"guild": g, "owner": guild.get("owner_id"), "ch": ids, "last": st.get("last", {})}
+    save(STATE, st)
+    if new:
+        say(st, "ceo-desk", "🦉 **Owl Hours HQ is wired up.** Every department now reports in its own channel. "
+                            "Talk to the office in #ask-the-office, give orders here in #ceo-desk, and run the company in #exec-meeting on Fridays. — ARCOS Prime")
+    print("Channels ready:", ", ".join(ids), flush=True)
+    return st
+
+
+def say(st, ch, text, ref=None, name=None):
+    cid = st["ch"].get(ch) or st["ch"]["ceo-desk"]
+    text = text.strip() or "(empty report)"
+    for i in range(0, len(text), 1900):
+        body = {"content": text[i:i + 1900], "allowed_mentions": {"parse": []}}
+        if ref and i == 0: body["message_reference"] = {"message_id": ref, "fail_if_not_exists": False}
+        api("POST", f"/channels/{cid}/messages", body); time.sleep(0.4)
+
+
+def outbox(st):
+    files = sorted(glob.glob(os.path.join(HERE, "hq", "outbox", "*.md")))
+    for f in files:
+        base = os.path.basename(f)
+        ch = base.split("__")[0] if "__" in base else "ceo-desk"
+        if ch not in st["ch"]: ch = "ceo-desk"
+        try:
+            say(st, ch, open(f, encoding="utf-8").read())
+            os.remove(f); print("Posted", base, "->", ch, flush=True)
+        except Exception as e:
+            print("Failed", base, e, flush=True)
+
+
+ROUTE = [(r"\b(arcos|trade|0dte|spy|qqq|nathan|adam|fill|position)\b", "ARCOS (next run 8:45 / 11:45 CT)"),
+         (r"\b(code|app|bug|build|feature|atlas|ravi|engineer)\b", "Engineering (Atlas, 7:20 am)"),
+         (r"\b(compliance|legal|diane|gloria|wash)\b", "Compliance (Diane, 1:10 pm)"),
+         (r"\b(quant|backtest|signal|iris)\b", "Quant lab (Iris, 3:25 pm)"),
+         (r"\b(beta|launch|newsletter|market talks|product|growth|maya|simone)\b", "Product & growth (Tue/Thu 2:05 pm)"),
+         (r"\b(cfa|cfp|cta|research|valuation|elias)\b", "Research bench (Elias, 10:05 am)"),
+         (r"\b(security|secret|key|data|darius|kenji)\b", "Data & security (6:40 am)"),
+         (r"\b(money|cost|p&l|pnl|revenue|cfo|nia)\b", "CFO (Nia, Sunday 6:37 pm)")]
+
+
+def route(text):
+    t = text.lower()
+    for pat, who in ROUTE:
+        if re.search(pat, t): return who
+    return "Morgan / Calvin (next office run)"
+
+
+def inbox(st):
+    sys.path.insert(0, HERE)
+    try:
+        import office_job as oj
+        office = load(os.path.join(HERE, "office.json"), {})
+    except Exception:
+        oj = None; office = {}
+    box = load(INBOX, {"items": []})
+    n = 0
+    for ch in LISTEN:
+        last = st["last"].get(ch)
+        msgs = sorted(api("GET", f"/channels/{st['ch'][ch]}/messages?limit=50" + (f"&after={last}" if last else "")) or [], key=lambda m: int(m["id"]))
+        for m in msgs:
+            st["last"][ch] = m["id"]
+            if m["author"].get("bot") or not last: continue
+            if m["author"]["id"] != st.get("owner"):
+                say(st, ch, "Only the CEO can give the office orders.", m["id"]); continue
+            text = (m.get("content") or "").strip()
+            if not text: continue
+            w = text.lower().split()[0].strip(".,!*")
+            assign = re.match(r"^assign\s+([A-Za-z]+)\s*[:,-]\s*(.+)$", text, re.I | re.S)
+            if w in ("approved", "approve", "denied", "deny"):
+                dec = "approved" if w.startswith("approv") else "denied"
+                pend = [c for c in (load(os.path.join(HERE, "changes.json"), {}).get("changes") or []) if c.get("status") == "pending"]
+                target = pend[0]["id"] if pend else (text.split()[1] if len(text.split()) > 1 else "latest")
+                ap = load(os.path.join(HERE, "approvals.json"), {"decisions": []})
+                ap["decisions"].insert(0, {"id": target, "decision": dec, "note": text[:300], "at": iso(), "via": "discord"})
+                save(os.path.join(HERE, "approvals.json"), ap)
+                reply = f"Logged **{target} {dec.upper()}**. Atlas builds it on the next engineering run."
+                box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "decision", "status": "new"})
+            elif assign:
+                who, task = assign.group(1).title(), assign.group(2).strip()
+                box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": task, "type": "task", "assignee": who, "status": "new"})
+                reply = f"✅ Assigned to **{who}**: {task}\nThey'll report back in their department channel on their next run."
+            else:
+                quick = None
+                if oj and len(text.split()) <= 3:
+                    try:
+                        a = oj.answer(text, office)
+                        if a and not a.startswith("I run on free rules"): quick = a
+                    except Exception: quick = None
+                if quick:
+                    reply = "**Morgan:** " + quick
+                else:
+                    who = route(text)
+                    box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "question", "route": who, "status": "new"})
+                    reply = f"📨 Got it, boss. Routed to **{who}**. The answer comes back here or in their channel on that run. (Need it now? Ask ARCOS Prime in the Claude app.)"
+            say(st, ch, reply, m["id"]); n += 1
+    box["items"] = box["items"][-200:]
+    save(INBOX, box); save(STATE, st)
+    print(f"Handled {n} message(s).", flush=True)
+
+
+if __name__ == "__main__":
+    mode = sys.argv[1] if len(sys.argv) > 1 else "all"
+    st = setup()
+    if mode in ("outbox", "all"): outbox(st)
+    if mode in ("inbox", "all"): inbox(st)

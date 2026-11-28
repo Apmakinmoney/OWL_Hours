@@ -498,6 +498,17 @@ def hook(env, text, name):
     return True
 
 
+def webhook_alerts(o, prev):
+    alerts = [f"⚠️ {b['n']} ({b['job']}) is late: {b['note']}" for b in o.get("robots", []) if not b["ok"]]
+    if not (o.get("site") or {}).get("ok", True): alerts.append("🌐 " + o["site"]["line"])
+    if not (o.get("qa") or {}).get("ok", True): alerts.append("🧪 " + o["qa"]["line"])
+    alerts += ["📉 " + x for x in (o.get("risk") or {}).get("warn", [])]
+    c, pc = o.get("clock") or {}, (prev or {}).get("clock") or {}
+    if c.get("hour") and pc.get("hour") and c["hour"] != pc["hour"]:
+        alerts.append(f"🦉 Phase change: the clock moved from {pc['hour']} to **{c['hour']}** ({c['phase'].lower()}), {c['word']} signals.")
+    return alerts
+
+
 def webhook_report(o, prev):
     cos = o["cos"]
     t = [f"**{cos['headline']}**"] + (["**Needs your eyes:**"] + ["• " + n for n in cos["needs"]] if cos["needs"] else []) + ["• " + l for l in cos["lines"]]
@@ -509,14 +520,16 @@ def webhook_report(o, prev):
         h, n = o.get("hr") or {}, o.get("innovation") or {}
         t += ["", f"**HR weekly (Harper):** {h.get('line', '')}"] + [f"• {r['person']}: {r['rate']}% ({r['grade']})" for r in h.get("rows", [])]
         t += ["", "**Innovation (Nova):**"] + ["• " + l for l in n.get("lines", [])]
+    if os.environ.get("HQ_BRIDGE"):
+        os.makedirs(os.path.join(HERE, "hq", "outbox"), exist_ok=True)
+        stamp = NOW.strftime("%Y%m%d-%H%M")
+        open(os.path.join(HERE, "hq", "outbox", f"morgan-reports__{stamp}.md"), "w").write("\n".join(t))
+        al = webhook_alerts(o, prev)
+        if al: open(os.path.join(HERE, "hq", "outbox", f"alerts__{stamp}.md"), "w").write("\n".join(al))
+        print("Queued reports for the Discord bridge.", flush=True)
+        return
     sent = hook("DISCORD_REPORTS", "\n".join(t), "Morgan · Chief of Staff")
-    alerts = [f"⚠️ {b['n']} ({b['job']}) is late: {b['note']}" for b in o.get("robots", []) if not b["ok"]]
-    if not (o.get("site") or {}).get("ok", True): alerts.append("🌐 " + o["site"]["line"])
-    if not (o.get("qa") or {}).get("ok", True): alerts.append("🧪 " + o["qa"]["line"])
-    alerts += ["📉 " + x for x in (o.get("risk") or {}).get("warn", [])]
-    c, pc = o.get("clock") or {}, (prev or {}).get("clock") or {}
-    if c.get("hour") and pc.get("hour") and c["hour"] != pc["hour"]:
-        alerts.append(f"🦉 Phase change: the clock moved from {pc['hour']} to **{c['hour']}** ({c['phase'].lower()}), {c['word']} signals.")
+    alerts = webhook_alerts(o, prev)
     if alerts: hook("DISCORD_ALERTS", "\n".join(alerts), "Owl Alerts")
     if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch" and not alerts:
         hook("DISCORD_ALERTS", "✅ Owl Alerts is connected. You'll hear from me when a robot fails, the site or data breaks, a portfolio drawdown trips, or the clock changes phase.", "Owl Alerts")

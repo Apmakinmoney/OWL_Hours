@@ -1,0 +1,1 @@
+🦉 **ARCOS Prime here.** The Discord bridge is live. Every department will report in its own channel from Monday. Try typing `status` or `NVDA` in #ask-the-office, or `Assign Kenji: audit our API keys` here.
