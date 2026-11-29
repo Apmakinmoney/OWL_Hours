@@ -18,7 +18,7 @@ h1{margin:10px 0 2px;font:300 34px/1 "Helvetica Neue",Arial,sans-serif;letter-sp
 .pn h2{margin:0 0 6px;font-size:10px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;display:flex;justify-content:space-between}
 .pn h2 i{font-style:normal;color:var(--g)}.na{color:var(--dim)}
 .sess b{color:#fff;font-size:16px;letter-spacing:.1em}.sess div{color:var(--g);font-size:10px;letter-spacing:.15em}
-#cal div{padding:4px 0;border-top:1px solid var(--ln);display:flex;gap:8px}#cal span:first-child{color:var(--g);min-width:84px}
+.tag{display:inline-block;padding:0 4px;border-radius:2px;font-size:9px;margin:0 4px;color:#03060d;background:#5fd4ff}#wire div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:2px 0}#cal div{padding:4px 0;border-top:1px solid var(--ln);display:flex;gap:8px}#cal span:first-child{color:var(--g);min-width:84px}
 </style></head><body>
 <canvas id="cv"></canvas>
 <div class="ui">
@@ -27,7 +27,8 @@ h1{margin:10px 0 2px;font:300 34px/1 "Helvetica Neue",Arial,sans-serif;letter-sp
   <p class="say" id="say">…</p>
   <section class="pn sess"><h2>Session <i>LIVE</i></h2><b id="sess">—</b><div id="cd">—</div></section>
   <section class="pn"><h2>On deck <i id="calLive">—</i></h2><div id="cal" class="na">Loading…</div></section>
-  <section class="pn"><h2>Needs you <i>—</i></h2><div class="na">Wiring next: approvals waiting, ARCOS proposals, open tasks.</div></section>
+  <section class="pn"><h2>Needs you <i>—</i></h2><div class="na" id="needs">Loading…</div></section>
+  <section class="pn"><h2>Latest from the office <i>—</i></h2><div class="na" id="wire" style="font-size:11px">Loading…</div></section>
 </div>
 <script>
 (function(){
@@ -87,5 +88,9 @@ fetch("../calendar.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!
     row.children[0].textContent=d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"}).toUpperCase();row.children[1].textContent=e.title+(e.time?" · "+e.time:"");box.appendChild(row)})
 }).catch(function(){document.getElementById("cal").textContent="—";document.getElementById("calLive").textContent="FEED DOWN"});
 })();
+</script>
+<script src="live.js"></script>
+<script>
+(function(){function go(){PrimeLive.reset();PrimeLive.tasks("needs",5);PrimeLive.signals({log:"wire",max:5});}go();setInterval(go,300000);})();
 </script>
 </body></html>

@@ -2,6 +2,32 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.3",
+   "date": "2026-11-29",
+   "status": "pending",
+   "title": "Prime Suite: CEO command screens (live data)",
+   "what": [
+    "prime/ launcher with 4 screens: Prime Hub (orb + 10 department heads), Neural Core (violet/blue/gold particle mind), Human Form (original particle figure), ARCOS Desk (Adam + 8 leads, rulebook limits).",
+    "Wired to real data only: market pulse (quotes/crypto/gold robots), NYSE session countdown, event calendar, CEO tasks from Discord, signal log + agent load + node glow from department reports, ARCOS account (arcos/account.json from Adam's runs), engine version (arcos/registry.json). Anything missing shows a dash.",
+    "Prime Suite button added to the owner mode sheet (tap the top owl 7x). Tess now checks all 5 Prime pages."
+   ],
+   "why": "CEO command center: the whole firm and ARCOS at a glance.",
+   "files": [
+    "prime/*",
+    "src/index.src.html",
+    "index.html",
+    "sw.js",
+    "arcos/account.json",
+    "tests/robot_tester.py",
+    ".github/workflows/app-test.yml"
+   ],
+   "areas": [
+    "app",
+    "hq"
+   ],
+   "risk": "Low: separate pages; main app only gains one button. Pages are unlinked for customers but the repo is public, so they are hidden, not locked."
+  },
+  {
    "id": "4.1",
    "date": "2026-11-28",
    "status": "shipped",

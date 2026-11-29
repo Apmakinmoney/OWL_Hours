@@ -1,0 +1,14 @@
+{
+ "note": "ARCOS account snapshot for the Prime Suite. Written by Adam's runs (read-only Robinhood). Account shown masked only.",
+ "account": "••7123",
+ "asOf": "2026-11-29T14:45:23+00:00",
+ "value": 100.0,
+ "cash": 100.0,
+ "dayPnl": 0.0,
+ "open": 0,
+ "positions": [],
+ "vetoes": null,
+ "high": 100.0,
+ "live": "v1.0",
+ "source": "Robinhood get_portfolio + get_option_positions"
+}

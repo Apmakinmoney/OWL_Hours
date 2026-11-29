@@ -12,8 +12,8 @@ h1{margin:0;font:700 22px/1 ui-monospace,Menlo,monospace;letter-spacing:.35em;co
 .sub{color:var(--dim);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
 .ok{color:var(--gr)}.clock{text-align:right}.clock b{font-size:24px;color:#fff;letter-spacing:.08em}
 .stats{color:var(--dim);font-size:10px;letter-spacing:.15em;text-align:center;margin-bottom:8px}.stats b{color:var(--cy)}
-.grid{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:900px){.grid{grid-template-columns:280px 1fr 280px}}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.col,.mid{min-width:0}
+@media(min-width:900px){.grid{grid-template-columns:280px minmax(0,1fr) 280px}}@media(max-width:899px){.mid{order:-1}.core{height:380px}header{flex-wrap:wrap}}
 .col{display:flex;flex-direction:column;gap:10px}
 .pn{background:var(--pn);border:1px solid var(--ln);border-radius:6px;padding:10px;backdrop-filter:blur(4px)}
 .pn h2{margin:0 0 8px;font-size:10px;letter-spacing:.2em;color:var(--dim);text-transform:uppercase;display:flex;justify-content:space-between}
@@ -43,22 +43,22 @@ h1{margin:0;font:700 22px/1 ui-monospace,Menlo,monospace;letter-spacing:.35em;co
 a.back{color:var(--dim);text-decoration:none;font-size:10px;letter-spacing:.15em}
 </style></head><body>
 <header>
-  <div><h1>ARCOS PRIME</h1><div class="sub">CEO command hub · Owl Hours HQ</div><div class="sub ok" id="status">● Hub online · shell v0.1</div></div>
+  <div><h1>ARCOS PRIME</h1><div class="sub">CEO command hub · Owl Hours HQ</div><div class="sub ok" id="status">● Hub online · v1.0 · live data</div></div>
   <div class="clock"><b id="clk">--:--:--</b><div class="sub" id="date">—</div><a class="back" href="index.html">‹ Prime Suite</a></div>
 </header>
-<div class="stats">AGENTS <b id="sAg">10</b> // FEEDS <b>—</b> // SIGNALS <b>—</b> // OPEN TASKS <b>—</b></div>
+<div class="stats">AGENTS <b id="sAg">10</b> // FEEDS <b id="sFeeds">—</b> // SIGNALS 24H <b id="sSig">—</b> // OPEN TASKS <b id="sTasks">—</b></div>
 <div class="grid">
   <div class="col">
     <section class="pn"><h2>Market pulse <i>—</i></h2><div class="rings" id="rings"></div></section>
-    <section class="pn"><h2>Desk queue <i>—</i></h2><div class="q na">Wiring next session: your open tasks from #ceo-desk.</div></section>
-    <section class="pn"><h2>Signal log <i>—</i></h2><div class="log na">Wiring next session: live feed of every department run and robot.</div></section>
+    <section class="pn"><h2>Desk queue <i>—</i></h2><div class="q na" id="queue">Loading…</div></section>
+    <section class="pn"><h2>Signal log <i>—</i></h2><div class="log na" id="log">Loading…</div></section>
   </div>
   <div class="mid"><div class="core" id="core">
     <div class="halo h2"></div><div class="halo"></div><div class="orb"></div>
   </div>
     <div class="title"><h3>PRIME</h3><div class="sub">CEO · Strategy synthesis · Risk router</div>
-      <div class="sub" style="margin-top:8px">ARCOS equity</div><div class="eq">—</div>
-      <div class="kpis"><div><b>—</b><small>IN PLAY</small></div><div><b>—</b><small>ENGINE</small></div><div><b>—</b><small>SIGNALS</small></div><div><b>—</b><small>ALERTS</small></div></div>
+      <div class="sub" style="margin-top:8px">ARCOS equity</div><div class="eq" id="kEq">—</div><div class="sub" id="kEqAsOf"></div>
+      <div class="kpis"><div><b id="kOpen">—</b><small>IN PLAY</small></div><div><b id="kEng">—</b><small>ENGINE</small></div><div><b id="kSig">—</b><small>SIGNALS 24H</small></div><div><b id="kPnl">—</b><small>DAY P&amp;L</small></div></div>
     </div></div>
   <div class="col">
     <section class="pn sess"><h2>Session <i id="sessLive">LIVE</i></h2><b id="sessState">—</b><div class="cd" id="sessCd">—</div><div class="sub" style="margin-top:4px">New York time · NYSE holidays applied</div></section>
@@ -108,5 +108,9 @@ fetch("../calendar.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!
     row.children[1].textContent=e.title+(e.time?" · "+e.time:"");box.appendChild(row)});
 }).catch(function(){var b=document.getElementById("cal");b.textContent="—";document.getElementById("calLive").textContent="FEED DOWN"});
 })();
+</script>
+<script src="live.js"></script>
+<script>
+(function(){function go(){PrimeLive.reset();PrimeLive.pulse();PrimeLive.tasks("queue",6);PrimeLive.signals({log:"log",max:16});PrimeLive.arcos();}go();setInterval(go,300000);})();
 </script>
 </body></html>

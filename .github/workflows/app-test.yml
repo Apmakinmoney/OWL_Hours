@@ -1,7 +1,7 @@
 name: Tess - app robot tester
 on:
   push:
-    paths: ["index.html", "src/**", "sw.js", "tests/**", "build.py", ".github/workflows/app-test.yml"]
+    paths: ["index.html", "prime/**", "src/**", "sw.js", "tests/**", "build.py", ".github/workflows/app-test.yml"]
   pull_request:
   workflow_dispatch:
 permissions:
