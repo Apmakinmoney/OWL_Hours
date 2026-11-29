@@ -1,0 +1,43 @@
+name: Kira - ARCOS forecast (Kronos)
+
+on:
+  schedule:
+    # Every 30 minutes, 14:00-21:30 UTC, Mon-Fri (covers the US session in winter and summer time).
+    - cron: "5,35 14-21 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [forecast]
+    paths: ["forecast_job.py", ".github/workflows/forecast.yml"]
+
+permissions:
+  contents: write
+
+concurrency: { group: forecast, cancel-in-progress: false }
+
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Get Kronos (MIT, pinned)
+        run: |
+          git clone -q https://github.com/shiyu-coder/Kronos.git .kronos
+          git -C .kronos checkout -q 67b630e67f6a18c9e9be918d9b4337c960db1e9a
+      - name: Install (CPU-only torch)
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy pandas einops==0.8.1 huggingface_hub==0.33.1 safetensors==0.6.2 tqdm
+      - name: Cache model weights
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kronos-small-v1
+      - name: Forecast SPY + QQQ
+        run: python forecast_job.py .kronos
+      - name: Save
+        run: bash .github/push.sh "Forecast (Kronos)" prime/forecast.json prime/forecast_log.json
