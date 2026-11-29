@@ -101,7 +101,36 @@ def say(st, ch, text, ref=None, name=None):
         api("POST", f"/channels/{cid}/messages", body); time.sleep(0.4)
 
 
+def upload(st, ch, path, text=""):
+    """Post a file (e.g. the CEO morning brief PDF) to a channel as an attachment."""
+    tok = os.environ.get("DISCORD_BOT_TOKEN", "").strip()
+    bnd = "----owlhq" + str(int(time.time() * 1000))
+    name = os.path.basename(path)
+    meta = json.dumps({"content": text[:1900]}).encode()
+    data = open(path, "rb").read()
+    body = (b"--" + bnd.encode() + b'\r\nContent-Disposition: form-data; name="payload_json"\r\nContent-Type: application/json\r\n\r\n' + meta +
+            b"\r\n--" + bnd.encode() + b'\r\nContent-Disposition: form-data; name="files[0]"; filename="' + name.encode() +
+            b'"\r\nContent-Type: application/pdf\r\n\r\n' + data + b"\r\n--" + bnd.encode() + b"--\r\n")
+    req = urllib.request.Request(API + f"/channels/{st['ch'][ch]}/messages", method="POST", data=body,
+                                 headers={"Authorization": "Bot " + tok, "User-Agent": "DiscordBot (https://github.com/Apmakinmoney/OWL_Hours, 2.0)",
+                                          "Content-Type": "multipart/form-data; boundary=" + bnd})
+    urllib.request.urlopen(req, timeout=60).read()
+
+
 def outbox(st):
+    # PDFs (e.g. ceo-desk__20261130-0730.pdf) go up as attachments; a same-named .txt holds the caption.
+    for f in sorted(glob.glob(os.path.join(HERE, "hq", "outbox", "*.pdf"))):
+        base = os.path.basename(f)
+        ch = base.split("__")[0] if "__" in base else "ceo-desk"
+        if ch not in st["ch"]: ch = "ceo-desk"
+        cap = f[:-4] + ".txt"
+        try:
+            upload(st, ch, f, open(cap, encoding="utf-8").read() if os.path.exists(cap) else base)
+            os.remove(f)
+            if os.path.exists(cap): os.remove(cap)
+            print("Uploaded", base, "->", ch, flush=True)
+        except Exception as e:
+            print("Failed", base, e, flush=True)
     files = sorted(glob.glob(os.path.join(HERE, "hq", "outbox", "*.md")))
     for f in files:
         base = os.path.basename(f)
