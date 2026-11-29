@@ -19,8 +19,8 @@ OUT = os.path.join(HERE, "prime", "forecast.json")
 LOG = os.path.join(HERE, "prime", "forecast_log.json")
 SYMBOLS = ["SPY", "QQQ"]
 HORIZON = 24          # bars ahead (5-min bars = 2 hours of trading)
-PATHS = 48            # sampled futures per symbol
-LOOKBACK = 400        # bars of history fed to the model (max context 512)
+PATHS = 30            # sampled futures per symbol
+LOOKBACK = 240        # bars of history fed to the model (~3 trading days; max context 512)
 SHOW = 120            # bars of history sent to the page
 try:
     from zoneinfo import ZoneInfo
@@ -106,10 +106,10 @@ def main():
     sys.path.insert(0, kdir)
     import torch
     from model import Kronos, KronosTokenizer, KronosPredictor
-    torch.manual_seed(int(time.time()))
+    torch.manual_seed(int(time.time())); torch.set_num_threads(os.cpu_count() or 2)
     tok = KronosTokenizer.from_pretrained("NeoQuasar/Kronos-Tokenizer-base")
     mdl = Kronos.from_pretrained("NeoQuasar/Kronos-small")
-    pred = KronosPredictor(mdl, tok, device="cpu", max_context=512)
+    pred = KronosPredictor(mdl, tok, device="cpu", max_context=LOOKBACK + HORIZON)
 
     now = datetime.now(timezone.utc)
     out = {"asOf": now.isoformat(timespec="seconds"), "model": "Kronos-small (NeoQuasar, MIT)", "interval": "5m",
