@@ -71,7 +71,7 @@
   {
    "id": "4.0",
    "date": "2026-11-28",
-   "status": "pending",
+   "status": "shipped",
    "title": "4.0 lean + fast app, with a robot tester",
    "what": [
     "Readable source moves to src/index.src.html; build.py makes a minified index.html (453 KB -> 390 KB).",
@@ -95,7 +95,7 @@
     "app",
     "infra"
    ],
-   "risk": "Low-medium: no features removed; built on branch v4.0 and tested before merge. Rollback tag v3.99.2-final keeps the old app one step away."
+   "risk": "Low-medium: no features removed. CEO approved 2026-11-28; Tess passed before merge. Rollback branch rollback-3.99.2 keeps the old app one step away."
   },
   {
    "id": "3.99",
