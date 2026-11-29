@@ -4,7 +4,7 @@
   {
    "id": "4.1",
    "date": "2026-11-28",
-   "status": "pending",
+   "status": "shipped",
    "title": "Simple opening screen (Client view)",
    "what": [
     "Clock tab opens with just three things: the clock, a 'Right now' plain-English read (what the hour means, leading and lagging sectors), and 'What to watch' (next 2-3 big events this week).",
@@ -21,7 +21,7 @@
    "areas": [
     "app"
    ],
-   "risk": "Low: add-on module that only shows or hides existing panels; tested on branch first. Rollback = one revert."
+   "risk": "Low: add-on module that only shows or hides existing panels; tested on branch first. Rollback = one revert. CEO approved 2026-11-28."
   },
   {
    "id": "3.99.2",
