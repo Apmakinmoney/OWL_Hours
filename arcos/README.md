@@ -1,4 +1,8 @@
-# ARCOS self-improving engine
+# ARCOS
+
+Platform family: **ARCOS Prime** (framework and command layer), **ARCOS Alpha** (research and intelligence: briefs, research bench, quant engine), **ARCOS Investment Analysis** (measurement: Owen's binder with trade log, options stats and thesis records).
+
+## Self-improving engine
 
 The loop runs every trading day after the close (Quant lab, 3:25 pm CT):
 

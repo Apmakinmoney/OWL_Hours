@@ -2,6 +2,27 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.2.5",
+   "date": "2026-11-29",
+   "status": "shipped",
+   "title": "ARCOS Investment Analysis v2: options tracker stats + thesis records",
+   "what": [
+    "Owen's binder (Excel + PDF) now builds an Options Stats sheet/section: win rate, avg win/loss, profit factor, expectancy, capital deployed, return on capital, avg holding period, max drawdown, results by strategy and by underlying.",
+    "Thesis rule: before any order Nathan writes catalysts, risks, time horizon and a checkable invalidation; no thesis = no trade; invalidation hit = exit at the next run; every closed trade gets a thesis review. New Thesis Records sheet/section.",
+    "Trade rows now carry underlying, strategy, strike, expiration and hold time. Platform naming per CEO: ARCOS Prime (framework, replaces 'Aladdin'), ARCOS Alpha (research), ARCOS Investment Analysis (measurement)."
+   ],
+   "why": "From the CEO's ARCOS Master Blueprint: measurable track record from the first trade.",
+   "files": [
+    "ARCOS Binder build_binder.txt",
+    "ARCOS runs + close-out prompts",
+    "arcos/registry.json"
+   ],
+   "areas": [
+    "arcos"
+   ],
+   "risk": "Low: builder tested on sample and empty trade sets; old trade rows still build. CEO pre-approved on test pass."
+  },
+  {
    "id": "4.125",
    "date": "2026-11-29",
    "status": "shipped",
