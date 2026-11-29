@@ -2,6 +2,26 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.125",
+   "date": "2026-11-29",
+   "status": "pending",
+   "title": "Prime Suite upgrades: Neural Core mode colors + ARCOS Desk motion",
+   "what": [
+    "Neural Core: each mode has its own color: Idle violet/blue/gold, Listening blue, Working gold (faster spin), Alert red (pulsing glow). Title and buttons tint to match.",
+    "ARCOS Desk: animated decision flow (Nathan → Soren → Hana → Diane → Sal → Adam → Rafael → Luis → Vivian) with gold links; SPY intraday line from the price robot's real trail; scrolling ARCOS tape of live quotes and Adam/engine reports; Adam's orb bursts gold when his desk files a report in the last 15 min."
+   ],
+   "why": "CEO wanted modes identifiable at a glance and a more modern, moving trading desk.",
+   "files": [
+    "prime/core.html",
+    "prime/desk.html",
+    "changes.json"
+   ],
+   "areas": [
+    "hq"
+   ],
+   "risk": "Low: Prime pages only; Tess checks all 5 Prime pages. Decision-flow animation is illustrative (labeled), all numbers are real feeds."
+  },
+  {
    "id": "4.3",
    "date": "2026-11-29",
    "status": "shipped",

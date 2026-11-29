@@ -15,7 +15,7 @@ canvas{position:fixed;inset:0;width:100vw;height:100vh;z-index:0}
 .big{font-size:34px;color:#fff;letter-spacing:.02em}.na{color:var(--dim)}
 .meter{height:14px;border:1px solid var(--ln);margin-top:8px;background:repeating-linear-gradient(90deg,#1a1836 0 10px,transparent 10px 12px)}
 .mid{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;min-height:62vh;text-align:center;pointer-events:auto;padding-bottom:4vh}
-.mid h1{margin:0;font:300 clamp(44px,9vw,88px)/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.32em;padding-left:.32em;background:linear-gradient(90deg,#c9b2ff,#bfefff,#ffe2a8);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px #a06bff33}
+.mid h1{transition:background-image .6s;margin:0;font:300 clamp(44px,9vw,88px)/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.32em;padding-left:.32em;background:linear-gradient(90deg,#c9b2ff,#bfefff,#ffe2a8);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px #a06bff33}
 .mid .sub{color:var(--dim);letter-spacing:.2em;font-size:11px;margin:10px 0 16px}
 .states{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
 .states button{font:inherit;font-size:11px;color:var(--dim);background:transparent;border:1px solid transparent;border-radius:6px;padding:7px 12px;cursor:pointer}
@@ -51,18 +51,25 @@ a.back{color:var(--dim);font-size:10px;letter-spacing:.15em;text-decoration:none
 "use strict";
 /* ---------- particle neural core: violet / blue / gold ---------- */
 var cv=document.getElementById("cv"),cx=cv.getContext("2d"),W,H,DPR=Math.min(2,window.devicePixelRatio||1);
-var COLORS=[[160,107,255],[95,212,255],[224,177,90],[200,170,255],[140,230,255]];
+var PAL={idle:[[160,107,255],[95,212,255],[224,177,90],[200,170,255],[140,230,255]],
+  listen:[[60,170,255],[95,212,255],[150,235,255],[40,120,255],[190,245,255]],
+  work:[[255,190,70],[224,177,90],[255,220,140],[255,150,40],[255,235,180]],
+  alert:[[255,70,90],[255,110,120],[255,40,60],[255,150,150],[200,30,50]]};
+var COLORS=PAL.idle.map(function(c){return c.slice()});
+var TINT={idle:"#a06bff",listen:"#3fb8ff",work:"#ffb547",alert:"#ff4d5e"};
+var GRAD={idle:"linear-gradient(90deg,#c9b2ff,#bfefff,#ffe2a8)",listen:"linear-gradient(90deg,#8fd8ff,#e6f8ff,#5fb0ff)",work:"linear-gradient(90deg,#ffd27a,#fff1cc,#ffb547)",alert:"linear-gradient(90deg,#ff8a95,#ffd6da,#ff4d5e)"};
 var N=window.innerWidth<700?260:520,P=[],state="idle";
 function rnd(){return Math.random()*2-1}
 for(var i=0;i<N;i++){var u=Math.random(),r=Math.pow(u,0.55),th=Math.random()*Math.PI*2,ph=Math.acos(rnd());
-  P.push({x:r*Math.sin(ph)*Math.cos(th),y:r*Math.cos(ph),z:r*Math.sin(ph)*Math.sin(th),c:COLORS[i%5],s:Math.random()*1.6+0.4,tw:Math.random()*6})}
+  P.push({x:r*Math.sin(ph)*Math.cos(th),y:r*Math.cos(ph),z:r*Math.sin(ph)*Math.sin(th),c:i%5,s:Math.random()*1.6+0.4,tw:Math.random()*6})}
 function size(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0)}
 size();addEventListener("resize",size);
-var SPEED={idle:0.0012,listen:0.0022,work:0.006,alert:0.004},a=0,b=0,t=0,pr=[];
+var SPEED={idle:0.0012,listen:0.0025,work:0.008,alert:0.005},a=0,b=0,t=0,pr=[];
 var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 function frame(){
   if(document.hidden){requestAnimationFrame(frame);return}
-  t+=1;a+=reduce?0:SPEED[state];b=Math.sin(t*0.0015)*0.35;
+  t+=1;a+=reduce?0:SPEED[state];
+  var tp=PAL[state];for(var ci=0;ci<5;ci++)for(var cj=0;cj<3;cj++)COLORS[ci][cj]+=(tp[ci][cj]-COLORS[ci][cj])*0.06;b=Math.sin(t*0.0015)*0.35;
   cx.clearRect(0,0,W,H);
   var R=Math.min(W,H)*(W<700?0.42:0.36),ox=W/2,oy=H*(W<900?0.36:0.42),ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b);
   var breathe=1+Math.sin(t*(state==="listen"?0.08:0.02))*(state==="listen"?0.04:0.015);
@@ -71,18 +78,20 @@ function frame(){
   /* links */
   var LD=R*0.2,LD2=LD*LD;cx.lineWidth=0.6;
   for(i=0;i<N;i+=1){var A=pr[i];for(var j=i+1;j<Math.min(N,i+28);j++){var B=pr[j],dx=A[0]-B[0],dy=A[1]-B[1],d2=dx*dx+dy*dy;
-    if(d2<LD2){var al=(1-d2/LD2)*0.45*(state==="work"?1.4:1);var c=P[i].c;cx.strokeStyle="rgba("+c[0]+","+c[1]+","+c[2]+","+al.toFixed(3)+")";cx.beginPath();cx.moveTo(A[0],A[1]);cx.lineTo(B[0],B[1]);cx.stroke()}}}
+    if(d2<LD2){var al=(1-d2/LD2)*0.45*(state==="work"?1.4:1);var c=COLORS[P[i].c];cx.strokeStyle="rgba("+(c[0]|0)+","+(c[1]|0)+","+(c[2]|0)+","+al.toFixed(3)+")";cx.beginPath();cx.moveTo(A[0],A[1]);cx.lineTo(B[0],B[1]);cx.stroke()}}}
   /* points */
-  for(i=0;i<N;i++){var q=pr[i],p2=P[i],c2=state==="alert"&&i%3===0?[255,110,120]:p2.c,tw=0.55+0.45*Math.sin(t*0.03+p2.tw);
+  for(i=0;i<N;i++){var q=pr[i],p2=P[i],c2=COLORS[p2.c],tw=0.55+0.45*Math.sin(t*0.03+p2.tw);
     var rr=p2.s*q[3]*(1.2+ (q[2]+1)*0.5),al2=(0.35+0.65*(q[2]+1)/2)*tw;
-    cx.fillStyle="rgba("+c2[0]+","+c2[1]+","+c2[2]+","+al2.toFixed(3)+")";cx.beginPath();cx.arc(q[0],q[1],rr,0,6.283);cx.fill()}
+    cx.fillStyle="rgba("+(c2[0]|0)+","+(c2[1]|0)+","+(c2[2]|0)+","+al2.toFixed(3)+")";cx.beginPath();cx.arc(q[0],q[1],rr,0,6.283);cx.fill()}
   /* inner glow */
-  var g=cx.createRadialGradient(ox,oy,0,ox,oy,R*0.55);g.addColorStop(0,"rgba(255,240,220,0.16)");g.addColorStop(1,"rgba(160,107,255,0)");cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  var g=cx.createRadialGradient(ox,oy,0,ox,oy,R*0.55);var gc=COLORS[0];g.addColorStop(0,"rgba(255,245,235,"+(state==="alert"?0.10+0.12*Math.abs(Math.sin(t*0.08)):0.16)+")");g.addColorStop(1,"rgba("+(gc[0]|0)+","+(gc[1]|0)+","+(gc[2]|0)+",0)");cx.fillStyle=g;cx.fillRect(0,0,W,H);
   requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
-var WORD={idle:"Ready · idle",listen:"Listening · tap to talk is next",work:"Working · agents running",alert:"Alert · something needs you"};
+var WORD={idle:"Idle · violet, blue, gold",listen:"Listening · blue",work:"Working · gold",alert:"Alert · red"};
 document.getElementById("states").addEventListener("click",function(e){var bt=e.target.closest("button");if(!bt)return;state=bt.dataset.s;
-  [].forEach.call(this.children,function(x){x.classList.toggle("on",x===bt)});document.getElementById("ready").textContent=WORD[state]});
+  [].forEach.call(this.children,function(x){x.classList.toggle("on",x===bt)});document.getElementById("ready").textContent=WORD[state];
+  document.documentElement.style.setProperty("--v",TINT[state]);var h1=document.querySelector(".mid h1");h1.style.backgroundImage=GRAD[state];
+  document.getElementById("ready").style.color=TINT[state]});
 
 /* ---------- live: NYSE session + schedule ---------- */
 var HOL={"2026-11-26":1,"2026-12-25":1,"2027-01-01":1,"2027-01-18":1,"2027-02-15":1,"2027-03-26":1,"2027-05-31":1,"2027-06-18":1,"2027-07-05":1,"2027-09-06":1,"2027-11-25":1,"2027-12-24":1},EARLY={"2026-11-27":1,"2026-12-24":1,"2027-11-26":1};
