@@ -4,7 +4,7 @@
   {
    "id": "4.4.1",
    "date": "2026-11-29",
-   "status": "pending",
+   "status": "shipped",
    "title": "Faster prices: Quinn every 5 minutes",
    "what": [
     "Quinn's Finnhub quotes robot runs every 5 minutes in market hours (was 15; GitHub's minimum is 5).",
@@ -22,7 +22,7 @@
    "areas": [
     "app"
    ],
-   "risk": "Low. Finnhub free tier allows far more calls than this. GitHub timers are best effort."
+   "risk": "Low. Finnhub free tier allows far more calls than this. GitHub timers are best effort. CEO approved 2026-11-29; Tess passed."
   },
   {
    "id": "4.4",
