@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><title>Prime · Human Form</title>
+<style>
+:root{--bg:#03060d;--tx:#dceaff;--dim:#5f7396;--b:#5fd4ff;--v:#a06bff;--g:#e0b15a;--ln:#16223d}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--tx);font:12px/1.45 ui-monospace,Menlo,monospace;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background-image:linear-gradient(#5fd4ff08 1px,transparent 1px),linear-gradient(90deg,#5fd4ff08 1px,transparent 1px);background-size:32px 32px;pointer-events:none}
+canvas{position:fixed;top:0;right:0;height:100vh;width:62vw;z-index:0}
+@media(max-width:899px){canvas{width:100vw;height:62vh}}
+.ui{position:relative;z-index:1;padding:max(12px,env(safe-area-inset-top)) 12px 16px;max-width:430px}
+@media(max-width:899px){.ui{max-width:none;padding-top:58vh}}
+a.back{color:var(--dim);font-size:10px;letter-spacing:.15em;text-decoration:none}
+h1{margin:10px 0 2px;font:300 34px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.3em;color:#fff;text-shadow:0 0 22px #5fd4ff88}
+.sub{color:var(--dim);font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px}
+.say{border-left:2px solid var(--b);padding:8px 12px;margin:0 0 14px;background:#0a1428aa;font-size:13px;color:#eaf4ff;min-height:44px}
+.pn{border:1px solid var(--ln);border-radius:6px;padding:12px;background:#08101fcc;backdrop-filter:blur(3px);margin-bottom:12px}
+.pn h2{margin:0 0 6px;font-size:10px;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;display:flex;justify-content:space-between}
+.pn h2 i{font-style:normal;color:var(--g)}.na{color:var(--dim)}
+.sess b{color:#fff;font-size:16px;letter-spacing:.1em}.sess div{color:var(--g);font-size:10px;letter-spacing:.15em}
+#cal div{padding:4px 0;border-top:1px solid var(--ln);display:flex;gap:8px}#cal span:first-child{color:var(--g);min-width:84px}
+</style></head><body>
+<canvas id="cv"></canvas>
+<div class="ui">
+  <a class="back" href="index.html">‹ PRIME SUITE</a>
+  <h1>PRIME</h1><div class="sub">Human form · at your side, CEO</div>
+  <p class="say" id="say">…</p>
+  <section class="pn sess"><h2>Session <i>LIVE</i></h2><b id="sess">—</b><div id="cd">—</div></section>
+  <section class="pn"><h2>On deck <i id="calLive">—</i></h2><div id="cal" class="na">Loading…</div></section>
+  <section class="pn"><h2>Needs you <i>—</i></h2><div class="na">Wiring next: approvals waiting, ARCOS proposals, open tasks.</div></section>
+</div>
+<script>
+(function(){
+"use strict";
+var cv=document.getElementById("cv"),cx=cv.getContext("2d"),W,H,DPR=Math.min(2,devicePixelRatio||1);
+function size(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;cx.setTransform(DPR,0,0,DPR,0,0)}size();addEventListener("resize",size);
+/* Original particle figure (head + shoulders), drawn from math, no source image. Coordinates: x,y in -1..1 */
+function inside(x,y){
+  var hx=x/0.22,hy=(y+0.5)/0.3;if(hx*hx+hy*hy<1)return Math.sqrt(1-hx*hx-hy*hy)*0.22;
+  if(Math.abs(x)<0.09&&y>-0.24&&y<0.02)return 0.08;
+  if(y>=-0.02&&y<0.98){var w=Math.min(0.9,0.12+(y+0.02)*2.2);if(y>0.25)w=Math.min(0.95,w+0.05);if(Math.abs(x)<w){var q=x/w;return Math.sqrt(Math.max(0,1-q*q))*0.2}}
+  return null}
+var P=[],N=innerWidth<700?3200:6000,COL=[[95,212,255],[150,225,255],[160,107,255],[224,177,90]];
+while(P.length<N){var x=Math.random()*2-1,y=Math.random()*2-1,z=inside(x,y);if(z===null)continue;
+  var edge=Math.random()<0.5;P.push({x:x,y:y,z:(Math.random()<0.5?1:-1)*z*(Math.random()<0.75?1:Math.random()),s:Math.random()*1.4+0.8,c:COL[Math.random()<0.78?(Math.random()<0.6?0:1):(Math.random()<0.6?2:3)],t:Math.random()*6})}
+/* circuit traces from the chest core out to the sides */
+var TR=[];for(var k=0;k<10;k++){var side=k%2?1:-1,yy=0.42+(k>>1)*0.06,pts=[[0,0.45]],px=0,py=0.45;
+  for(var s=0;s<4;s++){px+=side*(0.12+Math.random()*0.12);py+=(Math.random()<0.5?0:(yy-py));pts.push([px,py])}TR.push(pts)}
+var t=0,reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function frame(){if(document.hidden){requestAnimationFrame(frame);return}
+  t+=reduce?0:1;cx.clearRect(0,0,W,H);
+  var S=Math.min(W*0.62,H*0.5),ox=W*0.55,oy=H*0.52,rot=Math.sin(t*0.006)*0.25,cr=Math.cos(rot),sr=Math.sin(rot);
+  function pj(x,y,z){var X=x*cr+z*sr,Z=-x*sr+z*cr,k=1.8/(2.2+Z);return [ox+X*S*k,oy+y*S*k,Z]}
+  /* traces */
+  cx.lineWidth=1;TR.forEach(function(tr,i){var on=(Math.sin(t*0.03+i)+1)/2;cx.strokeStyle="rgba(95,212,255,"+(0.15+on*0.35).toFixed(2)+")";cx.beginPath();
+    tr.forEach(function(p,j){var q=pj(p[0],p[1],0.21);j?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1])});cx.stroke();
+    var e=pj(tr[tr.length-1][0],tr[tr.length-1][1],0.21);cx.fillStyle="rgba(190,240,255,"+(0.4+on*0.6).toFixed(2)+")";cx.beginPath();cx.arc(e[0],e[1],2.4,0,6.283);cx.fill()});
+  /* particles */
+  for(var i=0;i<N;i++){var p=P[i],q=pj(p.x,p.y,p.z),tw=0.5+0.5*Math.sin(t*0.04+p.t),al=(0.45+0.55*(q[2]+0.25)/0.5)*(0.55+0.45*tw);
+    cx.fillStyle="rgba("+p.c[0]+","+p.c[1]+","+p.c[2]+","+Math.max(0.12,Math.min(1,al)).toFixed(3)+")";cx.fillRect(q[0],q[1],p.s,p.s)}
+  /* eyes, crown sigil, chest core */
+  function glow(x,y,z,r,c,a){var q=pj(x,y,z),g=cx.createRadialGradient(q[0],q[1],0,q[0],q[1],r);g.addColorStop(0,"rgba(255,255,255,"+a+")");g.addColorStop(0.25,"rgba("+c+","+a+")");g.addColorStop(1,"rgba("+c+",0)");cx.fillStyle=g;cx.beginPath();cx.arc(q[0],q[1],r,0,6.283);cx.fill();return q}
+  var blink=(t%420)<8?0.15:1;
+  glow(-0.08,-0.5,0.2,S*0.05,"95,212,255",0.95*blink);glow(0.08,-0.5,0.2,S*0.05,"95,212,255",0.95*blink);
+  var c=pj(0,-0.7,0.18),d=S*0.045;cx.strokeStyle="rgba(160,107,255,0.9)";cx.lineWidth=1.4;cx.beginPath();cx.moveTo(c[0],c[1]-d);cx.lineTo(c[0]+d*0.8,c[1]);cx.lineTo(c[0],c[1]+d);cx.lineTo(c[0]-d*0.8,c[1]);cx.closePath();cx.stroke();
+  var pulse=0.75+0.25*Math.sin(t*0.05);glow(0,0.45,0.21,S*0.16*pulse,"224,177,90",0.55);glow(0,0.45,0.21,S*0.06,"95,212,255",0.9);
+  requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+
+/* greeting + live session + on-deck calendar (real data only) */
+var HOL={"2026-11-26":1,"2026-12-25":1,"2027-01-01":1,"2027-01-18":1,"2027-02-15":1,"2027-03-26":1,"2027-05-31":1,"2027-06-18":1,"2027-07-05":1,"2027-09-06":1,"2027-11-25":1,"2027-12-24":1},EARLY={"2026-11-27":1,"2026-12-24":1,"2027-11-26":1};
+var F=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit",weekday:"short",hour:"numeric",minute:"numeric",second:"numeric",hourCycle:"h23"});
+function et(d){var o={};F.formatToParts(d).forEach(function(p){o[p.type]=p.value});return {ymd:o.year+"-"+o.month+"-"+o.day,dow:{Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday],s:(+o.hour%24)*3600+(+o.minute)*60+(+o.second)}}
+function tr(x){return x.dow>=1&&x.dow<=5&&!HOL[x.ymd]}
+function dur(s){var d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);return (d?d+"D ":"")+h+"H "+String(m).padStart(2,"0")+"M"}
+function sess(){var n=Date.now(),x=et(new Date(n)),o=34200,c=EARLY[x.ymd]?46800:57600;
+  if(tr(x)&&x.s>=o&&x.s<c)return ["MARKET OPEN","CLOSES IN "+dur(c-x.s)];
+  if(tr(x)&&x.s<o)return ["PRE-MARKET","OPENS IN "+dur(o-x.s)];
+  for(var d=1;d<10;d++){if(tr(et(new Date(n+d*864e5))))return [x.dow===0||x.dow===6?"WEEKEND":"MARKET CLOSED","OPENS IN "+dur((86400-x.s)+(d-1)*86400+o)]}return ["—","—"]}
+function tick(){var s=sess();document.getElementById("sess").textContent=s[0];document.getElementById("cd").textContent=s[1]}tick();setInterval(tick,1000);
+var h=new Date().getHours(),part=h<12?"Good morning":h<17?"Good afternoon":"Good evening",s0=sess();
+document.getElementById("say").textContent=part+", CEO. "+(s0[0]==="MARKET OPEN"?"The market is open and the office is running.":"Market is "+s0[0].toLowerCase()+"; "+s0[1].toLowerCase()+". Everything is in place.");
+fetch("../calendar.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(c){
+  var today=et(new Date()).ymd,ev=(c.events||[]).filter(function(e){return e.date>=today}).slice(0,4),box=document.getElementById("cal");box.textContent="";box.className="";document.getElementById("calLive").textContent="LIVE";
+  if(!ev.length){box.textContent="—";return}
+  ev.forEach(function(e){var p=e.date.split("-"),d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12)),row=document.createElement("div");row.innerHTML="<span></span><span></span>";
+    row.children[0].textContent=d.toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"}).toUpperCase();row.children[1].textContent=e.title+(e.time?" · "+e.time:"");box.appendChild(row)})
+}).catch(function(){document.getElementById("cal").textContent="—";document.getElementById("calLive").textContent="FEED DOWN"});
+})();
+</script>
+</body></html>
