@@ -2,9 +2,9 @@ name: Refresh quotes
 
 on:
   schedule:
-    # Every 15 minutes, 13:00-21:59 UTC, Monday to Friday. This covers US market hours in both
+    # Every 5 minutes (GitHub minimum), 13:00-21:59 UTC, Monday to Friday. This covers US market hours in both
     # summer and winter time. GitHub treats schedules as best effort, so runs can arrive a few minutes late.
-    - cron: "*/15 13-21 * * 1-5"
+    - cron: "*/5 13-21 * * 1-5"
   workflow_dispatch:   # lets you press "Run workflow" to test
 
 permissions:

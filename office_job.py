@@ -43,7 +43,7 @@ def weekendish():
 
 # ---------------- robots ----------------
 ROBOTS = [  # file, person, job, normal max age (hours)
-    ("quotes.json", "Quinn", "prices", 20), ("latest.json", "Dana", "sector scores", 30), ("calendar.json", "Cal", "calendar", 30),
+    ("quotes.json", "Quinn", "prices", 15), ("latest.json", "Dana", "sector scores", 30), ("calendar.json", "Cal", "calendar", 30),
     ("paper.json", "Penny", "paper portfolios", 30), ("crypto.json", "Coco", "crypto", 3), ("companies.json", "Rex", "company research", 26),
     ("dailyread.json", "Wren", "daily read", 30), ("backtest.json", "Sage", "backtest", 24 * 8)]
 

@@ -2,6 +2,29 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.4.1",
+   "date": "2026-11-29",
+   "status": "pending",
+   "title": "Faster prices: Quinn every 5 minutes",
+   "what": [
+    "Quinn's Finnhub quotes robot runs every 5 minutes in market hours (was 15; GitHub's minimum is 5).",
+    "App panels that read prices re-check every 5 minutes; Quinn's late-alarm tightened to 15 minutes.",
+    "Version label v4.4.1."
+   ],
+   "why": "Prices at most ~5 minutes old instead of ~15, free, no Claude usage.",
+   "files": [
+    ".github/workflows/quotes.yml",
+    "src/index.src.html",
+    "index.html",
+    "office_job.py",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ],
+   "risk": "Low. Finnhub free tier allows far more calls than this. GitHub timers are best effort."
+  },
+  {
    "id": "4.4",
    "date": "2026-11-29",
    "status": "shipped",
