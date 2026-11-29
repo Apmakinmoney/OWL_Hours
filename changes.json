@@ -2,6 +2,32 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.4",
+   "date": "2026-11-29",
+   "status": "shipped",
+   "title": "ARCOS Forecast Desk (Kronos AI forecast, paper only)",
+   "what": [
+    "Kira's robot (GitHub Actions, free) runs Kronos-small (open-source MIT candlestick model) on SPY and QQQ 5-min bars every 30 min in market hours: 30 sampled future paths for the next 24 bars (~2 hours); ~90 s per symbol.",
+    "Prime Suite Forecast page: live candles, glowing forecast fan, gold median, p10–p90 band, up/down path count and regime, hit-rate scoreboard (direction right %, inside band %, average miss) scored automatically against what really happened, ARCOS account panel.",
+    "Paper only: forecasts never place trades; the engine may test 'Kronos agrees' as a candidate rule (CEO approval required). Tess checks the page."
+   ],
+   "why": "CEO wants to see the bot's forward view and measure whether the data predicts.",
+   "files": [
+    "forecast_job.py",
+    ".github/workflows/forecast.yml",
+    "prime/forecast.html",
+    "prime/forecast.json",
+    "prime/forecast_log.json",
+    "prime/index.html",
+    "tests/robot_tester.py"
+   ],
+   "areas": [
+    "arcos",
+    "hq"
+   ],
+   "risk": "Low: separate robot + page, never trades. CEO pre-approved on test pass (robot run + Tess passed)."
+  },
+  {
    "id": "4.2.5",
    "date": "2026-11-29",
    "status": "shipped",
