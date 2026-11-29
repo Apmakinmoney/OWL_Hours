@@ -1,14 +1,22 @@
-/* Owl Hours offline support: always try the network first, fall back to the last copy saved on this phone. */
-var CACHE="owl-hours-v1";
+/* Owl Hours 4.0 offline support.
+   App files (page, icons): open instantly from this phone's saved copy, then quietly refresh it in the background.
+   Data files (.json): always try the network first so numbers are fresh; fall back to the saved copy offline. */
+var CACHE="owl-hours-v4.0";
 var SHELL=["./","index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(SHELL)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n!==CACHE}).map(function(n){return caches.delete(n)}))}).then(function(){return self.clients.claim()}))});
+function save(key,res){if(res&&res.ok){var copy=res.clone();caches.open(CACHE).then(function(c){c.put(key,copy)})}return res}
 self.addEventListener("fetch",function(e){
   var req=e.request;if(req.method!=="GET")return;
   var url=new URL(req.url);if(url.origin!==location.origin)return;
   var key=url.origin+url.pathname;
-  e.respondWith(fetch(req).then(function(res){
-    if(res&&res.ok){var copy=res.clone();caches.open(CACHE).then(function(c){c.put(key,copy)})}
-    return res;
-  }).catch(function(){return caches.match(key).then(function(r){return r||caches.match(url.origin+url.pathname.replace(/[^/]*$/,"")+"index.html")})}));
+  if(/\.json$/.test(url.pathname)){
+    e.respondWith(fetch(req).then(function(r){return save(key,r)}).catch(function(){return caches.match(key)}));
+    return;
+  }
+  var net=fetch(req).then(function(r){return save(key,r)});
+  e.respondWith(caches.match(key).then(function(hit){
+    if(hit){e.waitUntil(net.catch(function(){}));return hit}
+    return net.catch(function(){return caches.match(url.origin+url.pathname.replace(/[^/]*$/,"")+"index.html")});
+  }));
 });

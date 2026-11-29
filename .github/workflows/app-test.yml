@@ -1,0 +1,37 @@
+name: Tess - app robot tester
+on:
+  push:
+    paths: ["index.html", "src/**", "sw.js", "tests/**", "build.py", ".github/workflows/app-test.yml"]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: app-test, cancel-in-progress: true }
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Install browser
+        run: pip install -q playwright && python -m playwright install --with-deps chromium
+      - name: Check the built app matches the source
+        run: |
+          cp index.html /tmp/live.html
+          python build.py
+          if ! cmp -s index.html /tmp/live.html; then echo "::warning::index.html differs from a fresh build (minifier version or a missed build). Testing the committed file."; fi
+          cp /tmp/live.html index.html
+      - name: Run Tess
+        id: tess
+        run: python tests/robot_tester.py | tee /tmp/tess.txt
+      - name: Tell engineering on Discord if it failed
+        if: failure() && github.ref == 'refs/heads/main'
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+        run: |
+          mkdir -p hq/outbox
+          { echo "🚨 Tess (app tester) FAILED on commit ${GITHUB_SHA::7}"; tail -15 /tmp/tess.txt 2>/dev/null || echo "Build check failed."; echo "Atlas: fix or roll back. Run: https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"; } > hq/outbox/engineering__tess-$(date +%Y%m%d-%H%M).md
+          python discord_hq.py outbox || true
