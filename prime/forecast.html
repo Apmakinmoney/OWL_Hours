@@ -63,7 +63,7 @@ function draw(prog){
   bars.forEach(function(b){lo=Math.min(lo,b[3]);hi=Math.max(hi,b[2])});
   S.paths.forEach(function(p){p.forEach(function(v){lo=Math.min(lo,v);hi=Math.max(hi,v)})});
   var pad=(hi-lo)*0.08;lo-=pad;hi+=pad;
-  var L=8,R=W-64,T=14,B=H-22,nowX=L+(R-L)*nb/(nb+nf),cw=(nowX-L)/nb;
+  var L=8,R=W-64,T=14,B=H-22,nowX=L+(R-L)*0.66,cw=(nowX-L)/nb;
   function X(i){return L+i*cw+cw/2}function FX(j){return nowX+(j+1)*(R-nowX)/nf}function Y(v){return T+(hi-v)*(B-T)/(hi-lo)}
   // price grid
   g.font="10px monospace";g.fillStyle="#5a7590";g.strokeStyle="#14263a";g.lineWidth=1;
