@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="4.0";
+window.OWL_VERSION="4.1";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -695,7 +695,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <div class="wrap">
   <header>
     <div class="hdrL"><div class="owlTop owlWrap" id="owlTop"></div><div>
-      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.0</span></div>
+      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.1</span></div>
       <p>Read the market like a clock. Set where each sector is heading and the needle swings to the hour the market is keeping: dawn, midday, dusk, or night. Every snapshot you save leaves a mark on the wheel.</p>
     </div></div>
     <div class="dayline" id="dayCount"></div>
@@ -4860,6 +4860,71 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     if(d.warnings&&d.warnings.length)box.appendChild(el("p","Data warnings: "+d.warnings.join("; "),"an"));
   }
   fetch("latest.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){if(d&&d.asOf)render(d)}).catch(function(){});
+})();
+</script>
+<style>
+/* 4.1 simple opening screen (Client view): clock + one sentence + what to watch. Everything else is one tap away. */
+body.simple .pane[data-pane="clock"] section.dial > :is(.viewbar,.mline,.legend,.drift,.momLine,.scrubRow,.shareRow,.secTip,.drivers),
+body.simple .pane[data-pane="clock"] > :is(.tkWrap,#accWrap,#readCard){display:none!important}
+.simpleCard{margin:14px 0 4px;padding:16px 16px 12px;border-radius:16px;background:color-mix(in srgb,var(--brass,#e0b15a) 10%,transparent);border:1px solid color-mix(in srgb,var(--brass,#e0b15a) 35%,transparent)}
+.simpleCard .sLbl{font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.7;margin:0 0 6px}
+.simpleCard .sNow{font-size:18px;line-height:1.4;margin:0 0 14px}
+.simpleCard ul{list-style:none;margin:0 0 12px;padding:0}
+.simpleCard li{display:flex;gap:10px;padding:7px 0;border-top:1px solid color-mix(in srgb,currentColor 12%,transparent);font-size:15px;line-height:1.35}
+.simpleCard li b{min-width:64px;font-weight:600;opacity:.85}
+.simpleCard .sMore{width:100%;margin-top:4px;background:var(--brass,#e0b15a);color:#14122a;border-color:transparent;font-weight:600}
+.simpleBack{display:block;margin:10px auto 0}
+body:not(.simple) .simpleCard ul,body:not(.simple) .simpleCard .sMore{display:none}
+body:not(.simple) .simpleCard{display:none}
+</style>
+<script>
+(function(){
+  "use strict";
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+  var dial=document.querySelector('.pane[data-pane="clock"] section.dial');if(!dial)return;
+  var ro=dial.querySelector(".readouts");if(!ro)return;
+  var MEAN={"Night":"defensive sectors are leading, so the market is playing it safe","Dawn":"early-cycle sectors are waking up, which often comes after a pullback","Midday":"growth sectors are leading and the market is in risk-on mode","Dusk":"late-cycle sectors like energy and materials are leading, so momentum is getting tired"};
+  var card=document.createElement("section");card.className="simpleCard";card.id="simpleCard";
+  card.innerHTML='<p class="sLbl">Right now</p><p class="sNow" id="sNow">Reading the market…</p><p class="sLbl">What to watch</p><ul id="sWatch"><li>Loading…</li></ul><button type="button" class="sMore" id="sMore">See everything ›</button>';
+  ro.parentNode.insertBefore(card,ro.nextSibling);
+  var back=document.createElement("button");back.type="button";back.className="small simpleBack";back.id="sBack";back.textContent="Back to the simple view";
+  var cp=dial.parentNode;cp.appendChild(back);
+  function apply(){
+    var simple=document.body.dataset.mode==="customer"&&ls("oh_full")!=="1";
+    document.body.classList.toggle("simple",simple);
+    back.style.display=(simple||document.body.dataset.mode!=="customer")?"none":"";
+  }
+  document.getElementById("sMore").addEventListener("click",function(){ls("oh_full","1");apply()});
+  back.addEventListener("click",function(){ls("oh_full","0");apply();window.scrollTo({top:0,behavior:"smooth"})});
+  new MutationObserver(apply).observe(document.body,{attributes:true,attributeFilter:["data-mode"]});
+  function txt(e){return e?(e.textContent||"").trim():""}
+  function sentence(){
+    var parts=ro.children,lean=txt(parts[0]).replace(/^Leaning toward/i,"").trim(),sig=txt(parts[parts.length-1]).replace(/^Signal/i,"").trim().toLowerCase();
+    var hour=(lean.split("·")[1]||"").trim(),phase=(lean.split("·")[0]||"").trim();
+    if(!hour)return;
+    var ups=[],dns=[];dial.querySelectorAll("#drivers .drC").forEach(function(b){var n=txt(b).replace(/[▲▼]/g,"").trim();(b.classList.contains("up")?ups:dns).push(n)});
+    var m=MEAN[hour]||"sectors are shifting";
+    var out=m.charAt(0).toUpperCase()+m.slice(1)+"."+(sig==="mixed"?" Signals are mixed, so stay nimble.":"");
+    if(ups.length)out+=" Leading: "+ups.slice(0,2).join(", ")+".";
+    if(dns.length)out+=" Lagging: "+dns.slice(0,2).join(", ")+".";
+    var el=document.getElementById("sNow");if(el.textContent!==out)el.textContent=out;
+  }
+  var pend=0;function soon(){if(!pend)pend=setTimeout(function(){pend=0;sentence()},300)}
+  var dr=document.getElementById("drivers");
+  [ro,dr].forEach(function(n){if(n)new MutationObserver(soon).observe(n,{subtree:true,childList:true,characterData:true})});sentence();
+  function etYMD(off){var d=new Date(Date.now()+off*864e5);return new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(d)}
+  function nice(ymd){var p=ymd.split("-");return new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12)).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"})}
+  fetch("calendar.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){
+    var today=etYMD(0),soon=etYMD(7),ev=(c.events||[]).filter(function(e){return e.date>=today&&e.date<=soon});
+    ev.sort(function(a,b){var ka=(a.kind==="earnings")?1:0,kb=(b.kind==="earnings")?1:0;return a.date<b.date?-1:a.date>b.date?1:ka-kb});
+    var big=ev.filter(function(e){return e.kind!=="earnings"}),earn=ev.filter(function(e){return e.kind==="earnings"});
+    var pick=big.slice(0,2);if(earn.length){var d0=earn[0].date,same=earn.filter(function(e){return e.date===d0}).map(function(e){return e.symbol||e.title.replace(/ earnings/i,"")});pick.push({date:d0,title:"Earnings: "+same.slice(0,4).join(", ")})}
+    pick.sort(function(a,b){return a.date<b.date?-1:1});
+    var ul=document.getElementById("sWatch");ul.textContent="";
+    if(!pick.length){var li=document.createElement("li");li.textContent="No big reports this week. The clock and sector moves are the story.";ul.appendChild(li);return}
+    pick.slice(0,3).forEach(function(e){var li=document.createElement("li"),b=document.createElement("b"),sp=document.createElement("span");b.textContent=e.date===today?"Today":nice(e.date);sp.textContent=e.title+(e.time?" · "+e.time:"");li.appendChild(b);li.appendChild(sp);ul.appendChild(li)});
+  }).catch(function(){var ul=document.getElementById("sWatch");if(ul)ul.innerHTML="<li>Calendar is updating. Check back soon.</li>"});
+  apply();
 })();
 </script>
 <script>

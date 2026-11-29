@@ -2,6 +2,28 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.1",
+   "date": "2026-11-28",
+   "status": "pending",
+   "title": "Simple opening screen (Client view)",
+   "what": [
+    "Clock tab opens with just three things: the clock, a 'Right now' plain-English read (what the hour means, leading and lagging sectors), and 'What to watch' (next 2-3 big events this week).",
+    "Ticker, wrap, recap, lessons, time travel, legend and the rest sit behind one 'See everything' button; 'Back to the simple view' returns. The phone remembers the choice.",
+    "Boss and Engineering views unchanged. Tess now checks the simple screen fills in."
+   ],
+   "why": "First-time users see a calm, clear answer instead of every panel at once. Nothing removed.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js",
+    "tests/robot_tester.py"
+   ],
+   "areas": [
+    "app"
+   ],
+   "risk": "Low: add-on module that only shows or hides existing panels; tested on branch first. Rollback = one revert."
+  },
+  {
    "id": "3.99.2",
    "date": "2026-11-28",
    "status": "shipped",

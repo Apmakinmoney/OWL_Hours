@@ -39,6 +39,11 @@ def run(page, url, mode, fails, notes):
     notes.append(f"{mode}: loaded in {time.time()-t0:.1f}s")
     if page.locator("svg").count() < 1:
         fails.append(f"{mode}: no clock drawing found")
+    if mode == "customer":
+        if not page.locator("#simpleCard").is_visible():
+            fails.append("customer: simple opening screen not showing")
+        elif "Reading" in (page.locator("#sNow").text_content() or ""):
+            fails.append("customer: 'Right now' sentence never filled in")
     tabs = page.locator("#tabbar button[data-tab]")
     n = tabs.count()
     if n < 5:
