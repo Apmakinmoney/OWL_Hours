@@ -23,7 +23,7 @@ CHANNELS = [
     ("morgan-reports", "Morgan, Chief of Staff: 7:00 am and 4:30/4:45 pm reports."),
     ("alerts", "Robot failures, site/data problems, drawdown warnings, Owl clock phase changes."),
     ("pre-market-brief", "Rhea + specialists, 7:45 am."),
-    ("arcos-trading", "ARCOS 2.0: Adam's runs 8:45/11:45, fills, 12:50 close-out."),
+    ("arcos-trading", "Reply approve v1.x / deny v1.x to promote an engine upgrade. ARCOS 2.0: Adam's runs 8:45/11:45, fills, 12:50 close-out."),
     ("research-bench", "Elias + CFAs, CFPs, CTAs, 10:05 am."),
     ("compliance", "Diane + risk analysts, 1:10 pm."),
     ("quant-lab", "Iris + quants, 3:25 pm."),
@@ -33,7 +33,7 @@ CHANNELS = [
     ("ops-wrap", "Calvin, COO: 5:05 pm Mon–Thu."),
     ("cio-cfo-sunday", "Grant + Nia, Sunday 6:37 pm."),
 ]
-LISTEN = ("ask-the-office", "ceo-desk", "exec-meeting", "engineering")
+LISTEN = ("ask-the-office", "ceo-desk", "exec-meeting", "engineering", "arcos-trading")
 NOW = datetime.now(timezone.utc)
 
 
@@ -154,13 +154,21 @@ def inbox(st):
             assign = re.match(r"^assign\s+([A-Za-z]+)\s*[:,-]\s*(.+)$", text, re.I | re.S)
             if w in ("approved", "approve", "denied", "deny"):
                 dec = "approved" if w.startswith("approv") else "denied"
+                ver = re.search(r"\bv\d+\.\d+\b", text, re.I)
                 pend = [c for c in (load(os.path.join(HERE, "changes.json"), {}).get("changes") or []) if c.get("status") == "pending"]
-                target = pend[0]["id"] if pend else (text.split()[1] if len(text.split()) > 1 else "latest")
+                if ver:  # ARCOS rulebook version from the self-improving engine
+                    target = "arcos-" + ver.group(0).lower()
+                else:
+                    target = pend[0]["id"] if pend else (text.split()[1] if len(text.split()) > 1 else "latest")
                 ap = load(os.path.join(HERE, "approvals.json"), {"decisions": []})
                 ap["decisions"].insert(0, {"id": target, "decision": dec, "note": text[:300], "at": iso(), "via": "discord"})
                 save(os.path.join(HERE, "approvals.json"), ap)
-                reply = f"Logged **{target} {dec.upper()}**. Atlas builds it on the next engineering run."
-                box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "decision", "status": "new"})
+                if ver:
+                    reply = f"Logged **ARCOS {ver.group(0).lower()} {dec.upper()}**. The engine applies it on its next run (3:25 pm CT); Adam confirms in #arcos-trading."
+                    box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "decision", "route": "ARCOS", "version": ver.group(0).lower(), "decision": dec, "status": "new"})
+                else:
+                    reply = f"Logged **{target} {dec.upper()}**. Atlas builds it on the next engineering run."
+                    box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "decision", "status": "new"})
             elif assign:
                 who, task = assign.group(1).title(), assign.group(2).strip()
                 box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": task, "type": "task", "assignee": who, "status": "new"})
