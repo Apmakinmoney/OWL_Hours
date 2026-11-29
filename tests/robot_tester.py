@@ -77,18 +77,18 @@ def main():
             ctx = br.new_context(viewport={"width": 390, "height": 844}, service_workers="block")
             run(ctx.new_page(), url, mode, fails, notes)
             ctx.close()
-        for pg_name in ("index", "hub", "core", "human", "desk"):
+        for pg_name in ("index", "hub", "core", "human", "desk", "forecast"):
             ctx = br.new_context(viewport={"width": 390, "height": 844})
             page = ctx.new_page(); errs = []
             page.on("pageerror", lambda e: errs.append(str(e)))
             page.goto(url.replace("index.html", f"prime/{pg_name}.html"), wait_until="load")
             page.wait_for_timeout(1500)
-            if "PRIME" not in page.inner_text("body").upper() and "ARCOS" not in page.inner_text("body").upper():
+            if not any(w in page.inner_text("body").upper() for w in ("PRIME", "ARCOS")):
                 fails.append(f"prime/{pg_name}: page did not render")
             for e in errs:
                 fails.append(f"prime/{pg_name}: JS error: {e[:200]}")
             ctx.close()
-        notes.append("prime suite: 5 pages checked")
+        notes.append("prime suite: 6 pages checked")
         br.close()
     srv.shutdown()
     print("\n".join(notes))
