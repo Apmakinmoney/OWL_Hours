@@ -31,7 +31,7 @@ except Exception:  # pragma: no cover
 
 def bars(sym):
     """Last ~5 trading days of regular-session 5-minute bars from Yahoo's public chart API."""
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=5m&range=5d&includePrePost=false"
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?interval=5m&range=1mo&includePrePost=false"
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (OwlHours forecast robot)"})
     for attempt in range(3):
         try:
