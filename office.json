@@ -1,77 +1,77 @@
 {
- "asOf": "2026-11-28T17:18:14+00:00",
+ "asOf": "2026-11-30T22:38:26+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
-   "ageH": 18.6,
+   "ageH": 0.6,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 18.6h old"
+   "note": "fresh, 0.6h old"
   },
   {
    "n": "Dana",
    "job": "sector scores",
    "file": "latest.json",
-   "ageH": 18.2,
+   "ageH": 71.5,
    "ok": true,
    "warn": 3,
-   "note": "fresh, 18.2h old, 3 warnings"
+   "note": "fresh, 71.5h old, 3 warnings"
   },
   {
    "n": "Cal",
    "job": "calendar",
    "file": "calendar.json",
-   "ageH": 18.1,
+   "ageH": 71.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 18.1h old"
+   "note": "fresh, 71.5h old"
   },
   {
    "n": "Penny",
    "job": "paper portfolios",
    "file": "paper.json",
-   "ageH": 18.1,
+   "ageH": 71.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 18.1h old"
+   "note": "fresh, 71.5h old"
   },
   {
    "n": "Coco",
    "job": "crypto",
    "file": "crypto.json",
-   "ageH": 0.5,
+   "ageH": 0.7,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.5h old"
+   "note": "fresh, 0.7h old"
   },
   {
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 1.3,
+   "ageH": 0.3,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 1.3h old"
+   "note": "fresh, 0.3h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": null,
-   "ok": false,
+   "ageH": 8.8,
+   "ok": true,
    "warn": 0,
-   "note": "no file yet"
+   "note": "fresh, 8.8h old"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 20.0,
+   "ageH": 73.4,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 20.0h old"
+   "note": "fresh, 73.4h old"
   }
  ],
  "clock": {
@@ -94,87 +94,94 @@
   "movedTxt": "back 0\u00b0"
  },
  "watch": {
-  "asOf": "2026-11-28T17:18:14+00:00",
-  "line": "12 of 12 names up last session. Biggest move: SLV +6.2%.",
+  "asOf": "2026-11-30T22:38:26+00:00",
+  "line": "9 of 13 names up last session. Biggest move: GOOGL +7.3%.",
   "rows": [
    {
-    "sym": "SLV",
-    "name": "Silver ETF",
-    "price": 39.4,
-    "pct": 6.2
+    "sym": "GOOGL",
+    "name": "Alphabet",
+    "price": 295.16,
+    "pct": 7.35,
+    "news": ""
    },
    {
     "sym": "TSLA",
     "name": "Tesla",
-    "price": 400,
-    "pct": 5.22,
+    "price": 413.73,
+    "pct": 3.43,
     "news": ""
    },
    {
     "sym": "SPCX",
     "name": "SpaceX",
-    "price": 133.59,
-    "pct": 4.83,
+    "price": 137.92,
+    "pct": 3.24,
     "news": ""
    },
    {
     "sym": "AMZN",
     "name": "Amazon",
-    "price": 254.12,
-    "pct": 3.96,
+    "price": 258.74,
+    "pct": 1.82,
     "news": ""
    },
    {
-    "sym": "QQQ",
-    "name": "Nasdaq 100 ETF",
-    "price": 650.99,
-    "pct": 2.69
-   },
-   {
-    "sym": "GLD",
-    "name": "Gold ETF",
-    "price": 334.4,
-    "pct": 2.12
-   },
-   {
-    "sym": "SPY",
-    "name": "S&P 500 ETF",
-    "price": 728.32,
-    "pct": 1.62
-   },
-   {
-    "sym": "AAPL",
-    "name": "Apple",
-    "price": 358.54,
-    "pct": 0.83,
-    "tag": "near high",
-    "news": ""
+    "sym": "SLV",
+    "name": "Silver ETF",
+    "price": 38.8,
+    "pct": -1.52
    },
    {
     "sym": "NVDA",
     "name": "NVIDIA",
-    "price": 150.49,
-    "pct": 0.8,
+    "price": 152.55,
+    "pct": 1.37,
+    "news": ""
+   },
+   {
+    "sym": "AAPL",
+    "name": "Apple",
+    "price": 354,
+    "pct": -1.27,
+    "tag": "near high",
     "news": ""
    },
    {
     "sym": "MSFT",
     "name": "Microsoft",
-    "price": 492.85,
-    "pct": 0.6,
+    "price": 487.2,
+    "pct": -1.15,
     "news": ""
+   },
+   {
+    "sym": "QQQ",
+    "name": "Nasdaq 100 ETF",
+    "price": 658.15,
+    "pct": 1.1
+   },
+   {
+    "sym": "GLD",
+    "name": "Gold ETF",
+    "price": 332.15,
+    "pct": -0.67
+   },
+   {
+    "sym": "SPY",
+    "name": "S&P 500 ETF",
+    "price": 732.92,
+    "pct": 0.63
    },
    {
     "sym": "UUP",
     "name": "US Dollar ETF",
-    "price": 29.72,
-    "pct": 0.41
+    "price": 29.83,
+    "pct": 0.37
    },
    {
     "sym": "LLY",
     "name": "Eli Lilly",
-    "price": 1392.38,
-    "pct": 0.01,
+    "price": 1394.32,
+    "pct": 0.14,
     "news": ""
    }
   ],
@@ -184,7 +191,7 @@
   ]
  },
  "metals": {
-  "asOf": "2026-11-28T17:18:14+00:00",
+  "asOf": "2026-11-30T22:38:26+00:00",
   "line": "Gold $3,655, -10.1% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
@@ -222,7 +229,7 @@
   ]
  },
  "risk": {
-  "asOf": "2026-11-28T17:18:14+00:00",
+  "asOf": "2026-11-30T22:38:26+00:00",
   "line": "Since 2026-11-27: SPY buy and hold +0.00%, Owl B +0.00%, Moderately aggressive +0.00%",
   "rows": [
    {
@@ -333,24 +340,24 @@
   "warn": []
  },
  "site": {
-  "asOf": "2026-11-28T17:18:14+00:00",
+  "asOf": "2026-11-30T22:38:26+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 145,
+    "ms": 240,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 96,
+    "ms": 244,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 74,
+    "ms": 124,
     "note": "loads"
    }
   ],
@@ -358,7 +365,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-11-28T17:18:14+00:00",
+  "asOf": "2026-11-30T22:38:26+00:00",
   "ok": true,
   "checks": [
    {
@@ -390,34 +397,32 @@
   "line": "All data checks pass."
  },
  "eng": {
-  "asOf": "2026-11-28T17:18:14+00:00",
+  "asOf": "2026-11-30T22:38:26+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
-   "id": "3.99.2",
-   "title": "HQ grows to 100: ARCOS floor, C-suite & board, Quant, Compliance, Planning & research, Growth",
-   "date": "2026-11-28"
+   "id": "4.4.1",
+   "title": "Faster prices: Quinn every 5 minutes",
+   "date": "2026-11-29"
   },
-  "line": "No requests waiting. Last shipped: 3.99.2 HQ grows to 100: ARCOS floor, C-suite & board, Quant, Compliance, Planning & research, Growth."
+  "line": "No requests waiting. Last shipped: 4.4.1 Faster prices: Quinn every 5 minutes."
  },
  "cos": {
-  "asOf": "2026-11-28T17:18:14+00:00",
-  "slot": "weekly",
-  "headline": "Saturday review, CEO. 1 thing(s) need your eyes.",
+  "asOf": "2026-11-30T22:38:26+00:00",
+  "slot": "pm",
+  "headline": "After the close, CEO. All clear.",
   "lines": [
    "Clock: Night (contraction), mixed signals, moved back 0\u00b0 since last report.",
    "Strongest: Communication, Staples, Discretionary. Weakest: Semiconductors, Tech, Energy.",
-   "Robots: 7 of 8 on schedule. Late: Wren (no file yet)",
-   "12 of 12 names up last session. Biggest move: SLV +6.2%.",
+   "Robots: 8 of 8 on schedule.",
+   "9 of 13 names up last session. Biggest move: GOOGL +7.3%.",
    "Gold $3,655, -10.1% over 20 days, below both its 50- and 200-day averages.",
    "Since 2026-11-27: SPY buy and hold +0.00%, Owl B +0.00%, Moderately aggressive +0.00%",
    "Website is up, data files load.",
    "All data checks pass.",
-   "No requests waiting. Last shipped: 3.99.2 HQ grows to 100: ARCOS floor, C-suite & board, Quant, Compliance, Planning & research, Growth."
+   "No requests waiting. Last shipped: 4.4.1 Faster prices: Quinn every 5 minutes."
   ],
-  "needs": [
-   "Wren (daily read) is late"
-  ]
+  "needs": []
  },
  "hr": {
   "asOf": "2026-11-28T17:18:14+00:00",
