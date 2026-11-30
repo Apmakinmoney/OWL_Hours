@@ -1,0 +1,28 @@
+name: Quinn Live (1-minute prices for ARCOS)
+
+on:
+  schedule:
+    # Two crons per window so it works in both winter (UTC-6) and summer (UTC-5) time; live_job.py waits for or
+    # skips the window, and the concurrency group stops a second copy from overlapping.
+    - cron: "20 13,14 * * 1-5"    # morning window 8:20-10:50 CT
+    - cron: "35 16,17 * * 1-5"    # midday window 11:35-12:55 CT
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: quinn-live, cancel-in-progress: false }
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 1-minute quotes loop
+        run: python live_job.py
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
