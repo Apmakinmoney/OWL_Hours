@@ -1,0 +1,158 @@
+"""Rotation robot (4.5): where money is flowing across the S&P 500, sector by sector. Free (GitHub Actions + Yahoo).
+
+Every ~30 minutes in market hours and once after the close it:
+  1. pulls a month of daily bars for all ~500 S&P 500 stocks (sp500.json, GICS mapped to the clock's 14 sectors) + SPY;
+  2. scores each stock: today's move vs SPY (rs1), 5-day move vs SPY (rs5), and relative dollar volume (rvol:
+     today's dollar volume vs its 20-day average, adjusted for how much of the session has passed);
+  3. rolls them up by sector: money-in score = median rs1 x volume confirmation, weekly trend = median rs5,
+     acceleration = today vs the week's daily pace, breadth = share of stocks beating SPY;
+  4. adds Unusual Whales sector options flow from rotation_flow.json when fresh (written by the Claude evening
+     report; GitHub robots have no Unusual Whales feed) and marks sectors where price + volume + flow agree;
+  5. picks the NEXT sector (fastest-accelerating sector with money and volume behind it), top 3 in / top 3 out;
+  6. computes the live needle from Quinn's sector-ETF prices and, when it crosses into a new phase vs the last
+     close, drops one alert in hq/outbox for Discord #ceo-desk (once per phase per day).
+Writes rotation.json (and the alert). Standard library only.
+"""
+import json, os, statistics as st, sys, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
+import clockmath as cm
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+CT = ZoneInfo("America/Chicago")
+OUT = os.path.join(HERE, "rotation.json")
+UA = {"User-Agent": "Mozilla/5.0 (OwlHours rotation robot)"}
+
+
+def load(name, default=None):
+    try:
+        return json.load(open(os.path.join(HERE, name)))
+    except Exception:
+        return default
+
+
+def bars(sym):
+    y = sym.replace(".", "-")
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{y}?range=1mo&interval=1d"
+    for attempt in range(3):
+        try:
+            r = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read())["chart"]["result"][0]
+            q = r["indicators"]["quote"][0]
+            rows = [(c, v) for c, v in zip(q["close"], q["volume"]) if c is not None and v is not None]
+            return rows if len(rows) >= 7 else None
+        except Exception:
+            time.sleep(1.5 * (attempt + 1))
+    return None
+
+
+def session_fraction(now):
+    if now.weekday() >= 5: return 1.0
+    m = now.hour * 60 + now.minute - (8 * 60 + 30)
+    return 1.0 if m >= 390 or m < 0 else max(0.08, m / 390)
+
+
+def stock_stats(rows, frac, spy):
+    c = [x[0] for x in rows]; dv = [x[0] * x[1] for x in rows]
+    p1 = 100 * (c[-1] / c[-2] - 1); p5 = 100 * (c[-1] / c[-6] - 1)
+    base = st.mean(dv[-21:-1]) if len(dv) > 2 else None
+    rvol = (dv[-1] / frac) / base if base else None
+    return {"p1": p1, "rs1": p1 - spy[0], "rs5": p5 - spy[1], "rvol": rvol}
+
+
+def live_needle(quotes, latest, cfg):
+    q = (quotes or {}).get("quotes", {}); spy = (q.get("SPY") or {}).get("pct")
+    if spy is None: return None
+    secs = {}
+    for k, etf in cfg.get("sectors", {}).items():
+        p = (q.get(etf) or {}).get("pct")
+        r20 = ((latest or {}).get("sectors", {}).get(k) or {}).get("rel20")
+        if p is not None: secs[k] = {"rel1": p - spy, "rel20": r20}
+    z, m = cm.from_latest({"sectors": secs})
+    a, c = cm.needle(m)
+    if a is None: return None
+    ph = cm.phase(a)
+    return {"angle": round(a, 1), "clarity": round(c, 3), "phase": ph[0], "hour": ph[1], "word": cm.clarity_word(c)}
+
+
+def main():
+    now = datetime.now(CT)
+    sp = load("sp500.json", {}).get("stocks", [])
+    spy_rows = bars("SPY")
+    if not sp or not spy_rows:
+        print("No S&P 500 list or no SPY bars; keeping the old rotation.json.", file=sys.stderr); return
+    frac = session_fraction(now)
+    sc = [r[0] for r in spy_rows]
+    spy = (100 * (sc[-1] / sc[-2] - 1), 100 * (sc[-1] / sc[-6] - 1))
+    with ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(lambda s: (s, bars(s[0])), sp))
+    stocks, by = [], {}
+    for (sym, sec, name), rows in res:
+        if not rows: continue
+        s = stock_stats(rows, frac, spy)
+        stocks.append([sym, sec, round(s["p1"], 2), round(s["rs5"], 2), round(s["rvol"], 2) if s["rvol"] else None])
+        by.setdefault(sec, []).append(s)
+    flow = load("rotation_flow.json", {}) or {}
+    fresh = False
+    try:
+        fresh = (datetime.now(timezone.utc) - datetime.fromisoformat(flow["asOf"])).total_seconds() < 36 * 3600
+    except Exception:
+        pass
+    sectors = {}
+    for k in cm.ANG:
+        xs = by.get(k, [])
+        if not xs: continue
+        rs1 = st.median(x["rs1"] for x in xs); rs5 = st.median(x["rs5"] for x in xs)
+        rv = [min(x["rvol"], 5) for x in xs if x["rvol"]]
+        rvol = st.median(rv) if rv else 1.0
+        conf = min(max(rvol, 0.5), 2.0)
+        f = (flow.get("sectors") or {}).get(k) if fresh else None
+        net = f.get("net") if isinstance(f, dict) else None
+        money = rs1 * conf
+        agree = None
+        if net is not None:
+            agree = (money > 0 and rvol >= 1 and net > 0) or (money < 0 and rvol >= 1 and net < 0)
+        sectors[k] = {"name": cm.NAMES[k], "n": len(xs), "rs1": round(rs1, 2), "rs5": round(rs5, 2), "rvol": round(rvol, 2),
+                      "money": round(money, 2), "accel": round(rs1 - rs5 / 5, 2),
+                      "breadth": round(sum(1 for x in xs if x["rs1"] > 0) / len(xs), 2),
+                      "flow": net, "proof": agree}
+    big = [k for k in sectors if sectors[k]["n"] >= 3]          # 1-stock sectors (gold) can't lead the ranking
+    ranked = sorted(big, key=lambda k: sectors[k]["money"], reverse=True)
+    m_in = [k for k in ranked if sectors[k]["money"] > 0][:3]
+    m_out = [k for k in ranked[::-1] if sectors[k]["money"] < 0][:3]
+    cand = [k for k in big if sectors[k]["money"] > 0 and sectors[k]["rvol"] >= 1 and sectors[k]["accel"] > 0]
+    if cand:
+        nxt = max(cand, key=lambda k: sectors[k]["accel"]); s = sectors[nxt]
+        why = (f"{s['name']}: {s['rs1']:+.2f}% vs SPY today vs {s['rs5']:+.2f}% over 5 days, "
+               f"{s['rvol']:.1f}x normal dollar volume, {int(s['breadth'] * 100)}% of its stocks beating SPY"
+               + ("" if s["flow"] is None else f", options flow {'in' if s['flow'] > 0 else 'out'}") + ".")
+        nxt_doc = {"sector": nxt, "name": s["name"], "why": why}
+    else:
+        nxt_doc = {"sector": None, "name": None, "why": "No sector is beating SPY on rising volume and speeding up right now."}
+        why = nxt_doc["why"]
+    live = live_needle(load("quotes.json"), load("latest.json"), load("config.json", {}))
+    prev = load("rotation.json", {}) or {}
+    alerts = prev.get("alerts", {}) if prev.get("alertsDate") == now.strftime("%Y-%m-%d") else {}
+    hist = load("history.json", [])
+    hist = hist if isinstance(hist, list) else hist.get("days", [])
+    if live and hist and now.weekday() < 5 and 510 <= now.hour * 60 + now.minute <= 900:
+        closed = cm.phase(hist[-1]["angle"])[0]
+        if live["phase"] != closed and not alerts.get(live["phase"]):
+            alerts[live["phase"]] = now.strftime("%H:%M")
+            os.makedirs(os.path.join(HERE, "hq", "outbox"), exist_ok=True)
+            msg = (f"🦉 Clock phase change · {now:%a %b %-d, %-I:%M %p} CT\n"
+                   f"Live needle moved from {closed} (last close) into **{live['phase']}** ({live['hour']}, {live['angle']}°, clarity {live['word']}).\n"
+                   f"Money in: {', '.join(sectors[k]['name'] for k in m_in) or 'none'} · out: {', '.join(sectors[k]['name'] for k in m_out) or 'none'}.\n"
+                   f"Next: {why}\nMarket analysis, not advice.")
+            open(os.path.join(HERE, "hq", "outbox", f"ceo-desk__{now:%Y%m%d-%H%M}-phase.md"), "w").write(msg)
+    doc = {"asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"), "session": "close" if frac >= 1 else f"{int(frac * 100)}% of the day",
+           "source": "Yahoo daily bars, S&P 500 (GICS mapped to the 14 clock sectors); options flow from Unusual Whales via the Claude evening report",
+           "spy": {"p1": round(spy[0], 2), "p5": round(spy[1], 2)}, "count": len(stocks), "live": live,
+           "next": nxt_doc, "in": m_in, "out": m_out, "flowAsOf": flow.get("asOf") if fresh else None,
+           "sectors": sectors, "stocks": stocks, "alerts": alerts, "alertsDate": now.strftime("%Y-%m-%d")}
+    json.dump(doc, open(OUT, "w"), separators=(",", ":"))
+    print(f"rotation.json: {len(stocks)} stocks, next = {nxt_doc['sector']}, in {m_in}, out {m_out}")
+
+
+if __name__ == "__main__":
+    main()

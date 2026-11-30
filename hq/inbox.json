@@ -21,6 +21,15 @@
    "assignee": "Adam",
    "text": "From the CEO: read arcos/ceo_watch.json, arcos/ceo_trades.json and the 2026-11-30 lesson in arcos/memory.json before your next decision. Today's CEO watch: MRVL buyers at $143 (alert set; earnings Dec 1 after close, no holding options through it), GOOGL +$12 on the watchlist (heavy Jan 300C flow), NBIS/BE/GS/ASML/TSM movers. Exits need price confirmation, not a flow flip alone. Report back in your next summary what you see in these names.",
    "status": "new"
+  },
+  {
+   "id": "ceo-20261130-1705",
+   "date": "2026-11-30",
+   "from": "CEO",
+   "status": "new",
+   "route": "Quant lab",
+   "assigned": "Iris",
+   "text": "CEO (4.5 Rotation Clock): Quant lab, test and bring me the winners for approval: (1) clock weighting today/20-day (now 20/80) vs 50/50, 10/90 and others; (2) ARCOS clarity sit-out bar (now 15%) vs 10%/25%; (3) the clock as an ARCOS direction filter vs tiebreaker vs no filter; (4) whether blending Unusual Whales sector flow (rotation_flow.json) into the needle improves it. Use rotation.json and history.json. Kronos: now 30-minute forecasts; verdict after 40 scored calls."
   }
  ]
 }

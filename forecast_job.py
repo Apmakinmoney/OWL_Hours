@@ -2,7 +2,7 @@
 
 Runs Kronos-small (open-source candlestick foundation model, MIT, github.com/shiyu-coder/Kronos)
 on SPY and QQQ 5-minute bars and writes prime/forecast.json for the Prime Suite Forecast page.
-Each run samples many future paths for the next 24 bars (2 hours of trading), then scores
+Each run samples many future paths for the next 6 bars (30 minutes of trading), then scores
 earlier forecasts against what actually happened (prime/forecast_log.json).
 
 Paper only: nothing here can place a trade. Real data only: if a feed fails, that symbol is skipped.
@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "prime", "forecast.json")
 LOG = os.path.join(HERE, "prime", "forecast_log.json")
 SYMBOLS = ["SPY", "QQQ"]
-HORIZON = 24          # bars ahead (5-min bars = 2 hours of trading)
+HORIZON = 6           # bars ahead (5-min bars = 30 minutes; CEO, Nov 30 2026)
 PATHS = 30            # sampled futures per symbol
 LOOKBACK = 240        # bars of history fed to the model (~3 trading days; max context 512)
 SHOW = 120            # bars of history sent to the page

@@ -1,0 +1,27 @@
+name: Rotation (S&P 500 money flow)
+
+on:
+  schedule:
+    # Every 30 minutes in US market hours (both winter and summer time), plus once after the close.
+    - cron: "10,40 14-20 * * 1-5"
+    - cron: "45 21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: rotation, cancel-in-progress: false }
+
+jobs:
+  rotation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Score the S&P 500 by sector
+        run: python rotation_job.py
+      - name: Save rotation.json (+ any phase alert)
+        run: bash .github/push.sh "Update rotation" rotation.json hq/outbox
