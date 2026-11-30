@@ -1909,5 +1909,26 @@
   },
   "angle": 305.9,
   "clarity": 0.15
+ },
+ {
+  "date": "2026-11-30",
+  "m": {
+   "FIN": 1,
+   "REIT": 1,
+   "DISC": 2,
+   "TECH": -2,
+   "CYB": 2,
+   "SEMI": -2,
+   "COMM": 2,
+   "IND": 1,
+   "MAT": 0,
+   "ENGY": -2,
+   "GOLD": 1,
+   "STPL": 1,
+   "HLTH": 0,
+   "UTIL": 1
+  },
+  "angle": 17.9,
+  "clarity": 0.189
  }
 ]
