@@ -153,11 +153,14 @@
           "approved_by": "CEO"
         },
         "trail_trigger_pct": 20,
-        "trail_floor_pct": 10
+        "trail_floor_pct": 10,
+        "full_account_until": 1000,
+        "max_pct_per_trade_from_1000": 25,
+        "scale_out": "2+ contracts: sell half at +30%, trail the rest (+20%/+10%)"
       },
       "metrics": {},
       "change": "take_profit_pct: 50 -> 30",
-      "notes": "Trailing stop active (CEO, 2026-11-30): once +20%, floor +10%."
+      "notes": "Trailing stop active (CEO, 2026-11-30): once +20%, floor +10%. CEO Nov 30: whole account allowed until $1,000, then max 25% per trade; scale-out with 2+ contracts."
     }
   },
   "candidates": [],
