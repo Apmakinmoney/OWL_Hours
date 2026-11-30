@@ -1,0 +1,13 @@
+{
+  "name": "ARCOS PAPER account (virtual $100)",
+  "note": "CEO, 2026-11-30: ••7123 stays at $0 for now. ARCOS calls and tracks trades as if $100 were in the account. No real orders. Fills: buys at the ASK, sells at the BID (conservative).",
+  "start": 100.0,
+  "started": "2026-11-30",
+  "cash": 100.0,
+  "value": 100.0,
+  "high": 100.0,
+  "asOf": "2026-11-30T17:22:00Z",
+  "open": [],
+  "closed": [],
+  "stats": {"trades": 0, "wins": 0, "losses": 0, "pnl": 0.0}
+}
