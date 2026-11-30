@@ -7,6 +7,11 @@ on:
     - cron: "20 13,14 * * 1-5"    # morning window 8:20-10:50 CT
     - cron: "35 16,17 * * 1-5"    # midday window 11:35-12:55 CT
   workflow_dispatch:
+    inputs:
+      force_sweep:
+        description: "Test: one S&P 500 sweep now (any time)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -26,3 +31,4 @@ jobs:
         run: python live_job.py
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          FORCE_SWEEP: ${{ github.event.inputs.force_sweep }}

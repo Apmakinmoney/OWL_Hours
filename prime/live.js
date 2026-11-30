@@ -153,7 +153,22 @@
         if (!(a.positions || []).length) { pos.textContent = "Flat: no open positions."; pos.classList.add("na"); }
       }
       feeds(1, "arcos");
-    }).catch(function () { /* file appears after Adam's first run: keep "—" */ });
+      if ((a.value || 0) < 50) paperView();   // ••7123 unfunded: ARCOS is paper trading, show the $500 paper account
+    }).catch(function () { paperView(); });
+    function paperView() {
+      get("../arcos/virtual.json").then(function (v) {
+        var pnl = (v.value || 0) - (v.start || 0), st = v.stats || {};
+        set("kEq", "PAPER " + money(v.value)); set("kOpen", String((v.open || []).length));
+        set("kPnl", (pnl >= 0 ? "+" : "−") + money(Math.abs(pnl)) + " total");
+        set("kEqAsOf", "paper since " + (v.started || "") + " · " + (st.trades || 0) + " trades" + (st.trades ? " · " + (st.wins || 0) + "W/" + (st.losses || 0) + "L" : "") + (v.asOf ? " · " + ago(NOW - Date.parse(v.asOf)) : ""));
+        var pos = $("positions");
+        if (pos) {
+          pos.textContent = ""; pos.classList.remove("na");
+          (v.open || []).forEach(function (p) { var d = document.createElement("div"); d.textContent = "PAPER " + p.security + " x" + (p.qty_open || p.qty) + " @ " + p.entry + (p.peak ? " · peak " + p.peak : ""); pos.appendChild(d); });
+          if (!(v.open || []).length) { pos.textContent = "Paper account flat: no open positions."; pos.classList.add("na"); }
+        }
+      }).catch(function () {});
+    }
   }
 
   var FEEDS = {};
