@@ -1,0 +1,22 @@
+{
+ "note": "Arrow track record (owner only). official = after-close pick, scored vs SPY at +1 and +5 trading days; intraday = every 30-min pick, saved for the Quant lab.",
+ "official": [
+  {
+   "date": "2026-11-30",
+   "time": "17:07",
+   "next": "CYB",
+   "in": [
+    "CYB",
+    "SEMI",
+    "COMM"
+   ],
+   "out": [
+    "REIT",
+    "STPL",
+    "DISC"
+   ],
+   "live": 329.3
+  }
+ ],
+ "intraday": []
+}

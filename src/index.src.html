@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="4.5.1";
+window.OWL_VERSION="4.6";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -124,6 +124,7 @@ th{color:var(--muted);font-weight:500;font-size:13px}
 .rotsec{margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
 .rotsec h3{font-size:14px;margin:14px 0 6px;color:var(--muted);font-weight:600}.rotsec h3 small{font-weight:400;opacity:.8}
 .rotNext{border:1px solid #3dffb066;background:#3dffb012;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45}
+.rotScore{font-size:12.5px;color:var(--muted);margin:8px 2px 0;line-height:1.5}.rotScore b{color:var(--ink,#e8ecf8)}
 .rotNext b{color:#3dffb0}.rotNext.none{border-color:var(--line);background:none}
 .rotLists{display:grid;grid-template-columns:1fr 1fr;gap:12px}.rotLists ol{margin:0;padding-left:20px;font-size:13.5px;line-height:1.6}
 .rotLists span{color:var(--muted);font-size:12px}.proof{color:#3dffb0;font-size:11px;margin-left:4px}
@@ -704,7 +705,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <div class="wrap">
   <header>
     <div class="hdrL"><div class="owlTop owlWrap" id="owlTop"></div><div>
-      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.5.1</span></div>
+      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.6</span></div>
       <p>Read the market like a clock. Set where each sector is heading and the needle swings to the hour the market is keeping: dawn, midday, dusk, or night. Every snapshot you save leaves a mark on the wheel.</p>
     </div></div>
     <div class="dayline" id="dayCount"></div>
@@ -767,6 +768,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     <h2>Where money is flowing</h2>
     <p class="sub">All S&P 500 stocks, grouped into the clock's sectors. Proof of money moving = beating SPY, on above-normal dollar volume, with options flow agreeing.</p>
     <div class="rotNext" id="rotNext"></div>
+    <div class="rotScore" id="rotScore"></div>
     <div class="rotLists"><div><h3>Money in</h3><ol id="rotIn"></ol></div><div><h3>Money out</h3><ol id="rotOut"></ol></div></div>
     <h3 class="rotH">This week vs today</h3>
     <div class="rotWeek" id="rotWeek"></div>
@@ -2491,7 +2493,15 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   // 4.5 Rotation Clock: S&P 500 money flow by sector (rotation.json, written by the rotation robot)
   var rotData=null;
   function rotPaint(){
-    var d=rotData,sec=$("rotSec");if(!d||!d.sectors||!sec)return;sec.hidden=false;
+    var d=rotData,sec=$("rotSec");if(!sec)return;
+    if(!isOwner()){sec.hidden=true;if(rotG)while(rotG.firstChild)rotG.removeChild(rotG.firstChild);return}   // 4.6: owner view only (CEO)
+    if(!d||!d.sectors)return;sec.hidden=false;
+    var sc=d.score,sb=$("rotScore");
+    if(sb){if(!sc||!sc.since){sb.textContent="Arrow track record starts with the first after-close pick."}else{
+      var f=function(x,n,w){return x&&x[n]?"<b>"+x[w]+"/"+x[n]+"</b>":"\u2014"},d1=sc.d1||{},d5=sc.d5||{};
+      sb.innerHTML="Arrow track record since "+sc.since+" (owner only): next sector beat SPY "+f(d5,"n","wins")+" over 5 days"+(d5.avgEdge!=null?" (avg "+(d5.avgEdge>0?"+":"")+d5.avgEdge+"%)":"")+
+        " \u00b7 "+f(d1,"n","wins")+" next day \u00b7 money-in beat money-out "+f(d5,"inOutN","inOutWins")+" (5d) \u00b7 needle swung toward the arrow "+f(d5,"needleN","needleWins")+
+        (sc.pending?" \u00b7 "+sc.pending+" pick"+(sc.pending>1?"s":"")+" still scoring":"")}}
     var S=d.sectors,nm=function(k){return S[k]?S[k].name:k},sg=function(v){return (v>0?"+":"")+v.toFixed(2)+"%"};
     var nx=$("rotNext");nx.className="rotNext"+(d.next&&d.next.sector?"":" none");
     nx.innerHTML=d.next&&d.next.sector?"<b>Next: "+nm(d.next.sector)+" \u2192</b> "+d.next.why.replace(/^[^:]+: /,""):"<b>Next:</b> "+(d.next?d.next.why:"no clear leader");
@@ -3343,7 +3353,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   var owlCall=null;
   function isOwner(){var m=lsGet("oh_mode");return m==="owner"||m==="eng"}
   function playing(){return isOwner()||lsGet("oh_play")==="1"}
-  function applyMode(){document.body.dataset.mode=isOwner()?"owner":"customer";document.body.dataset.eng=lsGet("oh_mode")==="eng"?"1":"0";if(lsGet("oh_mode")==="eng"&&typeof loadLab==="function")loadLab();if(lsGet("oh_mode")!=="eng"&&location.hash==="#lab")location.hash="#clock";document.body.dataset.play=playing()?"1":"0";
+  function applyMode(){try{if(typeof rotPaint==="function")setTimeout(rotPaint,0)}catch(e){}document.body.dataset.mode=isOwner()?"owner":"customer";document.body.dataset.eng=lsGet("oh_mode")==="eng"?"1":"0";if(lsGet("oh_mode")==="eng"&&typeof loadLab==="function")loadLab();if(lsGet("oh_mode")!=="eng"&&location.hash==="#lab")location.hash="#clock";document.body.dataset.play=playing()?"1":"0";
     var mb=document.querySelector('#viewSeg button[data-v="mine"]');if(mb)mb.textContent=isOwner()?"My calls":"My game";
     if(!playing()&&view==="mine")setView(owlCall?"owl":"market");paintOwnerDash();paintPlayCard();if(typeof paintWatch==="function"&&$("watchSec")){paintWatch();paintTicker()}}
   async function sha256(t){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return Array.prototype.map.call(new Uint8Array(b),function(x){return ("0"+x.toString(16)).slice(-2)}).join("")}

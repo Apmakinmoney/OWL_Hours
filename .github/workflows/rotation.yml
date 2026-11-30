@@ -24,4 +24,4 @@ jobs:
       - name: Score the S&P 500 by sector
         run: python rotation_job.py
       - name: Save rotation.json (+ any phase alert)
-        run: bash .github/push.sh "Update rotation" rotation.json hq/outbox
+        run: bash .github/push.sh "Update rotation" rotation.json rotation_log.json hq/outbox

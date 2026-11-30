@@ -2,6 +2,33 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.6",
+   "date": "2026-11-30",
+   "status": "shipped",
+   "title": "Arrow track record + money-flow card owner-only",
+   "what": [
+    "Every after-close pick (next sector, top 3 in, top 3 out) is the official pick; scored vs SPY 1 day and 5 trading days later (5-day = main score). Beating SPY by any amount = win.",
+    "Also scored: money-in vs money-out sectors, and whether the clock needle swung toward the arrow over 5 days.",
+    "Intraday picks (every 30 min) saved in rotation_log.json for the Quant lab to study.",
+    "Scoreboard + money-flow card + green arrow: owner view only. Kept separate from ARCOS's record; stored so both can validate each other later.",
+    "Day one: Nov 30 pick = Cybersecurity. Version label v4.6."
+   ],
+   "why": "CEO voice Q&A Nov 30: build the clock's live, timestamped track record toward the May 27 proof date.",
+   "files": [
+    "rotation_job.py",
+    "rotation_log.json",
+    ".github/workflows/rotation.yml",
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app",
+    "robots",
+    "backtest"
+   ]
+  },
+  {
    "id": "4.5",
    "date": "2026-11-30",
    "status": "shipped",

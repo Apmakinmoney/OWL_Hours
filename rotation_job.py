@@ -75,6 +75,92 @@ def live_needle(quotes, latest, cfg):
     return {"angle": round(a, 1), "clarity": round(c, 3), "phase": ph[0], "hour": ph[1], "word": cm.clarity_word(c)}
 
 
+# ---------- 4.6 arrow scoring (CEO, Nov 30 2026) ----------
+# Official pick = the after-close run's pick (one per trading day). Intraday picks are saved for the Quant lab.
+# Win = the sector's fund beat SPY by any amount; scored 1 day and 5 trading days later (5-day = main score).
+# Also: money-in (top 3) vs money-out (top 3), and whether the clock needle swung toward the arrow over 5 days.
+# Kept separate from ARCOS; stored so the two records can validate each other later.
+LOG = os.path.join(HERE, "rotation_log.json")
+
+
+def etf_closes(sym):
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=3mo&interval=1d"
+    try:
+        r = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read())["chart"]["result"][0]
+        out = {}
+        for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]):
+            if c is not None:
+                out[datetime.fromtimestamp(t, CT).strftime("%Y-%m-%d")] = c
+        return out
+    except Exception as e:
+        print(f"warning: {sym} closes: {e}", file=sys.stderr); return {}
+
+
+def ang_gap(a, b):
+    return abs((a - b + 180) % 360 - 180)
+
+
+def score_picks(log, etfmap, hist):
+    need = {e for p in log["official"] for k in [p["next"]] + p["in"] + p["out"] if k for e in [etfmap.get(k)] if e}
+    if not log["official"]: return
+    closes = {e: etf_closes(e) for e in need | {"SPY"}}
+    days = sorted(closes["SPY"])
+    hang = {h["date"]: h.get("angle") for h in hist if h.get("date")}
+    ret = lambda e, d0, d1: (closes[e][d1] / closes[e][d0] - 1) * 100 if e in closes and d0 in closes[e] and d1 in closes[e] else None
+    for p in log["official"]:
+        if p["date"] not in days: continue
+        i = days.index(p["date"])
+        for h in (1, 5):
+            key = f"d{h}"
+            if p.get(key) is not None or i + h >= len(days): continue
+            d1 = days[i + h]; spy = ret("SPY", p["date"], d1)
+            r = {"to": d1}
+            if p["next"]:
+                rn = ret(etfmap.get(p["next"]), p["date"], d1)
+                if rn is not None and spy is not None: r["next"] = round(rn - spy, 2); r["win"] = rn > spy
+            ins = [ret(etfmap.get(k), p["date"], d1) for k in p["in"]]; outs = [ret(etfmap.get(k), p["date"], d1) for k in p["out"]]
+            ins = [x for x in ins if x is not None]; outs = [x for x in outs if x is not None]
+            if ins and outs:
+                r["inOut"] = round(sum(ins) / len(ins) - sum(outs) / len(outs), 2); r["inWin"] = r["inOut"] > 0
+            if h == 5 and p["next"] and hang.get(p["date"]) is not None and hang.get(d1) is not None:
+                a = cm.ANG[p["next"]]
+                r["needleToward"] = ang_gap(hang[d1], a) < ang_gap(hang[p["date"]], a)
+            p[key] = r
+
+
+def summary(log):
+    out = {}
+    for h in ("d1", "d5"):
+        xs = [p[h] for p in log["official"] if isinstance(p.get(h), dict)]
+        w = [x["win"] for x in xs if "win" in x]; io = [x["inWin"] for x in xs if "inWin" in x]
+        out[h] = {"n": len(w), "wins": sum(w), "rate": round(sum(w) / len(w), 3) if w else None,
+                  "avgEdge": round(sum(x["next"] for x in xs if "next" in x) / len(w), 2) if w else None,
+                  "inOutN": len(io), "inOutWins": sum(io)}
+        if h == "d5":
+            nt = [x["needleToward"] for x in xs if "needleToward" in x]
+            out[h]["needleN"] = len(nt); out[h]["needleWins"] = sum(nt)
+    out["since"] = log["official"][0]["date"] if log["official"] else None
+    out["pending"] = sum(1 for p in log["official"] if p.get("d5") is None)
+    return out
+
+
+def record(doc, now, frac):
+    log = load("rotation_log.json", None) or {"note": "Arrow track record (owner only). official = after-close pick, scored vs SPY at +1 and +5 trading days; intraday = every 30-min pick, saved for the Quant lab.", "official": [], "intraday": []}
+    pick = {"date": now.strftime("%Y-%m-%d"), "time": now.strftime("%H:%M"), "next": doc["next"]["sector"], "in": doc["in"], "out": doc["out"]}
+    if now.weekday() < 5:
+        if frac >= 1 and now.hour >= 15:
+            log["official"] = [p for p in log["official"] if p["date"] != pick["date"]] + [dict(pick, live=(doc.get("live") or {}).get("angle"))]
+        elif frac < 1:
+            log["intraday"].append(pick); log["intraday"] = log["intraday"][-60 * 14:]
+    hist = load("history.json", [])
+    hist = hist if isinstance(hist, list) else hist.get("days", [])
+    if frac >= 1:
+        score_picks(log, load("config.json", {}).get("sectors", {}), hist)
+    log["summary"] = summary(log)
+    json.dump(log, open(LOG, "w"), indent=1)
+    return log["summary"]
+
+
 def main():
     now = datetime.now(CT)
     sp = load("sp500.json", {}).get("stocks", [])
@@ -150,6 +236,10 @@ def main():
            "spy": {"p1": round(spy[0], 2), "p5": round(spy[1], 2)}, "count": len(stocks), "live": live,
            "next": nxt_doc, "in": m_in, "out": m_out, "flowAsOf": flow.get("asOf") if fresh else None,
            "sectors": sectors, "stocks": stocks, "alerts": alerts, "alertsDate": now.strftime("%Y-%m-%d")}
+    try:
+        doc["score"] = record(doc, now, frac)
+    except Exception as e:
+        print(f"warning: scoring failed: {e}", file=sys.stderr)
     json.dump(doc, open(OUT, "w"), separators=(",", ":"))
     print(f"rotation.json: {len(stocks)} stocks, next = {nxt_doc['sector']}, in {m_in}, out {m_out}")
 
