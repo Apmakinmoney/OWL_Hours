@@ -2,6 +2,39 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.5",
+   "date": "2026-11-30",
+   "status": "pending",
+   "title": "Rotation Clock: live needle, S&P 500 dot map, flow ring",
+   "what": [
+    "Live needle: intraday sector rotation every 5 min from the 14 sector ETFs (free GitHub robot), plus the weekly trend ring.",
+    "Where money goes next: an arrow to the sector gaining strength fastest, a top 3 in / top 3 out list, and an S&P 500 dot map (every stock as a dot inside its sector, refreshed about every 30 min intraday and fully after the close).",
+    "Proof of flow: price strength vs SPY + dollar volume + Unusual Whales sector options flow. Flow shows as its own ring and also blends into the needle once Quant proves it helps.",
+    "Phase-change alerts to Discord #ceo-desk.",
+    "Quant lab tests: 20/80 weighting, the 15% clarity bar, and the clock as an ARCOS filter; the CEO approves any winner.",
+    "Kronos: 30-minute forecasts; verdict after 40 scored calls. Clock scoreboard stays private to the CEO. Macro stays display-only."
+   ],
+   "why": "CEO Q&A Nov 30: the clock is the sector rotation map; show where money is flowing next, live, with price + volume + flow as proof.",
+   "limits": [
+    "Unusual Whales has no free feed for GitHub robots, so the flow ring updates at ARCOS runs and in the evening report (Claude sessions), not every 5 min.",
+    "Finnhub free = 60 calls/min, so all 500 stocks take ~9 min per sweep: dot map ~30 min intraday, sector needle every 5 min."
+   ],
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "rotation_job.py",
+    ".github/workflows/rotation.yml",
+    "forecast_job.py",
+    "sw.js"
+   ],
+   "areas": [
+    "app",
+    "robots",
+    "charts",
+    "backtest"
+   ]
+  },
+  {
    "id": "4.4.2",
    "date": "2026-11-30",
    "status": "shipped",
