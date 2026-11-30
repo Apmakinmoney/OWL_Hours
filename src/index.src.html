@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="4.4.1";
+window.OWL_VERSION="4.4.2";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -695,7 +695,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <div class="wrap">
   <header>
     <div class="hdrL"><div class="owlTop owlWrap" id="owlTop"></div><div>
-      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.4.1</span></div>
+      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.4.2</span></div>
       <p>Read the market like a clock. Set where each sector is heading and the needle swings to the hour the market is keeping: dawn, midday, dusk, or night. Every snapshot you save leaves a mark on the wheel.</p>
     </div></div>
     <div class="dayline" id="dayCount"></div>
@@ -4072,19 +4072,17 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   function hqHash(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return Math.abs(h)}
   var ROOMS=[
     {id:"floor",n:"Open floor",cap:"Everyone at once. Swipe for each room, or tap a room name."},
-    {id:"exec",n:"Exec suite",cap:"You run the company. Morgan, your Chief of Staff, reports only to you. Wren writes your morning read."},
-    {id:"trade",n:"Trading floor",cap:"Prices, crypto, paper money, your watchlist, metals and risk."},
-    {id:"csuite",n:"C-suite & board",cap:"Your executive team and the 5-member advisory board. They weigh in at the Friday exec meeting. You outrank everyone."},
-    {id:"invest",n:"Investment office",cap:"Grant (CIO) vets every trade. Nia (CFO) tracks the money. Rhea leads 4 market specialists. Ray's risk team can veto any trade that breaks a rule."},
+    {id:"exec",n:"Exec suite",cap:"You run the company. Morgan, your Chief of Staff, writes the one evening report. Wren writes your morning read."},
+    {id:"trade",n:"Trading floor",cap:"Prices, crypto and paper money robots."},
+    {id:"csuite",n:"C-suite & board",cap:"Ravi (CTO), Kenji (security) and 2 advisors. They weigh in at the Friday exec meeting. You outrank everyone."},
+    {id:"invest",n:"Investment office",cap:"Grant (CIO) runs strategy and the Sunday memo. Nia (CFO) tracks the money."},
     {id:"arcos",n:"ARCOS floor",cap:"Adam runs ARCOS 2.0: Nathan (investments), Rafael (trading), Soren (quant), Hana (risk), Vivian (broker-dealer ops). Sal challenges every trade."},
-    {id:"quant",n:"Quant lab",cap:"Iris and 4 quants: daily 3:25 pm research note, 0DTE backtests, the signal library and Owl clock upgrades."},
-    {id:"research",n:"Research lab",cap:"Scores the sectors, keeps the calendar, runs the backtest, hunts for the next idea."},
-    {id:"web",n:"Web & data",cap:"Company research, the website and the data checks."},
-    {id:"people",n:"People & CRM",cap:"HR reviews every robot on Saturdays. CRM opens when customer accounts launch."},
-    {id:"planning",n:"Planning & research",cap:"Elias leads the charterholder bench: 5 CFAs, 2 CFPs and 2 CTAs."},
-    {id:"compliance",n:"Compliance",cap:"Diane (CCO), Marco, Yuki and Gloria (General Counsel). Compliance can veto any trade."},
-    {id:"growth",n:"Product & growth",cap:"Maya (product), Jordan (client success), Brooke (partnerships)."},
-    {id:"eng",n:"Engineering",cap:"Atlas leads 5 engineers and 10 coders. Every change comes to you as a request first."}];
+    {id:"quant",n:"Quant lab",cap:"Iris and 4 quants: the Mon/Wed/Fri 3:25 pm engine, backtests, the signal library and Owl clock upgrades."},
+    {id:"research",n:"Research lab",cap:"Robots that score the sectors, keep the calendar and run the backtest."},
+    {id:"web",n:"Web & data",cap:"The company-research robot."},
+    {id:"compliance",n:"Compliance",cap:"Diane (CCO) checks every trade in the evening report and can veto any ARCOS trade."},
+    {id:"growth",n:"Product",cap:"Maya owns the app roadmap."},
+    {id:"eng",n:"Engineering",cap:"Atlas leads 4 engineers and 3 coders (Tess runs the robot tests). Every change comes to you as a request first."}];
   function hqBot(id){return BOTS.filter(function(b){return b.id===id})[0]}
   var DEPT={
     cos:{n:"Morgan",role:"Chief of Staff",col:"#ff5e7a",every:"7:00 am and 4:30 pm CT, weekdays",job:"Rolls up every robot into your report and flags what needs your eyes. Answers your office chat."},
@@ -4095,38 +4093,20 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     qa:{n:"Ada",role:"Data QA inspector",col:"#a58bff",every:"with each report",job:"Catches missing prices, missing sector trends, missing company detail and new robot warnings."},
     hr:{n:"Harper",role:"HR director",col:"#ffd166",every:"Saturdays",weekly:true,job:"Grades every robot on its last 7 days of runs from GitHub: success rate and failures."},
     innovation:{n:"Nova",role:"Innovation director",col:"#7fd6ff",every:"Saturdays",weekly:true,job:"Reads the backtest and proposes the next test to run."}};
-  var ENG=[{n:"Kai",area:"app",role:"App screens"},{n:"Mina",area:"robots",role:"Data robots"},{n:"Theo",area:"charts",role:"Charts & visuals"},{n:"Priya",area:"backtest",role:"Backtest & models"},{n:"Omar",area:"infra",role:"Speed, safety & workflows"}];
-  var CODERS=[["Zoe","Leo"],["Ivy","Sam"],["Rio","Jada"],["Nico","Ava"],["Eli","Tess"]];
+  var ENG=[{n:"Kai",area:"app",role:"App screens"},{n:"Mina",area:"robots",role:"Data robots"},{n:"Theo",area:"charts",role:"Charts & visuals"},{n:"Omar",area:"infra",role:"Speed, safety, tests & workflows"}];
+  var CODERS=[["Zoe"],["Leo"],[],["Tess"]];
   function hqStaff(){
     var S=[{n:"You",role:"CEO & Founder",room:"exec",kind:"ceo",col:"#e0b25b"},{dept:"cos",room:"exec"},{bot:"read",room:"exec"},
-      {bot:"quotes",room:"trade"},{bot:"crypto",room:"trade"},{bot:"paper",room:"trade"},{dept:"watch",room:"trade"},{dept:"metals",room:"trade"},
+      {bot:"quotes",room:"trade"},{bot:"crypto",room:"trade"},{bot:"paper",room:"trade"},
+
       {n:"Grant",role:"CIO",room:"invest",kind:"desk",exec:true,hrs:"cio",col:"#e0b25b",every:"8:45 and 11:45 am desk runs, Sunday 6:37 pm memo",job:"Chief Investment Officer. Vets every trade before it reaches you and writes the Sunday investment memo."},
       {n:"Nia",role:"CFO",room:"invest",kind:"desk",exec:true,hrs:"cfo",col:"#4fd1a5",every:"Sunday 6:37 pm",job:"Chief Financial Officer. Real vs paper P&L, realized gains and tax lots, app costs, and the revenue plan."},
-      {n:"Rhea",role:"Head of Market Analysis",room:"invest",kind:"desk",exec:true,hrs:"am",col:"#7fd6ff",every:"7:45 am pre-market brief",job:"Rolls up the 4 specialists into your 7:45 am pre-market brief."},
-      {n:"Marcus",role:"Equity analyst",room:"invest",kind:"desk",hrs:"am",col:"#5b8cff",every:"7:45 am brief + desk runs",job:"Watchlist companies and earnings. Reports to Rhea."},
-      {n:"Lena",role:"Macro analyst",room:"invest",kind:"desk",hrs:"am",col:"#a58bff",every:"7:45 am brief + desk runs",job:"Rates, the Fed, the dollar and yields. Reports to Rhea."},
-      {n:"Dev",role:"Options analyst",room:"invest",kind:"desk",hrs:"am",col:"#ff9bd0",every:"7:45 am brief + desk runs",job:"Implied volatility, option chains and setups. Reports to Rhea."},
-      {n:"Kira",role:"Crypto + metals analyst",room:"invest",kind:"desk",hrs:"am",col:"#ffd166",every:"7:45 am brief + desk runs",job:"Bitcoin, Ethereum, gold and silver. Reports to Rhea."},
-      {dept:"risk",room:"invest"},
-      {n:"Bea",role:"Risk analyst · pre-trade checks",room:"invest",kind:"desk",hrs:"desk",col:"#ff8a5b",every:"8:45 and 11:45 am desk runs",job:"Checks every trade against your hard limits: 2% risk, 10% max position, no margin. Reports to Ray."},
-      {n:"Sofia",role:"Risk analyst · exposure",room:"invest",kind:"desk",hrs:"desk",col:"#ff8a5b",every:"8:45 and 11:45 am desk runs",job:"Checks sector concentration and cash levels. Reports to Ray."},
-      {n:"Malik",role:"Risk analyst · stress tests",room:"invest",kind:"desk",hrs:"desk",col:"#ff8a5b",every:"8:45 and 11:45 am desk runs",job:"Estimates the hit if the S&P 500 fell 10%. Reports to Ray."},
-      {bot:"daily",room:"research"},{bot:"cal",room:"research"},{bot:"bt",room:"research"},{dept:"innovation",room:"research"},
-      {bot:"co",room:"web"},{dept:"site",room:"web"},{dept:"qa",room:"web"},
-      {dept:"hr",room:"people"},{n:"Cruz",role:"CRM manager",room:"people",kind:"hold",col:"#ff9bd0",job:"Will track customers, trials and renewals. Opens with customer accounts (Layer 4)."},
-      {n:"Paige",role:"Executive assistant to the CEO",room:"exec",kind:"desk",hrs:"am",col:"#ff9bd0",every:"weekdays",job:"Keeps your calendar of reports and decisions straight; first stop for anything you need."},
-      {n:"Trent",role:"FP&A analyst",room:"invest",kind:"desk",hrs:"fri",col:"#4fd1a5",every:"Sunday CFO report",job:"Builds the numbers behind Nia's Sunday report: P&L, costs, revenue model."},
-      {n:"Calvin",role:"COO",room:"csuite",kind:"desk",hrs:"fri",col:"#e0b25b",every:"Friday exec meeting",job:"Runs daily operations across every team; makes sure each report ships on time.",exec:true},
+      {bot:"daily",room:"research"},{bot:"cal",room:"research"},{bot:"bt",room:"research"},
+      {bot:"co",room:"web"},
       {n:"Ravi",role:"CTO",room:"csuite",kind:"desk",hrs:"fri",col:"#3dffb0",every:"Friday exec meeting",job:"Over Atlas and engineering: architecture, the 4.0 lean app, security with Kenji.",exec:true},
-      {n:"Simone",role:"CMO",room:"csuite",kind:"desk",hrs:"fri",col:"#ff5e7a",every:"Friday exec meeting",job:"The Market Talks, the beta launch and the first testers.",exec:true},
-      {n:"Darius",role:"Chief Data Officer",room:"csuite",kind:"desk",hrs:"fri",col:"#7fd6ff",every:"Friday exec meeting",job:"Owns data quality and sources: Finnhub, Twelve Data, FRED, Robinhood, flow.",exec:true},
       {n:"Kenji",role:"Chief Information Security Officer",room:"csuite",kind:"desk",hrs:"fri",col:"#a58bff",every:"Friday exec meeting",job:"Keeps keys, secrets and accounts safe; reviews every new connection.",exec:true},
-      {n:"Celeste",role:"Head of Investor Relations",room:"csuite",kind:"desk",hrs:"fri",col:"#ffd166",every:"Friday exec meeting",job:"Prepares the track-record story for future funds and partners.",exec:true},
       {n:"Harold",role:"Board · ex-hedge-fund PM",room:"csuite",kind:"desk",hrs:"fri",col:"#c9d3f0",every:"Friday exec meeting",job:"Advisory board. Pressure-tests strategy and risk. Advises only; the CEO decides.",exec:true},
-      {n:"Renee",role:"Board · RIA founder",room:"csuite",kind:"desk",hrs:"fri",col:"#c9d3f0",every:"Friday exec meeting",job:"Advisory board. The advisor and RIA client angle.",exec:true},
-      {n:"Douglas",role:"Board · fintech founder",room:"csuite",kind:"desk",hrs:"fri",col:"#c9d3f0",every:"Friday exec meeting",job:"Advisory board. Product, growth and scaling.",exec:true},
       {n:"Amara",role:"Board · former regulator",room:"csuite",kind:"desk",hrs:"fri",col:"#c9d3f0",every:"Friday exec meeting",job:"Advisory board. Regulatory and compliance perspective.",exec:true},
-      {n:"Lionel",role:"Board · ex-broker-dealer executive",room:"csuite",kind:"desk",hrs:"fri",col:"#c9d3f0",every:"Friday exec meeting",job:"Advisory board. Broker-dealer build-out and operations.",exec:true},
       {n:"Adam",role:"President of ARCOS",room:"arcos",kind:"desk",hrs:"arcos",col:"#e0b25b",every:"8:45 · 11:45 · 12:50 ARCOS runs",job:"Runs the whole ARCOS project. Signs off on the chain of command; reports only to you.",exec:true},
       {n:"Nathan",role:"Head Portfolio Manager",room:"arcos",kind:"desk",hrs:"arcos",col:"#e0b25b",every:"8:45 · 11:45 · 12:50 ARCOS runs",job:"Builds ARCOS trade ideas. Leads Elena, Tomas, Andre and Zara.",exec:true},
       {n:"Elena",role:"Fundamental analyst",room:"arcos",kind:"desk",hrs:"arcos",col:"#5b8cff",every:"8:45 · 11:45 · 12:50 ARCOS runs",job:"Earnings, valuation and catalysts for every ARCOS idea."},
@@ -4154,24 +4134,9 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       {n:"Pavel",role:"Quant researcher",room:"quant",kind:"desk",hrs:"quant",col:"#3dffb0",every:"3:25 pm weekdays",job:"Backtests every ARCOS rule on past data."},
       {n:"Tara",role:"Quant researcher",room:"quant",kind:"desk",hrs:"quant",col:"#3dffb0",every:"3:25 pm weekdays",job:"Owl clock model upgrades."},
       {n:"Diane",role:"Chief Compliance Officer",room:"compliance",kind:"desk",hrs:"arcos",col:"#c9d3f0",every:"8:45 · 11:45 · 12:50 ARCOS runs",job:"Reports to you. Can veto trades: restricted list (HOOD), wash sales, order size.",exec:true},
-      {n:"Marco",role:"Compliance analyst",room:"compliance",kind:"desk",hrs:"arcos",col:"#c9d3f0",every:"8:45 · 11:45 · 12:50 ARCOS runs",job:"Pre-trade checks and the trade log."},
-      {n:"Yuki",role:"Compliance analyst",room:"compliance",kind:"desk",hrs:"arcos",col:"#c9d3f0",every:"8:45 · 11:45 · 12:50 ARCOS runs",job:"Reviews app and newsletter content for claims."},
-      {n:"Gloria",role:"General Counsel",room:"compliance",kind:"desk",hrs:"fri",col:"#c9d3f0",every:"Friday exec meeting",job:"Legal: terms, disclaimers, future entity and fund structure.",exec:true},
-      {n:"Elias",role:"Head of Research",room:"planning",kind:"desk",hrs:"am",col:"#7fd6ff",every:"7:45 am brief",job:"Owns the Owl clock model and leads the charterholder bench.",exec:true},
-      {n:"Grace",role:"CFA",room:"planning",kind:"desk",hrs:"am",col:"#5b8cff",every:"7:45 am brief",job:"Valuation and sector checks on the calls."},
-      {n:"Hugo",role:"CFA",room:"planning",kind:"desk",hrs:"am",col:"#5b8cff",every:"7:45 am brief",job:"Equity research on the watchlist."},
-      {n:"Imani",role:"CFA",room:"planning",kind:"desk",hrs:"am",col:"#5b8cff",every:"7:45 am brief",job:"Fixed income and rates view."},
-      {n:"Julian",role:"CFA",room:"planning",kind:"desk",hrs:"am",col:"#5b8cff",every:"7:45 am brief",job:"Portfolio construction and risk tiers."},
-      {n:"Keisha",role:"CFA",room:"planning",kind:"desk",hrs:"am",col:"#5b8cff",every:"7:45 am brief",job:"Performance measurement for the paper and live records."},
-      {n:"Lauren",role:"CFP",room:"planning",kind:"desk",hrs:"am",col:"#4fd1a5",every:"7:45 am brief",job:"Financial-planning angle for lessons and advisors."},
-      {n:"Andrea",role:"CFP",room:"planning",kind:"desk",hrs:"am",col:"#4fd1a5",every:"7:45 am brief",job:"Retirement income and the advisor/RIA use case."},
-      {n:"Boone",role:"CTA",room:"planning",kind:"desk",hrs:"am",col:"#ffd166",every:"7:45 am brief",job:"Futures and managed-futures view for ARCOS and metals."},
-      {n:"Wes",role:"CTA",room:"planning",kind:"desk",hrs:"am",col:"#ffd166",every:"7:45 am brief",job:"Commodities and trend-following view."},
       {n:"Maya",role:"Head of Product",room:"growth",kind:"desk",hrs:"fri",col:"#ff9bd0",every:"Friday exec meeting",job:"The app roadmap: what ships next and why.",exec:true},
-      {n:"Jordan",role:"Head of Client Success",room:"growth",kind:"desk",hrs:"fri",col:"#4fd1a5",every:"Friday exec meeting",job:"Beta testers and their feedback.",exec:true},
-      {n:"Brooke",role:"Head of Partnerships",room:"growth",kind:"desk",hrs:"fri",col:"#ffd166",every:"Friday exec meeting",job:"Data deals and future fund partners.",exec:true},
       {n:"Atlas",role:"Lead engineer",room:"eng",kind:"eng",area:"all",col:"#3dffb0",job:"Plans every change, splits it across the team, and sends you the approval request: what, why, which files."}];
-    ENG.forEach(function(e,i){S.push({n:e.n,role:"Engineer · "+e.role,room:"eng",kind:"eng",area:e.area,col:"#5b8cff",lead:true,job:"Owns "+e.role.toLowerCase()+". Reports to Atlas. Two coders under him or her: "+CODERS[i].join(" and ")+"."});
+    ENG.forEach(function(e,i){S.push({n:e.n,role:"Engineer · "+e.role,room:"eng",kind:"eng",area:e.area,col:"#5b8cff",lead:true,job:"Owns "+e.role.toLowerCase()+". Reports to Atlas."+(CODERS[i].length?" Coder: "+CODERS[i].join(" and ")+".":"")});
       CODERS[i].forEach(function(c){S.push({n:c,role:"Coder · "+e.role,room:"eng",kind:"eng",area:e.area,col:"#8d9ac0",boss:e.n,job:"Writes and tests code for "+e.n+"’s "+e.role.toLowerCase()+" work."})})});
     return S.map(function(s){
       if(s.bot){var b=hqBot(s.bot);return {n:b.n,role:b.role,room:s.room,kind:"bot",bt:b,col:b.col,every:b.every,job:"Writes "+b.f+"."}}
