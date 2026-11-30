@@ -1,0 +1,24 @@
+{
+ "note": "The CEO's own trades, logged as teaching examples. ARCOS studies these to learn his setups, entries, holds and exits, so it can propose the same kind of trades on its own. Personal-account trades: no account numbers, CEO-reported prices.",
+ "trades": [
+  {
+   "id": "CEO-001",
+   "date": "2026-11-30",
+   "symbol": "SPCX",
+   "contract": "SPCX 11/30 134C (0DTE)",
+   "qty": 1,
+   "entry": 2.76,
+   "exit_approx": 2.88,
+   "exit_time_ct": "~09:00",
+   "context": "SPCX up ~1–2% at the open; repeated ask-side buying in today's 135/136 calls (136C volume 4x OI) and heavy Dec 4 137C; long-dated call buyers active (Dec 2027 135C sweep ~$520K)",
+   "path": "Down to ~1.86 (−33%) after entry, held, recovered to 2.76 by 8:51, 3.25 at 8:56 with SPCX at $137 resistance, then 3.38 at 9:01 after the breakout",
+   "ceo_read": "Momentum + flow: stay in while call buyers keep stepping in.",
+   "desk_error": "Exited on a flow flip without price confirmation (see memory lesson 2026-11-30)",
+   "teaches": [
+    "Trust intact call-side flow through an early drawdown",
+    "Use a trailing stop once green near resistance",
+    "Price confirmation beats single flow alerts for exits"
+   ]
+  }
+ ]
+}

@@ -1,1 +1,14 @@
-{"note": "Trade memory: one short lesson per closed trade or notable no-trade day. Research agents read this before proposing ideas.", "lessons": []}
+{
+ "note": "Trade memory: one short lesson per closed trade or notable no-trade day, plus lessons from the CEO's own trades (source: CEO). Research agents and every ARCOS run read this before proposing or exiting trades.",
+ "lessons": [
+  {
+   "date": "2026-11-30",
+   "trade_id": "CEO-001",
+   "version": "v1.0 + GR 1.2/1.3",
+   "source": "CEO (personal account)",
+   "setup": "SPCX 134C 0DTE, momentum + call flow at the open (ask-side buying in 135/136 0DTE calls, Dec 4 137 calls)",
+   "result": "CEO entered 2.76, rode a −33% drawdown back to +18% (3.25 at $137 resistance). Desk called an exit on a short-term flow flip at ~2.88 (+$12); SPCX broke $137 within 2 minutes and the contract hit 3.38 (~$50 left on the table).",
+   "lesson": "A flow flip is NOT an exit signal by itself. Short-dated hedges/call selling (~$75K) were noise while price held near highs. Exits need PRICE confirmation: a break of the defined level (here SPCX < 136.50) or the trailing stop. Once a trade is green near resistance, use the trailing stop-limit (e.g. stop 3.00 / limit 2.95) and let price decide, instead of talking the CEO out on alerts. Also: the CEO's thesis survived a −33% drawdown because the flow (call buying) stayed intact; respect intact flow on the way down too."
+  }
+ ]
+}
