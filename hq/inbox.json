@@ -8,6 +8,16 @@
    "type": "question",
    "route": "Morgan / Calvin (next office run)",
    "status": "new"
+  },
+  {
+   "id": "ceo-20261130-0923",
+   "at": "2026-11-30T15:23:09+00:00",
+   "channel": "claude-chat",
+   "type": "task",
+   "route": "ARCOS",
+   "assignee": "Adam",
+   "text": "From the CEO: read arcos/ceo_watch.json, arcos/ceo_trades.json and the 2026-11-30 lesson in arcos/memory.json before your next decision. Today's CEO watch: MRVL buyers at $143 (alert set; earnings Dec 1 after close, no holding options through it), GOOGL +$12 on the watchlist (heavy Jan 300C flow), NBIS/BE/GS/ASML/TSM movers. Exits need price confirmation, not a flow flip alone. Report back in your next summary what you see in these names.",
+   "status": "new"
   }
  ]
 }
