@@ -31,6 +31,15 @@
    "channel": "claude-chat",
    "type": "task",
    "assignee": "Iris"
+  },
+  {
+   "id": "ceo-20261130-1725",
+   "at": "2026-11-30T23:25:00+00:00",
+   "channel": "claude-chat",
+   "type": "task",
+   "route": "Quant lab",
+   "assignee": "Iris",
+   "text": "CEO: test whether rotation.json should pick ARCOS's vehicle: when Semis/Tech/Comm lead (money in), favor QQQ; when defensives lead, favor SPY or puts. Backtest vs today's rule (ARCOS chooses freely), bring the result for approval. Also test an equal-weight benchmark (RSP) vs SPY for the rotation map."
   }
  ]
 }
