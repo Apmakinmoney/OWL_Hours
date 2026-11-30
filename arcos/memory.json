@@ -1,5 +1,5 @@
 {
- "note": "Trade memory: one short lesson per closed trade or notable no-trade day, plus lessons from the CEO's own trades (source: CEO). Research agents and every ARCOS run read this before proposing or exiting trades.",
+ "note": "Trade memory: one short lesson per closed trade or notable no-trade day, plus lessons from the CEO's own trades (source: CEO). Research agents and every ARCOS run read this before proposing or exiting trades. Also read arcos/ceo_watch.json (the CEO's live watch notes and levels) and arcos/ceo_trades.json (his teaching trades).",
  "lessons": [
   {
    "date": "2026-11-30",

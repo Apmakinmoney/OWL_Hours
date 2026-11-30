@@ -1,0 +1,48 @@
+{
+ "note": "The CEO's live watch notes. Every ARCOS run, the engine and the briefs read this so the desk stays on top of what the CEO is watching. Prices as reported/checked at the time.",
+ "items": [
+  {
+   "date": "2026-11-30",
+   "time_ct": "09:13",
+   "symbol": "MRVL",
+   "note": "CEO sees buyers set at $143; Robinhood alert set at $143.00 (crosses). Earnings Dec 1 after close: ARCOS rule = never hold options through earnings.",
+   "level": 143.0,
+   "checked_price": 143.7
+  },
+  {
+   "date": "2026-11-30",
+   "time_ct": "09:13",
+   "symbol": "NBIS",
+   "note": "Up ~$7 on the day (89.46 \u2192 ~96.58); CEO flagged the move.",
+   "checked_price": 96.58
+  },
+  {
+   "date": "2026-11-30",
+   "time_ct": "09:13",
+   "symbol": "BE",
+   "note": "Up ~$11 (163.02 \u2192 ~174.36); CEO flagged the move.",
+   "checked_price": 174.36
+  },
+  {
+   "date": "2026-11-30",
+   "time_ct": "09:13",
+   "symbol": "GS",
+   "note": "Up ~$18 (812.87 \u2192 ~831); financials strength.",
+   "checked_price": 831.0
+  },
+  {
+   "date": "2026-11-30",
+   "time_ct": "09:13",
+   "symbol": "ASML",
+   "note": "Up ~$8 (1325.82 \u2192 ~1333.46); semis.",
+   "checked_price": 1333.46
+  },
+  {
+   "date": "2026-11-30",
+   "time_ct": "09:13",
+   "symbol": "TSM",
+   "note": "Up ~$13 (353.34 \u2192 ~366.12); semis strength.",
+   "checked_price": 366.12
+  }
+ ]
+}
