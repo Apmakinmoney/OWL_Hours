@@ -9,6 +9,24 @@
    "setup": "SPCX 134C 0DTE, momentum + call flow at the open (ask-side buying in 135/136 0DTE calls, Dec 4 137 calls)",
    "result": "CEO entered 2.76, rode a −33% drawdown back to +18% (3.25 at $137 resistance). Desk called an exit on a short-term flow flip at ~2.88 (+$12); SPCX broke $137 within 2 minutes and the contract hit 3.38 (~$50 left on the table).",
    "lesson": "A flow flip is NOT an exit signal by itself. Short-dated hedges/call selling (~$75K) were noise while price held near highs. Exits need PRICE confirmation: a break of the defined level (here SPCX < 136.50) or the trailing stop. Once a trade is green near resistance, use the trailing stop-limit (e.g. stop 3.00 / limit 2.95) and let price decide, instead of talking the CEO out on alerts. Also: the CEO's thesis survived a −33% drawdown because the flow (call buying) stayed intact; respect intact flow on the way down too."
+  },
+  {
+   "date": "2026-12-01",
+   "trade_id": "CEO-002",
+   "version": "v1.1 + GR 1.2/1.3",
+   "source": "CEO (personal account)",
+   "setup": "GOOGL 12/02 300C 1DTE: opening-range-high break (297.36) on a watchlist name with standing Jan 300C call flow, aiming at the 300 round number",
+   "result": "In 1.95 (~8:48 CT), out 2.40 (~8:51 CT): +$45 / +23% in three minutes.",
+   "lesson": "The CEO's edge: names already on his watchlist with persistent call flow, entered right as price breaks the opening-range high toward a round-number strike. Fast 1DTE scalps on that pattern are fine to take at +20–30%. Under ARCOS rules a +20% mark arms the trailing floor at +10%, so a winner like this cannot turn into a loser."
+  },
+  {
+   "date": "2026-12-01",
+   "trade_id": "T001",
+   "version": "v1.1 + GR 1.2/1.3",
+   "source": "ARCOS live trade + CEO review",
+   "setup": "SPY 12/01 740C 0DTE, opening-range breakout + prior-day-high break, 6b bullish flow",
+   "result": "Bought 0.97 at 9:00 CT, sold 0.51 at 9:05 CT on thesis invalidation (5-min close 736.54 < 736.60). -$46 (-47%).",
+   "lesson": "CEO review: the analysis was right but the entry was at the top of the extension, not at confirmed support. Enter at a MAJOR level where the Level 2 / order book shows buyers stacked underneath (someone with a large position defending it), so the position has protection. Check the Robinhood order book (get_equity_price_book) before entry: real bid size at the level. Then manage with NCP/NPP: as soon as net premium flips against the trade, get out. (Reconciles with CEO-001: a flow flip is the exit when the entry was taken at a defended level and the flip comes with the level failing; noise prints while price holds the level are not.)"
   }
  ]
 }
