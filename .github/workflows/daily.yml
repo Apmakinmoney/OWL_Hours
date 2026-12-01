@@ -15,26 +15,36 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
         with:
           python-version: "3.12"
       - run: pip install reportlab
+        if: steps.ctl.outputs.off != '1'
       - name: Pull data and compute suggestions
+        if: steps.ctl.outputs.off != '1'
         run: python daily_job.py
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - name: Economic and earnings calendar
+        if: steps.ctl.outputs.off != '1'
         run: python calendar_job.py
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
       - name: Paper portfolios
+        if: steps.ctl.outputs.off != '1'
         continue-on-error: true
         run: python paper_job.py
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
       - name: Build the draft files
+        if: steps.ctl.outputs.off != '1'
         run: python build_draft.py
       - name: Save results
+        if: steps.ctl.outputs.off != '1'
         run: bash .github/push.sh "Daily data and draft" latest.json history.json calendar.json paper.json snapshots draft

@@ -2,6 +2,39 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.7",
+   "date": "2026-12-01",
+   "status": "shipped",
+   "title": "Inner Circle + Creator layer, Vision Room, night watchlist, heavy-level rule",
+   "what": [
+    "Access tiers: the shared Inner Circle code (view-only: Boss, Engineering, Prime Suite; ARCOS in % only, no dollar amounts; publishing/approve/email show a lock icon) and the CEO-only Creator code (full control). Codes are stored only as SHA-256 hashes.",
+    "Creator controls: Inner Circle visit count, change the Inner Circle code (hash via #ceo-desk; old sessions drop to Client view), trading pause/resume, hidden full shutdown/restore (site offline + robots stopped, nothing deleted).",
+    "Discord: 'inner hash', 'pause trading' / 'resume trading', 'shutdown all' / 'restore all' in #ceo-desk; new #vision-room channel; 'pick 1A 2B' there answers the Architect.",
+    "The Architect (original strategist character using Dalio's published frameworks, cited): Sunday 7 PM plan, Wednesday 6 AM midweek + macro, roadmap/principles/decisions logs, one line at the Friday exec meeting.",
+    "ARCOS: 8 PM night watchlist (3 day / 3 swing / 3 long-term, price + flow must agree, heavy-level proof), scored free after each close; precomputed SPY/QQQ levels for a faster 8:45; heavy-level rule; explore book takes the night day-trades; CEO pause switch respected.",
+    "Robots honor the shutdown switch. Version label v4.7."
+   ],
+   "why": "CEO voice Q&A Dec 1: share the inner tools with 5 traders without giving them control; a creator layer and visionary on top; faster, more testable trading.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js",
+    "access.json",
+    "control.json",
+    "prime/live.js",
+    "prime/forecast.html",
+    "discord_hq.py",
+    ".github/workflows/*.yml",
+    "rotation_job.py",
+    "arcos/watchbook.json"
+   ],
+   "areas": [
+    "app",
+    "robots",
+    "infra"
+   ]
+  },
+  {
    "id": "4.6",
    "date": "2026-11-30",
    "status": "shipped",

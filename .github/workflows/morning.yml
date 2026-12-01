@@ -16,14 +16,20 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
         with:
           python-version: "3.12"
       - name: Write (and email) the daily read
+        if: steps.ctl.outputs.off != '1'
         run: python read_job.py
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           READ_TO: ${{ secrets.READ_TO }}
       - name: Save dailyread.json
+        if: steps.ctl.outputs.off != '1'
         run: bash .github/push.sh "Owl daily read" dailyread.json

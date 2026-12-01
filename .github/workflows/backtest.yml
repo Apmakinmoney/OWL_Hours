@@ -14,15 +14,22 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
         with:
           python-version: "3.12"
       - name: Install research tools
+        if: steps.ctl.outputs.off != '1'
         run: pip install numpy scikit-learn arch mapie
       - name: Run the backtest (about 8 minutes of downloads)
+        if: steps.ctl.outputs.off != '1'
         run: python backtest_job.py
         env:
           TWELVEDATA_API_KEY: ${{ secrets.TWELVEDATA_API_KEY }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
       - name: Save backtest.json
+        if: steps.ctl.outputs.off != '1'
         run: bash .github/push.sh "Weekly backtest" backtest.json

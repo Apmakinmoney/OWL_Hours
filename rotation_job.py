@@ -161,6 +161,76 @@ def record(doc, now, frac):
     return log["summary"]
 
 
+# ---------- 4.7 night-before watchlist scoring (CEO, Dec 1 2026) ----------
+# The 8 PM ARCOS watchlist run writes arcos/watchbook.json picks: 3 day trades, 3 swings, 3 long-term (stocks, months).
+# Scored here on daily bars, free, after the close. Stop is checked before target on the same day (conservative).
+WB = os.path.join(HERE, "arcos", "watchbook.json")
+
+
+def bars_dated(sym):
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym.replace('.', '-')}?range=1y&interval=1d"
+    try:
+        r = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20).read())["chart"]["result"][0]
+        q = r["indicators"]["quote"][0]; out = []
+        for t, o, h, l, c in zip(r["timestamp"], q["open"], q["high"], q["low"], q["close"]):
+            if None not in (o, h, l, c): out.append((datetime.fromtimestamp(t, CT).strftime("%Y-%m-%d"), o, h, l, c))
+        return out
+    except Exception as e:
+        print(f"warning: {sym} bars: {e}", file=sys.stderr); return []
+
+
+def score_watchbook():
+    wb = load("arcos/watchbook.json", None)
+    if not wb or not wb.get("picks"): return None
+    cache = {}
+    get = lambda s: cache.setdefault(s, bars_dated(s))
+    spy = get("SPY"); spyc = {d: c for d, o, h, l, c in spy}
+    for p in wb["picks"]:
+        if p.get("status") in ("closed", "expired"): continue
+        b = [x for x in get(p["sym"]) if x[0] > p["made"]]
+        if not b: continue
+        lg = p.get("side", "long") == "long"; stop, tgt, trig = p.get("stop"), p.get("target"), p.get("entry")
+        def ret(px): return round(100 * ((px / p["fill"] - 1) if lg else (1 - px / p["fill"])), 2)
+        if p["type"] == "day":
+            d, o, h, l, c = b[0]
+            hit = trig is None or (h >= trig if lg else l <= trig)
+            if not hit:
+                p.update(status="expired", result="entry never triggered", day=d); continue
+            p["fill"] = (max(o, trig) if lg else min(o, trig)) if trig else o
+            if stop is not None and (l <= stop if lg else h >= stop): px, why = stop, "stop"
+            elif tgt is not None and (h >= tgt if lg else l <= tgt): px, why = tgt, "target"
+            else: px, why = c, "close"
+            p.update(status="closed", exit=round(px, 2), exit_reason=why, ret=ret(px), win=ret(px) > 0, day=d)
+        elif p["type"] == "swing":
+            p.setdefault("fill", b[0][1]); hz = int(p.get("horizon") or 10)
+            for i, (d, o, h, l, c) in enumerate(b[:hz]):
+                if stop is not None and (l <= stop if lg else h >= stop): px, why = stop, "stop"
+                elif tgt is not None and (h >= tgt if lg else l <= tgt): px, why = tgt, "target"
+                elif i == hz - 1: px, why = c, f"time ({hz} days)"
+                else: continue
+                p.update(status="closed", exit=round(px, 2), exit_reason=why, ret=ret(px), win=ret(px) > 0, closed=d); break
+            else:
+                p.update(status="open", mark=round(b[-1][4], 2), ret=ret(b[-1][4]))
+        else:  # long-term: marked vs SPY at 30/90/180 trading days, closed at 180 or stop
+            p.setdefault("fill", b[0][1]); d0 = b[0][0]
+            for n in (30, 90, 180):
+                if len(b) > n and f"d{n}" not in p and d0 in spyc and b[n][0] in spyc:
+                    sp = 100 * (spyc[b[n][0]] / spyc[d0] - 1); p[f"d{n}"] = {"ret": ret(b[n][4]), "vsSPY": round(ret(b[n][4]) - sp, 2)}
+            if stop is not None and any((x[3] <= stop if lg else x[2] >= stop) for x in b):
+                p.update(status="closed", exit=stop, exit_reason="stop", ret=ret(stop), win=False)
+            elif len(b) > 180: p.update(status="closed", exit=round(b[180][4], 2), exit_reason="180 days", ret=ret(b[180][4]), win=ret(b[180][4]) > 0)
+            else: p.update(status="open", mark=round(b[-1][4], 2), ret=ret(b[-1][4]))
+    summ = {}
+    for t in ("day", "swing", "long"):
+        cl = [p for p in wb["picks"] if p["type"] == t and p.get("status") == "closed"]
+        op = [p for p in wb["picks"] if p["type"] == t and p.get("status") == "open"]
+        summ[t] = {"closed": len(cl), "wins": sum(1 for p in cl if p.get("win")), "avgRet": round(sum(p["ret"] for p in cl) / len(cl), 2) if cl else None,
+                   "open": len(op), "expired": sum(1 for p in wb["picks"] if p["type"] == t and p.get("status") == "expired")}
+    wb["summary"] = summ; wb["scoredAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    json.dump(wb, open(WB, "w"), indent=1)
+    return summ
+
+
 def main():
     now = datetime.now(CT)
     sp = load("sp500.json", {}).get("stocks", [])
@@ -236,6 +306,11 @@ def main():
            "spy": {"p1": round(spy[0], 2), "p5": round(spy[1], 2)}, "count": len(stocks), "live": live,
            "next": nxt_doc, "in": m_in, "out": m_out, "flowAsOf": flow.get("asOf") if fresh else None,
            "sectors": sectors, "stocks": stocks, "alerts": alerts, "alertsDate": now.strftime("%Y-%m-%d")}
+    if frac >= 1:
+        try:
+            doc["watchbook"] = score_watchbook()
+        except Exception as e:
+            print(f"warning: watchbook scoring failed: {e}", file=sys.stderr)
     try:
         doc["score"] = record(doc, now, frac)
     except Exception as e:

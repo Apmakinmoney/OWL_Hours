@@ -107,7 +107,7 @@ function load(){
     $("meta").textContent=d.model+" · "+d.interval+" bars · "+d.horizon+"-bar horizon · "+d.paths+" paths";$("upd").textContent="Updated "+new Date(d.asOf).toLocaleString();panels();anim()
   }).catch(function(){D=null;$("meta").textContent="Kronos-small · forecast feed not available yet";panels();draw(1)});
   fetch("../arcos/account.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(a){
-    $("acct").textContent=a.value!=null?"$"+Number(a.value).toFixed(2):"—";$("pos").textContent=a.positions&&a.positions.length?a.positions.join(" · "):"Flat";$("rules").textContent="v1.2 + 1.3 · "+(a.live||"v1.0")}).catch(function(){});
+    var inr=(function(){try{var m=localStorage.getItem("oh_mode");return (m==="owner"||m==="eng")&&localStorage.getItem("oh_tier")!=="creator"}catch(e){return false}})();$("acct").textContent=inr?"$ \u2022\u2022\u2022":a.value!=null?"$"+Number(a.value).toFixed(2):"—";$("pos").textContent=a.positions&&a.positions.length?a.positions.join(" · "):"Flat";$("rules").textContent="v1.2 + 1.3 · "+(a.live||"v1.0")}).catch(function(){});
 }
 $("tabs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;sym=b.dataset.s;[].forEach.call(this.children,function(x){x.classList.toggle("on",x===b)});panels();anim()});
 size();addEventListener("resize",function(){size();draw(1)});load();setInterval(load,300000);

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="4.6";
+window.OWL_VERSION="4.7";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -121,6 +121,10 @@ td.note{white-space:normal;min-width:150px;color:var(--muted)}
 th{color:var(--muted);font-weight:500;font-size:13px}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}
 .up{color:var(--up)}.dn{color:var(--down)}
+body[data-tier=inner] .creatorOnly{opacity:.55}body[data-tier=inner] .creatorOnly::after{content:" \01F512";font-size:.85em}
+.offlineCover{position:fixed;inset:0;z-index:9999;background:#05070d;display:flex;align-items:center;justify-content:center;text-align:center;color:#e8ecf8;padding:24px}.offlineCover b{font-size:20px}.offlineCover p{opacity:.75}
+.offBanner{position:fixed;left:0;right:0;bottom:0;z-index:999;background:#ff5e7a;color:#fff;font-size:12px;padding:6px 10px;text-align:center}
+.crBox h3{margin:16px 0 6px;font-size:14px}.crRow{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0;display:grid;gap:4px}.crRow code{font-size:12px;word-break:break-all;opacity:.9}.crRow small{opacity:.75}
 .rotsec{margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
 .rotsec h3{font-size:14px;margin:14px 0 6px;color:var(--muted);font-weight:600}.rotsec h3 small{font-weight:400;opacity:.8}
 .rotNext{border:1px solid #3dffb066;background:#3dffb012;border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.45}
@@ -705,7 +709,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <div class="wrap">
   <header>
     <div class="hdrL"><div class="owlTop owlWrap" id="owlTop"></div><div>
-      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.6</span></div>
+      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.7</span></div>
       <p>Read the market like a clock. Set where each sector is heading and the needle swings to the hour the market is keeping: dawn, midday, dusk, or night. Every snapshot you save leaves a mark on the wheel.</p>
     </div></div>
     <div class="dayline" id="dayCount"></div>
@@ -3348,12 +3352,32 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   function layer3Paint(){paintFear();paintDayWrap();paintMetals();paintHeat()}
 
   /* ================= Layer 3.5: customer/owner modes, The Owl's call, terminal visuals, feedback, analytics ================= */
-  var REPO="Apmakinmoney/OWL_Hours",OWNER_HASH="8aa2f675dc1472569d6cc44c63671017b32ba9469b930659e066c34b2a4ec579";
+  var REPO="Apmakinmoney/OWL_Hours",OWNER_HASH="8aa2f675dc1472569d6cc44c63671017b32ba9469b930659e066c34b2a4ec579",CREATOR_HASH="7528576627068701b34c51b69bd9419adedf0ebacd98cd26e3be861f1e9e6e03",INNER_VER="1",ACCESS=null,CONTROL=null;
   var FEEDBACK_EMAIL="Apalmerbmb20@gmail.com";
   var owlCall=null;
   function isOwner(){var m=lsGet("oh_mode");return m==="owner"||m==="eng"}
+  /* 4.7 access tiers (CEO, Dec 1 2026): Inner Circle (shared code, view-only) and Creator (CEO only, full control) */
+  function tier(){if(!isOwner())return "";return lsGet("oh_tier")==="creator"?"creator":"inner"}
+  function isCreator(){return tier()==="creator"}
+  function lockMsg(){owlTopApi&&owlTopApi.say("\ud83d\udd12 Creator only.");}
+  document.addEventListener("click",function(e){if(tier()!=="inner")return;var t=e.target&&e.target.closest&&e.target.closest(".creatorOnly");if(!t)return;e.preventDefault();e.stopPropagation();lockMsg()},true);
+  document.addEventListener("submit",function(e){if(tier()==="inner"&&e.target.closest&&e.target.closest(".creatorOnly")){e.preventDefault();e.stopPropagation();lockMsg()}},true);
+  async function loadAccess(){
+    try{ACCESS=await getJSON("access.json")}catch(e){ACCESS=null}
+    try{CONTROL=await getJSON("control.json")}catch(e){CONTROL=null}
+    if(ACCESS&&ACCESS.inner_hash){OWNER_HASH=ACCESS.inner_hash;INNER_VER=String(ACCESS.inner_ver||1)}
+    if(tier()==="inner"&&(lsGet("oh_inner_ver")||"1")!==INNER_VER){lsSet("oh_mode","customer");lsSet("oh_tier","");applyMode()}   // code changed: old Inner Circle sessions drop to Client view
+    if(tier()==="inner"){try{if(!sessionStorage.getItem("oh_v")){sessionStorage.setItem("oh_v","1");fetch("https://api.counterapi.dev/v1/owlhours-hq/inner-visits/up").catch(function(){})}}catch(e){}}
+    paintOffline();applyMode();
+  }
+  function paintOffline(){
+    var off=CONTROL&&CONTROL.shutdown,o=$("offlineCover");
+    if(off&&!isCreator()){if(!o){o=mkEl("div","offlineCover");o.id="offlineCover";o.innerHTML='<div><b>Owl Hours is offline</b><p>We\u2019re doing maintenance. Check back soon.</p></div>';document.body.appendChild(o)}}
+    else if(o)o.remove();
+    var bn=$("offBanner");if(off&&isCreator()){if(!bn){bn=mkEl("div","offBanner","Site OFF for everyone else \u00b7 \u201crestore all\u201d in #ceo-desk");bn.id="offBanner";document.body.appendChild(bn)}}else if(bn)bn.remove();
+  }
   function playing(){return isOwner()||lsGet("oh_play")==="1"}
-  function applyMode(){try{if(typeof rotPaint==="function")setTimeout(rotPaint,0)}catch(e){}document.body.dataset.mode=isOwner()?"owner":"customer";document.body.dataset.eng=lsGet("oh_mode")==="eng"?"1":"0";if(lsGet("oh_mode")==="eng"&&typeof loadLab==="function")loadLab();if(lsGet("oh_mode")!=="eng"&&location.hash==="#lab")location.hash="#clock";document.body.dataset.play=playing()?"1":"0";
+  function applyMode(){try{if(typeof rotPaint==="function")setTimeout(rotPaint,0)}catch(e){}document.body.dataset.mode=isOwner()?"owner":"customer";document.body.dataset.tier=tier();document.body.dataset.eng=lsGet("oh_mode")==="eng"?"1":"0";if(lsGet("oh_mode")==="eng"&&typeof loadLab==="function")loadLab();if(lsGet("oh_mode")!=="eng"&&location.hash==="#lab")location.hash="#clock";document.body.dataset.play=playing()?"1":"0";
     var mb=document.querySelector('#viewSeg button[data-v="mine"]');if(mb)mb.textContent=isOwner()?"My calls":"My game";
     if(!playing()&&view==="mine")setView(owlCall?"owl":"market");paintOwnerDash();paintPlayCard();if(typeof paintWatch==="function"&&$("watchSec")){paintWatch();paintTicker()}}
   async function sha256(t){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return Array.prototype.map.call(new Uint8Array(b),function(x){return ("0"+x.toString(16)).slice(-2)}).join("")}
@@ -3362,10 +3386,12 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var now=Date.now();taps=taps.filter(function(t){return now-t<5000});taps.push(now);if(taps.length<7)return;taps=[];
     var box=mkEl("div");
     if(isOwner()){modePicker();return}
-    var inp=mkEl("input");inp.type="password";inp.placeholder="Owner code";inp.autocomplete="off";inp.className="ownIn";
+    var inp=mkEl("input");inp.type="password";inp.placeholder="Access code";inp.autocomplete="off";inp.className="ownIn";
     var go=mkEl("button",null,"Unlock");go.type="button";var msg=mkEl("p","sub","");
     go.addEventListener("click",async function(){var h="";try{h=await sha256(inp.value.trim().toUpperCase())}catch(e){}
-      if(h===OWNER_HASH){closeSheet();modePicker()}else msg.textContent="That code didn’t match."});
+      if(h===CREATOR_HASH){lsSet("oh_tier","creator");lsSet("oh_mode","owner");applyMode();paintOffline();closeSheet();modePicker()}
+      else if(h===OWNER_HASH){lsSet("oh_tier","inner");lsSet("oh_inner_ver",INNER_VER);lsSet("oh_mode","owner");applyMode();closeSheet();modePicker()}
+      else msg.textContent="That code didn’t match."});
     box.appendChild(inp);box.appendChild(go);box.appendChild(msg);openSheet("Owner mode",box);setTimeout(function(){inp.focus()},100);
   }
   function markOwnerOnly(){
@@ -3453,7 +3479,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var ki=mkEl("input");ki.type="password";ki.placeholder="Paste GitHub key";ki.className="ownIn";var ks=mkEl("button","small",ghKey()?"Replace key":"Save key");ks.type="button";
     ks.addEventListener("click",function(){if(ki.value.trim()){lsSet("oh_gh",ki.value.trim());paintOwnerDash()}});
     var kr=mkEl("button","small","Forget key");kr.type="button";kr.addEventListener("click",function(){try{localStorage.removeItem("oh_gh")}catch(e){}paintOwnerDash()});
-    var kw=mkEl("div","presets");kw.appendChild(ki);kw.appendChild(ks);if(ghKey())kw.appendChild(kr);b.appendChild(kw);
+    var kw=mkEl("div","presets creatorOnly");kw.appendChild(ki);kw.appendChild(ks);if(ghKey())kw.appendChild(kr);b.appendChild(kw);ks.classList.add("creatorOnly");kr.classList.add("creatorOnly");ki.disabled=tier()==="inner";
     var out=mkEl("button","small","Switch to customer view");out.type="button";out.style.marginTop="14px";out.addEventListener("click",function(){lsSet("oh_mode","customer");applyMode();owlTopApi&&owlTopApi.say("Customer view. Tap me 7 times to come back.")});b.appendChild(out);
   }
 
@@ -3541,7 +3567,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     if(typeof needleG!=="undefined"&&needleG)needleG.style.filter="drop-shadow(0 0 6px rgba(224,178,91,.75))";
     var sp=document.querySelector('.pane[data-pane="sectors"]'),hs=$("heatSec");
     if(sp&&!$("playCard")){var pc=mkEl("div","recap playCard");pc.id="playCard";var ctl=sp.querySelector("section.controls");sp.insertBefore(pc,ctl)}
-    var ctl2=document.querySelector("section.controls");if(ctl2&&!$("pubBtn")){var sb=$("saveBtn");var pb=mkEl("button","ownerOnly","Publish as The Owl’s call");pb.type="button";pb.id="pubBtn";pb.addEventListener("click",publishOwlCall);if(sb&&sb.parentNode)sb.parentNode.insertBefore(pb,sb.nextSibling)}
+    var ctl2=document.querySelector("section.controls");if(ctl2&&!$("pubBtn")){var sb=$("saveBtn");var pb=mkEl("button","ownerOnly creatorOnly","Publish as The Owl’s call");pb.type="button";pb.id="pubBtn";pb.addEventListener("click",publishOwlCall);if(sb&&sb.parentNode)sb.parentNode.insertBefore(pb,sb.nextSibling)}
     var rec=document.querySelector('.pane[data-pane="record"]');if(rec&&!$("ownerDash")){var od=mkEl("section","ownerDash ownerOnly");od.id="ownerDash";rec.insertBefore(od,rec.firstChild)}
     var ls=$("learnSec");if(ls&&!$("issueSec")){var is=mkEl("section","issueSec");is.id="issueSec";ls.parentNode.insertBefore(is,ls);loadIssues()}
     if(!$("fbBtn")){var fb=mkEl("button","fbBtn");fb.type="button";fb.id="fbBtn";fb.setAttribute("aria-label","Send feedback");fb.innerHTML='<svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>';fb.addEventListener("click",openFeedback);document.body.appendChild(fb)}
@@ -3766,7 +3792,30 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var ps=mkEl("button","modeBtn");ps.type="button";ps.id="primeSuiteBtn";
     ps.appendChild(mkEl("b",null,"Prime Suite ›"));ps.appendChild(mkEl("small",null,"Your command screens: Prime Hub, Neural Core, Human Form, ARCOS Desk."));
     ps.addEventListener("click",function(){location.href="prime/"});box.appendChild(ps);
+    if(isCreator()){var cr=mkEl("button","modeBtn");cr.type="button";cr.appendChild(mkEl("b",null,"Creator controls \u203a"));cr.appendChild(mkEl("small",null,"Code, visits, trading pause, Vision Room."));
+      cr.addEventListener("click",function(){closeSheet();setTimeout(creatorPanel,150)});box.appendChild(cr)}
     openSheet("Choose a mode",box);
+  }
+
+  function copyCmd(t,btn){try{navigator.clipboard.writeText(t);btn.textContent="Copied \u2713"}catch(e){btn.textContent=t}}
+  function cmdRow(label,cmd,note){var r=mkEl("div","crRow");r.appendChild(mkEl("b",null,label));if(note)r.appendChild(mkEl("small",null,note));var c=mkEl("code",null,cmd);r.appendChild(c);var b=mkEl("button","small","Copy");b.type="button";b.addEventListener("click",function(){copyCmd(cmd,b)});r.appendChild(b);return r}
+  async function creatorPanel(){
+    if(!isCreator())return;var box=mkEl("div","crBox");
+    var v=mkEl("p","sub","Inner Circle visits: \u2026");box.appendChild(v);
+    fetch("https://api.counterapi.dev/v1/owlhours-hq/inner-visits").then(function(r){return r.json()}).then(function(d){v.textContent="Inner Circle app opens: "+(d.count!=null?d.count:"0")}).catch(function(){v.textContent="Visit counter unavailable."});
+    box.appendChild(mkEl("h3",null,"Change the Inner Circle code"));
+    var ni=mkEl("input");ni.type="password";ni.placeholder="New Inner Circle code";ni.className="ownIn";var nb=mkEl("button","small","Make command");nb.type="button";var nout=mkEl("div");
+    nb.addEventListener("click",async function(){var c=ni.value.trim().toUpperCase();if(c.length<6){nout.textContent="Use at least 6 characters.";return}var h=await sha256(c);nout.textContent="";nout.appendChild(cmdRow("Paste this in #ceo-desk","inner hash "+h,"Only the scrambled code goes to Discord. Live in ~10 min; old-code users drop to Client view."))});
+    var nr=mkEl("div","presets");nr.appendChild(ni);nr.appendChild(nb);box.appendChild(nr);box.appendChild(nout);
+    box.appendChild(mkEl("h3",null,"Trading"));
+    box.appendChild(mkEl("p","sub","ARCOS is "+(CONTROL&&CONTROL.trading_paused?"PAUSED":"running")+". Pause = no new entries; open trades keep their exits."));
+    box.appendChild(cmdRow("Pause","pause trading"));box.appendChild(cmdRow("Resume","resume trading"));
+    box.appendChild(mkEl("h3",null,"Vision Room"));var vr=mkEl("p","sub","The Architect: Sun 7 PM, Wed 6 AM in #vision-room. Answer with \u201cpick 1A 2B\u201d.");box.appendChild(vr);
+    getJSON("hq/vision/latest.json").then(function(d){if(d&&d.title)vr.textContent="Latest from the Architect ("+d.date+"): "+d.title+(d.summary?" \u2014 "+d.summary:"")}).catch(function(){});
+    var more=mkEl("button","linkBtn","\u2026");more.type="button";more.setAttribute("aria-label","More");var hid=mkEl("div");hid.hidden=true;
+    hid.appendChild(cmdRow("Full shutdown","shutdown all","Site offline for all but you, robots stopped. Nothing deleted."));hid.appendChild(cmdRow("Bring it back","restore all"));
+    more.addEventListener("click",function(){hid.hidden=!hid.hidden});box.appendChild(more);box.appendChild(hid);
+    openSheet("Creator controls",box);
   }
   /* daily read card */
   var readData=null;
@@ -4349,7 +4398,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     if(c.files){bx.appendChild(mkEl("h4",null,"Files this touches"));bx.appendChild(mkEl("p","rcL",c.files.join(", ")))}
     if(c.risk){bx.appendChild(mkEl("h4",null,"Risk"));bx.appendChild(mkEl("p","rcL",c.risk))}
     if(c.status==="pending"){var row=mkEl("div","ofBtns");
-      [["Approve","APPROVED"],["Deny","DENIED"]].forEach(function(b){var a=mkEl("a","btnLink"+(b[0]==="Deny"?" ghost":""),b[0]+" by email");a.href="mailto:"+CEO_EMAIL+"?subject="+encodeURIComponent("Owl office: "+c.id)+"&body="+encodeURIComponent(b[1]+" "+c.id);row.appendChild(a)});
+      [["Approve","APPROVED"],["Deny","DENIED"]].forEach(function(b){var a=mkEl("a","btnLink creatorOnly"+(b[0]==="Deny"?" ghost":""),b[0]+" by email");a.href="mailto:"+CEO_EMAIL+"?subject="+encodeURIComponent("Owl office: "+c.id)+"&body="+encodeURIComponent(b[1]+" "+c.id);row.appendChild(a)});
       bx.appendChild(row);bx.appendChild(mkEl("p","rcL","Or just tell Atlas “approved” or “denied” in our chat. Nothing goes live until you upload it."))}
     openSheet("Change request",bx)}
   /* office chat: Morgan answers from today's data. Free, instant, stays on this phone. */
@@ -4386,7 +4435,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var chips=mkEl("div","ofChips");["Status","Watchlist","Metals","Clock","Risk","Who’s late","Engineering"].forEach(function(c){var b=mkEl("button","chip",c);b.type="button";b.addEventListener("click",function(){ask(c)});chips.appendChild(b)});host.appendChild(chips);
     var f=mkEl("form","ofForm"),inp=mkEl("input");inp.placeholder="Message Morgan…";inp.setAttribute("aria-label","Message the office");var sb=mkEl("button","btnLink","Send");sb.type="submit";f.appendChild(inp);f.appendChild(sb);
     f.addEventListener("submit",function(e){e.preventDefault();ask(inp.value);inp.value=""});host.appendChild(f);
-    var foot=mkEl("div","ofFoot"),em=mkEl("a",null,"Email the office");em.href="mailto:"+CEO_EMAIL+"?subject="+encodeURIComponent("Owl office")+"&body=status";foot.appendChild(em);
+    var foot=mkEl("div","ofFoot"),em=mkEl("a","creatorOnly","Email the office");em.href="mailto:"+CEO_EMAIL+"?subject="+encodeURIComponent("Owl office")+"&body=status";foot.appendChild(em);
     var clr=mkEl("button","linkBtn","Clear chat");clr.type="button";clr.addEventListener("click",function(){chatSet([]);paintChat(host)});foot.appendChild(clr);host.appendChild(foot);
     setTimeout(function(){th.scrollTop=th.scrollHeight},30)}
   function paintChanges(host){host.textContent="";host.appendChild(mkEl("h3",null,"Engineering requests"));
@@ -4667,7 +4716,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   $("liveBtn").addEventListener("click",function(){stopPlay();viewing=null;refresh();syncScrub()});
   $("csvBtn").addEventListener("click",exportCsv);
   $("scrub").addEventListener("input",function(e){stopPlay();var h=history[Number(e.target.value)];if(h){viewing=h;refresh();syncScrub()}});
-  renderHistory();refresh();phaseBInit();phaseB2Init();layer3Init();layer35Init();layer375Init();layer38Init();layer395Init();layer396Init();layer399Init();paintRecap();
+  renderHistory();refresh();phaseBInit();phaseB2Init();layer3Init();layer35Init();layer375Init();layer38Init();layer395Init();layer396Init();layer399Init();paintRecap();loadAccess();
   requestAnimationFrame(frame);
 
   /* Browser storage with the same shape as the claude.ai collection, so the rest of the page doesn't care where it runs. */

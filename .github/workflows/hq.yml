@@ -30,4 +30,4 @@ jobs:
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
       - name: Save
-        run: bash .github/push.sh "HQ - Discord sync" hq approvals.json arcos/ceo_trades.json
+        run: bash .github/push.sh "HQ - Discord sync" hq approvals.json arcos/ceo_trades.json access.json control.json

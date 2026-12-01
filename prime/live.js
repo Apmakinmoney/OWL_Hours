@@ -16,7 +16,9 @@
     var m = Math.round(ms / 60000);
     return m < 60 ? m + "m ago" : m < 1440 ? Math.round(m / 60) + "h ago" : Math.round(m / 1440) + "d ago";
   }
-  function money(v) { return "$" + Number(v).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  // 4.7: Inner Circle sees ARCOS calls and results in percent only, never dollar amounts or account details
+  var INNER = (function () { try { var m = localStorage.getItem("oh_mode"); return (m === "owner" || m === "eng") && localStorage.getItem("oh_tier") !== "creator"; } catch (e) { return false; } })();
+  function money(v) { return INNER ? "$ \u2022\u2022\u2022" : "$" + Number(v).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   function set(id, txt) { var e = $(id); if (e) e.textContent = txt; }
 
   /* --- who reported: commit message -> agent --- */
@@ -157,9 +159,9 @@
     }).catch(function () { paperView(); });
     function paperView() {
       get("../arcos/virtual.json").then(function (v) {
-        var pnl = (v.value || 0) - (v.start || 0), st = v.stats || {};
+        var pnl = (v.value || 0) - (v.start || 0), st = v.stats || {}, pp = v.start ? 100 * pnl / v.start : 0;
         set("kEq", "PAPER " + money(v.value)); set("kOpen", String((v.open || []).length));
-        set("kPnl", (pnl >= 0 ? "+" : "−") + money(Math.abs(pnl)) + " total");
+        set("kPnl", INNER ? (pp >= 0 ? "+" : "−") + Math.abs(pp).toFixed(1) + "% total" : (pnl >= 0 ? "+" : "−") + money(Math.abs(pnl)) + " total");
         set("kEqAsOf", "paper since " + (v.started || "") + " · " + (st.trades || 0) + " trades" + (st.trades ? " · " + (st.wins || 0) + "W/" + (st.losses || 0) + "L" : "") + (v.asOf ? " · " + ago(NOW - Date.parse(v.asOf)) : ""));
         var pos = $("positions");
         if (pos) {

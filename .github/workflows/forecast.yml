@@ -17,23 +17,32 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
         with:
           python-version: "3.12"
       - name: Get Kronos (MIT, pinned)
+        if: steps.ctl.outputs.off != '1'
         run: |
           git clone -q https://github.com/shiyu-coder/Kronos.git .kronos
           git -C .kronos checkout -q 67b630e67f6a18c9e9be918d9b4337c960db1e9a
       - name: Install (CPU-only torch)
+        if: steps.ctl.outputs.off != '1'
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q numpy pandas einops==0.8.1 huggingface_hub==0.33.1 safetensors==0.6.2 tqdm
       - name: Cache model weights
+        if: steps.ctl.outputs.off != '1'
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
           key: kronos-small-v1
       - name: Forecast SPY + QQQ
+        if: steps.ctl.outputs.off != '1'
         run: python forecast_job.py .kronos
       - name: Save
+        if: steps.ctl.outputs.off != '1'
         run: bash .github/push.sh "Forecast (Kronos)" prime/forecast.json prime/forecast_log.json

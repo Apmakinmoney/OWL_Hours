@@ -15,12 +15,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
         with:
           python-version: "3.12"
       - name: Fetch quotes
+        if: steps.ctl.outputs.off != '1'
         run: python fetch_quotes.py
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
       - name: Save quotes.json
+        if: steps.ctl.outputs.off != '1'
         run: bash .github/push.sh "Update quotes" quotes.json

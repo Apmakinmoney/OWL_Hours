@@ -10,7 +10,7 @@ hq/outbox/<channel>__<anything>.md  (e.g. hq/outbox/pre-market-brief__2026-11-30
 The hq workflow fires on that push and posts it. Only the server owner (the CEO) is answered.
 """
 from zoneinfo import ZoneInfo
-import glob, json, os, re, sys, time, urllib.error, urllib.request
+import glob, hashlib, json, os, re, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -33,8 +33,9 @@ CHANNELS = [
     ("product-growth", "Maya, Jordan, Brooke, Simone, Celeste: Tue/Thu 2:05 pm."),
     ("ops-wrap", "Calvin, COO: 5:05 pm Mon–Thu."),
     ("cio-cfo-sunday", "Grant + Nia, Sunday 6:37 pm."),
+    ("vision-room", "The Architect: Sunday 7 pm big-picture plan, Wednesday 6 am midweek check + macro. Answer his list with: pick 1A 2B."),
 ]
-LISTEN = ("ask-the-office", "ceo-desk", "exec-meeting", "engineering", "arcos-trading")
+LISTEN = ("ask-the-office", "ceo-desk", "exec-meeting", "engineering", "arcos-trading", "vision-room")
 NOW = datetime.now(timezone.utc)
 
 
@@ -199,16 +200,33 @@ def inbox(st):
                 else:
                     reply = f"Logged **{target} {dec.upper()}**. Atlas builds it on the next engineering run."
                     box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "decision", "status": "new"})
+            elif re.match(r"^inner\s+(hash|code)\s+\S+$", text, re.I):
+                # 4.7: CEO changes the Inner Circle code. Prefer the scrambled hash from the app's Creator controls.
+                kind, val = text.split()[1].lower(), text.split()[2]
+                h = val.lower() if kind == "hash" else hashlib.sha256(val.strip().upper().encode()).hexdigest()
+                if not re.fullmatch(r"[0-9a-f]{64}", h):
+                    reply = "That doesn't look like a code hash. Use the Creator controls in the app to make the command."
+                else:
+                    ap_ = os.path.join(HERE, "access.json"); acc = load(ap_, {"inner_ver": 1})
+                    acc.update(inner_hash=h, inner_ver=int(acc.get("inner_ver") or 1) + 1, changed=iso()); save(ap_, acc)
+                    reply = "🔐 Inner Circle code changed (version " + str(acc["inner_ver"]) + "). Live in the app within ~10 min; anyone on the old code drops to Client view on their next open." + (" Delete your message above: it has the plain code." if kind == "code" else "")
+            elif text.lower().strip(" .!") in ("pause trading", "resume trading", "shutdown all", "restore all"):
+                t0 = text.lower().strip(" .!"); cp_ = os.path.join(HERE, "control.json"); ctl = load(cp_, {})
+                if t0 == "pause trading": ctl["trading_paused"] = True; reply = "⏸️ ARCOS trading PAUSED: no new entries in any book from the next check. Open trades still follow their exit rules. Say 'resume trading' to restart."
+                elif t0 == "resume trading": ctl["trading_paused"] = False; reply = "▶️ ARCOS trading RESUMED from the next check."
+                elif t0 == "shutdown all": ctl["shutdown"] = True; reply = "🛑 Full shutdown: the app shows 'offline' to everyone but you, and the data robots stop. Nothing is deleted. Say 'restore all' to bring it back. (Claude report runs: tell ARCOS Prime to pause them.)"
+                else: ctl["shutdown"] = False; reply = "✅ Restored: app back online, robots resume on their next schedule."
+                ctl["changed"] = iso(); save(cp_, ctl)
             elif re.match(r"^(picks?\s*[:\-]?\s*)?(\d{1,2}\s*[abcABC]\b[\s,;]*)+$", text):
                 # Daily 5 pm review: CEO answers the multiple choice, e.g. "pick 1A 2C 3B"
                 picks = {n: l.upper() for n, l in re.findall(r"(\d{1,2})\s*([abcABC])\b", text)}
                 day = datetime.now(timezone.utc).astimezone(ZoneInfo("America/Chicago")).strftime("%Y-%m-%d")
                 ap = load(os.path.join(HERE, "approvals.json"), {"decisions": []})
-                ap["decisions"].insert(0, {"id": f"review-{day}", "decision": "picks", "picks": picks, "note": text[:300], "at": iso(), "via": "discord"})
+                ap["decisions"].insert(0, {"id": f"{'vision' if ch == 'vision-room' else 'review'}-{day}", "decision": "picks", "picks": picks, "note": text[:300], "at": iso(), "via": "discord"})
                 save(os.path.join(HERE, "approvals.json"), ap)
                 box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "review-picks", "route": "ARCOS Prime", "picks": picks, "status": "new"})
                 lab = {"A": "build", "B": "test first", "C": "skip"}
-                reply = "✅ Picks saved for today's review: " + ", ".join(f"#{n} {lab[l]}" for n, l in sorted(picks.items(), key=lambda x: int(x[0]))) + ". A = built in your next ARCOS Prime chat (say \"build approved\"); B = sent to the Quant lab / paper books."
+                reply = "✅ Picks saved for " + ("the Architect's list: " if ch == "vision-room" else "today's review: ") + ", ".join(f"#{n} {lab[l]}" for n, l in sorted(picks.items(), key=lambda x: int(x[0]))) + ". A = built in your next ARCOS Prime chat (say \"build approved\"); B = sent to the Quant lab / paper books."
             elif w in ("log", "logged", "mytrade", "trade:") or text.lower().startswith(("my trade", "log:")):
                 # CEO teaching trade (speedup #3): saved raw; the next ARCOS run turns it into a structured CEO-### entry
                 ctp = os.path.join(HERE, "arcos", "ceo_trades.json")
