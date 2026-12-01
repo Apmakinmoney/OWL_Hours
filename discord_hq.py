@@ -23,7 +23,7 @@ CHANNELS = [
     ("morgan-reports", "Morgan, Chief of Staff: 7:00 am and 4:30/4:45 pm reports."),
     ("alerts", "Robot failures, site/data problems, drawdown warnings, Owl clock phase changes."),
     ("pre-market-brief", "Rhea + specialists, 7:45 am."),
-    ("arcos-trading", "Reply approve v1.x / deny v1.x to promote an engine upgrade. ARCOS 2.0: Adam's runs 8:45/11:45, fills, 12:50 close-out."),
+    ("arcos-trading", "Reply approve v1.x / deny v1.x to promote an engine upgrade. Log your own trade: 'log SPCX 11/30 134C x1 in 2.76 out 2.79 why: ...'. ARCOS 2.0: Adam's runs 8:45/11:45, fills, 12:50 close-out."),
     ("research-bench", "Elias + CFAs, CFPs, CTAs, 10:05 am."),
     ("compliance", "Diane + risk analysts, 1:10 pm."),
     ("quant-lab", "Iris + quants, 3:25 pm."),
@@ -198,6 +198,13 @@ def inbox(st):
                 else:
                     reply = f"Logged **{target} {dec.upper()}**. Atlas builds it on the next engineering run."
                     box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "decision", "status": "new"})
+            elif w in ("log", "logged", "mytrade", "trade:") or text.lower().startswith(("my trade", "log:")):
+                # CEO teaching trade (speedup #3): saved raw; the next ARCOS run turns it into a structured CEO-### entry
+                ctp = os.path.join(HERE, "arcos", "ceo_trades.json")
+                ct = load(ctp, {"trades": []})
+                ct.setdefault("raw", []).append({"at": iso(), "channel": ch, "text": text[:600], "status": "new"})
+                save(ctp, ct)
+                reply = "📒 Logged your trade for ARCOS to study. Adam's next run (8:45 / 11:45) files it with the setup and lesson."
             elif assign:
                 who, task = assign.group(1).title(), assign.group(2).strip()
                 box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": task, "type": "task", "assignee": who, "status": "new"})

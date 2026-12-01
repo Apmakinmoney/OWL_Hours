@@ -1,0 +1,13 @@
+{
+  "name": "ARCOS EXPLORE book (virtual $500)",
+  "note": "CEO, Nov 30 2026 (trading speedups): a second paper book that collects results faster. Trades SPY, QQQ and the CEO's watch names (GOOGL, MRVL, NBIS, QCOM, SPCX, TSLA, CRWD) with LOOSER rules; every trade is tagged with the rules it relaxed so the Quant lab can see which relaxations pay. Never real money. The strict paper book (virtual.json) stays the official record.",
+  "start": 500.0,
+  "started": "2026-12-01",
+  "cash": 500.0,
+  "value": 500.0,
+  "high": 500.0,
+  "asOf": "2026-12-01T00:00:00Z",
+  "open": [],
+  "closed": [],
+  "stats": {"trades": 0, "wins": 0, "losses": 0, "win_rate": null, "pnl": 0.0, "by_relaxation": {}}
+}
