@@ -1,18 +1,28 @@
 {
  "note": "ARCOS account snapshot for the Prime Suite. Written by Adam's runs (read-only Robinhood). Account shown masked only.",
  "account": "\u2022\u20227123",
- "asOf": "2026-11-30T16:46:30+00:00",
- "value": 0.0,
- "cash": 0.0,
- "dayPnl": null,
+ "asOf": "2026-12-01T16:06:00Z",
+ "value": 100.0,
+ "cash": 100.0,
+ "dayPnl": 0.0,
  "open": 0,
  "positions": [],
- "vetoes": [
-  "Sal: delta below 0.30-0.40 band on every affordable strike",
-  "Sal: SPY VWAP reclaim on falling volume",
-  "Kill switch: value $0 vs $100 high (no trades; looks like funds moved out) - ARCOS paused pending CEO resume"
- ],
+ "vetoes": [],
  "high": 100.0,
- "live": "v1.0",
- "source": "Robinhood get_portfolio + get_option_positions"
+ "live": "v1.1",
+ "source": "Robinhood get_portfolio + get_option_positions",
+ "mode": "PAPER",
+ "paper": {
+  "value": 302.0,
+  "pnl": -198.0,
+  "win_rate": 0.0,
+  "open": []
+ },
+ "explore": {
+  "value": 430.0,
+  "pnl": -70.0,
+  "win_rate": 0.0,
+  "open": []
+ },
+ "stopped_for_day": "2026-12-01 (CEO order 10:05 CT)"
 }

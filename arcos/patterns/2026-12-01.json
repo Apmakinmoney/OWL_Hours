@@ -1,0 +1,34 @@
+[
+ {
+  "time": "2026-12-01 09:12 CT",
+  "symbol": "TSLA",
+  "sector": "DISC",
+  "pattern": "price up + ask-side call buying",
+  "numbers": "TSLA +1.5% (419.96); Jun-2028 800C ask-side $1.42M (732 contracts)",
+  "price": 419.96
+ },
+ {
+  "time": "2026-12-01 09:12 CT",
+  "symbol": "AMZN",
+  "sector": "DISC",
+  "pattern": "price down + ask-side put buying",
+  "numbers": "AMZN -1.5% (254.97); 12/02 260P ask-side $291K, vol/OI 2.0",
+  "price": 254.97
+ },
+ {
+  "time": "2026-12-01 09:15 CT",
+  "symbol": "QQQ",
+  "sector": "index",
+  "pattern": "rejection at dealer call wall, back below gamma flip",
+  "numbers": "High 666.66 under 667 call wall; back below flip 663.42 and OR high 662.51; 9:10 5-min close 660.41",
+  "price": 661.35
+ },
+ {
+  "time": "2026-12-01 09:15 CT",
+  "symbol": "SPY",
+  "sector": "index",
+  "pattern": "failed ORB under call wall 740; back below VWAP",
+  "numbers": "High 738.60; 9:10 5-min close 733.90; VWAP ~736.3; market NCP +$37M (9:00) -> -$51M (9:24)",
+  "price": 734.65
+ }
+]

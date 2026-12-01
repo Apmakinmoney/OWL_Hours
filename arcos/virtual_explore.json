@@ -1,13 +1,52 @@
 {
-  "name": "ARCOS EXPLORE book (virtual $500)",
-  "note": "CEO, Nov 30 2026 (trading speedups): a second paper book that collects results faster. Trades SPY, QQQ and the CEO's watch names (GOOGL, MRVL, NBIS, QCOM, SPCX, TSLA, CRWD) with LOOSER rules; every trade is tagged with the rules it relaxed so the Quant lab can see which relaxations pay. Never real money. The strict paper book (virtual.json) stays the official record.",
-  "start": 500.0,
-  "started": "2026-12-01",
-  "cash": 500.0,
-  "value": 500.0,
-  "high": 500.0,
-  "asOf": "2026-12-01T00:00:00Z",
-  "open": [],
-  "closed": [],
-  "stats": {"trades": 0, "wins": 0, "losses": 0, "win_rate": null, "pnl": 0.0, "by_relaxation": {}}
+ "name": "ARCOS EXPLORE book (virtual $500)",
+ "note": "CEO, Nov 30 2026 (trading speedups): a second paper book that collects results faster. Trades SPY, QQQ and the CEO's watch names (GOOGL, MRVL, NBIS, QCOM, SPCX, TSLA, CRWD) with LOOSER rules; every trade is tagged with the rules it relaxed so the Quant lab can see which relaxations pay. Never real money. The strict paper book (virtual.json) stays the official record.",
+ "start": 500.0,
+ "started": "2026-12-01",
+ "cash": 430,
+ "value": 430,
+ "high": 500.0,
+ "asOf": "2026-12-01T15:08:00Z",
+ "open": [],
+ "closed": [
+  {
+   "id": "E001",
+   "security": "SPY 12/02 741C",
+   "qty": 2,
+   "entry": 1.73,
+   "exit": 1.38,
+   "exit_reason": "Thesis invalidated: SPY 5-min bar (9:00-9:05 CT) closed 736.54 < 736.60",
+   "closed": "2026-12-01 09:08 CT",
+   "pnl": -70.0,
+   "pnl_pct": -20.2,
+   "relaxed": [
+    "strict"
+   ],
+   "review": "Thesis broke: ORB faded right at entry; SPY rejected under the 740 call wall/magnet and slipped back into the opening range. Entry came after a +2 pt run from the OR high (chase)."
+  }
+ ],
+ "stats": {
+  "trades": 1,
+  "wins": 0,
+  "losses": 1,
+  "win_rate": 0.0,
+  "pnl": -70.0,
+  "by_relaxation": {
+   "strict": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "pnl": -70.0
+   }
+  },
+  "pnl_pct": -14.0
+ },
+ "settled_cash": 154.0,
+ "unsettled": [
+  {
+   "amount": 276.0,
+   "settles": "2026-12-02"
+  }
+ ],
+ "stopped_for_day": "2026-12-01 10:05 CT (CEO: stop trading for today)"
 }
