@@ -33,6 +33,21 @@
     "REIT",
     "HLTH"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "12:32",
+   "next": null,
+   "in": [
+    "SEMI",
+    "ENGY",
+    "COMM"
+   ],
+   "out": [
+    "CYB",
+    "STPL",
+    "HLTH"
+   ]
   }
  ],
  "summary": {
