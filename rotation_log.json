@@ -18,7 +18,23 @@
    "live": 17.9
   }
  ],
- "intraday": [],
+ "intraday": [
+  {
+   "date": "2026-12-01",
+   "time": "10:11",
+   "next": null,
+   "in": [
+    "SEMI",
+    "ENGY",
+    "TECH"
+   ],
+   "out": [
+    "STPL",
+    "REIT",
+    "HLTH"
+   ]
+  }
+ ],
  "summary": {
   "d1": {
    "n": 0,
