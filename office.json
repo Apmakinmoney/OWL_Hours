@@ -1,86 +1,86 @@
 {
- "asOf": "2026-12-01T13:53:03+00:00",
+ "asOf": "2026-12-01T23:11:45+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
-   "ageH": 15.8,
-   "ok": false,
+   "ageH": 0.8,
+   "ok": true,
    "warn": 0,
-   "note": "16h old (limit 15h)"
+   "note": "fresh, 0.8h old"
   },
   {
    "n": "Dana",
    "job": "sector scores",
    "file": "latest.json",
-   "ageH": 14.5,
+   "ageH": 23.8,
    "ok": true,
    "warn": 3,
-   "note": "fresh, 14.5h old, 3 warnings"
+   "note": "fresh, 23.8h old, 3 warnings"
   },
   {
    "n": "Cal",
    "job": "calendar",
    "file": "calendar.json",
-   "ageH": 14.5,
+   "ageH": 23.8,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 14.5h old"
+   "note": "fresh, 23.8h old"
   },
   {
    "n": "Penny",
    "job": "paper portfolios",
    "file": "paper.json",
-   "ageH": 14.5,
+   "ageH": 23.8,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 14.5h old"
+   "note": "fresh, 23.8h old"
   },
   {
    "n": "Coco",
    "job": "crypto",
    "file": "crypto.json",
-   "ageH": 1.7,
+   "ageH": 1.2,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 1.7h old"
+   "note": "fresh, 1.2h old"
   },
   {
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 14.4,
+   "ageH": 0.3,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 14.4h old"
+   "note": "fresh, 0.3h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": 24.0,
-   "ok": true,
+   "ageH": 33.4,
+   "ok": false,
    "warn": 0,
-   "note": "fresh, 24.0h old"
+   "note": "33h old (limit 30h)"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 88.6,
+   "ageH": 97.9,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 88.6h old"
+   "note": "fresh, 97.9h old"
   },
   {
    "n": "Rotation",
    "job": "S&P 500 money flow",
    "file": "rotation.json",
-   "ageH": 14.1,
+   "ageH": 2.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 14.1h old"
+   "note": "fresh, 2.5h old"
   }
  ],
  "clock": {
@@ -99,99 +99,99 @@
    "Energy",
    "Tech"
   ],
-  "moved": 72.0,
-  "movedTxt": "forward 72\u00b0, now Dawn"
+  "moved": 0.0,
+  "movedTxt": "back 0\u00b0"
  },
  "watch": {
-  "asOf": "2026-12-01T13:53:03+00:00",
-  "line": "9 of 13 names up last session. Biggest move: GOOGL +7.3%.",
+  "asOf": "2026-12-01T23:11:45+00:00",
+  "line": "8 of 13 names up last session. Biggest move: NVDA +2.7%.",
   "rows": [
    {
-    "sym": "GOOGL",
-    "name": "Alphabet",
-    "price": 295.16,
-    "pct": 7.35,
+    "sym": "NVDA",
+    "name": "NVIDIA",
+    "price": 156.67,
+    "pct": 2.7,
     "news": ""
    },
    {
     "sym": "TSLA",
     "name": "Tesla",
-    "price": 413.73,
-    "pct": 3.43,
-    "news": ""
-   },
-   {
-    "sym": "SPCX",
-    "name": "SpaceX",
-    "price": 137.92,
-    "pct": 3.24,
-    "news": ""
-   },
-   {
-    "sym": "AMZN",
-    "name": "Amazon",
-    "price": 258.74,
-    "pct": 1.82,
-    "news": ""
-   },
-   {
-    "sym": "SLV",
-    "name": "Silver ETF",
-    "price": 38.8,
-    "pct": -1.52
-   },
-   {
-    "sym": "NVDA",
-    "name": "NVIDIA",
-    "price": 152.55,
-    "pct": 1.37,
-    "news": ""
-   },
-   {
-    "sym": "AAPL",
-    "name": "Apple",
-    "price": 354,
-    "pct": -1.27,
-    "tag": "near high",
+    "price": 424.46,
+    "pct": 2.59,
     "news": ""
    },
    {
     "sym": "MSFT",
     "name": "Microsoft",
-    "price": 487.2,
-    "pct": -1.15,
+    "price": 475.46,
+    "pct": -2.41,
     "news": ""
    },
    {
     "sym": "QQQ",
     "name": "Nasdaq 100 ETF",
-    "price": 658.15,
-    "pct": 1.1
+    "price": 670.01,
+    "pct": 1.8
    },
    {
-    "sym": "GLD",
-    "name": "Gold ETF",
-    "price": 332.15,
-    "pct": -0.67
+    "sym": "GOOGL",
+    "name": "Alphabet",
+    "price": 299.98,
+    "pct": 1.63,
+    "news": ""
    },
    {
-    "sym": "SPY",
-    "name": "S&P 500 ETF",
-    "price": 732.92,
-    "pct": 0.63
-   },
-   {
-    "sym": "UUP",
-    "name": "US Dollar ETF",
-    "price": 29.83,
-    "pct": 0.37
+    "sym": "AMZN",
+    "name": "Amazon",
+    "price": 262.48,
+    "pct": 1.45,
+    "news": ""
    },
    {
     "sym": "LLY",
     "name": "Eli Lilly",
-    "price": 1394.32,
-    "pct": 0.14,
+    "price": 1376.94,
+    "pct": -1.25,
     "news": ""
+   },
+   {
+    "sym": "SPY",
+    "name": "S&P 500 ETF",
+    "price": 739.05,
+    "pct": 0.84
+   },
+   {
+    "sym": "AAPL",
+    "name": "Apple",
+    "price": 351.19,
+    "pct": -0.79,
+    "tag": "near high",
+    "news": ""
+   },
+   {
+    "sym": "SLV",
+    "name": "Silver ETF",
+    "price": 39.02,
+    "pct": 0.57
+   },
+   {
+    "sym": "GLD",
+    "name": "Gold ETF",
+    "price": 330.62,
+    "pct": -0.46
+   },
+   {
+    "sym": "SPCX",
+    "name": "SpaceX",
+    "price": 137.5,
+    "pct": -0.3,
+    "news": ""
+   },
+   {
+    "sym": "UUP",
+    "name": "US Dollar ETF",
+    "price": 29.91,
+    "pct": 0.27
    }
   ],
   "earnings": [],
@@ -200,7 +200,7 @@
   ]
  },
  "metals": {
-  "asOf": "2026-12-01T13:53:03+00:00",
+  "asOf": "2026-12-01T23:11:45+00:00",
   "line": "Gold $3,631, -8.9% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
@@ -238,7 +238,7 @@
   ]
  },
  "risk": {
-  "asOf": "2026-12-01T13:53:03+00:00",
+  "asOf": "2026-12-01T23:11:45+00:00",
   "line": "Since 2026-11-27: SPY buy and hold +0.63%, Owl B -0.44%, Moderately aggressive +0.08%",
   "rows": [
    {
@@ -349,24 +349,24 @@
   "warn": []
  },
  "site": {
-  "asOf": "2026-12-01T13:53:03+00:00",
+  "asOf": "2026-12-01T23:11:45+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 301,
+    "ms": 230,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 219,
+    "ms": 528,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 111,
+    "ms": 49,
     "note": "loads"
    }
   ],
@@ -374,7 +374,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-12-01T13:53:03+00:00",
+  "asOf": "2026-12-01T23:11:45+00:00",
   "ok": true,
   "checks": [
    {
@@ -406,33 +406,33 @@
   "line": "All data checks pass."
  },
  "eng": {
-  "asOf": "2026-12-01T13:53:03+00:00",
+  "asOf": "2026-12-01T23:11:45+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
-   "id": "4.6",
-   "title": "Arrow track record + money-flow card owner-only",
-   "date": "2026-11-30"
+   "id": "4.8",
+   "title": "Creator Vision tab: daily P&L in 3 buckets, log-a-trade form, Creator vs ARCOS scorecard; ARCOS 46-name universe + paper fallback",
+   "date": "2026-12-01"
   },
-  "line": "No requests waiting. Last shipped: 4.6 Arrow track record + money-flow card owner-only."
+  "line": "No requests waiting. Last shipped: 4.8 Creator Vision tab: daily P&L in 3 buckets, log-a-trade form, Creator vs ARCOS scorecard; ARCOS 46-name universe + paper fallback."
  },
  "cos": {
-  "asOf": "2026-12-01T13:53:03+00:00",
-  "slot": "am",
-  "headline": "Good morning, CEO. 1 thing(s) need your eyes.",
+  "asOf": "2026-12-01T23:11:45+00:00",
+  "slot": "pm",
+  "headline": "After the close, CEO. 1 thing(s) need your eyes.",
   "lines": [
-   "Clock: Dawn (recovery), mixed signals, moved forward 72\u00b0, now Dawn since last report.",
+   "Clock: Dawn (recovery), mixed signals, moved back 0\u00b0 since last report.",
    "Strongest: Communication, Discretionary, Cybersecurity. Weakest: Semiconductors, Energy, Tech.",
-   "Robots: 8 of 9 on schedule. Late: Quinn (16h old (limit 15h))",
-   "9 of 13 names up last session. Biggest move: GOOGL +7.3%.",
+   "Robots: 8 of 9 on schedule. Late: Wren (33h old (limit 30h))",
+   "8 of 13 names up last session. Biggest move: NVDA +2.7%.",
    "Gold $3,631, -8.9% over 20 days, below both its 50- and 200-day averages.",
    "Since 2026-11-27: SPY buy and hold +0.63%, Owl B -0.44%, Moderately aggressive +0.08%",
    "Website is up, data files load.",
    "All data checks pass.",
-   "No requests waiting. Last shipped: 4.6 Arrow track record + money-flow card owner-only."
+   "No requests waiting. Last shipped: 4.8 Creator Vision tab: daily P&L in 3 buckets, log-a-trade form, Creator vs ARCOS scorecard; ARCOS 46-name universe + paper fallback."
   ],
   "needs": [
-   "Quinn (prices) is late"
+   "Wren (daily read) is late"
   ]
  },
  "hr": {
