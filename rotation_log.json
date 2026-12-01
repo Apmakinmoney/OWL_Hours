@@ -15,7 +15,30 @@
     "STPL",
     "DISC"
    ],
-   "live": 17.9
+   "live": 17.9,
+   "d1": {
+    "to": "2026-12-01",
+    "next": -0.73,
+    "win": false,
+    "inOut": 1.9,
+    "inWin": true
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:25",
+   "next": null,
+   "in": [
+    "SEMI",
+    "TECH",
+    "ENGY"
+   ],
+   "out": [
+    "HLTH",
+    "MAT",
+    "FIN"
+   ],
+   "live": 2.7
   }
  ],
  "intraday": [
@@ -67,12 +90,12 @@
  ],
  "summary": {
   "d1": {
-   "n": 0,
+   "n": 1,
    "wins": 0,
-   "rate": null,
-   "avgEdge": null,
-   "inOutN": 0,
-   "inOutWins": 0
+   "rate": 0.0,
+   "avgEdge": -0.73,
+   "inOutN": 1,
+   "inOutWins": 1
   },
   "d5": {
    "n": 0,
@@ -85,6 +108,6 @@
    "needleWins": 0
   },
   "since": "2026-11-30",
-  "pending": 1
+  "pending": 2
  }
 }
