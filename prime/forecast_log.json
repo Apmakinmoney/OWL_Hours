@@ -201,7 +201,12 @@
 "median": 730.85,
 "p10": 724.11,
 "p90": 737.81,
-"up_paths": 14
+"up_paths": 14,
+"scored": true,
+"actual": 738.55,
+"dir_hit": false,
+"in_band": false,
+"err_pct": 1.052
 },
 {
 "sym": "QQQ",
@@ -212,7 +217,12 @@
 "median": 654.22,
 "p10": 647.23,
 "p90": 664.97,
-"up_paths": 8
+"up_paths": 8,
+"scored": true,
+"actual": 667.3,
+"dir_hit": false,
+"in_band": false,
+"err_pct": 1.988
 },
 {
 "sym": "SPY",
@@ -223,7 +233,12 @@
 "median": 731.98,
 "p10": 725.12,
 "p90": 739.82,
-"up_paths": 15
+"up_paths": 15,
+"scored": true,
+"actual": 738.55,
+"dir_hit": false,
+"in_band": true,
+"err_pct": 0.896
 },
 {
 "sym": "QQQ",
@@ -234,7 +249,12 @@
 "median": 656.32,
 "p10": 643.84,
 "p90": 667.34,
-"up_paths": 13
+"up_paths": 13,
+"scored": true,
+"actual": 667.3,
+"dir_hit": false,
+"in_band": true,
+"err_pct": 1.669
 },
 {
 "sym": "SPY",
@@ -245,7 +265,12 @@
 "median": 739.41,
 "p10": 737.54,
 "p90": 740.31,
-"up_paths": 18
+"up_paths": 18,
+"scored": true,
+"actual": 737.81,
+"dir_hit": false,
+"in_band": true,
+"err_pct": -0.216
 },
 {
 "sym": "QQQ",
@@ -256,27 +281,54 @@
 "median": 666.21,
 "p10": 661.08,
 "p90": 668.41,
-"up_paths": 7
+"up_paths": 7,
+"scored": true,
+"actual": 666.45,
+"dir_hit": true,
+"in_band": true,
+"err_pct": 0.036
+},
+{
+"sym": "SPY",
+"made": "2026-12-01T18:30:04+00:00",
+"start": 738.21,
+"start_t": "2026-12-01T13:25:00-05:00",
+"target_t": "2026-12-01T13:55:00-05:00",
+"median": 738.13,
+"p10": 736.96,
+"p90": 739.83,
+"up_paths": 14
+},
+{
+"sym": "QQQ",
+"made": "2026-12-01T18:30:04+00:00",
+"start": 667.55,
+"start_t": "2026-12-01T13:25:00-05:00",
+"target_t": "2026-12-01T13:55:00-05:00",
+"median": 668.69,
+"p10": 666.51,
+"p90": 672.13,
+"up_paths": 19
 }
 ],
 "summary": {
 "SPY": {
-"n": 6,
-"dir_hit_rate": 0.333,
-"band_rate": 0.333,
-"mean_abs_err_pct": 0.357
+"n": 9,
+"dir_hit_rate": 0.222,
+"band_rate": 0.444,
+"mean_abs_err_pct": 0.479
 },
 "QQQ": {
-"n": 6,
-"dir_hit_rate": 0.0,
-"band_rate": 0.167,
-"mean_abs_err_pct": 0.641
+"n": 9,
+"dir_hit_rate": 0.111,
+"band_rate": 0.333,
+"mean_abs_err_pct": 0.837
 },
 "ALL": {
-"n": 12,
+"n": 18,
 "dir_hit_rate": 0.167,
-"band_rate": 0.25,
-"mean_abs_err_pct": 0.499
+"band_rate": 0.389,
+"mean_abs_err_pct": 0.658
 }
 }
 }
