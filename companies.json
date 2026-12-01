@@ -1,6 +1,6 @@
 {
- "asOf": "2026-11-30T23:27:32+00:00",
- "detailDate": "2026-11-30",
+ "asOf": "2026-12-01T14:24:08+00:00",
+ "detailDate": "2026-12-01",
  "featured": [
   "NVDA",
   "SPCX",
@@ -30,7 +30,7 @@
    "pe": 16.0,
    "ps": 10.0,
    "pb": 19.5,
-   "mcap": 3626809,
+   "mcap": 3626809.0,
    "hi52": 243.37,
    "lo52": 124.5,
    "epsGrowth": 130.5,
@@ -81,10 +81,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     227.98
-    ],
     [
      "2026-08-28",
      217.55
@@ -340,26 +336,30 @@
     [
      "2026-11-27",
      150.49
+    ],
+    [
+     "2026-11-30",
+     152.55
     ]
    ],
    "news": [
     {
-     "title": "NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth",
+     "title": "Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=de89546928ab6a23e9d80194d5008417acf1262f196175a23b72e622f44985ca",
-     "t": "2026-11-30T21:50+00:00"
+     "url": "https://finnhub.io/api/news?id=ea736f2d502b10cf5cc736fd64eeaa76b34ec70dc3a99e5a947034092951feb7",
+     "t": "2026-12-01T13:53+00:00"
     },
     {
-     "title": "Point72 Makes a Big Bet as NVIDIA (NVDA) Continues to Benefit from Strong AI Demand",
+     "title": "Nvidia Clashes With Politics As Mr. Huang Goes To Washington",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=907e4c313e4a2d506515e6e0079b59b4b4df4d10d5a0c7f27541cbfea97217c8",
-     "t": "2026-11-30T21:47+00:00"
+     "url": "https://finnhub.io/api/news?id=87c2c69781f4cab7b3fa964edf98444b042cb85f8c884d8422dab34496fc7fd1",
+     "t": "2026-12-01T13:29+00:00"
     },
     {
-     "title": "Broadcom Replaces Nvidia as Morgan Stanley\u2019s Top Chip Pick, Sees 61.7% Upside",
+     "title": "Saxo\u2019s \u2018Outrageous\u2019 2027 Predictions: Nvidia Could Crash 65%, S&P 500 May Enter Bear Market Even As 350 Stocks Rise",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=d2ff601ef26edb33336a0a49ed2025b7d420dfe55a77618579203b3ca9ca0346",
-     "t": "2026-11-30T21:32+00:00"
+     "url": "https://finnhub.io/api/news?id=1394f36c93dd1113fc10985a17484cdc7402945c461382ed1069010eaa9d646a",
+     "t": "2026-12-01T13:20+00:00"
     }
    ]
   },
@@ -378,7 +378,7 @@
    "revGrowth": null,
    "margin": -1.5,
    "divYield": null,
-   "beta": 2.05,
+   "beta": 1.8,
    "profile": {
     "name": "Space Exploration Technologies Corp",
     "finnhubIndustry": "Telecommunication",
@@ -410,10 +410,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     140.87
-    ],
     [
      "2026-08-28",
      141.5
@@ -669,26 +665,30 @@
     [
      "2026-11-27",
      133.59
+    ],
+    [
+     "2026-11-30",
+     137.92
     ]
    ],
    "news": [
     {
-     "title": "\u2018SpaceX Stock Is a Money Pit,\u2019 Says Investor",
+     "title": "SpaceX Deal Could Lock In Over 80% Of Bloom Energy\u2019s Projected Output Through 2030, Add $11 In Cumulative EPS, Says Mizuho",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=4e82fcea904fd0bb43c014849b789a302a759dd07680f5244e3ad0cfd44d6f47",
-     "t": "2026-11-30T21:49+00:00"
+     "url": "https://finnhub.io/api/news?id=31cfb34301c4102460a90bf4c924bf82b7498452363c28c7a14ba48026497abe",
+     "t": "2026-12-01T13:34+00:00"
     },
     {
-     "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
+     "title": "Elon Musk Hails SpaceX\u2019s Nearly 1-Gigawatt Power Boost for Colossus 2, Says Starbase Is Moving Faster: \u2018We Have an Epic Team Already There\u2019",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=589bb0690ba551a0fff32828363c68fbf245db41f0bae1d155e093f1228ae103",
-     "t": "2026-11-30T21:23+00:00"
+     "url": "https://finnhub.io/api/news?id=e189390c8f0d689c3d5b60fdd7a8eb4c14bb50c168e02eac6e472296e3a6021e",
+     "t": "2026-12-01T13:00+00:00"
     },
     {
-     "title": "SpaceX, Pentagon Deny Iran Used Starlink To Strike U.S. Base",
+     "title": "A SpaceX Permit Filing Sends Bloom Energy Stock Up 18%",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=560deca2f6349c3ca29b90e37020278afc36b6ebb5dc6eb6c89ff71c248772b5",
-     "t": "2026-11-30T21:15+00:00"
+     "url": "https://finnhub.io/api/news?id=34d221ebfe5ac2c5bfeab56b96d51d51c7b5ad3f6b67aba2fe563da0d444baf4",
+     "t": "2026-12-01T12:57+00:00"
     }
    ]
   },
@@ -751,10 +751,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     354.81
-    ],
     [
      "2026-08-28",
      348.75
@@ -1010,26 +1006,30 @@
     [
      "2026-11-27",
      400.0
+    ],
+    [
+     "2026-11-30",
+     413.73
     ]
    ],
    "news": [
     {
-     "title": "Tesla's Bitcoin holding loses 98% of last quarter's gain",
+     "title": "Tesla Shareholders Don't Deserve a Takeover Premium From SpaceX, Merger Expert Says",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=08d9e71835fbe4a3be1bcfed3d15f75d8d937812eb05947b4e4b1132f367698e",
-     "t": "2026-11-30T20:50+00:00"
+     "url": "https://finnhub.io/api/news?id=1e0043cb32e5ab61e634123dd57d9a266a53864c9e7eb20f94249cc1382a103a",
+     "t": "2026-12-01T12:51+00:00"
     },
     {
-     "title": "Tesla\u2013SpaceX merger premium scenarios: what Tesla holders could gain",
+     "title": "Tesla November sales surge in France, rise across most of Europe",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=52c0a8a27b61d55e6182f2bb27d01a2ad71da87d1a397bdbab55e828bc9c5565",
-     "t": "2026-11-30T20:48+00:00"
+     "url": "https://finnhub.io/api/news?id=cd681acf2fa17cbd866525d2a61f9343e07cc4b4b0a3bfb508f8aed27ed18b47",
+     "t": "2026-12-01T12:35+00:00"
     },
     {
-     "title": "Top Analyst Reports for Tesla, GE Vernova & Vertex",
+     "title": "Tesla\u2019s November Sales Soar 479% In France \u2014 Denmark, Sweden Show Sharp Growth, But Norway Bucks Trend",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=e8e413bcc2999124045797929ad518fa5bdbd14aee4d9962332176f10ec0bac3",
-     "t": "2026-11-30T20:31+00:00"
+     "url": "https://finnhub.io/api/news?id=9194f7ff363c0f7012769a586f1f41889cd5e112083c83493243fccb6663d940",
+     "t": "2026-12-01T12:31+00:00"
     }
    ]
   },
@@ -1092,10 +1092,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     1176.1
-    ],
     [
      "2026-08-28",
      1174.61
@@ -1351,26 +1347,30 @@
     [
      "2026-11-27",
      1392.38
+    ],
+    [
+     "2026-11-30",
+     1394.32
     ]
    ],
    "news": [
     {
-     "title": "Eli Lilly pipeline offers $50B growth opportunity beyond obesity, says UBS",
+     "title": "Biolojic Design Announces Multi-Target Collaboration with Lilly to Discover and Develop Multibody Therapeutics Using Biolojic\u2019s AI-Driven Design Platform",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=3b51b91de71f71614fd3f1b0e0129bc3658de6aff783e4628a25ca000c76fa47",
-     "t": "2026-11-30T20:11+00:00"
+     "url": "https://finnhub.io/api/news?id=6b7a674923d003024ffb9fd0be1ac501c0a51e13d676564f1fc68474063fa76f",
+     "t": "2026-12-01T12:00+00:00"
     },
     {
-     "title": "Eli Lilly's Pipeline Beyond Weight-Loss Drugs Seen Supporting Long-Term Growth, UBS Says",
+     "title": "Broadcom and Eli Lilly\u2019s Market Caps Are \u201cNow Converging.\u201d Only One Is Priced Like a Cyclical",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=8a19a91478176ed42cf2a3a1feee8c10f26ac6c745727b1723b60203e104193e",
-     "t": "2026-11-30T18:00+00:00"
+     "url": "https://finnhub.io/api/news?id=48dfc5fff7de177d2584fc26667ae1445498d1fb54c66e6bde1e1917a58de1b8",
+     "t": "2026-12-01T09:03+00:00"
     },
     {
-     "title": "What Is The True Hidden Price Of Eli Lilly Stock?",
+     "title": "Eli Lilly and Company (LLY) is Officially the #17 Stock Among Hedge Funds",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=365625532a704cc2dcd2b16ec5dba2db87b66a79b77b9d295a29f4aba7508aaa",
-     "t": "2026-11-30T17:34+00:00"
+     "url": "https://finnhub.io/api/news?id=7bf8d1f448d6eb77bc5269d277078e7cdc500f8cee14485d396c9dbc6d3a34b6",
+     "t": "2026-11-30T22:47+00:00"
     }
    ]
   },
@@ -1382,7 +1382,7 @@
    "pe": 25.7,
    "ps": 10.6,
    "pb": 8.1,
-   "mcap": 3660000.0,
+   "mcap": 3660000,
    "hi52": 559.15,
    "lo52": 349.2,
    "epsGrowth": 36.2,
@@ -1433,10 +1433,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     505.06
-    ],
     [
      "2026-08-28",
      513.53
@@ -1692,26 +1688,30 @@
     [
      "2026-11-27",
      492.85
+    ],
+    [
+     "2026-11-30",
+     487.2
     ]
    ],
    "news": [
     {
-     "title": "NICE (TASE:NICE) Expands Microsoft AI Tie Up As Undervalued View Stays In Focus",
+     "title": "Can Microsoft Stock Hit $680?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=be80e9f9dba02fae2927084df6743b93dc8aa02563fc78cca57264aac1dd3749",
-     "t": "2026-11-30T20:15+00:00"
+     "url": "https://finnhub.io/api/news?id=f538f4952690a7d2a389f4730e0b713f49360e318ef642a5298fd9f9c2f960c8",
+     "t": "2026-12-01T13:14+00:00"
     },
     {
-     "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
+     "title": "Amazon Takes On Microsoft Office With AI Document and Spreadsheet Apps. That\u2019s a Risk for Microsoft\u2019s Premium Multiple",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=43c725cc6f95782bd2fff9088a4a6b2605a1ad57a02f09474f566b551137ed36",
-     "t": "2026-11-30T18:00+00:00"
+     "url": "https://finnhub.io/api/news?id=0a5daf092587b0e4c160e15feb5bb020978c9b73d8c79dd023036f3743af1d44",
+     "t": "2026-12-01T11:05+00:00"
     },
     {
-     "title": "Microsoft Stocks Edge Lower as Amazon Takes Aim at Office",
+     "title": "Persistent Launches Forward Deployed Engineering Program Integrated with Microsoft Foundry to Accelerate Enterprise Agentic AI Adoption",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=a9e36666f41b0af9e8844ba73aa8f33957839c242d020719e12b257f65053161",
-     "t": "2026-11-30T17:50+00:00"
+     "url": "https://finnhub.io/api/news?id=7f3e780751be6831e23c52ca19d4d075255fe505bdbe63232c3e05480ac490bc",
+     "t": "2026-12-01T10:09+00:00"
     }
    ]
   },
@@ -1720,16 +1720,16 @@
    "name": "Alphabet",
    "sector": "COMM",
    "kind": "stock",
-   "pe": 14.3,
-   "ps": 7.2,
+   "pe": 15.2,
+   "ps": 7.6,
    "pb": 6.2,
-   "mcap": 3380358.0,
+   "mcap": 3583332.0,
    "hi52": 408.61,
    "lo52": 262.73,
    "epsGrowth": 91.9,
    "revGrowth": 22.2,
    "margin": 50.0,
-   "divYield": 0.32,
+   "divYield": 0.3,
    "beta": 1.24,
    "profile": {
     "name": "Alphabet Inc.",
@@ -1774,10 +1774,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     340.65
-    ],
     [
      "2026-08-28",
      346.59
@@ -2033,26 +2029,30 @@
     [
      "2026-11-27",
      274.96
+    ],
+    [
+     "2026-11-30",
+     295.16
     ]
    ],
    "news": [
     {
-     "title": "Alphabet shares could shine in 2027 as Jefferies backs Gemini AI momentum",
+     "title": "Amazon, Google See AI Cloud Demand Broaden Beyond AI Labs, Deutsche Bank Says",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=227b9a9f83c729f145008455286b56a07ea39943a7bd7d2d3f93e915a2e37dd6",
-     "t": "2026-11-30T20:31+00:00"
+     "url": "https://finnhub.io/api/news?id=1b24b41484efb4182e36e5f4584625f7bda888ff83d40a9b8ec5e83a43fa0cbd",
+     "t": "2026-12-01T13:25+00:00"
     },
     {
-     "title": "Dow Jones Top Gainers: Alphabet, Boeing, Caterpillar and Goldman Sachs Lead Today's Session",
-     "source": "ChartMill",
-     "url": "https://finnhub.io/api/news?id=c5d9c5d51a53fe720136c3da0ff3601b82a265770732e721e41803e9a2ee508c",
-     "t": "2026-11-30T20:11+00:00"
+     "title": "Jefferies Doubles Down on Google Stock After Major AI Win",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=5ba7acaaf52ca4d3a7b23307149d98ffffa71aef447b29260eab05f517e2c7db",
+     "t": "2026-12-01T11:30+00:00"
     },
     {
-     "title": "Google overtakes Anthropic in AI model spending on popular AI model marketplace",
+     "title": "Who Signed Google's $561 Billion Of Cloud Contracts?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=c5e462e6a56d1994d44372b5baaf95059a5252308c9ce951739e458138aabda7",
-     "t": "2026-11-30T20:04+00:00"
+     "url": "https://finnhub.io/api/news?id=f2324d24b4946043f6c555452149e05531964badfb7d8d01ae12941ba922d0b3",
+     "t": "2026-12-01T11:21+00:00"
     }
    ]
   },
@@ -2061,16 +2061,16 @@
    "name": "Apple",
    "sector": "TECH",
    "kind": "stock",
-   "pe": 39.4,
-   "ps": 10.9,
+   "pe": 38.9,
+   "ps": 10.7,
    "pb": 44.1,
-   "mcap": 5210368,
+   "mcap": 5139750.0,
    "hi52": 360.83,
    "lo52": 243.42,
    "epsGrowth": 20.3,
    "revGrowth": 15.1,
    "margin": 27.6,
-   "divYield": 0.3,
+   "divYield": 0.31,
    "beta": 1.06,
    "profile": {
     "name": "Apple Inc.",
@@ -2115,10 +2115,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     314.58
-    ],
     [
      "2026-08-28",
      319.7
@@ -2374,26 +2370,30 @@
     [
      "2026-11-27",
      358.54
+    ],
+    [
+     "2026-11-30",
+     354.0
     ]
    ],
    "news": [
     {
-     "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
+     "title": "Apple Says OpenAI Took at Least 481 Trade Secrets, and That\u2019s \u201cthe Tip of the Iceberg\u201d",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=b4f6b211aea8eb72fe5269cde82111f4bb1b275468af41464463e7e3fe585f04",
-     "t": "2026-11-30T17:56+00:00"
+     "url": "https://finnhub.io/api/news?id=8b4e2025869f5e3fc09c299a537f43b9ddf9afd75cdb5b0a8a6e781212615d4a",
+     "t": "2026-12-01T13:37+00:00"
     },
     {
-     "title": "Sports Technology - Global Strategic Business Report 2026: Capitalize on 18.7% CAGR and a US$57.5 Billion Market by 2032; Benchmark Apple, Cisco, IBM, Adidas AG and Samsung",
+     "title": "Apple Accuses OpenAI of Taking Hundreds of Secrets. The AI Device Battle Is Getting Messy",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=8bbf6498d2d98a511249ef1d2cfdea1940277dbedcf3252af87a15082ec6030e",
-     "t": "2026-11-30T16:03+00:00"
+     "url": "https://finnhub.io/api/news?id=85157d09fc337207e5ef694735adaa7ec310e6f439b56b30c197a164fe596fc7",
+     "t": "2026-12-01T12:06+00:00"
     },
     {
-     "title": "Global Hybrid Graphics Processing Unit (GPU) Market Report 2026 | Capitalize on 17.5% CAGR Through 2030 as NVIDIA, AMD, Intel, Apple and Arm Accelerate AI, Edge and Cloud Computing",
+     "title": "Michael Burry Sends Warning Againt Apple, Costco and Coca-Cola. These 10 Stocks Are in Focus",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=ce678b069837fc184a33ef65fc6ceb2ea308f1f918e635fd0fc3aae0b241c4a7",
-     "t": "2026-11-30T15:43+00:00"
+     "url": "https://finnhub.io/api/news?id=821bb3f0104cd63fe5c4214a81defd436a9c54cf7eb5a2db4bb75f17d05dc4cf",
+     "t": "2026-12-01T11:51+00:00"
     }
    ]
   },
@@ -2456,10 +2456,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     256.26
-    ],
     [
      "2026-08-28",
      266.43
@@ -2715,26 +2711,30 @@
     [
      "2026-11-27",
      254.12
+    ],
+    [
+     "2026-11-30",
+     258.74
     ]
    ],
    "news": [
     {
-     "title": "AMAZON TEAMSTERS TAKE ACTION ON CYBER MONDAY",
+     "title": "Amazon Plans To Raise $13B Through Convertible Notes \u2013 Here's What AMZN Investors Need To Know",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=0640348bd744c44921eedb81bedd7292f8c3f7ae4c899d14b3f42c7f0dab3d1c",
-     "t": "2026-11-30T20:24+00:00"
+     "url": "https://finnhub.io/api/news?id=4aae3c377e1028b6ebc6c7c61788e85be3f3103eb309e69d7420f7bb3cba8239",
+     "t": "2026-12-01T13:49+00:00"
     },
     {
-     "title": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test \u2014 and Amazon blocked it entirely",
+     "title": "Is Amazon a Top-Tier Safe Haven in the Stock Market?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=5197e90e9b61351d572aa3ae1a59c9048e3cabd5fd04eb43bcfc239f09335df4",
-     "t": "2026-11-30T19:45+00:00"
+     "url": "https://finnhub.io/api/news?id=669142f7fcd7fce9f35cd4d06349c365e08d5220d6f729e6ad1ae8c4b2ea887c",
+     "t": "2026-12-01T13:41+00:00"
     },
     {
-     "title": "Best Buy, Amazon and Other Retail Stocks to Put on Your Holiday Shopping List",
+     "title": "Update: Amazon Plans $13 Billion Convertible Notes Offering Due 2030",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=88b8fdb9d9ac54ee2fa102fc81f94259b5bd044b9bcb6321e7fc8a1a7e291ee4",
-     "t": "2026-11-30T18:39+00:00"
+     "url": "https://finnhub.io/api/news?id=2d043a9cf5c37898a870f039fe52ac6422a224aceb1ddb4868ac26b67697f931",
+     "t": "2026-12-01T13:25+00:00"
     }
    ]
   },
@@ -2797,10 +2797,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     571.1
-    ],
     [
      "2026-08-28",
      578.02
@@ -3056,26 +3052,30 @@
     [
      "2026-11-27",
      628.96
+    ],
+    [
+     "2026-11-30",
+     633.47
     ]
    ],
    "news": [
     {
-     "title": "Meta's AI agent Muse hit 11 dead ends during a $200 holiday shopping test \u2014 and Amazon blocked it entirely",
+     "title": "Meta stock: Scotiabank says AI risk-reward has flipped",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=5197e90e9b61351d572aa3ae1a59c9048e3cabd5fd04eb43bcfc239f09335df4",
-     "t": "2026-11-30T19:45+00:00"
+     "url": "https://finnhub.io/api/news?id=2a6fc8f2e9f1e326209a452c8d467f15494e394615a267093e2e8b985dfa5217",
+     "t": "2026-12-01T13:41+00:00"
     },
     {
-     "title": "Which ETFs Give You Meta As Its AI Usage Surprises?",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=bbc43bf9c7c9c56b2565cc760250d4d585240f47872daf1fbde78073f5a8d213",
-     "t": "2026-11-30T19:09+00:00"
+     "title": "'Meta-backed Scale AI hires former Spotify CFO Paul Vogel' - Fortune",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=360ba533a30d4c53d86a9f03f5cf53b0ede2d0054487b6933b9c72b1ade315ea",
+     "t": "2026-12-01T09:12+00:00"
     },
     {
-     "title": "Amazon Is in Talks to Let Meta\u2019s AI Shop Its Site, and Walmart Already Said Yes. What It Means for Both Stocks",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=7ee8fa4f5c72edb5f9c13d3080e8be23d530fe5beb1df177799f85c0607e49cd",
-     "t": "2026-11-30T18:33+00:00"
+     "title": "Meta, Amazon, Valero Energy And More On CNBC\u2019s \u2018Final Trades\u2019",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=6114df66d9ea427fdbac3fb9c6bc635b5dee6fb6e42a470995a55bc94c0fe4fe",
+     "t": "2026-12-01T09:05+00:00"
     }
    ]
   },
@@ -3084,16 +3084,16 @@
    "name": "Broadcom",
    "sector": "SEMI",
    "kind": "stock",
-   "pe": 39.0,
-   "ps": 16.7,
+   "pe": 41.0,
+   "ps": 17.6,
    "pb": 18.7,
-   "mcap": 1490996.0,
+   "mcap": 1569020.0,
    "hi52": 495,
    "lo52": 278,
    "epsGrowth": 100.1,
    "revGrowth": 48.7,
    "margin": 42.9,
-   "divYield": 0.81,
+   "divYield": 0.77,
    "beta": 1.48,
    "profile": {
     "name": "Broadcom Inc",
@@ -3138,10 +3138,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     371.54
-    ],
     [
      "2026-08-28",
      368.79
@@ -3397,26 +3393,30 @@
     [
      "2026-11-27",
      312.34
+    ],
+    [
+     "2026-11-30",
+     324.3
     ]
    ],
    "news": [
     {
-     "title": "Broadcom Replaces Nvidia as Morgan Stanley\u2019s Top Chip Pick, Sees 61.7% Upside",
+     "title": "Broadcom Stock Has a New Growth Catalyst for 2027",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=d2ff601ef26edb33336a0a49ed2025b7d420dfe55a77618579203b3ca9ca0346",
-     "t": "2026-11-30T21:32+00:00"
+     "url": "https://finnhub.io/api/news?id=7d501ca94e64672ccf64cf15f1cd8db2429aadf5f1e815edb57b456b52e73258",
+     "t": "2026-12-01T13:47+00:00"
     },
     {
-     "title": "What Does Broadcom (AVGO) Becoming Morgan Stanley\u2019s Top Chip Pick Signal?",
+     "title": "Premarket movers: Nvidia, AMD, Broadcom rise; Rubrik plunges 20%",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=750f6a63fb61281678af558e1e818e529b5c9cac363ccc96f92255885a581cc8",
-     "t": "2026-11-30T21:10+00:00"
+     "url": "https://finnhub.io/api/news?id=5a359e48ea72af4bce277b9637358198ba56cf7db5f1ebfe971be61384e2c39e",
+     "t": "2026-12-01T12:37+00:00"
     },
     {
-     "title": "Broadcom, AMD and Micron Offer Nvidia\u2019s AI Exposure \u201cWithout All the Drama,\u201d per Gil Luria",
+     "title": "Follow Ray Dalio and Bridgewater\u2019s Playbook on Broadcom\u2014Hold Core Shares, Buy Between $310-$325",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=20641584bbd68208a929f5c473e6eee0f69d22373bea1bb7a243f195586d8b78",
-     "t": "2026-11-30T18:38+00:00"
+     "url": "https://finnhub.io/api/news?id=6ae6a3c4ebee68180c949a0a5b32581c01921aa37f53db0e0294fcf8323bdd58",
+     "t": "2026-12-01T12:15+00:00"
     }
    ]
   },
@@ -3425,10 +3425,10 @@
    "name": "AMD",
    "sector": "SEMI",
    "kind": "stock",
-   "pe": 91.4,
-   "ps": 15.3,
+   "pe": 93.0,
+   "ps": 15.6,
    "pb": 14.5,
-   "mcap": 696283.0,
+   "mcap": 708674.0,
    "hi52": 658.52,
    "lo52": 188.22,
    "epsGrowth": 127.4,
@@ -3479,10 +3479,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     476.67
-    ],
     [
      "2026-08-28",
      465.58
@@ -3738,26 +3734,30 @@
     [
      "2026-11-27",
      424.54
+    ],
+    [
+     "2026-11-30",
+     427.78
     ]
    ],
    "news": [
     {
-     "title": "Greg Brockman Says OpenAI\u2019s Model Gave AMD \u201ca Year\u2019s Worth\u201d of Gains in Five Months. That\u2019s a Huge Warning for Nvidia",
+     "title": "Nvidia Has Its Worst Month Since 2022. AMD and Micron Stocks Tumble in November",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=a7456ab302a009c711610cc8f571d5192e527b4ad2b5ccacc5441a6ad5370ea6",
-     "t": "2026-11-30T20:02+00:00"
+     "url": "https://finnhub.io/api/news?id=addde031d43943d46a1b82ad63a731584891d367f1ceb3e54bf0524ff92bf447",
+     "t": "2026-12-01T11:51+00:00"
     },
     {
-     "title": "Broadcom, AMD and Micron Offer Nvidia\u2019s AI Exposure \u201cWithout All the Drama,\u201d per Gil Luria",
+     "title": "How AI Design Gains Will Impact AMD Stock Investors",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=20641584bbd68208a929f5c473e6eee0f69d22373bea1bb7a243f195586d8b78",
-     "t": "2026-11-30T18:38+00:00"
+     "url": "https://finnhub.io/api/news?id=3c471d55734faf50b7a38356c8a50151984e6f3d667229cdbe18864a353803a3",
+     "t": "2026-12-01T06:07+00:00"
     },
     {
-     "title": "The AMDL 2X AMD ETF Has Doubled in 2026. Could This Leveraged AMD Fund Double Again in 2027?",
+     "title": "Advanced Micro Devices (AMD) is Officially the #13 Stock Among Hedge Funds",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=da04d3ada82fdbba1975792ddc2338741e641378c5d8115619cf9e0bffd97555",
-     "t": "2026-11-30T17:04+00:00"
+     "url": "https://finnhub.io/api/news?id=da6b7c2a52e6208909724bf57218c53f29f5507bb1c447f31f622b34dfb15c0c",
+     "t": "2026-11-30T22:45+00:00"
     }
    ]
   },
@@ -3766,10 +3766,10 @@
    "name": "Palantir",
    "sector": "TECH",
    "kind": "stock",
-   "pe": 113.1,
-   "ps": 56.9,
+   "pe": 110.6,
+   "ps": 55.7,
    "pb": 40.0,
-   "mcap": 414843.0,
+   "mcap": 405735.0,
    "hi52": 212.94,
    "lo52": 106.37,
    "epsGrowth": 233.7,
@@ -3820,10 +3820,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     185.93
-    ],
     [
      "2026-08-28",
      186.29
@@ -4079,26 +4075,30 @@
     [
      "2026-11-27",
      172.17
+    ],
+    [
+     "2026-11-30",
+     168.39
     ]
    ],
    "news": [
     {
-     "title": "Palantir Technologies Stock: Is It a Buy at Less Than $175?",
+     "title": "Bernstein Initiates Palantir Stock At Buy. AI Platform To Fuel Enterprise Growth.",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=396648fd952649c091143cfab48d41bd34c83bff4148f7cd3524f012091656f5",
-     "t": "2026-11-30T19:30+00:00"
+     "url": "https://finnhub.io/api/news?id=600a0ffc5098edefbe379c1c6302dc9c626b57c5d601bef2b7ad8249e6dddf86",
+     "t": "2026-12-01T13:20+00:00"
     },
     {
-     "title": "Palantir Stock Has 40% Upside Potential, According to Wall Street",
+     "title": "Bernstein gets bullish on Palantir, sees path to $100B+ in ARR",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=e4b16e5dc6780ca2491f1656a4f427b45debb1c2165b5bcdc8a976c0db6489fb",
-     "t": "2026-11-30T17:33+00:00"
+     "url": "https://finnhub.io/api/news?id=36269b5aff77ddb93eadb3166d55f9708a52a64e0a7fae666965152b4d84dbb5",
+     "t": "2026-12-01T12:31+00:00"
     },
     {
-     "title": "Palantir Stock Has Become Expensive for a Reason. Here\u2019s My Price Target",
+     "title": "Palantir Stock Just Caught 2 More Bullish Calls. It\u2019s a Hot AI Play Again.",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=869c0a728ba9a14c9257dc713cd62562e54880a628d0158814a87e82cb591a05",
-     "t": "2026-11-30T15:33+00:00"
+     "url": "https://finnhub.io/api/news?id=6dd2d4ec318948ac36fd070949e79ba29e50f1e007b4c2e40ce56ce8d2df2ef1",
+     "t": "2026-12-01T10:41+00:00"
     }
    ]
   },
@@ -4107,16 +4107,16 @@
    "name": "Oracle",
    "sector": "TECH",
    "kind": "stock",
-   "pe": 17.1,
-   "ps": 4.5,
+   "pe": 17.6,
+   "ps": 4.6,
    "pb": 6.4,
-   "mcap": 323933.0,
+   "mcap": 333167.0,
    "hi52": 250.25,
    "lo52": 99.34,
    "epsGrowth": 49.1,
    "revGrowth": 21.6,
    "margin": 26.4,
-   "divYield": 1.83,
+   "divYield": 1.78,
    "beta": 1.86,
    "profile": {
     "name": "Oracle Corporation",
@@ -4161,10 +4161,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     151.94
-    ],
     [
      "2026-08-28",
      150.85
@@ -4420,26 +4416,30 @@
     [
      "2026-11-27",
      107.13
+    ],
+    [
+     "2026-11-30",
+     110.44
     ]
    ],
    "news": [
     {
-     "title": "Oracle stock is crumbling as investors rush to insure against potential debt disaster",
+     "title": "Is Oracle Stock a Buy Before Its December Earnings Report?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=6f7f2ddce103e0952987a6edcc7cdd474b60cf8065a11cef2681a98b4f8d58aa",
-     "t": "2026-11-30T18:35+00:00"
+     "url": "https://finnhub.io/api/news?id=f4ead4094266cbfcbb5b83428bf3190969292226e2b68306e5b44c661fb4edb0",
+     "t": "2026-12-01T13:31+00:00"
     },
     {
-     "title": "Oracle Stocks Climb 3.61% as Hyperscalers Bounce on Fiscal Quarter's Final Day",
+     "title": "Larry Ellison Has Pledged Hundreds of Millions of Oracle Shares as Collateral. The IRS Can\u2019t Tax a Loan",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=bce5a991923220f576f7469e00b3fde407e212acd6a0a79f9f70be7dda01e859",
-     "t": "2026-11-30T18:13+00:00"
+     "url": "https://finnhub.io/api/news?id=6737010be08f2163edb916a52788e15e87e2dd1f80b792932ef5a38779c617b6",
+     "t": "2026-12-01T11:18+00:00"
     },
     {
-     "title": "Oracle\u2019s $664 Billion AI Backlog Is Now Double Its Market Cap\u2014Why I\u2019m Buying the 57% Crash at $107",
+     "title": "Is Oracle (ORCL) Undervalued After Rising Debt And AI Spending Raise Credit Risk?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=51d839309dc45c3d6e0bbed73b7ba52d60b6cd0007cc444dfde08cca5706b515",
-     "t": "2026-11-30T17:45+00:00"
+     "url": "https://finnhub.io/api/news?id=0a180834ca51f22777bb7cfc0fe7026d1d1d59e4c4eeba0ea8a0006492a30fb3",
+     "t": "2026-12-01T10:09+00:00"
     }
    ]
   },
@@ -4502,10 +4502,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     252.05
-    ],
     [
      "2026-08-28",
      256.0
@@ -4761,26 +4757,30 @@
     [
      "2026-11-27",
      198.21
+    ],
+    [
+     "2026-11-30",
+     193.56
     ]
    ],
    "news": [
     {
-     "title": "Salesforce Looks Better Than It Really Is (Earnings Preview)",
-     "source": "SeekingAlpha",
-     "url": "https://finnhub.io/api/news?id=e12d2449de0cfc19434be51b0e3d0bd9ad3ce122e92100ec325121215a5186b7",
-     "t": "2026-11-30T18:03+00:00"
+     "title": "SaaStr\u2019s Jason Lemkin Predicts 2027 Is \u201cthe Death of Many SaaS Players.\u201d Salesforce Has to Prove Him Wrong",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=70351c9ca2c0c428d148c29a93118725bac7cf8bcf0fbed260ed69e8d256f83e",
+     "t": "2026-12-01T13:35+00:00"
     },
     {
-     "title": "Salesforce (CRM) Rose as It Turns AI Momentum into New Bookings",
+     "title": "Citi Cut Its Salesforce Target to $198 Ahead of Earnings. What to Expect",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=c465f23c3f033b8a58e3f0e02764124a67303b4a532e1191779511d6b0cc2315",
-     "t": "2026-11-30T16:24+00:00"
+     "url": "https://finnhub.io/api/news?id=bdd009e82b595ead5d9010fc4f9560f94619ef97780c713f7a9ee5987e41a396",
+     "t": "2026-12-01T13:04+00:00"
     },
     {
-     "title": "7 Big Funds Sold Salesforce Last Quarter. Should You Follow Them Before Earnings?",
+     "title": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=73944b7246cd9c5e34ea29e00264db678b3f4b82b40148f714931d5121f81829",
-     "t": "2026-11-30T14:40+00:00"
+     "url": "https://finnhub.io/api/news?id=50995224dec4b07fd6e201e2e09969a043898ef444de216eef0763363fab6a35",
+     "t": "2026-12-01T13:00+00:00"
     }
    ]
   },
@@ -4792,7 +4792,7 @@
    "pe": 16.9,
    "ps": 5.0,
    "pb": 9.9,
-   "mcap": 250198.0,
+   "mcap": 249603.0,
    "hi52": 109.73,
    "lo52": 56.56,
    "epsGrowth": 44.6,
@@ -4843,10 +4843,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     79.84
-    ],
     [
      "2026-08-28",
      81.72
@@ -5102,9 +5098,19 @@
     [
      "2026-11-27",
      60.93
+    ],
+    [
+     "2026-11-30",
+     61.58
     ]
    ],
    "news": [
+    {
+     "title": "NFLX Stock: Netflix Reportedly Recruits \u2018Barbie\u2019 And \u2018Sinner\u2019 Producers To Lead New Film Label",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=e3ebbc0b90f8d24340f2011e54dc9ba90d504731bf6dc0153e9bf9aa2c7c0c06",
+     "t": "2026-12-01T03:53+00:00"
+    },
     {
      "title": "Netflix Nabs 2 Star Film Execs, Reports Say. Why It Needs Them Now More Than Ever.",
      "source": "Yahoo",
@@ -5116,12 +5122,6 @@
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=a362467a8aec9304a1e11183be2fd732b91fe7286bc306139b98df47f08a62c2",
      "t": "2026-11-30T17:00+00:00"
-    },
-    {
-     "title": "George Soros, Cathie Wood and 2 Other Famous Investors Own Netflix. Here\u2019s Who Bought and Sold Recently",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=2a032b816164c70ea49e07e28699608c2c9db14b1b96eb77c204413dea504637",
-     "t": "2026-11-30T14:22+00:00"
     }
    ]
   },
@@ -5130,16 +5130,16 @@
    "name": "JPMorgan",
    "sector": "FIN",
    "kind": "stock",
-   "pe": 13.0,
+   "pe": 13.1,
    "ps": 2.9,
    "pb": 2.4,
-   "mcap": 857656.0,
+   "mcap": 861692.0,
    "hi52": 366.5,
    "lo52": 279.1,
    "epsGrowth": 17.9,
    "revGrowth": 109.0,
    "margin": 33.3,
-   "divYield": 2.04,
+   "divYield": 2.03,
    "beta": 1.05,
    "profile": {
     "name": "JPMorgan Chase & Co.",
@@ -5184,10 +5184,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     354.22
-    ],
     [
      "2026-08-28",
      357.62
@@ -5443,26 +5439,30 @@
     [
      "2026-11-27",
      322.96
+    ],
+    [
+     "2026-11-30",
+     322.31
     ]
    ],
    "news": [
     {
-     "title": "JPMorgan Names ASML Its Top European Chip Stock",
+     "title": "JPMorganChase Launches Voluntary Investor Voting Program",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=bde98cfcefc2138a59677eee393d8aec04a0c5449bd9db4a01a1ab5dc3e54a34",
-     "t": "2026-11-30T18:27+00:00"
+     "url": "https://finnhub.io/api/news?id=e96e39e40bebbabe92c66257937ce68dc9b40dc16306450cdf81ff71ed48e74d",
+     "t": "2026-12-01T11:17+00:00"
     },
     {
-     "title": "JPMorgan Chase (JPM) Joins $400 Million Municipal Bond Rate Rigging Settlement",
+     "title": "JPMorgan Tops FSB's G-SIB List: What Does It Mean for Investors?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=acc8f1f0f71629dacd506a025c691901a724db3aaace1ae3912982dd38891ff0",
-     "t": "2026-11-30T18:08+00:00"
+     "url": "https://finnhub.io/api/news?id=51f09b6399f2490d4728c3986ae12022c1747b611567519f29d94125f5ee7025",
+     "t": "2026-12-01T11:01+00:00"
     },
     {
-     "title": "JPMorgan Chase (JPM) Issues Fresh Bonds, Is The Stock Still Undervalued?",
+     "title": "JPMorgan cuts Lufthansa, sees Maersk most at risk in 2027 Europe transport outlook",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=b83b4c93d886e597d35e9abbc5e49e47d890b97e53b15e1552cd61167c326479",
-     "t": "2026-11-30T17:12+00:00"
+     "url": "https://finnhub.io/api/news?id=91d7552b490baa4938197be992b86abed36eb78296a2c9c9074999f4c07da4e7",
+     "t": "2026-12-01T08:56+00:00"
     }
    ]
   },
@@ -5525,10 +5525,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     1040.87
-    ],
     [
      "2026-08-28",
      1033.99
@@ -5784,26 +5780,30 @@
     [
      "2026-11-27",
      812.87
+    ],
+    [
+     "2026-11-30",
+     830.53
     ]
    ],
    "news": [
     {
-     "title": "Dow Jones Top Gainers: Alphabet, Boeing, Caterpillar and Goldman Sachs Lead Today's Session",
-     "source": "ChartMill",
-     "url": "https://finnhub.io/api/news?id=c5d9c5d51a53fe720136c3da0ff3601b82a265770732e721e41803e9a2ee508c",
-     "t": "2026-11-30T20:11+00:00"
+     "title": "Evercore\u2019s Chairman and Chief Executive Officer John S. Weinberg to Participate in the Goldman Sachs 2026 Financial Services Conference on December 8",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=56cbe1f452622b9d4e3d4a8090d26cd08fbff4f536ba54c36b9cb50e71e3b4a6",
+     "t": "2026-12-01T13:00+00:00"
     },
     {
-     "title": "Goldman Sachs pullback offers buying opportunity ahead of capital markets recovery, UBS says",
+     "title": "22% Upside for Goldman Sachs? UBS Thinks So, and Here\u2019s How",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=c1f72fd3f19973db3c7e83f43e37879a36b7bb7077e7c21414a1b8e2d31e0ef2",
-     "t": "2026-11-30T18:26+00:00"
+     "url": "https://finnhub.io/api/news?id=ba5ec048507eac74542abd13f372a6b0a364607ce3be76ac15b1d13fa42fcf50",
+     "t": "2026-12-01T07:25+00:00"
     },
     {
-     "title": "Goldman Sachs Stocks Climb 2.21% as UBS Upgrades to Buy",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=48a67ed4748fef93eef3fdb49599a9582098bbcb9e0ea4a27aa8c5e11db3ad8c",
-     "t": "2026-11-30T18:12+00:00"
+     "title": "UBS Upgrades Goldman Sachs Group to Buy from Neutral",
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=09bbfb8fda47b39a6a4cb8f45547f2eff6be9f28634548f0b78d00ad8d6c6b03",
+     "t": "2026-12-01T00:57+00:00"
     }
    ]
   },
@@ -5866,10 +5866,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     379.66
-    ],
     [
      "2026-08-28",
      381.6
@@ -6125,26 +6121,30 @@
     [
      "2026-11-27",
      429.56
+    ],
+    [
+     "2026-11-30",
+     428.75
     ]
    ],
    "news": [
     {
-     "title": "Billionaire John Armitage\u2019s Egerton Held 4.08 Million Visa Shares, 14.9% of Its Portfolio",
+     "title": "Visa Completes Acquisition of BioCatch",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=362c1c823a2f2e44c1a63e1a905eedefaf6975df316fbd06e4983894e2d148b4",
-     "t": "2026-11-30T16:08+00:00"
+     "url": "https://finnhub.io/api/news?id=fd672a08d248e39fa9639caec07f178341c363be5464036396bf6a2de85e1162",
+     "t": "2026-12-01T13:30+00:00"
     },
     {
-     "title": "Is Visa Stock Increasing Your Market Risk?",
+     "title": "Visa Report: AI-Enabled Fraud and Third-Party Attacks Are Scaling Globally as New Threats Emerge in Canada",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=b38768c1d9e7a09f5fb8be65ceb5b75c84e8054b2e940c963d2f676145b56108",
-     "t": "2026-11-30T13:31+00:00"
+     "url": "https://finnhub.io/api/news?id=7d65728939ad64dcac8e545db7d582afb7b10e0b8868f3f6ca486dba8927682e",
+     "t": "2026-12-01T13:00+00:00"
     },
     {
-     "title": "Visa Revenue Rose 13% as Hedge-Fund Ownership Fell. Which Signal Matters More?",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=8890b52f307ff4b7d93977468ece0020d0d73266b360df4cf45b674aa046cbcb",
-     "t": "2026-11-30T12:56+00:00"
+     "title": "Guggenheim Initiates Coverage On Visa with Neutral Rating",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=70c8c156779974f8be26d059f2eb2a6f732841d8fb1e8e1404c2da6c3e891bc4",
+     "t": "2026-12-01T06:21+00:00"
     }
    ]
   },
@@ -6153,17 +6153,17 @@
    "name": "Berkshire Hathaway",
    "sector": "FIN",
    "kind": "stock",
-   "pe": 16.0,
+   "pe": 15.9,
    "ps": 3.1,
    "pb": 1.4,
-   "mcap": 1235075.0,
+   "mcap": 1224719.0,
    "hi52": 894950,
    "lo52": 698000,
    "epsGrowth": 14.6,
    "revGrowth": 6.2,
    "margin": 19.5,
    "divYield": null,
-   "beta": 0.22,
+   "beta": 0.24,
    "profile": {
     "name": "Berkshire Hathaway Inc",
     "finnhubIndustry": "Financial Services",
@@ -6207,10 +6207,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     503.7
-    ],
     [
      "2026-08-28",
      505.0
@@ -6466,26 +6462,30 @@
     [
      "2026-11-27",
      580.79
+    ],
+    [
+     "2026-11-30",
+     574.12
     ]
    ],
    "news": [
     {
-     "title": "Warren Buffett\u2019s $10 Billion Mistake Is a Lesson Today\u2019s AI Investors Should Remember",
+     "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=b8076c5ebdaa1afd28ce22c7be0ddd8e33ea040a36e68b785c44a63a256a2b2a",
-     "t": "2026-11-30T12:12+00:00"
+     "url": "https://finnhub.io/api/news?id=8bbfa34558f3dae8718d2181ab59a9c8abec12424ce352d6e8302bae572ea040",
+     "t": "2026-12-01T04:08+00:00"
     },
     {
-     "title": "Warren Buffett and His Successor, Greg Abel, Have Served Up an Impossible-to-Miss $175 Billion Warning for Wall Street",
+     "title": "Is Berkshire Hathaway (BRK.B) Fully Valued As Its Shares Test Conflicting Fair Value Views?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=6124a1342579fce8f5830419b31cb179745959779dd4c43e00b1003cfba3c7c5",
-     "t": "2026-11-30T10:26+00:00"
+     "url": "https://finnhub.io/api/news?id=3bc335f14b2b69891637c1e8b28c7464adcf583972fcccce1b51107ac35e60fd",
+     "t": "2026-12-01T03:12+00:00"
     },
     {
-     "title": "Meet the Dividend Stock That Warren Buffett Backed for Decades. Here's Why Greg Abel Is Still Holding.",
+     "title": "Learn Why The Bull Case For Berkshire Hathaway (BRK.A) Could Change Following Operating Earnings Strength",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=8ea60b01b40e037ea860276a5ed464325b6b7cd4e56fc743f4a5e5e734cf2e39",
-     "t": "2026-11-29T20:03+00:00"
+     "url": "https://finnhub.io/api/news?id=d4ec6ada00e78dc973cd3ba6667e16fb749833d0f0790ed0f44fd2a2da490681",
+     "t": "2026-11-30T22:08+00:00"
     }
    ]
   },
@@ -6494,16 +6494,16 @@
    "name": "Walmart",
    "sector": "STPL",
    "kind": "stock",
-   "pe": 49.9,
+   "pe": 48.4,
    "ps": 1.4,
    "pb": 10.1,
-   "mcap": 1041722.0,
+   "mcap": 1009640.0,
    "hi52": 135.16,
    "lo52": 102.15,
    "epsGrowth": -8.3,
    "revGrowth": 6.0,
    "margin": 2.8,
-   "divYield": 0.75,
+   "divYield": 0.77,
    "beta": 0.5,
    "profile": {
     "name": "Walmart Inc.",
@@ -6548,10 +6548,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     102.63
-    ],
     [
      "2026-08-28",
      103.09
@@ -6807,26 +6803,30 @@
     [
      "2026-11-27",
      133.13
+    ],
+    [
+     "2026-11-30",
+     130.03
     ]
    ],
    "news": [
+    {
+     "title": "Amazon, Walmart, and Target face a troubling theft problem",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=094b8b82cbbf75f4bf7086ea0585c4018443b124b74c0f8410cc10b791926934",
+     "t": "2026-12-01T02:03+00:00"
+    },
+    {
+     "title": "Walmart Wins On Black Friday, Leans In On Grocery",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a75f72c0aae07bfa7fd5c3213c09ddb361917ed2d4ccfc4fbe7a5dd914bbd474",
+     "t": "2026-11-30T21:32+00:00"
+    },
     {
      "title": "Is the \u201cReal Bubble\u201d in Walmart and Costco? They Trade at More Than 3x Alphabet\u2019s Multiple",
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=cb622c1f381df52dff8b43ae488a06e7599fddcf52ddc1f1874f001256cc56ad",
      "t": "2026-11-30T20:04+00:00"
-    },
-    {
-     "title": "Amazon Is in Talks to Let Meta\u2019s AI Shop Its Site, and Walmart Already Said Yes. What It Means for Both Stocks",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=7ee8fa4f5c72edb5f9c13d3080e8be23d530fe5beb1df177799f85c0607e49cd",
-     "t": "2026-11-30T18:33+00:00"
-    },
-    {
-     "title": "Abercrombie, Walmart, and Other Black Friday Winners",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=191a95f7106b1c84054c949396f44f9023394073eec452ae31d310c7eac21612",
-     "t": "2026-11-30T18:21+00:00"
     }
    ]
   },
@@ -6889,10 +6889,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     934.66
-    ],
     [
      "2026-08-28",
      945.47
@@ -7148,26 +7144,30 @@
     [
      "2026-11-27",
      1097.81
+    ],
+    [
+     "2026-11-30",
+     1079.73
     ]
    ],
    "news": [
     {
-     "title": "Is the \u201cReal Bubble\u201d in Walmart and Costco? They Trade at More Than 3x Alphabet\u2019s Multiple",
+     "title": "Michael Burry Sends Warning Againt Apple, Costco and Coca-Cola. These 10 Stocks Are in Focus",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=cb622c1f381df52dff8b43ae488a06e7599fddcf52ddc1f1874f001256cc56ad",
-     "t": "2026-11-30T20:04+00:00"
+     "url": "https://finnhub.io/api/news?id=821bb3f0104cd63fe5c4214a81defd436a9c54cf7eb5a2db4bb75f17d05dc4cf",
+     "t": "2026-12-01T11:51+00:00"
     },
     {
-     "title": "Costco Costs More Than $1,000 a Share. Here\u2019s How Many It Takes to Pay for Your Membership.",
+     "title": "Own Costco Stock? Its Pricey Report Days Lean Down",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=34cc5711f4ed9991f858cfe6721fb73882fb404e5e137b31c5c96049429ed2f3",
-     "t": "2026-11-30T18:50+00:00"
+     "url": "https://finnhub.io/api/news?id=39c3feed6190b83e37e59c6d9904e18d71b94bf27c0eecbc8df984fcac90d989",
+     "t": "2026-12-01T11:32+00:00"
     },
     {
-     "title": "Costco Just Paid Another Special Dividend. Here\u2019s What a $1,000 Investment 20 Years Ago Would Be Worth",
+     "title": "Michael Burry Just Warned That the Market\u2019s \u2018Generals\u2019 Fall Last and Counts Costco Among Them. A 68-Year-Old Widow With 1,000 Shares Gets $30,000 on Friday, and Costco Fell 49% Aft",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=31087d486058fc415ffefb90fab5baa995d5019a4c18d7d60e79811e8c72c8d9",
-     "t": "2026-11-30T18:47+00:00"
+     "url": "https://finnhub.io/api/news?id=102dd7e77cba9d0d85f4681fa87d0dd1422708cb8d785743b36e194a52093ee5",
+     "t": "2026-12-01T02:47+00:00"
     }
    ]
   },
@@ -7229,10 +7229,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     156.44
-    ],
     [
      "2026-08-28",
      156.71
@@ -7488,6 +7484,10 @@
     [
      "2026-11-27",
      160.18
+    ],
+    [
+     "2026-11-30",
+     161.5
     ]
    ],
    "news": [
@@ -7498,16 +7498,16 @@
      "t": "2026-11-30T19:47+00:00"
     },
     {
+     "title": "How ExxonMobil Stacks Up Against Chevron, TotalEnergies, And The Rest Of The Oil, Gas And Consumable Fuels Sector.",
+     "source": "Benzinga",
+     "url": "https://finnhub.io/api/news?id=cb2734bac178c10680d2b1f244c81b90876236fe3d567d3811e48213f187d7c9",
+     "t": "2026-11-30T10:30+00:00"
+    },
+    {
      "title": "The Zacks Analyst Blog Highlights BP, Exxon Mobil and ConocoPhillips",
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=3013b59374cb5a38f86f0d2458d1b3d15437e64ef75e9f5618a6a589ad229fde",
      "t": "2026-11-30T10:16+00:00"
-    },
-    {
-     "title": "Exxon Stock Is on Pace for Its Worst Month Since March 2020",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=567af00a8216014d06a5c43fbd89f37055f43a9a1382041858fa832bc292d389",
-     "t": "2026-11-28T16:07+00:00"
     }
    ]
   },
@@ -7519,7 +7519,7 @@
    "pe": 19.3,
    "ps": 0.7,
    "pb": 3.2,
-   "mcap": 305986.0,
+   "mcap": 306508.0,
    "hi52": 461.62,
    "lo52": 255.97,
    "epsGrowth": -8.6,
@@ -7570,10 +7570,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     395.05
-    ],
     [
      "2026-08-28",
      392.95
@@ -7829,26 +7825,30 @@
     [
      "2026-11-27",
      351.41
+    ],
+    [
+     "2026-11-30",
+     355.13
     ]
    ],
    "news": [
     {
-     "title": "Jim Simons\u2019 Renaissance Bet Big on UnitedHealth (UNH). Is the Turnaround Real?",
+     "title": "What Will Decide UnitedHealth Stock Over The Next Six Months?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=b4101c155f2ed1c7cd7c59fac84141f57bb42a2882075f4d09174196d7d677fb",
-     "t": "2026-11-30T21:10+00:00"
+     "url": "https://finnhub.io/api/news?id=f2925f0fbcc3415e0e3cac1e1d3f7f2634f1e08c371017b1ae6350460bac999b",
+     "t": "2026-12-01T13:12+00:00"
     },
     {
-     "title": "Is UnitedHealth Worth Paying More For Than Its Rivals?",
+     "title": "UnitedHealth Group Incorporated (UNH) is Officially the #22 Stock Among Hedge Funds",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=1f1a67a0d59f10f6a9812d6a3a138bf394345a36be308e61b35735eda8336082",
-     "t": "2026-11-30T13:03+00:00"
+     "url": "https://finnhub.io/api/news?id=0b847e3ba13e797abc7687c7a2560fe603498b73eec00a8c4155e9b911900268",
+     "t": "2026-11-30T22:49+00:00"
     },
     {
-     "title": "How Many Shares of UnitedHealth, Cigna or CVS Pay $1,000 a Month in Dividends?",
+     "title": "What Could UnitedHealth Group (UNH) Gain From Pharmacy Based Rural Care?",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=85f2a59f0b234d60441773e379c2dcf6a1468d1ed73c457710a897d63b5fbbed",
-     "t": "2026-11-29T17:50+00:00"
+     "url": "https://finnhub.io/api/news?id=23eb0d054330e22be2024246d3efb1885421d029de73336f446a5512a9b423a0",
+     "t": "2026-11-30T22:06+00:00"
     }
    ]
   },
@@ -7857,16 +7857,16 @@
    "name": "Caterpillar",
    "sector": "IND",
    "kind": "stock",
-   "pe": 21.7,
-   "ps": 3.3,
+   "pe": 22.4,
+   "ps": 3.4,
    "pb": 17.3,
-   "mcap": 257049.0,
+   "mcap": 264942.0,
    "hi52": 1073.46,
    "lo52": 508.11,
    "epsGrowth": 30.8,
    "revGrowth": 20.3,
    "margin": 15.2,
-   "divYield": 1.11,
+   "divYield": 1.08,
    "beta": 1.65,
    "profile": {
     "name": "Caterpillar Inc",
@@ -7911,10 +7911,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     817.0
-    ],
     [
      "2026-08-28",
      800.25
@@ -8170,6 +8166,10 @@
     [
      "2026-11-27",
      561.74
+    ],
+    [
+     "2026-11-30",
+     572.28
     ]
    ],
    "news": [
@@ -8252,10 +8252,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     209.89
-    ],
     [
      "2026-08-28",
      209.82
@@ -8511,6 +8507,10 @@
     [
      "2026-11-27",
      167.24
+    ],
+    [
+     "2026-11-30",
+     171.02
     ]
    ],
    "news": [
@@ -8539,10 +8539,10 @@
    "name": "Disney",
    "sector": "COMM",
    "kind": "stock",
-   "pe": 22.0,
+   "pe": 21.9,
    "ps": 2.1,
    "pb": 1.6,
-   "mcap": 217330.0,
+   "mcap": 217014.0,
    "hi52": 127.48,
    "lo52": 92.19,
    "epsGrowth": -17.8,
@@ -8593,10 +8593,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     106.82
-    ],
     [
      "2026-08-28",
      108.1
@@ -8852,26 +8848,30 @@
     [
      "2026-11-27",
      127.24
+    ],
+    [
+     "2026-11-30",
+     128.59
     ]
    ],
    "news": [
+    {
+     "title": "What Walt Disney Holders Bought Into",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=41158337e5033d832b947908cfc178e551940239bc210f1a9acc8bdff1b1fa1c",
+     "t": "2026-12-01T05:10+00:00"
+    },
+    {
+     "title": "Walt Disney Stock: Is DIS Outperforming the Communication Services Sector?",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=a84296c76ef192546a38b04bb0c3b844d488d31881423ffa82298154b1083d49",
+     "t": "2026-11-30T16:56+00:00"
+    },
     {
      "title": "2 Dates for Disney Investors to Circle in December",
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=e03dec832095ebf6da176130d80cccd0b87b766544ddb3a26fe6dd085d7e26c5",
      "t": "2026-11-30T13:42+00:00"
-    },
-    {
-     "title": "How Much Upside Is Left In Disney Stock?",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=5791f87176a05e5c8c9567328e09d785a3cf59c6981789b9f61f4ca93cb69ece",
-     "t": "2026-11-30T13:12+00:00"
-    },
-    {
-     "title": "Google Is Having the Last Laugh In Streaming Wars as YouTube Surpasses Disney, Amazon, Peacock and Paramount Combined in US TV Viewership",
-     "source": "Benzinga",
-     "url": "https://finnhub.io/api/news?id=22b683b6a387f143efc33ed407f7e78595406c2b995dd8b9c4e16a2a5a5b158e",
-     "t": "2026-11-30T04:42+00:00"
     }
    ]
   },
@@ -8934,10 +8934,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     89.06
-    ],
     [
      "2026-08-28",
      89.66
@@ -9193,9 +9189,19 @@
     [
      "2026-11-27",
      97.4
+    ],
+    [
+     "2026-11-30",
+     95.94
     ]
    ],
    "news": [
+    {
+     "title": "Michael Burry Sends Warning Againt Apple, Costco and Coca-Cola. These 10 Stocks Are in Focus",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=821bb3f0104cd63fe5c4214a81defd436a9c54cf7eb5a2db4bb75f17d05dc4cf",
+     "t": "2026-12-01T11:51+00:00"
+    },
     {
      "title": "What Could Derail Coca-Cola Stock From Here?",
      "source": "Yahoo",
@@ -9207,12 +9213,6 @@
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=a4ab29c81f822467b1cea6c7bfcb33bb765d2fc2321b2c70618b9f8f2a2bea22",
      "t": "2026-11-30T19:22+00:00"
-    },
-    {
-     "title": "Warren Buffett Paid $1.3 Billion for Coca-Cola. Here's What It Now Pays Berkshire Hathaway in Yearly Dividends",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=67a631f16c7bf4236fec519a1f83bba9d28b322fbdebe3d588c9aea49328a03b",
-     "t": "2026-11-30T18:08+00:00"
     }
    ]
   },
@@ -9275,10 +9275,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     260.06
-    ],
     [
      "2026-08-28",
      265.0
@@ -9534,9 +9530,19 @@
     [
      "2026-11-27",
      282.62
+    ],
+    [
+     "2026-11-30",
+     278.42
     ]
    ],
    "news": [
+    {
+     "title": "McDonald\u2019s is selling holiday socks with a side of pizza fries",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=7d50448a7855f633ca246d0aa2a59f7809c80099172d8c76bf48fc647688af14",
+     "t": "2026-12-01T03:41+00:00"
+    },
     {
      "title": "Deliverect Partners with McDonald's to Support McDelivery\u00ae Operations in Key Markets",
      "source": "Yahoo",
@@ -9548,12 +9554,6 @@
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=9d81681e40815e0135f6b4291785829e75b88899cfae203df2bab0dcbea48201",
      "t": "2026-11-30T16:56+00:00"
-    },
-    {
-     "title": "7 Big Funds Bought McDonald\u2019s Last Quarter, While 8 Sold. Who\u2019s Right?",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=aa644980b29a9dd9bb21101b39afc891fadd59812b24127cf64ce2626b52bc01",
-     "t": "2026-11-30T14:38+00:00"
     }
    ]
   },
@@ -9563,9 +9563,9 @@
    "sector": "FIN",
    "kind": "stock",
    "pe": null,
-   "ps": 5.0,
+   "ps": 4.9,
    "pb": 3.5,
-   "mcap": 28340.0,
+   "mcap": 27512.0,
    "hi52": 284.74,
    "lo52": 94.88,
    "epsGrowth": null,
@@ -9616,10 +9616,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     190.72
-    ],
     [
      "2026-08-28",
      178.64
@@ -9875,26 +9871,30 @@
     [
      "2026-11-27",
      107.04
+    ],
+    [
+     "2026-11-30",
+     103.91
     ]
    ],
    "news": [
     {
-     "title": "CME vs. Coinbase Global: Which Financial Stock Is a Better Buy for 2027?",
+     "title": "Analyst Weighs $0.50 XRP Drop as Coinbase CEO Says Bitcoin Has \u2018Probably\u2019 Bottomed",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=59b1d923ff1a04b3d40921a23f9c923b5f7299b0c2ddbdc3a47b36686577c0f2",
-     "t": "2026-11-30T19:45+00:00"
+     "url": "https://finnhub.io/api/news?id=5496373b4fb7869027fa6a67d000ccde46c77bb1affdcbd9b134ef590e136ace",
+     "t": "2026-12-01T13:32+00:00"
     },
     {
-     "title": "Brian Armstrong Says Money Could Rotate Back Into Bitcoin After the IPO Wave",
+     "title": "Coinbase Stock Could Benefit From the Next Cryptocurrency Rally",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=408ac2c818fe9f7d3139c684e3d713800e844b211997843211c800e0063b78c4",
-     "t": "2026-11-30T19:23+00:00"
+     "url": "https://finnhub.io/api/news?id=4f0a328488acd9401c78fd7481c9f37f313f02e4884c0c76fa64d9c396b3b966",
+     "t": "2026-12-01T12:47+00:00"
     },
     {
-     "title": "Coinbase gets Jefferies upgrade as trading volumes show signs of bottoming",
+     "title": "Strategy and Coinbase Rally as Bitcoin Reclaims $61,000",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=0deb99b72ea57590f14797ad704f57334870e403d8f5277d0b63a63d6e0f95d0",
-     "t": "2026-11-30T19:14+00:00"
+     "url": "https://finnhub.io/api/news?id=52141dd9139352b81bc1ab371a74f2b17cdcaea0d03a097a84415db76d282b9e",
+     "t": "2026-12-01T12:03+00:00"
     }
    ]
   },
@@ -9903,16 +9903,16 @@
    "name": "Newmont",
    "sector": "GOLD",
    "kind": "stock",
-   "pe": 12.0,
-   "ps": 4.2,
+   "pe": 11.9,
+   "ps": 4.1,
    "pb": 3.4,
-   "mcap": 111059.0,
+   "mcap": 109697.0,
    "hi52": 135.29,
    "lo52": 87.17,
    "epsGrowth": 33.9,
    "revGrowth": 23.7,
    "margin": 34.7,
-   "divYield": 0.99,
+   "divYield": 1.01,
    "beta": 0.54,
    "profile": {
     "name": "Newmont Corporation",
@@ -9957,10 +9957,6 @@
     }
    ],
    "h": [
-    [
-     "2026-08-27",
-     132.29
-    ],
     [
      "2026-08-28",
      127.98
@@ -10216,9 +10212,19 @@
     [
      "2026-11-27",
      106.87
+    ],
+    [
+     "2026-11-30",
+     105.56
     ]
    ],
    "news": [
+    {
+     "title": "What Could Lift Newmont Stock From Here?",
+     "source": "Yahoo",
+     "url": "https://finnhub.io/api/news?id=8a6a90448c81f6a60b4b6f82ebc0f3947552534afc6f2f3dce6b4d2c1e5b52e5",
+     "t": "2026-12-01T13:26+00:00"
+    },
     {
      "title": "Investors Heavily Search Newmont Corporation (NEM): Here is What You Need to Know",
      "source": "Yahoo",
@@ -10230,12 +10236,6 @@
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=72aced2948c16db92b74482d0a65cba4d46201139dffe48570e875e16cefc0d5",
      "t": "2026-11-30T12:25+00:00"
-    },
-    {
-     "title": "Newmont: Financial Improvement Continues, As Management's Upside Strategy Is Increasingly Credible",
-     "source": "SeekingAlpha",
-     "url": "https://finnhub.io/api/news?id=fde3521655d1b37b684c2c41c896fd3fa243ba93d09e765838317acf172013c8",
-     "t": "2026-11-29T06:26+00:00"
     }
    ]
   },
@@ -10245,10 +10245,6 @@
    "sector": null,
    "kind": "etf",
    "h": [
-    [
-     "2026-08-27",
-     771.1
-    ],
     [
      "2026-08-28",
      769.35
@@ -10504,6 +10500,10 @@
     [
      "2026-11-27",
      728.32
+    ],
+    [
+     "2026-11-30",
+     732.92
     ]
    ]
   },
@@ -10513,10 +10513,6 @@
    "sector": null,
    "kind": "etf",
    "h": [
-    [
-     "2026-08-27",
-     721.11
-    ],
     [
      "2026-08-28",
      716.43
@@ -10772,6 +10768,10 @@
     [
      "2026-11-27",
      650.99
+    ],
+    [
+     "2026-11-30",
+     658.15
     ]
    ]
   },
@@ -10781,10 +10781,6 @@
    "sector": null,
    "kind": "etf",
    "h": [
-    [
-     "2026-08-27",
-     422.6
-    ],
     [
      "2026-08-28",
      408.89
@@ -11040,6 +11036,10 @@
     [
      "2026-11-27",
      334.4
+    ],
+    [
+     "2026-11-30",
+     332.15
     ]
    ]
   },
@@ -11049,10 +11049,6 @@
    "sector": null,
    "kind": "etf",
    "h": [
-    [
-     "2026-08-27",
-     62.77
-    ],
     [
      "2026-08-28",
      60.02
@@ -11308,6 +11304,10 @@
     [
      "2026-11-27",
      39.4
+    ],
+    [
+     "2026-11-30",
+     38.8
     ]
    ]
   },
@@ -11317,14 +11317,6 @@
    "sector": null,
    "kind": "etf",
    "h": [
-    [
-     "2026-08-27",
-     28.02
-    ],
-    [
-     "2026-08-28",
-     28.18
-    ],
     [
      "2026-08-31",
      28.12
@@ -11576,16 +11568,48 @@
     [
      "2026-11-27",
      29.72
+    ],
+    [
+     "2026-11-30",
+     29.83
+    ],
+    [
+     "2026-12-01",
+     29.83
     ]
    ]
   }
  ],
  "mergers": [
   {
-   "title": "Slate Grocery REIT Receives Final Court Approval for Acquisition by Brixmor and Everview",
+   "title": "Tempus Completes Acquisition of Personalis",
    "source": "BusinessWire",
-   "url": "http://www.businesswire.com/news/home/20261130475504/en/Slate-Grocery-REIT-Receives-Final-Court-Approval-for-Acquisition-by-Brixmor-and-Everview/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-   "t": "2026-11-30T22:46+00:00"
+   "url": "http://www.businesswire.com/news/home/20261130941224/en/Tempus-Completes-Acquisition-of-Personalis/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+   "t": "2026-12-01T13:35+00:00"
+  },
+  {
+   "title": "Transocean closes Valaris acquisition, fleet grows to 68 units",
+   "source": "SeekingAlpha",
+   "url": "https://seekingalpha.com/news/4677842-transocean-closes-valaris-acquisition-fleet-grows-to-68-units?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+   "t": "2026-12-01T12:37+00:00"
+  },
+  {
+   "title": "Knife River buys CalPortland Construction to expand in California",
+   "source": "SeekingAlpha",
+   "url": "https://seekingalpha.com/news/4677831-knife-river-buys-calportland-construction-to-expand-in-california?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+   "t": "2026-12-01T12:09+00:00"
+  },
+  {
+   "title": "Balchem expands Health & Wellness portfolio with $925M dual deal for Everwell Health and Innophos unit",
+   "source": "SeekingAlpha",
+   "url": "https://seekingalpha.com/news/4677600-balchem-expands-health-wellness-portfolio-with-925m-dual-deal-for-everwell-health-and-innophos-unit?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+   "t": "2026-12-01T07:02+00:00"
+  },
+  {
+   "title": "Australia approves Saipem-Subsea 7 merger; EU clearance still to be determined",
+   "source": "SeekingAlpha",
+   "url": "https://seekingalpha.com/news/4677583-australia-approves-saipem-subsea-7-merger-eu-clearance-still-to-be-determined?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+   "t": "2026-12-01T01:36+00:00"
   },
   {
    "title": "Grupo Aeroportuario del Sureste to merge with Inversiones y T\u00e9cnicas Aeroportuarias",
@@ -11616,30 +11640,6 @@
    "source": "SeekingAlpha",
    "url": "https://seekingalpha.com/news/4677356-first-citizens-trades-up-after-disclosing-united-fidelity-deal-details?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
    "t": "2026-11-30T15:22+00:00"
-  },
-  {
-   "title": "Neptune Insurance to buy Flow Flood in all-cash deal",
-   "source": "SeekingAlpha",
-   "url": "https://seekingalpha.com/news/4677326-neptune-insurance-to-buy-flow-flood-in-all-cash-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
-   "t": "2026-11-30T14:33+00:00"
-  },
-  {
-   "title": "Axia to buy Plaza Retail REIT for C$5.42/trust unit in cash",
-   "source": "SeekingAlpha",
-   "url": "https://seekingalpha.com/news/4677277-axia-to-buy-plaza-retail-reit-for-c542trust-unit-in-cash?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
-   "t": "2026-11-30T13:30+00:00"
-  },
-  {
-   "title": "Chiron Real Estate plans to sell outpatient medical business for cash proceeds of over $1B",
-   "source": "SeekingAlpha",
-   "url": "https://seekingalpha.com/news/4677262-chiron-real-estate-plans-to-sell-outpatient-medical-business-for-cash-proceeds-of-over-1b?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
-   "t": "2026-11-30T13:13+00:00"
-  },
-  {
-   "title": "Magellan Copper and Gold to buy 50% stake in Royal Copper",
-   "source": "SeekingAlpha",
-   "url": "https://seekingalpha.com/news/4677254-magellan-copper-and-gold-to-buy-50-stake-in-royal-copper?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
-   "t": "2026-11-30T13:12+00:00"
   }
  ],
  "warnings": []
