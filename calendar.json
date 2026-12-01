@@ -1,14 +1,6 @@
 {
- "asOf": "2026-11-30T23:25:54+00:00",
+ "asOf": "2026-12-01T23:57:12+00:00",
  "events": [
-  {
-   "date": "2026-12-01",
-   "kind": "earnings",
-   "title": "CRWD earnings",
-   "symbol": "CRWD",
-   "time": "",
-   "eps": 0.3176
-  },
   {
    "date": "2026-12-01",
    "kind": "earnings",
@@ -31,23 +23,7 @@
    "title": "CRM earnings",
    "symbol": "CRM",
    "time": "after close",
-   "eps": 3.4717
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "earnings",
-   "title": "SNOW earnings",
-   "symbol": "SNOW",
-   "time": "after close",
-   "eps": 0.6092
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "earnings",
-   "title": "ZS earnings",
-   "symbol": "ZS",
-   "time": "",
-   "eps": 1.1944
+   "eps": 3.4723
   },
   {
    "date": "2026-12-03",
@@ -56,6 +32,14 @@
    "symbol": "S",
    "time": "after close",
    "eps": 0.0941
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "earnings",
+   "title": "SNOW earnings",
+   "symbol": "SNOW",
+   "time": "after close",
+   "eps": 0.6087
   },
   {
    "date": "2026-12-04",
@@ -83,7 +67,7 @@
    "title": "AVGO earnings",
    "symbol": "AVGO",
    "time": "after close",
-   "eps": 3.8912
+   "eps": 3.8908
   },
   {
    "date": "2026-12-10",
@@ -97,7 +81,7 @@
    "title": "COST earnings",
    "symbol": "COST",
    "time": "",
-   "eps": 5.0204
+   "eps": 5.0201
   },
   {
    "date": "2026-12-14",
@@ -105,7 +89,7 @@
    "title": "ORCL earnings",
    "symbol": "ORCL",
    "time": "",
-   "eps": 1.934
+   "eps": 1.9338
   },
   {
    "date": "2026-12-16",
