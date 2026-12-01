@@ -49,6 +49,15 @@
    "route": "Quant lab",
    "assignee": "Iris",
    "text": "CEO: rotation_log.json now records every rotation pick: 'official' (after-close, scored vs SPY at +1d and +5d) and 'intraday' (every 30 min). Study the results as they build: do intraday picks lead the official one, which time of day is most accurate, does the arrow lead the needle. Report in the engine note; keep it separate from ARCOS's record."
+  },
+  {
+   "id": "ceo-20261130-1810",
+   "at": "2026-12-01T00:10:00+00:00",
+   "channel": "claude-chat",
+   "type": "task",
+   "route": "Quant lab",
+   "assignee": "Iris",
+   "text": "CEO (trading speedups): arcos/virtual_explore.json is a second paper book that trades SPY/QQQ + watch names with looser rules; every trade is tagged in 'relaxed' (wider_universe, partial_6b, no_clarity_bar, no_clock_filter, more_trades) and stats.by_relaxation keeps score. Study it each engine run: which relaxation earns its keep after costs vs the strict book (arcos/virtual.json). Bring any winner as a one-change candidate for CEO approval; the strict rules don't change without it. Also study the CEO's logged trades in arcos/ceo_trades.json."
   }
  ]
 }
