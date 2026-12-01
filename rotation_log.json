@@ -48,6 +48,21 @@
     "STPL",
     "HLTH"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "time": "14:43",
+   "next": null,
+   "in": [
+    "SEMI",
+    "ENGY",
+    "TECH"
+   ],
+   "out": [
+    "HLTH",
+    "REIT",
+    "STPL"
+   ]
   }
  ],
  "summary": {
