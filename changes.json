@@ -2,6 +2,30 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.8",
+   "date": "2026-12-01",
+   "status": "shipped",
+   "title": "Creator Vision tab: daily P&L in 3 buckets, log-a-trade form, Creator vs ARCOS scorecard; ARCOS 46-name universe + paper fallback",
+   "what": [
+    "Vision tab (creator only): P&L today / week / all-time for REAL, PAPER (strict + explore) and CREATOR, never mixed.",
+    "Log-a-trade form builds the Discord log command.",
+    "Creator vs ARCOS scorecard: trades, W/L, win %, avg return, setups ARCOS matched.",
+    "ARCOS trades SPY, QQQ + 44 stocks; strict paper book runs when the real account is too small."
+   ],
+   "why": "CEO: learn from the Creator's trades and track every bucket separately.",
+   "files": [
+    "index.html",
+    "vision.js",
+    "sw.js",
+    "arcos/pnl_history.json",
+    "arcos/universe.json"
+   ],
+   "areas": [
+    "app",
+    "arcos"
+   ]
+  },
+  {
    "id": "4.7",
    "date": "2026-12-01",
    "status": "shipped",
@@ -98,9 +122,9 @@
    "id": "4.4.2",
    "date": "2026-11-30",
    "status": "shipped",
-   "title": "Lean firm: 100 \u2192 52 people, 12 daily runs \u2192 6",
+   "title": "Lean firm: 100 → 52 people, 12 daily runs → 6",
    "what": [
-    "Roster trimmed to 52: all 21 ARCOS and 5 Quant kept; engineering 16 \u2192 8 (Atlas, Kai, Mina, Theo, Omar, Zoe, Leo, Tess); robots kept.",
+    "Roster trimmed to 52: all 21 ARCOS and 5 Quant kept; engineering 16 → 8 (Atlas, Kai, Mina, Theo, Omar, Zoe, Leo, Tess); robots kept.",
     "Cut: market-analysis desk, risk analysts, research bench, COO, CMO, CDO, IR, 3 board seats, 3 compliance staff, growth/CRM/HR, watch/metals/web desks.",
     "Reports condensed: one morning brief, one evening report; quant engine Mon/Wed/Fri.",
     "Version label v4.4.2."
@@ -147,7 +171,7 @@
    "title": "ARCOS Forecast Desk (Kronos AI forecast, paper only)",
    "what": [
     "Kira's robot (GitHub Actions, free) runs Kronos-small (open-source MIT candlestick model) on SPY and QQQ 5-min bars every 30 min in market hours: 30 sampled future paths for the next 24 bars (~2 hours); ~90 s per symbol.",
-    "Prime Suite Forecast page: live candles, glowing forecast fan, gold median, p10\u2013p90 band, up/down path count and regime, hit-rate scoreboard (direction right %, inside band %, average miss) scored automatically against what really happened, ARCOS account panel.",
+    "Prime Suite Forecast page: live candles, glowing forecast fan, gold median, p10–p90 band, up/down path count and regime, hit-rate scoreboard (direction right %, inside band %, average miss) scored automatically against what really happened, ARCOS account panel.",
     "Paper only: forecasts never place trades; the engine may test 'Kronos agrees' as a candidate rule (CEO approval required). Tess checks the page."
    ],
    "why": "CEO wants to see the bot's forward view and measure whether the data predicts.",
@@ -194,7 +218,7 @@
    "title": "Prime Suite upgrades: Neural Core mode colors + ARCOS Desk motion",
    "what": [
     "Neural Core: each mode has its own color: Idle violet/blue/gold, Listening blue, Working gold (faster spin), Alert red (pulsing glow). Title and buttons tint to match.",
-    "ARCOS Desk: animated decision flow (Nathan \u2192 Soren \u2192 Hana \u2192 Diane \u2192 Sal \u2192 Adam \u2192 Rafael \u2192 Luis \u2192 Vivian) with gold links; SPY intraday line from the price robot's real trail; scrolling ARCOS tape of live quotes and Adam/engine reports; Adam's orb bursts gold when his desk files a report in the last 15 min."
+    "ARCOS Desk: animated decision flow (Nathan → Soren → Hana → Diane → Sal → Adam → Rafael → Luis → Vivian) with gold links; SPY intraday line from the price robot's real trail; scrolling ARCOS tape of live quotes and Adam/engine reports; Adam's orb bursts gold when his desk files a report in the last 15 min."
    ],
    "why": "CEO wanted modes identifiable at a glance and a more modern, moving trading desk.",
    "files": [
@@ -359,7 +383,7 @@
    "what": [
     "Wheel data table under the clock (owner and engineering only): each sector's today move, 20-day trend, score and pull on the needle, plus days in the current phase.",
     "6 new deep-dive lessons with live charts: reading the wheel, sector tilting, how markets work, rates/Fed/dollar, reading charts, risk and position sizing. 5-question quizzes.",
-    "Grades A to F on every lesson, best score saved, \ud83c\udfc5 badge at 80%+. Lesson grades card on Profile.",
+    "Grades A to F on every lesson, best score saved, 🏅 badge at 80%+. Lesson grades card on Profile.",
     "Phase-change banner on the Clock when the needle enters a new hour, with what the S&P 500 did the next month in the backtest.",
     "Live track record card on Profile (owner only until the 6-month mark): Owl B vs SPY vs Moderately aggressive.",
     "Refreshed first-open walkthrough (5 steps) for the new clock layout.",
