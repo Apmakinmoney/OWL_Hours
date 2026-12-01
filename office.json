@@ -1,100 +1,109 @@
 {
- "asOf": "2026-11-30T22:38:26+00:00",
+ "asOf": "2026-12-01T13:53:03+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
-   "ageH": 0.6,
-   "ok": true,
+   "ageH": 15.8,
+   "ok": false,
    "warn": 0,
-   "note": "fresh, 0.6h old"
+   "note": "16h old (limit 15h)"
   },
   {
    "n": "Dana",
    "job": "sector scores",
    "file": "latest.json",
-   "ageH": 71.5,
+   "ageH": 14.5,
    "ok": true,
    "warn": 3,
-   "note": "fresh, 71.5h old, 3 warnings"
+   "note": "fresh, 14.5h old, 3 warnings"
   },
   {
    "n": "Cal",
    "job": "calendar",
    "file": "calendar.json",
-   "ageH": 71.5,
+   "ageH": 14.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 71.5h old"
+   "note": "fresh, 14.5h old"
   },
   {
    "n": "Penny",
    "job": "paper portfolios",
    "file": "paper.json",
-   "ageH": 71.5,
+   "ageH": 14.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 71.5h old"
+   "note": "fresh, 14.5h old"
   },
   {
    "n": "Coco",
    "job": "crypto",
    "file": "crypto.json",
-   "ageH": 0.7,
+   "ageH": 1.7,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.7h old"
+   "note": "fresh, 1.7h old"
   },
   {
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 0.3,
+   "ageH": 14.4,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.3h old"
+   "note": "fresh, 14.4h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": 8.8,
+   "ageH": 24.0,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 8.8h old"
+   "note": "fresh, 24.0h old"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 73.4,
+   "ageH": 88.6,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 73.4h old"
+   "note": "fresh, 88.6h old"
+  },
+  {
+   "n": "Rotation",
+   "job": "S&P 500 money flow",
+   "file": "rotation.json",
+   "ageH": 14.1,
+   "ok": true,
+   "warn": 0,
+   "note": "fresh, 14.1h old"
   }
  ],
  "clock": {
-  "angle": 305.9,
-  "phase": "Contraction",
-  "hour": "Night",
-  "clarity": 0.15,
+  "angle": 17.9,
+  "phase": "Recovery",
+  "hour": "Dawn",
+  "clarity": 0.19,
   "word": "mixed",
   "strong": [
    "Communication",
-   "Staples",
-   "Discretionary"
+   "Discretionary",
+   "Cybersecurity"
   ],
   "weak": [
    "Semiconductors",
-   "Tech",
-   "Energy"
+   "Energy",
+   "Tech"
   ],
-  "moved": 0.0,
-  "movedTxt": "back 0\u00b0"
+  "moved": 72.0,
+  "movedTxt": "forward 72\u00b0, now Dawn"
  },
  "watch": {
-  "asOf": "2026-11-30T22:38:26+00:00",
+  "asOf": "2026-12-01T13:53:03+00:00",
   "line": "9 of 13 names up last session. Biggest move: GOOGL +7.3%.",
   "rows": [
    {
@@ -191,173 +200,173 @@
   ]
  },
  "metals": {
-  "asOf": "2026-11-30T22:38:26+00:00",
-  "line": "Gold $3,655, -10.1% over 20 days, below both its 50- and 200-day averages.",
+  "asOf": "2026-12-01T13:53:03+00:00",
+  "line": "Gold $3,631, -8.9% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
     "name": "Gold",
     "src": "XAU/USD",
-    "price": 3654.55,
-    "chg1": 0.0,
-    "chg20": -10.12,
+    "price": 3630.78,
+    "chg1": -0.0,
+    "chg20": -8.94,
     "trend": "below both"
    },
    {
     "name": "Silver",
     "src": "SLV",
-    "price": 39.4,
-    "chg1": 6.2,
-    "chg20": -16.67,
+    "price": 38.8,
+    "chg1": -1.52,
+    "chg20": -13.0,
     "trend": "below both"
    },
    {
     "name": "Platinum",
     "src": "PPLT",
-    "price": 11.97,
-    "chg1": 3.55,
-    "chg20": -11.2,
+    "price": 11.86,
+    "chg1": -0.92,
+    "chg20": -8.84,
     "trend": "below both"
    },
    {
     "name": "Palladium",
     "src": "PALL",
-    "price": 16.15,
-    "chg1": 2.87,
-    "chg20": -11.36,
+    "price": 16.07,
+    "chg1": -0.5,
+    "chg20": -9.62,
     "trend": "below both"
    }
   ]
  },
  "risk": {
-  "asOf": "2026-11-30T22:38:26+00:00",
-  "line": "Since 2026-11-27: SPY buy and hold +0.00%, Owl B +0.00%, Moderately aggressive +0.00%",
+  "asOf": "2026-12-01T13:53:03+00:00",
+  "line": "Since 2026-11-27: SPY buy and hold +0.63%, Owl B -0.44%, Moderately aggressive +0.08%",
   "rows": [
    {
     "id": "spy",
     "name": "SPY buy and hold",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 100632,
+    "ret": 0.63,
+    "dd": -0.0,
     "guard": false
    },
    {
     "id": "A",
     "name": "Owl A: top 3 strongest",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 100112,
+    "ret": 0.11,
+    "dd": -0.0,
     "guard": false
    },
    {
     "id": "B",
     "name": "Owl B: needle's phase",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 99561,
+    "ret": -0.44,
+    "dd": -0.44,
     "guard": false
    },
    {
     "id": "C",
     "name": "Owl C: defensive switch",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 99179,
+    "ret": -0.82,
+    "dd": -0.82,
     "guard": false
    },
    {
     "id": "t1",
     "name": "Highest risk",
-    "nav": 100000,
-    "ret": 0.0,
+    "nav": 100035,
+    "ret": 0.04,
     "dd": 0.0,
     "guard": false
    },
    {
     "id": "t2",
     "name": "Aggressive",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 100112,
+    "ret": 0.11,
+    "dd": -0.0,
     "guard": false
    },
    {
     "id": "t3",
     "name": "Moderately aggressive",
-    "nav": 100000,
-    "ret": 0.0,
+    "nav": 100081,
+    "ret": 0.08,
     "dd": 0.0,
     "guard": false
    },
    {
     "id": "t4",
     "name": "Moderate",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 99988,
+    "ret": -0.01,
+    "dd": -0.01,
     "guard": false
    },
    {
     "id": "t5",
     "name": "Conservatively moderate",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 99958,
+    "ret": -0.04,
+    "dd": -0.04,
     "guard": false
    },
    {
     "id": "t6",
     "name": "Conservative",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 99928,
+    "ret": -0.07,
+    "dd": -0.07,
     "guard": false
    },
    {
     "id": "t7",
     "name": "Retirement income",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 99693,
+    "ret": -0.31,
+    "dd": -0.31,
     "guard": false
    },
    {
     "id": "h1",
     "name": "Clock-steered metals mix",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 99074,
+    "ret": -0.93,
+    "dd": -0.93,
     "guard": false
    },
    {
     "id": "h2",
     "name": "Metals core + miners switch",
-    "nav": 100000,
-    "ret": 0.0,
-    "dd": 0.0,
+    "nav": 98989,
+    "ret": -1.01,
+    "dd": -1.01,
     "guard": false
    }
   ],
   "warn": []
  },
  "site": {
-  "asOf": "2026-11-30T22:38:26+00:00",
+  "asOf": "2026-12-01T13:53:03+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 240,
+    "ms": 301,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 244,
+    "ms": 219,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 124,
+    "ms": 111,
     "note": "loads"
    }
   ],
@@ -365,7 +374,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-11-30T22:38:26+00:00",
+  "asOf": "2026-12-01T13:53:03+00:00",
   "ok": true,
   "checks": [
    {
@@ -397,32 +406,34 @@
   "line": "All data checks pass."
  },
  "eng": {
-  "asOf": "2026-11-30T22:38:26+00:00",
+  "asOf": "2026-12-01T13:53:03+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
-   "id": "4.4.1",
-   "title": "Faster prices: Quinn every 5 minutes",
-   "date": "2026-11-29"
+   "id": "4.6",
+   "title": "Arrow track record + money-flow card owner-only",
+   "date": "2026-11-30"
   },
-  "line": "No requests waiting. Last shipped: 4.4.1 Faster prices: Quinn every 5 minutes."
+  "line": "No requests waiting. Last shipped: 4.6 Arrow track record + money-flow card owner-only."
  },
  "cos": {
-  "asOf": "2026-11-30T22:38:26+00:00",
-  "slot": "pm",
-  "headline": "After the close, CEO. All clear.",
+  "asOf": "2026-12-01T13:53:03+00:00",
+  "slot": "am",
+  "headline": "Good morning, CEO. 1 thing(s) need your eyes.",
   "lines": [
-   "Clock: Night (contraction), mixed signals, moved back 0\u00b0 since last report.",
-   "Strongest: Communication, Staples, Discretionary. Weakest: Semiconductors, Tech, Energy.",
-   "Robots: 8 of 8 on schedule.",
+   "Clock: Dawn (recovery), mixed signals, moved forward 72\u00b0, now Dawn since last report.",
+   "Strongest: Communication, Discretionary, Cybersecurity. Weakest: Semiconductors, Energy, Tech.",
+   "Robots: 8 of 9 on schedule. Late: Quinn (16h old (limit 15h))",
    "9 of 13 names up last session. Biggest move: GOOGL +7.3%.",
-   "Gold $3,655, -10.1% over 20 days, below both its 50- and 200-day averages.",
-   "Since 2026-11-27: SPY buy and hold +0.00%, Owl B +0.00%, Moderately aggressive +0.00%",
+   "Gold $3,631, -8.9% over 20 days, below both its 50- and 200-day averages.",
+   "Since 2026-11-27: SPY buy and hold +0.63%, Owl B -0.44%, Moderately aggressive +0.08%",
    "Website is up, data files load.",
    "All data checks pass.",
-   "No requests waiting. Last shipped: 4.4.1 Faster prices: Quinn every 5 minutes."
+   "No requests waiting. Last shipped: 4.6 Arrow track record + money-flow card owner-only."
   ],
-  "needs": []
+  "needs": [
+   "Quinn (prices) is late"
+  ]
  },
  "hr": {
   "asOf": "2026-11-28T17:18:14+00:00",
