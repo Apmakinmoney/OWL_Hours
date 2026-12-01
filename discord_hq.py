@@ -9,6 +9,7 @@ How reports get here: any run (GitHub robot or a scheduled Claude run) writes a 
 hq/outbox/<channel>__<anything>.md  (e.g. hq/outbox/pre-market-brief__2026-11-30.md) and pushes it.
 The hq workflow fires on that push and posts it. Only the server owner (the CEO) is answered.
 """
+from zoneinfo import ZoneInfo
 import glob, json, os, re, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 
@@ -198,6 +199,16 @@ def inbox(st):
                 else:
                     reply = f"Logged **{target} {dec.upper()}**. Atlas builds it on the next engineering run."
                     box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "decision", "status": "new"})
+            elif re.match(r"^(picks?\s*[:\-]?\s*)?(\d{1,2}\s*[abcABC]\b[\s,;]*)+$", text):
+                # Daily 5 pm review: CEO answers the multiple choice, e.g. "pick 1A 2C 3B"
+                picks = {n: l.upper() for n, l in re.findall(r"(\d{1,2})\s*([abcABC])\b", text)}
+                day = datetime.now(timezone.utc).astimezone(ZoneInfo("America/Chicago")).strftime("%Y-%m-%d")
+                ap = load(os.path.join(HERE, "approvals.json"), {"decisions": []})
+                ap["decisions"].insert(0, {"id": f"review-{day}", "decision": "picks", "picks": picks, "note": text[:300], "at": iso(), "via": "discord"})
+                save(os.path.join(HERE, "approvals.json"), ap)
+                box["items"].append({"id": m["id"], "at": iso(), "channel": ch, "text": text, "type": "review-picks", "route": "ARCOS Prime", "picks": picks, "status": "new"})
+                lab = {"A": "build", "B": "test first", "C": "skip"}
+                reply = "✅ Picks saved for today's review: " + ", ".join(f"#{n} {lab[l]}" for n, l in sorted(picks.items(), key=lambda x: int(x[0]))) + ". A = built in your next ARCOS Prime chat (say \"build approved\"); B = sent to the Quant lab / paper books."
             elif w in ("log", "logged", "mytrade", "trade:") or text.lower().startswith(("my trade", "log:")):
                 # CEO teaching trade (speedup #3): saved raw; the next ARCOS run turns it into a structured CEO-### entry
                 ctp = os.path.join(HERE, "arcos", "ceo_trades.json")
