@@ -1,0 +1,68 @@
+{
+ "note": "ARCOS trading universe (CEO, Dec 1 2026): SPY, QQQ and 44 liquid stocks. Every book (real, strict paper, explore) may trade these. Edit this list to add/remove names. Never HOOD.",
+ "etfs": [
+  "SPY",
+  "QQQ"
+ ],
+ "stocks": [
+  "AAPL",
+  "MSFT",
+  "NVDA",
+  "AMZN",
+  "GOOGL",
+  "META",
+  "TSLA",
+  "AVGO",
+  "AMD",
+  "NFLX",
+  "ORCL",
+  "CRM",
+  "ADBE",
+  "PLTR",
+  "MU",
+  "QCOM",
+  "MRVL",
+  "INTC",
+  "SMCI",
+  "CRWD",
+  "PANW",
+  "UBER",
+  "ABNB",
+  "COIN",
+  "JPM",
+  "GS",
+  "BAC",
+  "XOM",
+  "CVX",
+  "LLY",
+  "UNH",
+  "COST",
+  "WMT",
+  "HD",
+  "BA",
+  "CAT",
+  "DIS",
+  "V",
+  "NKE",
+  "SPCX",
+  "NBIS",
+  "ASML",
+  "TSM",
+  "BE"
+ ],
+ "extra_sectors": {
+  "SPCX": "IND",
+  "NBIS": "TECH",
+  "ASML": "SEMI",
+  "TSM": "SEMI"
+ },
+ "never": [
+  "HOOD"
+ ],
+ "option_rules": {
+  "dte": "1-10 days for day/short swings (SPY/QQQ default 1DTE)",
+  "delta": "0.35-0.50 for single stocks, 0.30-0.40 for SPY/QQQ",
+  "liquidity": "bid-ask spread <= 10% of mid and open interest >= 500 on the contract",
+  "earnings": "never hold through an earnings release"
+ }
+}

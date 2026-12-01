@@ -59,6 +59,12 @@ def sweep_500():
         sp = json.load(open(os.path.join(HERE, "sp500.json")))["stocks"]
     except Exception as e:
         print(f"warning: no sp500.json ({e})", file=sys.stderr); return None
+    try:   # 4.8: the ARCOS universe adds non-S&P names (SPCX, NBIS, ASML, TSM) to the sweep
+        u = json.load(open(os.path.join(HERE, "arcos", "universe.json")))
+        have = {x[0] for x in sp}
+        sp = sp + [[t, u.get("extra_sectors", {}).get(t, "TECH"), t] for t in u.get("stocks", []) if t not in have]
+    except Exception:
+        pass
     sec = {x[0]: x[1] for x in sp}
     rows = {}
     syms = [x[0] for x in sp] + ["SPY"]
