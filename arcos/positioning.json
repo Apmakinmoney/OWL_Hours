@@ -1,0 +1,73 @@
+{
+ "note": "CEO's Morning Brief positioning ideas (paper research, not advice). Appended daily by ARCOS Prime; last 60 days kept; scored by the Quant lab.",
+ "ideas": [
+  {
+   "date": "2026-12-02",
+   "horizon": "short",
+   "sym": "AMZN",
+   "side": "long",
+   "entry": "retest-and-hold of 262.96 (PDH) after 8:45 CT",
+   "stop": 259.4,
+   "target": 270.2,
+   "level": {
+    "kind": "put wall",
+    "price": 260,
+    "size": "net GEX +81K (OI, 12/1)",
+    "distancePct": 1.25
+   },
+   "flow": "12/2-12/18 expiries ask-side calls $51.7M vs puts $18.0M; 12/4 257.5C $1.72M ask",
+   "why": "Above 20/50/200-day; DISC strong on clock; also on 8 PM list. Earnings 2027-02-04"
+  },
+  {
+   "date": "2026-12-02",
+   "horizon": "mid",
+   "sym": "GOOGL",
+   "side": "long",
+   "entry": "295-300",
+   "stop": 288.0,
+   "target": 314.6,
+   "level": {
+    "kind": "gamma magnet / put wall",
+    "price": 297.5,
+    "size": "300 strike net GEX +156K; 297.5 put wall +12.9K",
+    "distancePct": 0.53
+   },
+   "flow": "Jan-Mar 2027 ask-side calls $34.9M vs puts $9.6M; Mar puts sold to bid $12.2M",
+   "why": "Communication is the clock leader (+12.3% vs SPY 20d). Exit before earnings 2027-02-03 (tentative)"
+  },
+  {
+   "date": "2026-12-02",
+   "horizon": "mid",
+   "sym": "META",
+   "side": "long",
+   "entry": "640-652",
+   "stop": 620.0,
+   "target": 668.8,
+   "level": {
+    "kind": "put wall",
+    "price": 635,
+    "size": "+8.0K (650 strike +17.5K)",
+    "distancePct": 2.2
+   },
+   "flow": "Jan-Mar 2027 ask-side calls $43.8M vs puts $16.4M; Mar puts sold to bid $17.8M",
+   "why": "Communication leadership; above 20d/200d, target 50d 668.8 then 680/700. Exit before earnings 2027-01-27. Also on 8 PM list"
+  },
+  {
+   "date": "2026-12-02",
+   "horizon": "long",
+   "sym": "AMZN",
+   "side": "long",
+   "entry": "current area ~263",
+   "stop": 246.7,
+   "target": null,
+   "level": {
+    "kind": "put wall / 200-day",
+    "price": 260,
+    "size": "+81K; 200-day 246.7, gamma flip 247.71",
+    "distancePct": 1.25
+   },
+   "flow": "LEAPS: Jan-29 calls $29.5M ask vs $0.33M puts; Dec-28 $17.2M vs $3.0M",
+   "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04"
+  }
+ ]
+}
