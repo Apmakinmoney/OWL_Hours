@@ -2,6 +2,27 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9",
+   "date": "2026-12-01",
+   "status": "shipped",
+   "title": "Desktop layout: full-screen on computers, phone app unchanged",
+   "what": [
+    "Screens 1100px+ get a top navigation bar instead of the bottom tab bar.",
+    "Clock tab: wheel on the left, the read on the right. No zooming.",
+    "Other tabs lay their cards out in two columns; big maps and tables span the full width.",
+    "Phones and tablets never load the desktop file, so the app view is unchanged."
+   ],
+   "why": "CEO: a desktop version and an app version; stop zooming on the computer.",
+   "files": [
+    "index.html",
+    "desktop.css",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "4.8.1",
    "date": "2026-12-01",
    "status": "shipped",

@@ -1,0 +1,41 @@
+/* Owl Hours 4.9 · desktop layout. Loaded only on screens 1100px and wider (see the <link media> in index.html).
+   Phones and tablets never load this file, so the app view is unchanged. */
+
+/* Wider page, room for the top bar */
+.wrap{max-width:1480px;padding:84px 32px 48px}
+.mini{margin:0 -32px 14px;padding:10px 32px;top:64px}
+
+/* Tab bar moves to a top navigation bar */
+.tabbar{top:0;bottom:auto;left:0;right:0;transform:none;width:auto;border:0;border-bottom:1px solid #26335e;border-radius:0;
+  display:flex!important;justify-content:center;gap:4px;padding:8px 24px}
+.tabbar button{flex-direction:row;gap:8px;min-height:44px;padding:0 18px;font-size:14px}
+.tabbar button svg{width:20px;height:20px}
+body[data-tier="creator"] .tabbar button{font-size:14px}
+body:not([data-eng="1"]) .tabbar .labTab{display:none!important}
+body:not([data-tier="creator"]) .tabbar .visTab{display:none!important}
+
+/* Header: keep the title clear of the owl's speech bubble */
+header{align-items:center}
+header h1{font-size:40px}
+
+/* Clock tab: wheel on the left, the read on the right */
+.pane[data-pane="clock"]>section.dial{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(360px,.9fr);column-gap:32px;row-gap:12px;align-items:start}
+.pane[data-pane="clock"]>section.dial>#wheel{grid-column:1;grid-row:1 / span 30;width:100%;max-height:calc(100vh - 150px);align-self:start;position:sticky;top:80px}
+.pane[data-pane="clock"]>section.dial>*:not(#wheel):not(#owlCorner):not(#badge){grid-column:2;min-width:0}
+.pane[data-pane="clock"]>section.dial>.readouts{margin-top:56px}
+.pane[data-pane="clock"]>section.dial>.readouts>div{min-width:0}
+
+/* Other tabs: cards in two columns; big tables and maps span the full width */
+.pane:not([data-pane="clock"]):not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px;align-items:start}
+.pane>*{min-width:0;margin-top:0!important}
+.pane>.paneHead,.pane>.mini,.pane>.tkWrap,.pane>.controls,
+#heatSec,#rotSec,#labSec,#officeSec,#learnSec,#issueSec,#scoreSec,#ownerDash,.logsec,.macrosec,#cryptoStrip,#visSec{grid-column:1 / -1}
+.pane>*[hidden]{display:none!important}
+
+/* Vision tab: its four cards side by side */
+#visSec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 22px;align-items:start}
+
+/* Pop-up sheets: centred dialogs instead of bottom sheets */
+.sheetCard{max-width:620px}
+.tourCard{bottom:auto;top:84px}
+.owlTop .owlBubble{left:0;top:100%;margin:8px 0 0;z-index:60}
