@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="4.9.1";
+window.OWL_VERSION="4.9.2";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -315,6 +315,7 @@ body[data-tab]:not([data-tab="clock"]) header .owlTop{width:84px}
   .owlTop .owlBubble{width:calc(100vw - 150px);max-width:260px}
   .owlCorner{width:60px;top:4px;right:4px}
 }
+.setRow{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line)}.setRow .owlPick{margin:0}.setSec h3{margin:14px 0 4px}
 .owlPick{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
 .owlPick button[aria-pressed="true"]{background:var(--btn-bg);color:var(--btn-fg);border-color:var(--btn-bg)}
 @media (min-width:980px){.tabbar{left:50%;right:auto;transform:translateX(-50%);width:560px;bottom:14px;border:1px solid #26335e;border-radius:20px;padding-bottom:6px}}
@@ -649,7 +650,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 .lesson-ov .tourBtns button:disabled{opacity:.4}
 
 /* ---- Phase B2 ---- */
-.cryptoStrip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 6px}
+.cryptoStrip{display:none}.pxBoard{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}.pxBoard div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 10px;min-width:0}.pxBoard span{display:block;font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pxBoard b{display:block;font-size:16px}.pxBoard small{font-size:12px}.pxBoard .up{color:var(--up)}.pxBoard .dn{color:var(--down)}.pxBoard p{grid-column:1/-1;margin:0;font-size:11.5px;color:var(--muted)}
 .cc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 10px}
 .ccS{display:block;font:600 12px var(--sans);color:var(--muted);letter-spacing:.05em}.cc b{display:block;font:650 17px/1.2 var(--serif)}
 .cc small{font-size:12px}.cc small.up{color:#2fae86}.cc small.dn{color:#e5604c}
@@ -714,7 +715,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <div class="wrap">
   <header>
     <div class="hdrL"><div class="owlTop owlWrap" id="owlTop"></div><div>
-      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.9.1</span></div>
+      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.9.2</span></div>
       <p>Read the market like a clock. Set where each sector is heading and the needle swings to the hour the market is keeping: dawn, midday, dusk, or night. Every snapshot you save leaves a mark on the wheel.</p>
     </div></div>
     <div class="hdrR"><div class="dayline" id="dayCount"></div><button type="button" id="themeBtn" class="themeBtn" aria-label="Light or dark mode"></button></div>
@@ -924,7 +925,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var ft=document.createElement("footer");ft.className="foot";ft.textContent="by The Market Talks \u00b7 Educational tool, not investment advice.";wrap.appendChild(ft);
     function setTab(t,push){
       if(!P[t]||(t==="vision"&&!isCreator()))t="clock";
-      if(t==="vision")loadVision();
+      if(t==="vision")loadVision();if(t==="record"){paintSettings();setTimeout(paintSettings,900)}
       Object.keys(P).forEach(function(k){P[k].hidden=k!==t});
       document.body.dataset.tab=t;
       document.querySelectorAll("#tabbar button").forEach(function(b){if(b.dataset.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
@@ -1159,7 +1160,8 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       centerPhase.textContent="No signal";centerAngle.textContent="set some sectors";
     }else{
       var ph=phaseOf(e.angle);
-      $("phaseName").textContent=ph+" · "+HOUR[ph];$("angleVal").textContent=Math.round(e.angle)+"°";
+      $("phaseName").textContent=ph+" · "+HOUR[ph];
+      if(!viewing&&$("modeText").textContent==="Live"&&lsGet("oh_alertPh")!=="0"){var lp=lsGet("oh_lastPh");if(lp&&lp!==ph&&owlTopApi)setTimeout(function(){owlTopApi.say("Phase change: the clock moved to "+ph+".")},2500);lsSet("oh_lastPh",ph)}$("angleVal").textContent=Math.round(e.angle)+"°";
       $("clarityVal").textContent=Math.round(e.clarity*100)+"%";
       $("clarityBar").style.width=Math.round(e.clarity*100)+"%";
       centerPhase.textContent=ph;centerAngle.textContent=HOUR[ph]+" · "+Math.round(e.angle)+"° from the top";
@@ -2183,7 +2185,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     api.tilt=function(deg){head.style.transform="rotate("+deg.toFixed(1)+"deg)"};
     api.mood=function(m){s.setAttribute("data-mood",m);rest=(m==="sleepy")?0.6:0;lids(rest);iris.forEach(function(i2){i2.setAttribute("r",m==="alert"?P.irisR[1]:P.irisR[0])});api.tilt(m==="curious"?-6:0)};
     api.blink=function(){lids(1);setTimeout(function(){lids(rest)},110)};
-    api.say=function(t){if(host===(owlTopApi&&owlTopApi.host)||!owlTopApi)owlSpeak(t);bub.textContent=t;bub.hidden=false;clearTimeout(tmr);tmr=setTimeout(function(){bub.hidden=true},8000);s.classList.remove("hoot");void s.getBoundingClientRect();s.classList.add("hoot")};
+    api.say=function(t){if(lsGet("oh_quiet")==="1")return;if(host===(owlTopApi&&owlTopApi.host)||!owlTopApi)owlSpeak(t);bub.textContent=t;bub.hidden=false;clearTimeout(tmr);tmr=setTimeout(function(){bub.hidden=true},8000);s.classList.remove("hoot");void s.getBoundingClientRect();s.classList.add("hoot")};
     host.onclick=function(){api.say((owlExtra||OWLSAY[owlMood])+sessionSay())};
     owls.push(api);return api;
   }
@@ -2852,14 +2854,17 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   function fmtDay(ymd){var p=ymd.split("-");var d=new Date(Date.UTC(+p[0],+p[1]-1,+p[2],12));return d.toLocaleDateString([],{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"})}
   function money(v){return v>=1000?"$"+Math.round(v).toLocaleString():v>=1?"$"+v.toFixed(2):"$"+v.toFixed(4)}
   function mkEl(t,cls,txt){var e=document.createElement(t);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+  /* 4.9.2 prices board at the top of Sectors: indexes, metals per oz, crypto. Stale feeds show "delayed", never a wrong number */
   function paintCrypto(){
-    var b=$("cryptoStrip");if(!b)return;b.textContent="";
-    if(!cryData||!cryData.coins){b.hidden=true;return}b.hidden=false;
-    [["btc","BTC"],["eth","ETH"],["xrp","XRP"]].forEach(function(k){var c=cryData.coins[k[0]];if(!c)return;
-      var d=mkEl("div","cc");d.appendChild(mkEl("span","ccS",k[1]));d.appendChild(mkEl("b",null,money(c.price)));
-      if(typeof c.chg24==="number")d.appendChild(mkEl("small",c.chg24>=0?"up":"dn",(c.chg24>=0?"+":"−")+Math.abs(c.chg24).toFixed(2)+"% 24h"));
-      b.appendChild(d)});
-    var t=new Date(cryData.asOf);b.appendChild(mkEl("p","ccN","Crypto updates every hour, around the clock. Last: "+t.toLocaleString([],{weekday:"short",hour:"numeric",minute:"2-digit"})+"."));
+    var sp=document.querySelector('.pane[data-pane="sectors"]');if(!sp)return;var b=$("pxBoard");
+    if(!b){b=mkEl("section","pxBoard");b.id="pxBoard"}var mr=$("miniRead");if(b.previousSibling!==mr)sp.insertBefore(b,mr?mr.nextSibling:sp.firstChild)
+    var Q=(tickQ&&tickQ.quotes)||{},M=(latData&&latData.metals2)||{},C=(cryData&&cryData.coins)||{},it=[],now=Date.now(),cOld=!cryData||now-new Date(cryData.asOf)>108e5;
+    [["SPY","S&P 500"],["QQQ","Nasdaq"],["DIA","Dow"],["IWM","Russell"]].forEach(function(k){var q=Q[k[0]];it.push([k[0]+" \u00b7 "+k[1],q&&q.price,q&&q.pct,q&&q.stale])});
+    [["gold","Gold /oz"],["silver","Silver /oz"]].forEach(function(k){var m=M[k[0]],ok=m&&m.src!=="etf";it.push([k[1],ok?m.price:null,ok?m.chg1:null])});
+    [["btc","Bitcoin"],["eth","Ethereum"],["xrp","XRP"]].forEach(function(k){var c=C[k[0]];it.push([k[1],c&&c.price,c&&c.chg24,cOld])});
+    b.textContent="";it.forEach(function(x){var d=mkEl("div");d.appendChild(mkEl("span",null,x[0]));d.appendChild(mkEl("b",null,typeof x[1]==="number"?money(x[1]):"\u2014"));
+      if(x[3])d.appendChild(mkEl("small","dn","delayed"));else if(typeof x[2]==="number")d.appendChild(mkEl("small",x[2]>=0?"up":"dn",(x[2]>=0?"+":"\u2212")+Math.abs(x[2]).toFixed(2)+"%"));b.appendChild(d)});
+    var t=tickQ&&tickQ.asOf?new Date(tickQ.asOf):null;b.appendChild(mkEl("p",null,"Index ETFs and metals: "+(t?t.toLocaleString([],{weekday:"short",hour:"numeric",minute:"2-digit"}):"\u2014")+" \u00b7 crypto 24h, hourly."));
   }
   var calDays=14;
   function paintCalendar(){
@@ -3104,13 +3109,13 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 
   /* metals card */
   var MET=[["gold","Gold"],["silver","Silver"],["platinum","Platinum"],["palladium","Palladium"]];
-  function paintMetals(){
+  function paintMetals(){paintCrypto();
     var b=$("metalsCard");if(!b)return;var M=latData&&latData.metals2;if(!M||!M.gold){b.hidden=true;return}b.hidden=false;b.textContent="";
     b.appendChild(mkEl("h3",null,"Precious metals"));
     var list=mkEl("div","metList");
     MET.forEach(function(k){var m=M[k[0]];if(!m)return;var r=mkEl("button","metRow");r.type="button";
-      var a=mkEl("div","metA");a.appendChild(mkEl("b",null,k[1]));a.appendChild(mkEl("small",null,m.src==="spot"?"Spot price":"Tracked with the "+m.sym+" ETF"));r.appendChild(a);
-      var pr=mkEl("div","metP");pr.appendChild(mkEl("b",null,"$"+fmtNum(m.price)));pr.appendChild(mkEl("small","metU",m.src==="spot"?"per oz":"per ETF share"));
+      var a=mkEl("div","metA");a.appendChild(mkEl("b",null,k[1]));a.appendChild(mkEl("small",null,m.src==="spot"?"Spot price":m.src==="futures"?"Futures, per oz":"Tracked with the "+m.sym+" ETF"));r.appendChild(a);
+      var pr=mkEl("div","metP");pr.appendChild(mkEl("b",null,"$"+fmtNum(m.price)));pr.appendChild(mkEl("small","metU",m.src!=="etf"?"per oz":"per ETF share"));
       if(typeof m.chg1==="number")pr.appendChild(mkEl("small",m.chg1>=0?"up":"dn",fmtP(m.chg1)+" day"));r.appendChild(pr);
       var ch=mkEl("div","lchips");levelInfo(m.price,m).slice(0,2).forEach(function(c){ch.appendChild(mkEl("span","lchip "+c.c,c.t))});
       if(typeof m.chg20==="number")ch.appendChild(mkEl("span","lchip",fmtP(m.chg20)+" 20d"));r.appendChild(ch);
@@ -3121,7 +3126,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       list.appendChild(r)});
     b.appendChild(list);
     var g=M.gold,s=M.silver,info=mkEl("div","metInfo");
-    if(g&&s&&g.src==="spot"&&s.src==="spot"){var ratio=g.price/s.price,d=mkEl("div");d.appendChild(mkEl("b",null,ratio.toFixed(1)));d.appendChild(mkEl("span",null,"Gold/silver ratio"));
+    if(g&&s&&g.src!=="etf"&&s.src!=="etf"){var ratio=g.price/s.price,d=mkEl("div");d.appendChild(mkEl("b",null,ratio.toFixed(1)));d.appendChild(mkEl("span",null,"Gold/silver ratio"));
       d.appendChild(mkEl("small",null,ratio>=80?"High: silver is cheap vs gold":ratio<=60?"Low: silver is pricey vs gold":"Middle of its usual range"));info.appendChild(d)}
     var mn=M.miners;if(mn&&typeof mn.vsGold20==="number"){var d2=mkEl("div");d2.appendChild(mkEl("b",null,(mn.vsGold20>=0?"+":"−")+Math.abs(mn.vsGold20).toFixed(1)+"%"));d2.appendChild(mkEl("span",null,"Miners (GDX) vs gold, 20 days"));
       d2.appendChild(mkEl("small",null,mn.vsGold20>=2?"Miners leading: confirms the move":mn.vsGold20<=-2?"Miners lagging: a warning sign":"Moving in step"));info.appendChild(d2)}
@@ -3331,7 +3336,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     if(r){var n=recapNode(r);L.push("");L.push("## This week on the clock");L.push(n.querySelector(".lsText").textContent);Array.prototype.forEach.call(n.querySelectorAll(".rcL"),function(x){if(!/Your calls|You didn/.test(x.textContent))L.push(x.textContent)})}
     var today=etYMD(),ev=(calData&&calData.events||[]).filter(function(e){return e.date>=today}).slice(0,10);
     if(ev.length){L.push("");L.push("## On the calendar");ev.forEach(function(e){L.push("- "+fmtDay(e.date)+": "+(e.kind==="earnings"?e.symbol+" earnings":e.title)+(e.time?" ("+e.time+")":""))})}
-    var M=latData&&latData.metals2;if(M&&M.gold){L.push("");L.push("## Metals");MET.forEach(function(k){var m=M[k[0]];if(m)L.push("- "+k[1]+": "+(m.src==="spot"?"$":"")+fmtNum(m.price)+(typeof m.chg20==="number"?" ("+fmtP(m.chg20)+" over 20 days)":""))})}
+    var M=latData&&latData.metals2;if(M&&M.gold){L.push("");L.push("## Metals");MET.forEach(function(k){var m=M[k[0]];if(m)L.push("- "+k[1]+": "+(m.src!=="etf"?"$":"")+fmtNum(m.price)+(typeof m.chg20==="number"?" ("+fmtP(m.chg20)+" over 20 days)":""))})}
     var Ls=lessonToday();L.push("");L.push("## Lesson of the day");L.push(Ls[0]+(Ls[1]==="The Owl"?"":" (idea from "+Ls[1]+")"));
   }
 
@@ -3632,7 +3637,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     track.style.animationDuration=Math.max(30,items.length*3.4)+"s";b.appendChild(track);
   }
   function paintTicker(){
-    renderTicker($("ticker"),tickItems());
+    renderTicker($("ticker"),tickItems());paintCrypto();
     renderTicker($("ticker2"),tickItems(typeof wlGet==="function"?wlGet():[]));
     var t=tickQ&&tickQ.asOf?new Date(tickQ.asOf):null,note=$("tickNote");
     if(note)note.textContent=t?(/[Oo]pen/.test(session().state)?"Live prices, refreshed about every 15 minutes. Last: ":"Last prices from ")+t.toLocaleString([],{weekday:"short",hour:"numeric",minute:"2-digit"})+". Tap SPY, QQQ, DIA or IWM for its chart.":"";
@@ -3810,6 +3815,21 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 
   /* 4.8 Vision tab (creator only): code lives in vision.js, loaded only for the creator */
   (function(){var b=document.getElementById("themeBtn"),D=document.documentElement;function ic(){b.textContent=D.dataset.theme==="dark"?"☀":"☾"}ic();b.addEventListener("click",function(){D.dataset.theme=D.dataset.theme==="dark"?"light":"dark";lsSet("oh_theme",D.dataset.theme);ic()})})();
+  /* 4.9.2 Profile = settings: look, alerts, access, then my stats */
+  function paintSettings(){
+    var rp=document.querySelector('.pane[data-pane="record"]');if(!rp)return;var b=$("setSec");
+    if(!b){b=mkEl("section","calSec setSec");b.id="setSec"}if(rp.firstChild!==b)rp.insertBefore(b,rp.firstChild);var gc=$("gradeCard"),pc=$("playCard2");if(gc&&b.nextSibling!==gc)rp.insertBefore(gc,b.nextSibling);if(pc)rp.insertBefore(pc,(gc||b).nextSibling);
+    var op=$("owlPick"),vb=$("voiceBtn");b.textContent="";var D=document.documentElement;
+    function row(lbl,opts){var r=mkEl("div","setRow");r.appendChild(mkEl("b",null,lbl));var g=mkEl("div","owlPick");opts.forEach(function(o){var x=mkEl("button","small",o[0]);x.type="button";x.setAttribute("aria-pressed",o[1]?"true":"false");x.addEventListener("click",function(){o[2]();paintSettings()});g.appendChild(x)});r.appendChild(g);b.appendChild(r)}
+    function th(t){D.dataset.theme=t;lsSet("oh_theme",t);var tb=$("themeBtn");if(tb)tb.textContent=t==="dark"?"\u2600":"\u263e"}
+    b.appendChild(mkEl("h3",null,"Look"));row("Theme",[["Dark",D.dataset.theme==="dark",function(){th("dark")}],["Light",D.dataset.theme!=="dark",function(){th("light")}]]);
+    if(op){var old=op.parentNode,r0=mkEl("div","setRow");r0.appendChild(mkEl("b",null,"Owl style"));r0.appendChild(op);if(vb)r0.appendChild(vb);b.appendChild(r0);if(old&&old!==r0&&old.parentNode===rp)old.remove()}
+    b.appendChild(mkEl("h3",null,"Alerts"));var ph=lsGet("oh_alertPh")!=="0",qt=lsGet("oh_quiet")==="1";
+    row("Phase-change alert",[["On",ph,function(){lsSet("oh_alertPh","1")}],["Off",!ph,function(){lsSet("oh_alertPh","0")}]]);
+    row("Owl pop-ups",[["On",!qt,function(){lsSet("oh_quiet","0")}],["Off",qt,function(){lsSet("oh_quiet","1")}]]);
+    b.appendChild(mkEl("h3",null,"Access"));var lv=isCreator()?"Creator":isOwner()?(tier()==="inner"?"Inner Circle":"Owner"):"Client";
+    var ar=mkEl("div","setRow");ar.appendChild(mkEl("b",null,"Your level: "+lv));var cb=mkEl("button","small","Enter or switch code");cb.type="button";cb.addEventListener("click",ownerTap);ar.appendChild(cb);b.appendChild(ar);
+  }
   function loadVision(){if(!isCreator())return;window.OHV={getJSON:getJSON,mkEl:mkEl,copy:copyCmd,sha:sha256,ctl:function(){return CONTROL}};if(window.paintVision){window.paintVision();return}var sc=document.createElement("script");sc.src="vision.js?v=4.8";document.head.appendChild(sc)}
   function copyCmd(t,btn){try{navigator.clipboard.writeText(t);btn.textContent="Copied \u2713"}catch(e){btn.textContent=t}}
   /* daily read card */
@@ -4532,7 +4552,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     if(!p||!p.models){b.appendChild(mkEl("p","rcL","Waiting for the paper robot."));return}
     var start=p.start,days=Math.max(0,Math.round((Date.now()-new Date(start+"T21:00:00Z").getTime())/864e5)),pub=new Date(start+"T12:00:00Z");pub.setMonth(pub.getMonth()+6);
     b.appendChild(mkEl("p","sub","$100,000 paper portfolios, live since "+start+" ("+days+" days). Only you see this. It goes public "+pub.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})+", the 6-month mark."));
-    var g=mkEl("div","recGrid");[["B","Owl B · needle's phase","#e0b25b"],["spy","SPY buy & hold","#8d9ac0"],["t3","Moderately aggressive","#5b8cff"]].forEach(function(x){var mo=p.models[x[0]];if(!mo)return;var c=mkEl("div","recCell");c.style.borderColor=x[2];
+    var g=mkEl("div","recGrid");[["B","Owl B · default plan","#e0b25b"],["t6","Conservative","#4fd1a5"],["t4","Moderate","#5b8cff"],["t2","Aggressive","#ff7b66"],["spy","SPY · benchmark","#8d9ac0"]].forEach(function(x){var mo=p.models[x[0]];if(!mo)return;var c=mkEl("div","recCell");c.style.borderColor=x[2];
       c.appendChild(mkEl("small",null,x[1]));c.appendChild(mkEl("b",(mo.ret||0)>=0?"up":"dn",((mo.ret||0)>=0?"+":"")+(mo.ret||0).toFixed(2)+"%"));c.appendChild(mkEl("small",null,"$"+Math.round(mo.nav||0).toLocaleString()+(mo.guardOn?" · guard ON":"")));g.appendChild(c)});b.appendChild(g);
     var B=p.models.B,Sp=p.models.spy;if(B&&Sp&&B.hist&&B.hist.length>2)b.appendChild(multiChart([{rows:Sp.hist,c:"#8d9ac0",n:"SPY"},{rows:B.hist,c:"#e0b25b",n:"Owl B"}]));
     else b.appendChild(mkEl("p","ccN","The chart fills in as days pass. Day 1 is flat by design: everyone starts at $100,000."));
@@ -4540,10 +4560,11 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   }
   /* ---- lesson grades on Profile ---- */
   function paintGrades(){
-    var rp=document.querySelector('.pane[data-pane="record"]');if(!rp)return;var b=$("gradeCard");if(!b){b=mkEl("section","calSec gradeCard");b.id="gradeCard";var rc=$("recordCard");rp.insertBefore(b,rc?rc.nextSibling:rp.firstChild)}
-    b.textContent="";b.appendChild(mkEl("h3",null,"Lesson grades"));var done=MODS.filter(function(m){return learnScore(m.id)!=null}).length,bad=MODS.filter(function(m){var s=learnScore(m.id);return s!=null&&s/quizN(m)>=.8}).length;
+    var rp=document.querySelector('.pane[data-pane="record"]');if(!rp)return;var b=$("gradeCard");if(!b){b=mkEl("section","calSec gradeCard");b.id="gradeCard";var rc=$("setSec")||$("recordCard");rp.insertBefore(b,rc?rc.nextSibling:rp.firstChild)}
+    b.textContent="";b.appendChild(mkEl("h3",null,"My stats \u00b7 lesson grades"));var done=MODS.filter(function(m){return learnScore(m.id)!=null}).length,bad=MODS.filter(function(m){var s=learnScore(m.id);return s!=null&&s/quizN(m)>=.8}).length;
     b.appendChild(mkEl("p","sub",done+" of "+MODS.length+" lessons taken · "+bad+" badge"+(bad===1?"":"s")+" earned (80% or better). Retake any lesson to raise your grade."));
-    var g=mkEl("div","gradeList");MODS.forEach(function(m){var s=learnScore(m.id),n=quizN(m),gr=gradeOf(s,n),r=mkEl("button","gradeRow"+(gr?" g"+gr:""));r.type="button";
+    if(!done){var go=mkEl("button","small","Take your first lesson in Learn \u203a");go.type="button";go.addEventListener("click",function(){location.hash="#letter"});b.appendChild(go);return}
+    var g=mkEl("div","gradeList");MODS.forEach(function(m){var s=learnScore(m.id),n=quizN(m),gr=gradeOf(s,n),r=mkEl("button","gradeRow"+(gr?" g"+gr:""));if(s==null)return;r.type="button";
       r.appendChild(mkEl("span","grL",gr||"–"));var tx=mkEl("div");tx.appendChild(mkEl("b",null,m.t));tx.appendChild(mkEl("small",null,s==null?"Not taken yet":"Best "+s+"/"+n+(s/n>=.8?" · 🏅 badge":"")));r.appendChild(tx);
       r.addEventListener("click",function(){openLesson(m.id)});g.appendChild(r)});b.appendChild(g)}
   /* ---- charts for lessons ---- */

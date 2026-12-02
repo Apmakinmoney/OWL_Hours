@@ -39,3 +39,4 @@ header h1{font-size:40px}
 .sheetCard{max-width:620px}
 .tourCard{bottom:auto;top:84px}
 .owlTop .owlBubble{left:0;top:100%;margin:8px 0 0;z-index:60}
+#pxBoard{grid-template-columns:repeat(9,minmax(0,1fr));grid-column:1 / -1}

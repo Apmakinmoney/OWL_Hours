@@ -107,11 +107,33 @@ def r2(x):
     return None if x is None else round(x, 2)
 
 
+FUTURES = {"gold": "GC=F", "silver": "SI=F", "platinum": "PL=F", "palladium": "PA=F"}
+
+
+def yahoo_daily(sym):
+    """Daily bars from Yahoo (works on GitHub runners). Used when Twelve Data's free plan has no spot price."""
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=1y&interval=1d"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (OwlHours daily robot)"})
+        r = json.loads(urllib.request.urlopen(req, timeout=20).read())["chart"]["result"][0]
+        q = r["indicators"]["quote"][0]
+        rows = [{"date": datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d"), "open": o, "high": h, "low": l, "close": c}
+                for t, o, h, l, c in zip(r["timestamp"], q["open"], q["high"], q["low"], q["close"]) if c is not None]
+        return rows or None
+    except Exception as e:
+        print(f"warning: {sym} futures: {e}", file=sys.stderr)
+        return None
+
+
 def metals_card(hist):
     card = {}
     for key, etf in CFG["metals"].items():
         spot = CFG.get("spot", {}).get(key)
-        rows, src, sym = (hist.get(spot), "spot", spot) if spot and hist.get(spot) else (hist.get(etf), "etf", etf)
+        if spot and hist.get(spot):
+            rows, src, sym = hist.get(spot), "spot", spot
+        else:   # 4.9.2: never show the ETF share price as the metal price; use front-month futures (per oz) instead
+            fut = yahoo_daily(FUTURES[key]) if key in FUTURES else None
+            rows, src, sym = (fut, "futures", FUTURES[key]) if fut else (hist.get(etf), "etf", etf)
         if not rows:
             continue
         closes = [r["close"] for r in rows]

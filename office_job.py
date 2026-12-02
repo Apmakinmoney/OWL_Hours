@@ -132,7 +132,7 @@ def risk_desk():
         rows.append({"id": k, "name": v.get("name", k), "nav": round(nav), "ret": v.get("ret"), "dd": round(dd, 2), "guard": bool(v.get("guardOn"))})
         if dd <= -8: warn.append(f"{v.get('name', k)} is {dd:.1f}% below its high")
         if v.get("guardOn"): warn.append(f"{v.get('name', k)}: drawdown guard is ON (in cash)")
-    line = (f"Since {p.get('start')}: " + ", ".join(f"{r['name'].split(':')[0]} {r['ret']:+.2f}%" for r in rows if r["id"] in ("spy", "B", "t3") and r.get("ret") is not None)) if rows else "No paper portfolios yet."
+    line = (f"Since {p.get('start')}: " + ", ".join(f"{r['name'].split(':')[0]} {r['ret']:+.2f}%" for r in rows if r["id"] in ("B", "t6", "t4", "t2", "spy") and r.get("ret") is not None)) if rows else "No paper portfolios yet."
     return {"asOf": iso(), "line": line, "rows": rows, "warn": warn}
 
 

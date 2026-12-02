@@ -11,7 +11,7 @@ import sys, os, json, time, threading, functools, http.server, socketserver
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), ".."))
-MAX_HTML_KB = 400  # fail if index.html grows past this (4.0 target keeps it well under)
+MAX_HTML_KB = 425  # 4.9.2: raised from 400 for the prices board + Profile; HQ office code is the next candidate to lazy-load
 IGNORE = ("Failed to load resource", "net::ERR", "favicon", "ServiceWorker", "service worker")
 
 

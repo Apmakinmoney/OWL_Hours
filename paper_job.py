@@ -38,17 +38,13 @@ def models(z, m, ang, cl):
         for share, ws in parts:
             for k, x in ws.items(): w[k] = w.get(k, 0) + share * x
         return w
+    # 4.9.2 (CEO): 3 plans + Owl B. Owl B is the default client plan; SPY stays as the benchmark.
     return {
-        "spy": ("SPY buy and hold", None, {"SPY": 1.0}),
-        "A": ("Owl A: top 3 strongest", None, A), "B": ("Owl B: needle's phase", None, B), "C": ("Owl C: defensive switch", None, C),
-        "t1": ("Highest risk", None, A2), "t2": ("Aggressive", None, A),
-        "t3": ("Moderately aggressive", 0.20, mix([(0.8, A), (0.2, {"AGG": 1})])),
-        "t4": ("Moderate", 0.15, mix([(0.6, A), (0.3, {"AGG": 1}), (0.1, {"GLD": 1})])),
-        "t5": ("Conservatively moderate", 0.12, mix([(0.45, A), (0.35, {"AGG": 1}), (0.1, {"SHY": 1}), (0.1, {"GLD": 1})])),
+        "spy": ("SPY buy and hold (benchmark)", None, {"SPY": 1.0}),
+        "B": ("Owl B: default client plan", None, B),
         "t6": ("Conservative", 0.08, mix([(0.3, A), (0.4, {"AGG": 1}), (0.2, {"SHY": 1}), (0.1, {"GLD": 1})])),
-        "t7": ("Retirement income", 0.10, mix([(0.15, C), (0.4, {"AGG": 1}), (0.1, {"SHY": 1}), (0.35, {"SCHD": 0.5, "VIG": 0.5})])),
-        "h1": ("Clock-steered metals mix", None, {"GLD": g, "SLV": sv, "GDX": mi}),
-        "h2": ("Metals core + miners switch", None, {"GLD": 0.6, "SLV": 0.3, ("GDX" if z.get("GOLD", 0) > 0 else "SHY"): 0.1}),
+        "t4": ("Moderate", 0.15, mix([(0.6, A), (0.3, {"AGG": 1}), (0.1, {"GLD": 1})])),
+        "t2": ("Aggressive", None, A),
     }
 
 

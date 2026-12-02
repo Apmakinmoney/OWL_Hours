@@ -2,6 +2,35 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.2",
+   "date": "2026-12-02",
+   "status": "shipped",
+   "title": "Drop 1: prices board on Sectors, 3 plans + Owl B, Profile = settings, silver fixed, morning-brief positioning",
+   "what": [
+    "Prices board at the top of Sectors: SPY, QQQ, DIA, IWM, gold and silver per oz, Bitcoin, Ethereum, XRP. A stale feed shows 'delayed' or a dash, never a wrong number.",
+    "Silver fix: the app showed the SLV fund price ($39) as the silver price; it now uses front-month futures per oz when the spot feed is unavailable (same for platinum and palladium).",
+    "Paper plans cut from 13 to Conservative, Moderate, Aggressive and Owl B (the default client plan), with SPY as the benchmark. Old history saved in paper_archive.json.",
+    "Profile is now settings: look (theme, owl style, voice), alerts (phase-change alert, owl pop-ups), access (your level, enter or switch code), then my stats. Lessons live in Learn only.",
+    "Morning brief adds a Positioning section: top 2 short, mid and long-term ideas, saved to arcos/positioning.json for scoring."
+   ],
+   "why": "CEO interface review, Dec 1-2 2026.",
+   "files": [
+    "index.html",
+    "desktop.css",
+    "daily_job.py",
+    "paper_job.py",
+    "paper.json",
+    "paper_archive.json",
+    "office_job.py",
+    "tests/robot_tester.py",
+    "sw.js"
+   ],
+   "areas": [
+    "app",
+    "robots"
+   ]
+  },
+  {
    "id": "4.9.1",
    "date": "2026-12-01",
    "status": "shipped",
