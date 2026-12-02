@@ -54,7 +54,8 @@
    "weak": [
     "11:45 ARCOS run FAILED: usage limit reached (17:45 UTC)",
     "Evening report and daily review both fired at 6:11 PM CT (86 / 71 min late)",
-    "5 open CEO inbox tasks for the Quant lab"
+    "5 open CEO inbox tasks for the Quant lab",
+    "Catch-up fire 6:14 PM CT: the 5 PM review did NOT fail; it fired 71 min late (6:11 PM) and posted at 6:14. Only usage-limit failure today: ARCOS 11:45 trading run. 8:45 run, 12:50 close-out, morning brief, evening report: OK. Item 6 daily-read fix partly shipped in b81ed92 (late cron window)."
    ]
   }
  },
@@ -124,5 +125,6 @@
    "status": "awaiting CEO"
   }
  ],
- "picks": null
+ "picks": null,
+ "ops_note": "Catch-up fire 6:14 PM CT: the 5 PM review did NOT fail; it fired 71 min late (6:11 PM) and posted at 6:14. Only usage-limit failure today: ARCOS 11:45 trading run. 8:45 run, 12:50 close-out, morning brief, evening report: OK. Item 6 daily-read fix partly shipped in b81ed92 (late cron window)."
 }
