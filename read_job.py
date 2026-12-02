@@ -95,8 +95,13 @@ def email(read):
 def main(now=None, send=True):
     now = now or datetime.now(timezone.utc)
     local = now.astimezone(ZoneInfo("America/Chicago"))
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and local.hour != 7:
-        print("Not 7 am Central yet (daylight-saving duplicate run); skipping.", flush=True); return 0
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        # GitHub often starts scheduled runs 1-2 hours late, so accept 7-11 am Central;
+        # the second (daylight-saving duplicate) run skips once today's read is written.
+        if not 7 <= local.hour < 11:
+            print("Outside the 7-11 am Central window; skipping.", flush=True); return 0
+        if (load("dailyread.json", {}) or {}).get("date") == local.strftime("%Y-%m-%d"):
+            print("Today's read is already written (duplicate run); skipping.", flush=True); return 0
     read = build(now)
     if not read: print("No clock read available.", flush=True); return 0
     old = load("dailyread.json", {})
