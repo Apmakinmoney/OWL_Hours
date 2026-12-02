@@ -81,6 +81,7 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 
 ## Paper tests (NOT live - do not trade these)
 - v1.2: Take profit +35% (live is +30%); everything else unchanged (paper since 2026-12-03)
+- v1.3: ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break (paper since None)
 
 ## How rules change
 One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live.
