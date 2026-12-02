@@ -2,6 +2,28 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.8.1",
+   "date": "2026-12-01",
+   "status": "shipped",
+   "title": "Code required every time the app opens",
+   "what": [
+    "Owner, Inner Circle and Creator unlocks last only until the app is closed.",
+    "Tapping the owl 7 times always shows the code box, so you can switch codes; a Modes link appears when already unlocked.",
+    "Prime Suite masks dollar amounts unless the creator unlocked this session."
+   ],
+   "why": "CEO: always type the code; fixes being stuck on the partner code.",
+   "files": [
+    "index.html",
+    "sw.js",
+    "prime/live.js",
+    "prime/forecast.html"
+   ],
+   "areas": [
+    "app",
+    "security"
+   ]
+  },
+  {
    "id": "4.8",
    "date": "2026-12-01",
    "status": "shipped",

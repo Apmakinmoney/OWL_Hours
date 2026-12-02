@@ -17,7 +17,7 @@
     return m < 60 ? m + "m ago" : m < 1440 ? Math.round(m / 60) + "h ago" : Math.round(m / 1440) + "d ago";
   }
   // 4.7: Inner Circle sees ARCOS calls and results in percent only, never dollar amounts or account details
-  var INNER = (function () { try { var m = localStorage.getItem("oh_mode"); return (m === "owner" || m === "eng") && localStorage.getItem("oh_tier") !== "creator"; } catch (e) { return false; } })();
+  var INNER = (function () { try { var m = localStorage.getItem("oh_mode"); return !((m==="owner"||m==="eng")&&localStorage.getItem("oh_tier")==="creator"&&sessionStorage.getItem("oh_unl")==="1"); } catch (e) { return false; } })();
   function money(v) { return INNER ? "$ \u2022\u2022\u2022" : "$" + Number(v).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   function set(id, txt) { var e = $(id); if (e) e.textContent = txt; }
 
