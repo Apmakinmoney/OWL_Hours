@@ -2,13 +2,17 @@ name: Refresh quotes
 
 on:
   schedule:
-    # Every 5 minutes (GitHub minimum), 13:00-21:59 UTC, Monday to Friday. This covers US market hours in both
-    # summer and winter time. GitHub treats schedules as best effort, so runs can arrive a few minutes late.
-    - cron: "*/5 13-21 * * 1-5"
+    # 4.9.4: one long run per half-session instead of a 5-minute schedule (GitHub was dropping most of those).
+    # quotes_loop.py refreshes every 5 minutes from 8:15 am to 3:05 pm Central; extra starts cover winter/summer
+    # time and GitHub's late starts, and the concurrency group queues them so only one runs at a time.
+    - cron: "20 13,14 * * 1-5"
+    - cron: "50 16,17,18 * * 1-5"
   workflow_dispatch:   # lets you press "Run workflow" to test
 
 permissions:
   contents: write
+
+concurrency: { group: quinn-quotes, cancel-in-progress: false }
 
 jobs:
   refresh:
@@ -22,11 +26,8 @@ jobs:
         if: steps.ctl.outputs.off != '1'
         with:
           python-version: "3.12"
-      - name: Fetch quotes
+      - name: Refresh quotes every 5 minutes through the session
         if: steps.ctl.outputs.off != '1'
-        run: python fetch_quotes.py
+        run: python quotes_loop.py
         env:
           FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
-      - name: Save quotes.json
-        if: steps.ctl.outputs.off != '1'
-        run: bash .github/push.sh "Update quotes" quotes.json

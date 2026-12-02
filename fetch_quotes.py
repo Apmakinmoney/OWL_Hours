@@ -22,7 +22,7 @@ WATCH = [s for s in dict.fromkeys(CFG.get("featured", []) + CFG.get("universe", 
 BENCH = CFG.get("benchmark", "SPY")
 OUT = os.path.join(HERE, "quotes.json")
 KEY = os.environ.get("FINNHUB_API_KEY", "")
-TRAIL_MAX = 60
+TRAIL_MAX = 90
 
 
 def fetch(symbol, opener=urllib.request.urlopen):

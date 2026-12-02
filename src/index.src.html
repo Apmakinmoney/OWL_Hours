@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="4.9.3";
+window.OWL_VERSION="4.9.4";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -715,7 +715,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <div class="wrap">
   <header>
     <div class="hdrL"><div class="owlTop owlWrap" id="owlTop"></div><div>
-      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.9.3</span></div>
+      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.9.4</span></div>
       <p>Read the market like a clock. Set where each sector is heading and the needle swings to the hour the market is keeping: dawn, midday, dusk, or night. Every snapshot you save leaves a mark on the wheel.</p>
     </div></div>
     <div class="hdrR"><div class="dayline" id="dayCount"></div><button type="button" id="themeBtn" class="themeBtn" aria-label="Light or dark mode"></button></div>
@@ -2468,7 +2468,13 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     });
     return any?out:null;
   }
-  function getJSON(u){return fetch(u+"?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})}
+  function getJSON(u){
+    var f=function(x){return fetch(x+"?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()})};
+    if(u!=="quotes.json")return f(u);
+    /* 4.9.4: Quinn pushes prices every 5 min to the quotes branch; use whichever copy is newer */
+    var a=f(u),b=f("https://raw.githubusercontent.com/Apmakinmoney/OWL_Hours/quotes/quotes.json").catch(function(){return null});
+    return Promise.all([a.catch(function(){return null}),b]).then(function(r){var x=r[0],y=r[1];if(!x&&!y)throw new Error("quotes");return !y?x:!x?y:(Date.parse(y.asOf)>Date.parse(x.asOf)?y:x)});
+  }
   function setView(v,quiet){
     if(v==="market"&&!market)v=(owlCall?"owl":"mine");if(v==="owl"&&!owlCall)v="market";if(v==="mine"&&typeof playing==="function"&&!playing())v=owlCall?"owl":"market";
     view=v;lsSet("oh_view",v);

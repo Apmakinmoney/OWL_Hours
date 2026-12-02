@@ -2,6 +2,30 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.4",
+   "date": "2026-12-02",
+   "status": "shipped",
+   "title": "Quinn prices every 5 minutes all session; no more false 'late' flags",
+   "what": [
+    "GitHub was dropping most of Quinn's 5-minute runs (prices landed about every 2 hours). Quinn now runs one long job per half-session and refreshes every 5 minutes from 8:15 am to 3:05 pm CT.",
+    "Fresh prices go to a separate 'quotes' branch (no website rebuilds); the app reads whichever copy is newer. Main still gets quotes.json every 30 minutes for the robots.",
+    "The office report now judges Quinn and Wren by their real schedules, so they aren't called late overnight or before the daily read is due."
+   ],
+   "why": "CEO: why are Wren and Quinn always late?",
+   "files": [
+    "quotes_loop.py",
+    ".github/workflows/quotes.yml",
+    "fetch_quotes.py",
+    "office_job.py",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "robots",
+    "app"
+   ]
+  },
+  {
    "id": "4.9.3",
    "date": "2026-12-02",
    "status": "shipped",

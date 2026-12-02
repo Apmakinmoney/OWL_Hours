@@ -49,12 +49,40 @@ ROBOTS = [  # file, person, job, normal max age (hours)
     ("rotation.json", "Rotation", "S&P 500 money flow", 26)]
 
 
+def last_weekday(l, back=0):
+    d = l - timedelta(days=back)
+    while d.weekday() >= 5:
+        d -= timedelta(days=1)
+    return d
+
+
+def scheduled_limit(name):
+    """4.9.4: judge Quinn and Wren by their real schedules, so they aren't called late overnight or before they're due.
+    Quinn (prices): every 5 minutes 8:15 am-3:05 pm CT on weekdays; outside that, fresh means 'updated after the last close'.
+    Wren (daily read): due by 11 am CT on weekdays; before that, yesterday's read is still the current one."""
+    l = NOW.astimezone(CT)
+    if name == "Quinn":
+        if l.weekday() < 5 and l.replace(hour=8, minute=45) <= l <= l.replace(hour=15, minute=10):
+            return 0.5
+        day = l if (l.weekday() < 5 and l >= l.replace(hour=15, minute=10)) else last_weekday(l, 1 if l.weekday() < 5 else 0)
+        close = day.replace(hour=14, minute=55, second=0, microsecond=0)
+        return (l - close).total_seconds() / 3600
+    if name == "Wren":
+        due = l if (l.weekday() < 5 and l.hour >= 11) else last_weekday(l, 1 if l.weekday() < 5 else 0)
+        due = due.replace(hour=7, minute=0, second=0, microsecond=0)
+        return (l - due).total_seconds() / 3600 + 0.5
+    return None
+
+
 def robots():
     out = []
     for f, n, job, mx in ROBOTS:
         d = load(f)
         a = age_h((d or {}).get("asOf") or (d or {}).get("date") or "") if d else None
         lim = mx + (72 if weekendish() and mx < 100 else 0)
+        sched = scheduled_limit(n)
+        if sched is not None:
+            lim = round(sched, 1)
         warns = len((d or {}).get("warnings") or [])
         ok = d is not None and a is not None and a <= lim
         note = "no file yet" if d is None else (f"{a:.0f}h old (limit {lim}h)" if not ok else f"fresh, {a:.1f}h old") + (f", {warns} warnings" if warns else "")
