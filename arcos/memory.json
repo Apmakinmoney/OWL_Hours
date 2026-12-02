@@ -63,6 +63,24 @@
    "trade_id": "E002",
    "source": "ARCOS review",
    "lesson": "Volume spike AT a level can be absorption, not rejection: wait one bar for direction, and the ticker's own big prints (SPY 739C 12/7 $291K ask) beat a weak delta drift."
+  },
+  {
+   "date": "2026-12-02",
+   "trade_id": "P002",
+   "version": "v1.1 (paper)",
+   "source": "ARCOS paper book",
+   "setup": "QQQ 12/02 663P 0DTE: heavy level 668 lost + failed retest 667.4 + VWAP rejection, flow-lead (QQQ dir delta -805K to -1.2M, 0DTE put sweeps ~$1.4M)",
+   "result": "1.26 -> 1.64 at the +30% TP (09:22 CT), +$38; contract peaked 1.805 (+43%).",
+   "lesson": "The one ARCOS win so far was a RETEST entry at a lost heavy level with own-ticker flow leading, the opposite of the failed first-break entries (T001/P001/E001). It also ran past +30%: under v1.2 (+35% = 1.70) it would have paid +$44. Data point for the v1.2 paper test."
+  },
+  {
+   "date": "2026-12-02",
+   "trade_id": "ENGINE",
+   "version": "v1.1",
+   "source": "Quant lab backtest",
+   "setup": "First engine backtest: price-only proxy of the live rules, 197 days SPY/QQQ 5-min, BS-priced 0DTE",
+   "result": "265 trades, 60% win, avg win +24% vs avg loss -52%, expectancy -5.7%/trade after costs, PF 0.72. Today's sim also stopped out (QQQ 660P, 09:25 -> 09:40, -51%), same as the real T002.",
+   "lesson": "Without flow confirm, ARCOS's triggers lose: the -50% stop is twice the size of the average win (+30% TP / +10% trail floor). Edge must come from entry quality: first-break ORB entries averaged -5.3%/trade (108 trades) while ORB RETEST entries averaged +5.0%/trade (65 trades), the only positive trigger besides PDH breaks (+2.6%)."
   }
  ]
 }

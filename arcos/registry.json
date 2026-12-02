@@ -173,9 +173,152 @@
    "source": "CEO request, Dec 2 2026 (test on paper first, then decide)",
    "paper_start": "2026-12-03",
    "paper_days_done": 0,
-   "metrics": {},
-   "validation": {},
-   "notes": "Shadow-traded by every ARCOS run and the 12:50 close-out: same entries as live, exit at +35% instead of +30%. Compare live vs v1.2 on the same trades after gates.paper_days; Adam brings the result to the CEO to approve or deny."
+   "metrics": {
+    "live": {
+     "trades": 265,
+     "win_rate": 60.4,
+     "avg_win_pct": 24.4,
+     "avg_loss_pct": -51.6,
+     "expectancy_pct": -5.69,
+     "profit_factor": 0.72,
+     "sharpe_daily_ann": -2.88,
+     "max_dd_pct": -167.5
+    },
+    "candidate": {
+     "trades": 264,
+     "win_rate": 59.8,
+     "avg_win_pct": 26.1,
+     "avg_loss_pct": -51.6,
+     "expectancy_pct": -5.12,
+     "profit_factor": 0.75,
+     "sharpe_daily_ann": -2.51,
+     "max_dd_pct": -157.2
+    }
+   },
+   "validation": {
+    "oos": {
+     "split": "2026-09-10",
+     "live": {
+      "trades": 79,
+      "win_rate": 54.4,
+      "avg_win_pct": 25.5,
+      "avg_loss_pct": -51.5,
+      "expectancy_pct": -9.61,
+      "profit_factor": 0.59,
+      "sharpe_daily_ann": -4.81,
+      "max_dd_pct": -78.9
+     },
+     "candidate": {
+      "trades": 79,
+      "win_rate": 54.4,
+      "avg_win_pct": 28.8,
+      "avg_loss_pct": -51.5,
+      "expectancy_pct": -7.8,
+      "profit_factor": 0.67,
+      "sharpe_daily_ann": -3.66,
+      "max_dd_pct": -67.0
+     },
+     "pass": true
+    },
+    "walk_forward": {
+     "windows": 5,
+     "candidate_wins": 4,
+     "pass": true
+    },
+    "monte_carlo": {
+     "shuffles": 1000,
+     "live_dd_p5": -194.5,
+     "cand_dd_p5": -183.8,
+     "pass": true
+    },
+    "gates_all_pass": true,
+    "run": "2026-12-02",
+    "sample": {
+     "from": "2026-02-24",
+     "to": "2026-12-02",
+     "days": 196
+    },
+    "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)"
+   },
+   "notes": "Shadow-traded by every ARCOS run and the 12:50 close-out: same entries as live, exit at +35% instead of +30%. Compare live vs v1.2 on the same trades after gates.paper_days; Adam brings the result to the CEO to approve or deny. | Engine 2026-12-02: backtest (197 days, BS-priced proxy) passes all gates vs live: exp -5.12% vs -5.69%/trade, PF 0.75 vs 0.72, OOS ✅ WF 4/5 ✅ MC ✅. Edge is small (+0.6 pt/trade) and both are negative in absolute terms on the price-only proxy. Real tell from today: paper P002 peaked 1.805 (+43%), so +35% (1.70) would have filled: +$44 vs +$38."
+  },
+  {
+   "id": "v1.3",
+   "parent": "v1.1",
+   "change": "ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break",
+   "hypothesis": "ARCOS's ORB losses (T001, P001, E001) came from buying the extension at the first break; the CEO's winners enter at a defended level. Waiting for the retest should cut failed-breakout stop-outs.",
+   "status": "research",
+   "source": "Quant lab (Felix/Noor), Dec 2 2026; matches the Architect item the CEO picked A ('Retest-only ORB entries')",
+   "paper_start": null,
+   "paper_days_done": 0,
+   "metrics": {
+    "live": {
+     "trades": 265,
+     "win_rate": 60.4,
+     "avg_win_pct": 24.4,
+     "avg_loss_pct": -51.6,
+     "expectancy_pct": -5.69,
+     "profit_factor": 0.72,
+     "sharpe_daily_ann": -2.88,
+     "max_dd_pct": -167.5
+    },
+    "candidate": {
+     "trades": 261,
+     "win_rate": 63.6,
+     "avg_win_pct": 24.1,
+     "avg_loss_pct": -51.6,
+     "expectancy_pct": -3.44,
+     "profit_factor": 0.82,
+     "sharpe_daily_ann": -1.67,
+     "max_dd_pct": -104.6
+    }
+   },
+   "validation": {
+    "oos": {
+     "split": "2026-09-10",
+     "live": {
+      "trades": 79,
+      "win_rate": 54.4,
+      "avg_win_pct": 25.5,
+      "avg_loss_pct": -51.5,
+      "expectancy_pct": -9.61,
+      "profit_factor": 0.59,
+      "sharpe_daily_ann": -4.81,
+      "max_dd_pct": -78.9
+     },
+     "candidate": {
+      "trades": 76,
+      "win_rate": 63.2,
+      "avg_win_pct": 23.2,
+      "avg_loss_pct": -51.5,
+      "expectancy_pct": -4.28,
+      "profit_factor": 0.77,
+      "sharpe_daily_ann": -2.0,
+      "max_dd_pct": -38.6
+     },
+     "pass": true
+    },
+    "walk_forward": {
+     "windows": 5,
+     "candidate_wins": 4,
+     "pass": true
+    },
+    "monte_carlo": {
+     "shuffles": 1000,
+     "live_dd_p5": -194.5,
+     "cand_dd_p5": -145.7,
+     "pass": true
+    },
+    "gates_all_pass": true,
+    "run": "2026-12-02",
+    "sample": {
+     "from": "2026-02-24",
+     "to": "2026-12-02",
+     "days": 196
+    },
+    "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)"
+   },
+   "notes": "Passed all backtest gates on 2026-12-02 (exp -3.44% vs -5.69%/trade, PF 0.82 vs 0.72, max DD -105 vs -168 pts, OOS ✅ WF 4/5 ✅ MC ✅). Held in research because v1.2 holds the only paper slot (max 1); moves to paper when v1.2 finishes. Caution: still negative expectancy on the price-only proxy (no flow/Level-2 confirm modelled); Tara wants a second look with real option prints before paper. Tara review: 0 look-ahead mismatches (signals identical when future bars are truncated), half days + FOMC days skipped, SPY/QQQ only (no survivorship). By trigger: ORB retest +5.0%/trade (65) vs live first-break ORB -5.3% (108)."
   }
  ],
  "gates": {
@@ -191,5 +334,11 @@
   "costs": "option round trip: half the bid-ask spread each side + $0.03/contract fees; 1-tick slippage on stops",
   "paper_days": 10,
   "one_change_per_version": true
+ },
+ "engine": {
+  "last_run": "2026-12-02",
+  "code": "arcos/engine/backtest.py",
+  "results": "arcos/engine/results.json",
+  "data": "arcos/data/ (SPY/QQQ 5-min since 2026-02-23 + daily)"
  }
 }

@@ -27,13 +27,16 @@
   },
   {
    "id": "ceo-20261130-1705",
-   "status": "new",
+   "status": "done",
    "route": "Quant lab",
    "text": "CEO (4.5 Rotation Clock): Quant lab, test and bring me the winners for approval: (1) clock weighting today/20-day (now 20/80) vs 50/50, 10/90 and others; (2) ARCOS clarity sit-out bar (now 15%) vs 10%/25%; (3) the clock as an ARCOS direction filter vs tiebreaker vs no filter; (4) whether blending Unusual Whales sector flow (rotation_flow.json) into the needle improves it. Use rotation.json and history.json. Kronos: now 30-minute forecasts; verdict after 40 scored calls.",
    "at": "2026-11-30T23:05:00+00:00",
    "channel": "claude-chat",
    "type": "task",
-   "assignee": "Iris"
+   "assignee": "Iris",
+   "answeredBy": "Iris",
+   "answeredAt": "2026-12-02T21:30:57+00:00",
+   "answer": "Partial result, (2) tested; (1),(3),(4) queued. (2) Clarity sit-out bar on the live v1.1 rules, 93 days with a prior-day clarity reading (Jul 22-Dec 2), BS-priced 0DTE proxy: none/10% = 120 trades, exp -11.5%/trade, PF 0.52; 15% = 118 trades, -10.8%, PF 0.54; 25% = 89 trades, -11.7%, PF 0.52. The bar barely matters: 15% is marginally best, 25% only cuts trades. No candidate. (3) You turned the clock filter off on Dec 2, so the engine baseline already runs with no clock filter; a filter-vs-tiebreaker test needs a clock lean history, queued. (1) 20/80 vs 50/50 vs 10/90 weighting and (4) blending rotation_flow.json need the needle recomputed per day; rotation_flow.json has too little history yet. Next engine runs. Details: arcos/engine/study_clarity.json."
   },
   {
    "id": "ceo-20261130-1725",
@@ -69,7 +72,7 @@
    "type": "task",
    "route": "Quant lab",
    "assignee": "Iris",
-   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet \u2014 equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days \u2014 where did he win and ARCOS sit out or lose, and why \u2014 and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
+   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet — equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days — where did he win and ARCOS sit out or lose, and why — and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
   },
   {
    "id": "vision-V-20261202-1",
