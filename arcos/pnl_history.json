@@ -1,1 +1,13 @@
-{"note":"Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.","days":[]}
+{
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "days": [
+  {
+   "date": "2026-12-01",
+   "real_day": -46.05,
+   "real_value": 53.95,
+   "paper_day": -268.0,
+   "paper_value": 732.0,
+   "creator_day": 45.0
+  }
+ ]
+}
