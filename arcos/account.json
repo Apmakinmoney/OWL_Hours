@@ -1,7 +1,7 @@
 {
  "note": "ARCOS account snapshot for the Prime Suite. Written by Adam's runs (read-only Robinhood). Account shown masked only.",
  "account": "••7123",
- "asOf": "2026-12-02T17:04:00+00:00",
+ "asOf": "2026-12-02T17:47:11Z",
  "value": 72.87,
  "cash": 72.87,
  "dayPnl": -41.0,
@@ -43,5 +43,6 @@
   "wins": 2,
   "losses": 0,
   "pnl": 47.96
- }
+ },
+ "vol": "NORMAL"
 }

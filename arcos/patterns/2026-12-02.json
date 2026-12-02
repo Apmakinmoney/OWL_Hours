@@ -1,0 +1,26 @@
+[
+ {
+  "time": "11:46 CT",
+  "symbol": "AMD",
+  "sector": "SEMI",
+  "pattern": "relative strength vs sector + ask-side calls",
+  "numbers": "AMD -0.44% vs SMH -1.67% (+1.2 rel); 12/04 465C $450K ascending fill, 12/31 555C $576K ask",
+  "price": 461.65
+ },
+ {
+  "time": "11:46 CT",
+  "symbol": "SPX",
+  "sector": "INDEX",
+  "pattern": "0DTE call buying at the 740 pin",
+  "numbers": "SPXW 12/02 7415C/7420C ~$560K ask-side, vol/OI >80x; SPY 740.39 at 740 call wall",
+  "price": 740.39
+ },
+ {
+  "time": "11:46 CT",
+  "symbol": "AMZN",
+  "sector": "DISC",
+  "pattern": "PDH break failed (watchlist W261201-1)",
+  "numbers": "high 267 then back to 262.45 < 262.96 PDH; long-dated calls still bought (Jun 300C $936K)",
+  "price": 262.45
+ }
+]
