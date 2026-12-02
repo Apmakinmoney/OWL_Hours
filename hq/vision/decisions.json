@@ -36,6 +36,14 @@
    "why": "20% direction hit over 20 forecasts",
    "risk": "None material",
    "status": "awaiting CEO"
+  },
+  {
+   "id": "CEO-Q-20261201-PS",
+   "date": "2026-12-01",
+   "memo": "CEO question",
+   "change": "CEO asks the Architect: what should the Prime Suite (Hub, Neural Core, Human Form, ARCOS Desk) become? Keep, merge or cut each screen, judged by what a real fund's command desk needs. ARCOS Prime's draft: Hub becomes the desktop Command view, ARCOS Desk stays as the live trading screen (3 P&L buckets), Neural Core and Human Form are cut or kept only as visuals.",
+   "why": "CEO doesn't use the Prime Suite today and wants advice before Drop 2 of the interface rebuild.",
+   "status": "question for Architect: answer in the next memo"
   }
  ]
 }
