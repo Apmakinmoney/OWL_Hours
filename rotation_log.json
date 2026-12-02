@@ -86,6 +86,21 @@
     "REIT",
     "STPL"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "time": "10:24",
+   "next": null,
+   "in": [
+    "ENGY",
+    "HLTH",
+    "UTIL"
+   ],
+   "out": [
+    "SEMI",
+    "CYB",
+    "TECH"
+   ]
   }
  ],
  "summary": {
