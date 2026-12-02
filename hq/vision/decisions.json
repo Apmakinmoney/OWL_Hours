@@ -1,0 +1,41 @@
+{
+ "note": "Architect decision log. Status: awaiting CEO / approved / testing / denied.",
+ "items": [
+  {
+   "id": "V-20261202-1",
+   "date": "2026-12-02",
+   "memo": "midweek",
+   "change": "Retest-only ORB entries + no entry until 15 min after any data release",
+   "why": "Same 9:00 ORB signal lost in all 3 books on 12/1",
+   "risk": "Misses some runners",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261202-2",
+   "date": "2026-12-02",
+   "memo": "midweek",
+   "change": "10% max risk per paper trade until CPI 12/10",
+   "why": "One trade cost 40% of strict book; keep sample alive through jobs/Fed/CPI",
+   "risk": "Smaller wins",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261202-3",
+   "date": "2026-12-02",
+   "memo": "midweek",
+   "change": "Explore book must use >=1 relaxation per trade or stay flat",
+   "why": "Explore traded 'strict' and duplicated the official book",
+   "risk": "Noisier P&L",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261202-4",
+   "date": "2026-12-02",
+   "memo": "midweek",
+   "change": "Kronos display-only until direction hit >50% over 40+ forecasts",
+   "why": "20% direction hit over 20 forecasts",
+   "risk": "None material",
+   "status": "awaiting CEO"
+  }
+ ]
+}
