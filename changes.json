@@ -2,6 +2,31 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.6",
+   "date": "2026-12-02",
+   "status": "shipped",
+   "title": "ARCOS Portable Rulebook (hand the rules to Grok)",
+   "what": [
+    "arcos_rulebook.py writes arcos/ARCOS_RULEBOOK.md (plain English) and ARCOS_RULEBOOK.json from the live rules: universe, contracts, entry triggers + confirmations, core flow signal, heavy-level rule, thesis rule, exits (+30%/-50%, trailing stop, scale-out, 12:50 force close), risk limits, sit-outs, VIX regime table, swing rules, the CEO's 7 eye rules, and paper tests marked NOT live (v1.2 +35%).",
+    "New robot (rulebook.yml) rebuilds both files whenever registry, universe, playbook or the regime table change, so the copy never goes stale.",
+    "Prime ARCOS Desk: creator-only COPY RULEBOOK button under Risk limits copies the file to paste into Grok.",
+    "No trading logic changed. Version label v4.9.6."
+   ],
+   "why": "CEO Dec 2 2026: make the ARCOS rules portable so he can hand them to Grok.",
+   "files": [
+    "arcos_rulebook.py",
+    "arcos/ARCOS_RULEBOOK.md",
+    "arcos/ARCOS_RULEBOOK.json",
+    ".github/workflows/rulebook.yml",
+    "vol_regime.py",
+    "prime/desk.html"
+   ],
+   "areas": [
+    "arcos",
+    "prime"
+   ]
+  },
+  {
    "id": "4.9.5",
    "date": "2026-12-02",
    "status": "shipped",

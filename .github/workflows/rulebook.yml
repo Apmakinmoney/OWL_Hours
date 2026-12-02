@@ -1,0 +1,27 @@
+name: ARCOS - portable rulebook
+on:
+  push:
+    branches: [main]
+    paths: ["arcos/registry.json", "arcos/universe.json", "arcos/creator_playbook.json", "vol_regime.py", "arcos_rulebook.py", ".github/workflows/rulebook.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: rulebook, cancel-in-progress: true }
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Rebuild ARCOS_RULEBOOK.md + .json from the live rules
+        run: python arcos_rulebook.py
+      - name: Commit if changed
+        run: |
+          git add arcos/ARCOS_RULEBOOK.md arcos/ARCOS_RULEBOOK.json
+          if git diff --cached --quiet; then echo "Rulebook already current."; exit 0; fi
+          git config user.name "ARCOS Prime"
+          git config user.email "arcos-prime@users.noreply.github.com"
+          git commit -m "ARCOS rulebook refreshed from live rules"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

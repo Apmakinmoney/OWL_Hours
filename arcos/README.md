@@ -15,3 +15,7 @@ The loop runs every trading day after the close (Quant lab, 3:25 pm CT):
 7. **Promote**: Soren + Nathan + Hana (risk) + Diane (compliance) sign off, Adam presents it, and **only the CEO** approves it to live in #arcos-trading.
 
 Files: `registry.json` (live version, candidates, gates), `memory.json` (trade lessons), `paper/` (shadow decisions). Nothing here can place an order.
+
+## Portable rulebook (4.9.6)
+
+`arcos/ARCOS_RULEBOOK.md` (and `.json`) is the live rulebook in plain English, rebuilt by `arcos_rulebook.py` whenever the rules change. Paste it into Grok or any AI. Creator-only **Copy rulebook** button on the Prime ARCOS Desk.

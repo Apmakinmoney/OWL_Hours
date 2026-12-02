@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="4.9.5";
+window.OWL_VERSION="4.9.6";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -715,7 +715,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <div class="wrap">
   <header>
     <div class="hdrL"><div class="owlTop owlWrap" id="owlTop"></div><div>
-      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.9.5</span></div>
+      <h1>Owl Hours</h1><div class="byline">by The Market Talks <span style="opacity:.55;font-size:.85em">· v4.9.6</span></div>
       <p>Read the market like a clock. Set where each sector is heading and the needle swings to the hour the market is keeping: dawn, midday, dusk, or night. Every snapshot you save leaves a mark on the wheel.</p>
     </div></div>
     <div class="hdrR"><div class="dayline" id="dayCount"></div><button type="button" id="themeBtn" class="themeBtn" aria-label="Light or dark mode"></button></div>

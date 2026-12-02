@@ -1,0 +1,208 @@
+{
+ "name": "ARCOS rulebook",
+ "version": "v1.1",
+ "live_since": "2026-11-30",
+ "approved_by": "CEO",
+ "source_updated": "2026-12-03",
+ "mandate": "ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls and long puts only - never spreads, never selling options, no crypto. Every trade is logged with entry, exit, P&L and the reason.",
+ "universe": {
+  "etfs": [
+   "SPY",
+   "QQQ"
+  ],
+  "stocks": [
+   "AAPL",
+   "MSFT",
+   "NVDA",
+   "AMZN",
+   "GOOGL",
+   "META",
+   "TSLA",
+   "AVGO",
+   "AMD",
+   "NFLX",
+   "ORCL",
+   "CRM",
+   "ADBE",
+   "PLTR",
+   "MU",
+   "QCOM",
+   "MRVL",
+   "INTC",
+   "SMCI",
+   "CRWD",
+   "PANW",
+   "UBER",
+   "ABNB",
+   "COIN",
+   "JPM",
+   "GS",
+   "BAC",
+   "XOM",
+   "CVX",
+   "LLY",
+   "UNH",
+   "COST",
+   "WMT",
+   "HD",
+   "BA",
+   "CAT",
+   "DIS",
+   "V",
+   "NKE",
+   "SPCX",
+   "NBIS",
+   "ASML",
+   "TSM",
+   "BE"
+  ],
+  "never": [
+   "HOOD"
+  ],
+  "zero_dte_only": [
+   "SPY",
+   "QQQ"
+  ]
+ },
+ "contracts": {
+  "default_expiry": "1-10 days for day/short swings (SPY/QQQ default 1DTE)",
+  "zero_dte": "Only on SPY, QQQ with very strong momentum; otherwise 1-3 day expiry",
+  "delta_spy_qqq": "0.3-0.4",
+  "delta_stocks": "0.35-0.50 for single stocks, 0.30-0.40 for SPY/QQQ",
+  "liquidity": "bid-ask spread <= 10% of mid and open interest >= 500 on the contract"
+ },
+ "entry": {
+  "not_before_ct": "09:00",
+  "triggers": [
+   "Opening-range break: price breaks the first 15-30 minute high (calls) or low (puts) on volume",
+   "VWAP reclaim (calls) or VWAP rejection (puts)",
+   "Break of the prior day's high (calls) or low (puts)"
+  ],
+  "all_must_confirm": [
+   "VWAP trend and the Owl clock's lean point the same way",
+   "Options flow agrees: net call premium rising for calls (net put premium for puts), ask-side buying",
+   "Price and volume rise together",
+   "One of the entry triggers has fired"
+  ],
+  "core_flow_signal": "Calls bought at the ask + puts sold, while volume and net call premium rise together = likely UP. The mirror (puts bought + calls sold, volume and net put premium rising) = likely DOWN. Most trades should come from this pattern.",
+  "heavy_level_rule": "Enter just above a heavy support level (dealer gamma / heavy options levels, prior day high/low, VWAP) for calls, or just below heavy resistance for puts. Log the level as proof on every trade.",
+  "thesis_required": [
+   "catalysts",
+   "risks",
+   "horizon",
+   "invalidation"
+  ],
+  "exit_if_thesis_invalidated": true
+ },
+ "exits": {
+  "take_profit_pct": 30,
+  "stop_pct": -50,
+  "trailing_stop": "Once up 20%, the stop moves to lock +10%",
+  "scale_out": "2+ contracts: sell half at +30%, trail the rest (+20%/+10%)",
+  "force_close_ct": "12:50",
+  "order_types": "When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order."
+ },
+ "risk": {
+  "max_open_positions": 2,
+  "max_0dte_trades_per_day": 2,
+  "day_stop_pct": -50,
+  "kill_switch_from_high_pct": -50,
+  "sizing": "Whole account may be used until it reaches $1,000; after that max 25% of the account per trade"
+ },
+ "sit_out": [
+  "Fed decision day: no new trades before 1:00 pm CT",
+  "CPI or jobs report day: no new trades before 9:30 am CT",
+  "Owl clock clarity under 15%: no clear lean, sit out",
+  "Never hold an option through that company's earnings release"
+ ],
+ "volatility_regimes": [
+  {
+   "regime": "CALM",
+   "when": "VIX under 16, curve upward (VIX9D < VIX < VIX3M)",
+   "rules": "Normal rules; trend and pullback setups favored."
+  },
+  {
+   "regime": "NORMAL",
+   "when": "VIX 16-22, curve upward",
+   "rules": "Normal rules."
+  },
+  {
+   "regime": "EVENT",
+   "when": "VIX1D at least 20% above VIX9D",
+   "rules": "A big move is priced for TODAY: no 0DTE before the event; demand a flow surge."
+  },
+  {
+   "regime": "ELEVATED",
+   "when": "VIX 22-30, or VIX9D above VIX (front end inverted)",
+   "rules": "One extra confirmation; half size with 2+ contracts; 0DTE off unless very strong; prefer 2-5 DTE."
+  },
+  {
+   "regime": "STRESS",
+   "when": "VIX above 30, or VIX above VIX3M (whole curve inverted)",
+   "rules": "No 0DTE; half size; calls only after a reclaim of a heavy level; puts favored on breakdowns."
+  }
+ ],
+ "swing": {
+  "setups": [
+   "Pullback to the 20- or 50-day moving average in an uptrend",
+   "Breakout on above-average volume"
+  ],
+  "flow_must_confirm": true,
+  "expiry_weeks": [
+   2,
+   6
+  ],
+  "delta": [
+   0.4,
+   0.6
+  ],
+  "target_R": 2,
+  "sell_half_at_R": 1
+ },
+ "eye_rules": [
+  {
+   "n": 1,
+   "name": "One day isn't a trend",
+   "rule": "A weak-all-week sector that jumps today is a bounce until it closes above yesterday's high and holds the next morning. Don't flip the long-term read on one morning."
+  },
+  {
+   "n": 2,
+   "name": "Compare to SPY",
+   "rule": "A move only matters relative to the market. Up 2% with SPY up 0.1% = real buyers; up 2% with SPY up 2% = beta."
+  },
+  {
+   "n": 3,
+   "name": "Price needs money behind it",
+   "rule": "A move counts only if options flow confirms: ask-side calls (or puts), rising premium, volume building. Big move, no flow = expect a fade."
+  },
+  {
+   "n": 4,
+   "name": "Opening range",
+   "rule": "Mark the first 15-30 minute high and low. A break on volume is the signal; a break that snaps back inside the range is a trap: lean the other way."
+  },
+  {
+   "n": 5,
+   "name": "VWAP is the line",
+   "rule": "Above VWAP buyers control, below sellers do. The first pullback to VWAP that holds is the cleanest entry; losing VWAP on volume = exit."
+  },
+  {
+   "n": 6,
+   "name": "Behaviour at the level",
+   "rule": "At heavy support/resistance watch the reaction: a fast bounce on volume = take it; a slow grind through = stand aside. The reaction tells more than the level."
+  },
+  {
+   "n": 7,
+   "name": "Time of day",
+   "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday."
+  }
+ ],
+ "paper_tests_not_live": [
+  {
+   "id": "v1.2",
+   "change": "Take profit +35% (live is +30%); everything else unchanged",
+   "status": "paper",
+   "since": "2026-12-03"
+  }
+ ],
+ "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live."
+}

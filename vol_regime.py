@@ -13,6 +13,15 @@ from datetime import datetime, timezone
 
 SYMS = {"VIX1D": "^VIX1D", "VIX9D": "^VIX9D", "VIX": "^VIX", "VIX3M": "^VIX3M", "VIX6M": "^VIX6M"}
 
+# Same table as the docstring, as data, so the portable rulebook (arcos_rulebook.py) never drifts from it.
+REGIME_RULES = [
+    ("CALM", "VIX under 16, curve upward (VIX9D < VIX < VIX3M)", "Normal rules; trend and pullback setups favored."),
+    ("NORMAL", "VIX 16-22, curve upward", "Normal rules."),
+    ("EVENT", "VIX1D at least 20% above VIX9D", "A big move is priced for TODAY: no 0DTE before the event; demand a flow surge."),
+    ("ELEVATED", "VIX 22-30, or VIX9D above VIX (front end inverted)", "One extra confirmation; half size with 2+ contracts; 0DTE off unless very strong; prefer 2-5 DTE."),
+    ("STRESS", "VIX above 30, or VIX above VIX3M (whole curve inverted)", "No 0DTE; half size; calls only after a reclaim of a heavy level; puts favored on breakdowns."),
+]
+
 
 def fetch_one(sym, opener=urllib.request.urlopen):
     url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=1d&interval=5m"

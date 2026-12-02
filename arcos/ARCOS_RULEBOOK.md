@@ -1,0 +1,89 @@
+# ARCOS rulebook - v1.1 (live)
+
+Live since 2026-11-30, approved by the CEO. Built automatically from the live rules; do not edit by hand. All times are US Central (CT).
+
+> **How to use:** paste this whole file into Grok (or any AI) and say: "Trade only by these rules. For every idea, show which rules it passes and fails before suggesting it."
+
+## Mandate
+ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls and long puts only - never spreads, never selling options, no crypto. Every trade is logged with entry, exit, P&L and the reason.
+
+## What ARCOS may trade
+- ETFs: SPY, QQQ
+- Stocks (44): AAPL, MSFT, NVDA, AMZN, GOOGL, META, TSLA, AVGO, AMD, NFLX, ORCL, CRM, ADBE, PLTR, MU, QCOM, MRVL, INTC, SMCI, CRWD, PANW, UBER, ABNB, COIN, JPM, GS, BAC, XOM, CVX, LLY, UNH, COST, WMT, HD, BA, CAT, DIS, V, NKE, SPCX, NBIS, ASML, TSM, BE
+- 0DTE allowed only on: SPY, QQQ
+- Never: HOOD
+
+## Picking the contract
+- Expiry: 1-10 days for day/short swings (SPY/QQQ default 1DTE)
+- 0DTE: Only on SPY, QQQ with very strong momentum; otherwise 1-3 day expiry
+- Delta: 0.35-0.50 for single stocks, 0.30-0.40 for SPY/QQQ
+- Liquidity: bid-ask spread <= 10% of mid and open interest >= 500 on the contract
+
+## Entry
+- No new trades before 09:00 CT.
+- Triggers (one must fire):
+  - Opening-range break: price breaks the first 15-30 minute high (calls) or low (puts) on volume
+  - VWAP reclaim (calls) or VWAP rejection (puts)
+  - Break of the prior day's high (calls) or low (puts)
+- Confirmations (all must agree):
+  - VWAP trend and the Owl clock's lean point the same way
+  - Options flow agrees: net call premium rising for calls (net put premium for puts), ask-side buying
+  - Price and volume rise together
+  - One of the entry triggers has fired
+- **Core flow signal:** Calls bought at the ask + puts sold, while volume and net call premium rise together = likely UP. The mirror (puts bought + calls sold, volume and net put premium rising) = likely DOWN. Most trades should come from this pattern.
+- **Heavy-level rule:** Enter just above a heavy support level (dealer gamma / heavy options levels, prior day high/low, VWAP) for calls, or just below heavy resistance for puts. Log the level as proof on every trade.
+- **Thesis first:** before any order, write down catalysts, risks, horizon, invalidation. No thesis = no trade. If the invalidation hits, exit.
+
+## Exits
+- Take profit: +30%
+- Stop: -50%
+- Trailing stop: Once up 20%, the stop moves to lock +10%
+- Scale out: 2+ contracts: sell half at +30%, trail the rest (+20%/+10%)
+- Force close every day trade by 12:50 CT.
+- Orders: When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order.
+
+## Risk limits
+- Max open positions: 2
+- Max 0DTE trades per day: 2
+- Day stop: stop trading for the day at -50%
+- Kill switch: stop everything at -50% from the account high
+- Sizing: Whole account may be used until it reaches $1,000; after that max 25% of the account per trade
+
+## Sit out
+- Fed decision day: no new trades before 1:00 pm CT
+- CPI or jobs report day: no new trades before 9:30 am CT
+- Owl clock clarity under 15%: no clear lean, sit out
+- Never hold an option through that company's earnings release
+
+## Volatility regime (read VIX1D / VIX9D / VIX / VIX3M first)
+| Regime | When | What changes |
+|---|---|---|
+| CALM | VIX under 16, curve upward (VIX9D < VIX < VIX3M) | Normal rules; trend and pullback setups favored. |
+| NORMAL | VIX 16-22, curve upward | Normal rules. |
+| EVENT | VIX1D at least 20% above VIX9D | A big move is priced for TODAY: no 0DTE before the event; demand a flow surge. |
+| ELEVATED | VIX 22-30, or VIX9D above VIX (front end inverted) | One extra confirmation; half size with 2+ contracts; 0DTE off unless very strong; prefer 2-5 DTE. |
+| STRESS | VIX above 30, or VIX above VIX3M (whole curve inverted) | No 0DTE; half size; calls only after a reclaim of a heavy level; puts favored on breakdowns. |
+
+## Swing trades
+- Setups: Pullback to the 20- or 50-day moving average in an uptrend; Breakout on above-average volume
+- Options flow must confirm.
+- Expiry 2-6 weeks, delta 0.4-0.6
+- Target 2R; sell half at 1R
+
+## The CEO's eye rules (judgment checks on every idea)
+1. **One day isn't a trend** - A weak-all-week sector that jumps today is a bounce until it closes above yesterday's high and holds the next morning. Don't flip the long-term read on one morning.
+2. **Compare to SPY** - A move only matters relative to the market. Up 2% with SPY up 0.1% = real buyers; up 2% with SPY up 2% = beta.
+3. **Price needs money behind it** - A move counts only if options flow confirms: ask-side calls (or puts), rising premium, volume building. Big move, no flow = expect a fade.
+4. **Opening range** - Mark the first 15-30 minute high and low. A break on volume is the signal; a break that snaps back inside the range is a trap: lean the other way.
+5. **VWAP is the line** - Above VWAP buyers control, below sellers do. The first pullback to VWAP that holds is the cleanest entry; losing VWAP on volume = exit.
+6. **Behaviour at the level** - At heavy support/resistance watch the reaction: a fast bounce on volume = take it; a slow grind through = stand aside. The reaction tells more than the level.
+7. **Time of day** - First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.
+
+## Paper tests (NOT live - do not trade these)
+- v1.2: Take profit +35% (live is +30%); everything else unchanged (paper since 2026-12-03)
+
+## How rules change
+One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live.
+
+---
+Educational tool. Not investment advice or a recommendation.

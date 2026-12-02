@@ -80,7 +80,7 @@ a.back{color:var(--dim);text-decoration:none;font-size:10px;letter-spacing:.15em
   <div class="col">
     <section class="pn sess"><h2>Session <i id="sessLive">LIVE</i></h2><b id="sessState">—</b><div class="cd" id="sessCd">—</div><div class="sub" style="margin-top:4px">New York time · NYSE holidays applied</div></section>
     <section class="pn ev"><h2>Calendar <i id="calLive">—</i></h2><div id="cal" class="na">Loading…</div></section>
-    <section class="pn"><h2>Risk limits <i>—</i></h2><div id="load"></div></section>
+    <section class="pn"><h2>Risk limits <i>—</i></h2><div id="load"></div><button id="rbCopy" type="button" hidden style="margin-top:8px;width:100%;background:transparent;border:1px solid var(--gd);color:var(--gd);border-radius:4px;padding:6px;font:inherit;font-size:10px;letter-spacing:.15em;cursor:pointer">COPY RULEBOOK</button></section>
   </div>
 </div>
 <script>
@@ -178,5 +178,16 @@ function tape(){Promise.all([fetch("../quotes.json?t="+Date.now(),{cache:"no-sto
 })}
 spark();tape();setInterval(function(){spark();tape()},300000);
 })();
+</script>
+<script>
+/* 4.9.6 Copy rulebook: creator only. Copies arcos/ARCOS_RULEBOOK.md (rebuilt from the live rules) to paste into Grok. */
+(function(){var b=document.getElementById("rbCopy");if(!b)return;var ok=false;
+try{var m=localStorage.getItem("oh_mode");ok=(m==="owner"||m==="eng")&&localStorage.getItem("oh_tier")==="creator"&&sessionStorage.getItem("oh_unl")==="1";}catch(e){}
+if(!ok)return;b.hidden=false;
+function say(t){b.textContent=t;setTimeout(function(){b.textContent="COPY RULEBOOK"},2500)}
+b.onclick=function(){fetch("../arcos/ARCOS_RULEBOOK.md?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+ if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(t).then(function(){say("COPIED \u2713 PASTE INTO GROK")});
+ var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove();say("COPIED \u2713 PASTE INTO GROK")
+}).catch(function(){say("RULEBOOK UNAVAILABLE \u2014")})}})();
 </script>
 </body></html>
