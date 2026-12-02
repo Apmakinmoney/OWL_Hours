@@ -2,6 +2,29 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.5",
+   "date": "2026-12-02",
+   "status": "shipped",
+   "title": "Volatility regime: VIX 1D / 9D / 30D / 3M / 6M every 5 minutes; ARCOS adapts",
+   "what": [
+    "Quinn reads the full VIX term structure every 5 minutes and names the regime: CALM, NORMAL, EVENT, ELEVATED or STRESS.",
+    "Sectors prices board shows the regime and all five readings.",
+    "ARCOS changes its rules by regime (0DTE, size, extra confirmation, contract length)."
+   ],
+   "why": "CEO: match our trades to the current volatility environment; always adaptive.",
+   "files": [
+    "vol_regime.py",
+    "quotes_loop.py",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "robots",
+    "app",
+    "arcos"
+   ]
+  },
+  {
    "id": "4.9.4",
    "date": "2026-12-02",
    "status": "shipped",

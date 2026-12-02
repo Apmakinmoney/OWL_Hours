@@ -12,6 +12,8 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import fetch_quotes
+import json
+import vol_regime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CT = ZoneInfo("America/Chicago")
@@ -67,6 +69,13 @@ def main():
         t0 = time.time()
         try:
             fetch_quotes.main()
+            try:   # 4.9.5: VIX term structure + regime ride along in quotes.json
+                vr = vol_regime.build()
+                if vr:
+                    qp = os.path.join(HERE, "quotes.json"); q = json.load(open(qp)); q["vol"] = vr
+                    json.dump(q, open(qp, "w"), indent=1)
+            except Exception as e:
+                print(f"warning: vol: {e}", file=sys.stderr)
             push_branch()
             n += 1
             if n % MAIN_EVERY == 1:
