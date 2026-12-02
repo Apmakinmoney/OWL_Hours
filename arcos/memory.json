@@ -27,6 +27,15 @@
    "setup": "SPY 12/01 740C 0DTE, opening-range breakout + prior-day-high break, 6b bullish flow",
    "result": "Bought 0.97 at 9:00 CT, sold 0.51 at 9:05 CT on thesis invalidation (5-min close 736.54 < 736.60). -$46 (-47%).",
    "lesson": "CEO review: the analysis was right but the entry was at the top of the extension, not at confirmed support. Enter at a MAJOR level where the Level 2 / order book shows buyers stacked underneath (someone with a large position defending it), so the position has protection. Check the Robinhood order book (get_equity_price_book) before entry: real bid size at the level. Then manage with NCP/NPP: as soon as net premium flips against the trade, get out. (Reconciles with CEO-001: a flow flip is the exit when the entry was taken at a defended level and the flip comes with the level failing; noise prints while price holds the level are not.)"
+  },
+  {
+   "date": "2026-12-02",
+   "trade_id": "CEO-EYES",
+   "version": "eye rules v1",
+   "source": "CEO",
+   "setup": "Live lesson: XLV +2.06% vs SPY +0.14% after a week lagging SPY by 1.6% (clock dot red on the 5-day score, tap detail green on today's move)",
+   "result": "teaching",
+   "lesson": "Read the 7 CEO eye rules in arcos/creator_playbook.json (eye_rules) before every candidate: one day isn't a trend; compare to SPY; price needs flow; opening range; VWAP is the line; behaviour at the level; time of day."
   }
  ]
 }

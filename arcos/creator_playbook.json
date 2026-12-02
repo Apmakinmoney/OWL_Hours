@@ -1,5 +1,50 @@
 {
  "note": "The CEO's (creator's) setups distilled from arcos/ceo_trades.json by the Quant lab. ARCOS's explore book prioritizes these; a setup that keeps winning becomes a candidate for the strict rules (CEO approves).",
  "setups": [],
- "updated": null
+ "updated": null,
+ "eye_rules_note": "CEO-taught 'eyes' (Dec 2 2026). Every ARCOS check, the close-out, the night watchlist and the morning brief read these and say which rule a candidate passes or fails. They sharpen judgment; the strict rulebook still decides what can be traded.",
+ "eye_rules": [
+  {
+   "n": 1,
+   "name": "One day isn't a trend",
+   "rule": "A weak-all-week sector that jumps today is a bounce until it closes above yesterday's high and holds the next morning. Don't flip the long-term read on one morning.",
+   "check": "rel5 vs SPY negative + today strong = 'bounce', not 'trend'"
+  },
+  {
+   "n": 2,
+   "name": "Compare to SPY",
+   "rule": "A move only matters relative to the market. Up 2% with SPY up 0.1% = real buyers; up 2% with SPY up 2% = beta.",
+   "check": "name % minus SPY % (and minus its sector ETF %)"
+  },
+  {
+   "n": 3,
+   "name": "Price needs money behind it",
+   "rule": "A move counts only if options flow confirms: ask-side calls (or puts), rising premium, volume building. Big move, no flow = expect a fade.",
+   "check": "UW ask-side %, premium trend, sweep count over 15-30 min"
+  },
+  {
+   "n": 4,
+   "name": "Opening range",
+   "rule": "Mark the first 15-30 minute high and low. A break on volume is the signal; a break that snaps back inside the range is a trap: lean the other way.",
+   "check": "ORB high/low, volume on the break, close back inside within 2 bars = failed"
+  },
+  {
+   "n": 5,
+   "name": "VWAP is the line",
+   "rule": "Above VWAP buyers control, below sellers do. The first pullback to VWAP that holds is the cleanest entry; losing VWAP on volume = exit.",
+   "check": "price vs VWAP; first VWAP test held or lost; volume on the loss"
+  },
+  {
+   "n": 6,
+   "name": "Behaviour at the level",
+   "rule": "At heavy support/resistance watch the reaction: a fast bounce on volume = take it; a slow grind through = stand aside. The reaction tells more than the level.",
+   "check": "speed and volume of the move off the level within 2-3 bars"
+  },
+  {
+   "n": 7,
+   "name": "Time of day",
+   "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.",
+   "check": "midday entries need every rule plus a clean level; flag midday breakouts as suspect"
+  }
+ ]
 }
