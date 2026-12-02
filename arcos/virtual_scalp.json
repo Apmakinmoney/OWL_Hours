@@ -1,0 +1,22 @@
+{
+ "name": "ARCOS Scalp book (paper, $500)",
+ "note": "CEO Dec 2 2026: separate $500 paper book for 8:45-9:30 CT momentum scalps on SPY/QQQ, ~30 trades a day target. Fills are ESTIMATES (Black-Scholes from live prices; no free real-time option quotes). Never real money. scalp_job.py.",
+ "start": 500.0,
+ "started": "2026-12-03",
+ "cash": 500.0,
+ "value": 500.0,
+ "high": 500.0,
+ "asOf": null,
+ "lastRun": null,
+ "open": [],
+ "closed": [],
+ "days": {},
+ "stats": {
+  "trades": 0,
+  "wins": 0,
+  "losses": 0,
+  "win_rate": 0.0,
+  "pnl": 0.0,
+  "pnl_pct": 0.0
+ }
+}

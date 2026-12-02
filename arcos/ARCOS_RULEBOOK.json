@@ -1,7 +1,7 @@
 {
  "name": "ARCOS rulebook",
- "version": "v1.1",
- "live_since": "2026-11-30",
+ "version": "v1.4",
+ "live_since": "2026-12-03",
  "approved_by": "CEO",
  "source_updated": "2026-12-03",
  "mandate": "ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls and long puts only - never spreads, never selling options, no crypto. Every trade is logged with entry, exit, P&L and the reason.",
@@ -72,7 +72,13 @@
   "liquidity": "bid-ask spread <= 10% of mid and open interest >= 500 on the contract"
  },
  "entry": {
-  "not_before_ct": "09:00",
+  "not_before_ct": "08:45",
+  "analysis_from_ct": "08:30",
+  "momentum_window_ct": [
+   "08:45",
+   "09:30"
+  ],
+  "full_thesis_after_ct": "09:30",
   "triggers": [
    "Opening-range break: price breaks the first 15-30 minute high (calls) or low (puts) on volume",
    "VWAP reclaim (calls) or VWAP rejection (puts)",
@@ -92,22 +98,24 @@
    "horizon",
    "invalidation"
   ],
-  "exit_if_thesis_invalidated": true
+  "exit_if_thesis_invalidated": true,
+  "invalidation_closes": 2
  },
  "exits": {
-  "take_profit_pct": 30,
-  "stop_pct": -50,
+  "take_profit_pct": 50,
+  "stop_pct": -30,
   "trailing_stop": "Once up 20%, the stop moves to lock +10%",
-  "scale_out": "2+ contracts: sell half at +30%, trail the rest (+20%/+10%)",
+  "scale_out": "2+ contracts: sell half at +50%, trail the rest (+20%/+10%)",
   "force_close_ct": "12:50",
   "order_types": "When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order."
  },
  "risk": {
   "max_open_positions": 2,
   "max_0dte_trades_per_day": 2,
+  "second_position": "If the first open trade is losing, no second trade in the same direction (e.g. no QQQ call while a SPY call is red); only an opposite-direction hedge is allowed, then both are managed on their own. If the first trade is green, a second same-direction trade is allowed.",
   "day_stop_pct": -50,
   "kill_switch_from_high_pct": -50,
-  "sizing": "Whole account may be used until it reaches $1,000; after that max 25% of the account per trade"
+  "sizing": "Max 25% of the account per trade, from day one"
  },
  "sit_out": [
   "Fed decision day: no new trades before 1:00 pm CT",
@@ -196,19 +204,7 @@
    "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday."
   }
  ],
- "paper_tests_not_live": [
-  {
-   "id": "v1.2",
-   "change": "Take profit +35% (live is +30%); everything else unchanged",
-   "status": "paper",
-   "since": "2026-12-03"
-  },
-  {
-   "id": "v1.3",
-   "change": "ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break",
-   "status": "research",
-   "since": null
-  }
- ],
+ "scalp_book": "Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50/-30, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.",
+ "paper_tests_not_live": [],
  "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live."
 }

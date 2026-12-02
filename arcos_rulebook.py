@@ -60,7 +60,7 @@ def build():
     live = reg["versions"][live_id]
     p = live["params"]
     cands = reg["candidates"] if isinstance(reg["candidates"], list) else list(reg["candidates"].values())
-    paper = [c for c in cands if c.get("status") not in ("live", "rejected", "retired")]
+    paper = [c for c in cands if c.get("status") == "paper"]
     o = uni.get("option_rules", {})
     sw = p.get("swing", {})
 
@@ -81,12 +81,16 @@ def build():
         },
         "entry": {
             "not_before_ct": p["entry_after_ct"],
+            "analysis_from_ct": p.get("analysis_from_ct"),
+            "momentum_window_ct": p.get("momentum_window_ct"),
+            "full_thesis_after_ct": p.get("full_thesis_after_ct"),
             "triggers": [TRIGGERS.get(t, t) for t in p["triggers"]],
             "all_must_confirm": [CONFIRMS.get(c, c) for c in p["confirm"]],
             "core_flow_signal": CORE_SIGNAL,
             "heavy_level_rule": HEAVY_LEVEL,
             "thesis_required": p.get("thesis_required", {}).get("fields", []),
             "exit_if_thesis_invalidated": p.get("thesis_required", {}).get("exit_on_invalidation", False),
+            "invalidation_closes": p.get("invalidation_closes", 1),
         },
         "exits": {
             "take_profit_pct": p["take_profit_pct"],
@@ -99,9 +103,11 @@ def build():
         "risk": {
             "max_open_positions": p["max_open_positions"],
             "max_0dte_trades_per_day": p["max_0dte_trades_day"],
+            "second_position": p.get("second_position"),
             "day_stop_pct": p["day_stop_pct"],
             "kill_switch_from_high_pct": p["kill_switch_from_high_pct"],
-            "sizing": f"Whole account may be used until it reaches ${p.get('full_account_until', p['size_full_account_until']):,}; after that max {p.get('max_pct_per_trade_from_1000', p['size_pct_after'])}% of the account per trade",
+            "sizing": (f"Max {p['max_pct_per_trade']}% of the account per trade, from day one" if p.get("max_pct_per_trade") else
+                       f"Whole account may be used until it reaches ${p.get('full_account_until', p['size_full_account_until']):,}; after that max {p.get('max_pct_per_trade_from_1000', p['size_pct_after'])}% of the account per trade"),
         },
         "sit_out": [SIT_OUT.get(s, s) for s in p["sit_out"]],
         "volatility_regimes": [{"regime": n, "when": w, "rules": r} for n, w, r in REGIME_RULES],
@@ -114,6 +120,10 @@ def build():
             "sell_half_at_R": sw.get("scale_half_at_r"),
         },
         "eye_rules": [{"n": e["n"], "name": e["name"], "rule": e["rule"]} for e in play.get("eye_rules", [])],
+        "scalp_book": ("Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: "
+                       "call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). "
+                       "Same exits (+50/-30, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. "
+                       "Fills are estimates (model-priced). Code: scalp_job.py.") if os.path.exists(os.path.join(ROOT, "scalp_job.py")) else None,
         "paper_tests_not_live": [{"id": c["id"], "change": c["change"], "status": c["status"], "since": c.get("paper_start")} for c in paper],
         "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then "
                             f"{reg['gates'].get('paper_days', 10)} paper days, then the CEO approves it. Only the CEO promotes a version to live.",
@@ -151,7 +161,13 @@ def to_md(d):
     a("")
     e = d["entry"]
     a("## Entry")
-    a(f"- No new trades before {e['not_before_ct']} CT.")
+    if e.get("analysis_from_ct"):
+        a(f"- Start reading the market at {e['analysis_from_ct']} CT (the open); no entries before {e['not_before_ct']} CT.")
+    else:
+        a(f"- No new trades before {e['not_before_ct']} CT.")
+    if e.get("momentum_window_ct"):
+        w = e["momentum_window_ct"]
+        a(f"- {w[0]}-{w[1]} CT is the momentum window (fast in-and-out trades). After {e['full_thesis_after_ct']} CT, full-thesis trades only.")
     a("- Triggers (one must fire):")
     for t in e["triggers"]:
         a(f"  - {t}")
@@ -162,7 +178,8 @@ def to_md(d):
     a(f"- **Heavy-level rule:** {e['heavy_level_rule']}")
     if e["thesis_required"]:
         a(f"- **Thesis first:** before any order, write down {', '.join(e['thesis_required'])}. No thesis = no trade."
-          + (" If the invalidation hits, exit." if e["exit_if_thesis_invalidated"] else ""))
+          + ((" If the invalidation hits, exit" + (f" (it must close past the level {e['invalidation_closes']} bars in a row on the 5-minute chart)." if e.get("invalidation_closes", 1) > 1 else "."))
+             if e["exit_if_thesis_invalidated"] else ""))
     a("")
     x = d["exits"]
     a("## Exits")
@@ -181,6 +198,8 @@ def to_md(d):
     a(f"- Day stop: stop trading for the day at {r['day_stop_pct']}%")
     a(f"- Kill switch: stop everything at {r['kill_switch_from_high_pct']}% from the account high")
     a(f"- Sizing: {r['sizing']}")
+    if r.get("second_position"):
+        a(f"- Second position: {r['second_position']}")
     a("")
     a("## Sit out")
     for s in d["sit_out"]:
@@ -205,6 +224,10 @@ def to_md(d):
         a("## The CEO's eye rules (judgment checks on every idea)")
         for r_ in d["eye_rules"]:
             a(f"{r_['n']}. **{r_['name']}** - {r_['rule']}")
+        a("")
+    if d.get("scalp_book"):
+        a("## Scalp book (paper only)")
+        a(d["scalp_book"])
         a("")
     if d["paper_tests_not_live"]:
         a("## Paper tests (NOT live - do not trade these)")

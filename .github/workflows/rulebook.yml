@@ -2,7 +2,7 @@ name: ARCOS - portable rulebook
 on:
   push:
     branches: [main]
-    paths: ["arcos/registry.json", "arcos/universe.json", "arcos/creator_playbook.json", "vol_regime.py", "arcos_rulebook.py", ".github/workflows/rulebook.yml"]
+    paths: ["arcos/registry.json", "arcos/universe.json", "arcos/creator_playbook.json", "vol_regime.py", "scalp_job.py", "arcos_rulebook.py", ".github/workflows/rulebook.yml"]
   workflow_dispatch:
 permissions:
   contents: write

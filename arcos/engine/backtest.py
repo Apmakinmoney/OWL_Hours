@@ -32,9 +32,9 @@ TICK = 0.01
 FOMC_2026 = {"2026-01-28", "2026-03-18", "2026-04-29", "2026-06-17",
              "2026-07-29", "2026-09-16", "2026-10-28", "2026-12-09"}
 
-LIVE = {  # v1.1 (registry params that are price-testable)
-    "id": "v1.1", "tp": 30, "stop": -50, "trail_trigger": 20, "trail_floor": 10,
-    "entry_start": "09:00", "entry_end": "12:00", "force_close": "12:50",
+LIVE = {  # v1.4 (registry params that are price-testable; CEO Dec 2 2026: +50/-30, entries from 8:45)
+    "id": "v1.4", "tp": 50, "stop": -30, "trail_trigger": 20, "trail_floor": 10,
+    "entry_start": "08:45", "entry_end": "12:00", "force_close": "12:50",
     "max_trades": 2, "day_stop": -50, "or_minutes": 15, "orb_mode": "break",
     "delta": 0.35,
 }
@@ -45,7 +45,6 @@ def variant(**kw):
 
 
 CANDIDATES = {
-    "v1.2": variant(id="v1.2", tp=35),
     "v1.3": variant(id="v1.3", orb_mode="retest"),
 }
 

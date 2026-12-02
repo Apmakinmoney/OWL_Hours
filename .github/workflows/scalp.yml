@@ -1,0 +1,24 @@
+name: ARCOS - Scalp book (8:45-9:30 CT paper scalps)
+
+on:
+  schedule:
+    # Two crons so it works in winter (UTC-6) and summer (UTC-5); scalp_job.py waits for 8:45 CT,
+    # skips if it's already past 9:30, and a backup copy steps aside once today's run is recorded.
+    - cron: "38 13,14 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: arcos-scalp, cancel-in-progress: false }
+
+jobs:
+  scalp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 125
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Paper scalps on SPY/QQQ, every minute 8:45-9:30 CT (no orders, estimated fills)
+        run: python scalp_job.py

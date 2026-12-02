@@ -2,6 +2,37 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.7",
+   "date": "2026-12-02",
+   "status": "shipped",
+   "title": "ARCOS rules v1.4 from the trading grill + $10k paper books + Scalp book + nightly fills pull",
+   "what": [
+    "Live rules v1.4 (CEO, real + all paper books): take profit +50%, stop -30%, max 25% per trade from day one, thesis exit only after two 5-min closes past the level, read from 8:30 / entries from 8:45 (8:45-9:30 momentum, then full-thesis only), losing first trade = only an opposite hedge as the 2nd position. v1.2 (+35%) superseded; v1.3 re-based on v1.4.",
+    "Backtest (196 days, price-only): v1.1 expectancy -5.69%/trade -> +50/-30 -2.29% (PF 0.72 -> 0.87, max DD -167% -> -114%); 8:45 entries -3.73%.",
+    "Strict + explore paper books reset to $10,000 each; $500 records archived in arcos/archive/.",
+    "New Scalp book ($500 paper): scalp_job.py + scalp.yml trade SPY/QQQ 0DTE momentum every minute 8:45-9:30 CT, up to 30 a day, estimated (model-priced) fills.",
+    "Nightly read-only pull of option fills from both Robinhood accounts into arcos/ceo_trades.json (CREATOR) and arcos/fills/ (ARCOS).",
+    "Rule changes need 30 paper trades before going live; no freeze. Engine backtest now measures against v1.4. Ground Rules doc, ARCOS runs (now 8:27 + 11:27 CT), 12:50 close-out and evening report updated. Version label v4.9.7."
+   ],
+   "why": "CEO Dec 2 2026 trading grill (8 questions, multiple choice).",
+   "files": [
+    "arcos/registry.json",
+    "arcos/virtual.json",
+    "arcos/virtual_explore.json",
+    "arcos/archive/",
+    "arcos/virtual_scalp.json",
+    "scalp_job.py",
+    ".github/workflows/scalp.yml",
+    "arcos/engine/backtest.py",
+    "arcos_rulebook.py",
+    "arcos/ARCOS_RULEBOOK.md"
+   ],
+   "areas": [
+    "arcos",
+    "robots"
+   ]
+  },
+  {
    "id": "4.9.6",
    "date": "2026-12-02",
    "status": "shipped",
