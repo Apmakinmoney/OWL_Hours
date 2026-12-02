@@ -36,6 +36,15 @@
    "setup": "Live lesson: XLV +2.06% vs SPY +0.14% after a week lagging SPY by 1.6% (clock dot red on the 5-day score, tap detail green on today's move)",
    "result": "teaching",
    "lesson": "Read the 7 CEO eye rules in arcos/creator_playbook.json (eye_rules) before every candidate: one day isn't a trend; compare to SPY; price needs flow; opening range; VWAP is the line; behaviour at the level; time of day."
+  },
+  {
+   "date": "2026-12-02",
+   "trade_id": "T002",
+   "version": "v1.1 + GR 1.2/1.3 (CEO today: clock off, flow-lead + 0DTE allowed)",
+   "source": "CEO review of ARCOS real trade",
+   "setup": "SPY 12/02 735P 0DTE, break of 739 heavy support + flow-lead (SPY net delta -$290K to -$894K)",
+   "result": "Entry 0.81 at 09:29 CT after chasing limits 0.70/0.75/0.87; SPY chopped 737.1-738.5 on falling volume; stop -50% at 0.40, -$41.",
+   "lesson": "CEO: the trade idea was good and the exit was on time - execution of the exit is fine; ENTRY is the focus. On 0DTE: (1) require volume picking up INSIDE the move you are entering, (2) place the order at the highest volume drive with the best entry price, not after the drive fades, (3) respect theta: a 0DTE needs a very sharp move to pay - if price stalls, decay wins even when direction is right. Don't chase limits up after the volume push is over."
   }
  ]
 }

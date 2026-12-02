@@ -1,33 +1,47 @@
 {
  "note": "ARCOS account snapshot for the Prime Suite. Written by Adam's runs (read-only Robinhood). Account shown masked only.",
  "account": "••7123",
- "asOf": "2026-12-01T16:32:23+00:00",
- "value": 53.95,
- "cash": 53.95,
- "dayPnl": -46.05,
+ "asOf": "2026-12-02T15:52:00+00:00",
+ "value": 72.87,
+ "cash": 72.87,
+ "dayPnl": -41.0,
  "open": 0,
  "positions": [],
  "vetoes": [
-  "Sal: 1 objection on T001 (lighter post-breakout bar), under the 2 needed, trade went ahead",
-  "10:30: no entry, $54 can't buy a 0.30-0.40 delta SPY/QQQ contract; account 4 pts from kill switch"
+  "Sal: SPY 735P room to 738/737 put wall (1 objection, passed)",
+  "Strict/real day limit: 2 trades used (P002, T002)"
  ],
- "high": 100.0,
+ "high": 113.92,
  "live": "v1.1",
  "source": "Robinhood get_portfolio + get_option_positions",
  "mode": "REAL",
  "paper": {
-  "value": 100.0,
-  "pnl": 0.0,
+  "value": 340.0,
+  "pnl": -160.0,
+  "pnl_pct": -32.0,
+  "win_rate": 50.0,
   "open": []
  },
  "explore": {
-  "value": 430.0,
+  "value": 430,
   "pnl": -70.0,
+  "pnl_pct": -14.0,
   "win_rate": 0.0,
   "open": []
  },
  "stopped_for_day": "2026-12-01 (CEO order 10:05 CT)",
  "closed_today": [
   "T001 SPY 12/01 740C x1 @ 0.97 -> 0.51 (-$46, -47%) · Thesis invalidated: 5-min close 736.54 < 736.60"
- ]
+ ],
+ "active": {
+  "value": 770.0,
+  "pnl": -230.0,
+  "pnl_pct": -23.0
+ },
+ "creator": {
+  "trades": 2,
+  "wins": 2,
+  "losses": 0,
+  "pnl": 47.96
+ }
 }
