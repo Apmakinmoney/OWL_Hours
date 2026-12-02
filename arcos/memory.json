@@ -45,6 +45,24 @@
    "setup": "SPY 12/02 735P 0DTE, break of 739 heavy support + flow-lead (SPY net delta -$290K to -$894K)",
    "result": "Entry 0.81 at 09:29 CT after chasing limits 0.70/0.75/0.87; SPY chopped 737.1-738.5 on falling volume; stop -50% at 0.40, -$41.",
    "lesson": "CEO: the trade idea was good and the exit was on time - execution of the exit is fine; ENTRY is the focus. On 0DTE: (1) require volume picking up INSIDE the move you are entering, (2) place the order at the highest volume drive with the best entry price, not after the drive fades, (3) respect theta: a 0DTE needs a very sharp move to pay - if price stalls, decay wins even when direction is right. Don't chase limits up after the volume push is over."
+  },
+  {
+   "date": "2026-12-02",
+   "trade_id": "rules",
+   "source": "CEO quiz answers",
+   "lesson": "0DTE execution rules (CEO, Dec 2): enter on the push (volume spike, price lagging flow), no entry if >3 min since the push, retest only if the move is unclear; orders = mid + one $0.02 reprice then cancel; stop becomes -10% if a trade was green then goes red, -20% if the contract trades sideways >10 min; contract = best effort for profitability given available funds; ticker's own flow beats the market tide when they conflict. Clock filter off (CEO, Dec 2)."
+  },
+  {
+   "date": "2026-12-02",
+   "trade_id": "rules",
+   "source": "CEO",
+   "lesson": "Multiple touches of a level are supporting evidence for the thesis (log the touch count). Not an entry or exit trigger by itself."
+  },
+  {
+   "date": "2026-12-02",
+   "trade_id": "E002",
+   "source": "ARCOS review",
+   "lesson": "Volume spike AT a level can be absorption, not rejection: wait one bar for direction, and the ticker's own big prints (SPY 739C 12/7 $291K ask) beat a weak delta drift."
   }
  ]
 }

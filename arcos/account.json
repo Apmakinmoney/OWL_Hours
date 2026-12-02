@@ -1,7 +1,7 @@
 {
  "note": "ARCOS account snapshot for the Prime Suite. Written by Adam's runs (read-only Robinhood). Account shown masked only.",
  "account": "••7123",
- "asOf": "2026-12-02T15:52:00+00:00",
+ "asOf": "2026-12-02T17:04:00+00:00",
  "value": 72.87,
  "cash": 72.87,
  "dayPnl": -41.0,
@@ -23,9 +23,9 @@
   "open": []
  },
  "explore": {
-  "value": 430,
-  "pnl": -70.0,
-  "pnl_pct": -14.0,
+  "value": 415,
+  "pnl": -85.0,
+  "pnl_pct": -17.0,
   "win_rate": 0.0,
   "open": []
  },
@@ -34,9 +34,9 @@
   "T001 SPY 12/01 740C x1 @ 0.97 -> 0.51 (-$46, -47%) · Thesis invalidated: 5-min close 736.54 < 736.60"
  ],
  "active": {
-  "value": 770.0,
-  "pnl": -230.0,
-  "pnl_pct": -23.0
+  "value": 755.0,
+  "pnl": -245.0,
+  "pnl_pct": -24.5
  },
  "creator": {
   "trades": 2,

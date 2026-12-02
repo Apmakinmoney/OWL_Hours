@@ -3,10 +3,10 @@
  "note": "CEO, Nov 30 2026 (trading speedups): a second paper book that collects results faster. Trades SPY, QQQ and the CEO's watch names (GOOGL, MRVL, NBIS, QCOM, SPCX, TSLA, CRWD) with LOOSER rules; every trade is tagged with the rules it relaxed so the Quant lab can see which relaxations pay. Never real money. The strict paper book (virtual.json) stays the official record.",
  "start": 500.0,
  "started": "2026-12-01",
- "cash": 430,
- "value": 430,
+ "cash": 415,
+ "value": 415,
  "high": 500.0,
- "asOf": "2026-12-01T15:08:00Z",
+ "asOf": "2026-12-02T16:02:00Z",
  "open": [],
  "closed": [
   {
@@ -23,30 +23,51 @@
     "strict"
    ],
    "review": "Thesis broke: ORB faded right at entry; SPY rejected under the 740 call wall/magnet and slipped back into the opening range. Entry came after a +2 pt run from the OR high (chase)."
+  },
+  {
+   "id": "E002",
+   "security": "SPY 12/02 737P",
+   "qty": 1,
+   "entry": 0.66,
+   "exit": 0.51,
+   "exit_reason": "Thesis invalidated: SPY 5-min close 739.09 > 739",
+   "closed": "2026-12-02 10:05 CT",
+   "pnl": -15.0,
+   "pnl_pct": -22.7,
+   "relaxed": [
+    "partial_6b"
+   ],
+   "peak": 0.66,
+   "review": "Thesis broke: third touch of 739 went through (739.64 high). Mixed tape was the warning (739C 12/7 $291K bought on ask = own-ticker bullish print). The volume spike at 10:00 was absorption, not rejection. Lesson: a volume spike AT a level needs the next bar to confirm direction before entry."
   }
  ],
  "stats": {
-  "trades": 1,
+  "trades": 2,
   "wins": 0,
-  "losses": 1,
+  "losses": 2,
   "win_rate": 0.0,
-  "pnl": -70.0,
+  "pnl": -85.0,
   "by_relaxation": {
    "strict": {
     "trades": 1,
     "wins": 0,
     "losses": 1,
     "pnl": -70.0
+   },
+   "partial_6b": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "pnl": -15.0
    }
   },
-  "pnl_pct": -14.0
+  "pnl_pct": -17.0
  },
- "settled_cash": 154.0,
+ "settled_cash": 364,
  "unsettled": [
   {
-   "amount": 276.0,
-   "settles": "2026-12-02"
+   "amount": 51.0,
+   "settles": "2026-12-03"
   }
- ],
- "stopped_for_day": "2026-12-01 10:05 CT (CEO: stop trading for today)"
+ ]
 }
