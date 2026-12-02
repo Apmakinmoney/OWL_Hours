@@ -69,7 +69,7 @@
    "type": "task",
    "route": "Quant lab",
    "assignee": "Iris",
-   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet — equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days — where did he win and ARCOS sit out or lose, and why — and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
+   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet \u2014 equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days \u2014 where did he win and ARCOS sit out or lose, and why \u2014 and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
   },
   {
    "id": "vision-V-20261202-1",
