@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 740.24,
+  "priorLow": 733.44,
+  "priorClose": 739.05,
+  "heavySupport": 739,
+  "heavyResistance": 740,
+  "gammaFlip": 735.37,
+  "callWall": 740,
+  "putWall": 739,
+  "notes": "739 net GEX +272K, 740 +284K (pinned); 735 -20K and 730 -104K (negative gamma below the 735.37 flip); next resistance 745 +81K"
+ },
+ "QQQ": {
+  "priorHigh": 671.0,
+  "priorLow": 659.5,
+  "priorClose": 670.01,
+  "heavySupport": 668,
+  "heavyResistance": 680,
+  "gammaFlip": 663.01,
+  "callWall": 680,
+  "putWall": 670,
+  "notes": "670 net GEX +167K at the close; 668 +89K; 680 +58K; 660 -20K"
+ },
+ "asOf": "2026-12-01T20:15:00-06:00",
+ "source": "Unusual Whales GEX (OI basis, 12/1 close) + Robinhood bars; after-hours SPY 737.9, QQQ 667.1"
+}
