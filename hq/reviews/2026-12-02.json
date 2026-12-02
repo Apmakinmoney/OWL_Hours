@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-02",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Retest entries are what works: P002 retest of the lost 668 level was the only win (+$38, peaked +43%); make the retest the default ORB entry (v1.3)",
+    "Entry chase limit: T002 limit went 0.70 -> 0.75 -> 0.81 (+16%) before filling at 9:29:59 CT",
+    "Real account under $200: start the 8:27 run in PAPER mode (25% of $72.87 = $18, buys nothing under v1.4)"
+   ],
+   "weak": [
+    "Real T002 SPY 12/02 735P 0DTE 0.81 -> 0.40 (-$41, -50.6%) at 9:49 CT; 2nd real loss in 2 days; \u2022\u20227123 $72.87 is -36% from the $113.92 high (kill switch ~$57)",
+    "Explore book 0W/2L, no relaxation has paid (still open)",
+    "$500 books ended at -$245 (-24.5%) combined"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "Paper slot free (v1.2 superseded by v1.4): re-run v1.3 retest-ORB vs v1.4 and start paper",
+    "Score watchbook (8 picks from 12/1) and positioning (4 ideas 12/2) every close"
+   ],
+   "weak": [
+    "Kronos 28 scored: direction 25%, in-band 50% (prime/forecast_log.json) (still open)",
+    "Backtest still negative expectancy in absolute terms on the price-only proxy (v1.3 -3.4%/trade)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Fixed since 12/1: account.json paper block matches virtual books ($340/$415); dailyread.json fresh (8h)",
+    "Make the 4:30 PM office robot commit office.json (last written 7:51 CT)"
+   ],
+   "weak": [
+    "4:30 PM office report missing; evening report built locally",
+    "Watchbook/positioning scoring not running: all 8 12/1 picks still status 'new'",
+    "4 app releases today (4.9.4-4.9.7) plus a live rules change (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Volume-basis gamma pin worked: SPY 736.75-741.32 held around 738-740 all day; levels file now carries both OI and volume walls",
+    "Clock strong/weak labels should follow the rotation map (still open)"
+   ],
+   "weak": [
+    "Rotation next sector null 3 days running (still open)",
+    "office.json strong = Comm/Cyber/Disc while rotation money-out includes DISC (still open)",
+    "Intraday clarity 14% at the close (under the 15% sit-out)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "Merged evening report + review fired on time (4:46 vs 6:11 PM yesterday)",
+    "No usage-limit failures today (12/1: 11:45 ARCOS run failed)"
+   ],
+   "weak": [
+    "11:27 ARCOS run fired 11:45 CT (18 min late)",
+    "Dec 1 review: 8 items still awaiting CEO (still open)",
+    "Nightly fills pull first runs 12/3, so CREATOR trades for 12/2 not captured tonight"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Quant lab",
+   "change": "Re-run v1.3 retest-only ORB vs v1.4 and put it in the free paper slot",
+   "why": "Only ARCOS win was a retest; 3 first-break entries lost",
+   "cost": "One engine run, small usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "ARCOS desk",
+   "change": "Entry chase limit: max one reprice, never >5% above the first limit",
+   "why": "T002 chased 0.70 -> 0.81 (+16%) then lost 50%",
+   "cost": "Fewer fills; trading rule, default B",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Engineering",
+   "change": "Score night-watchlist and morning-positioning ideas at every close (robot, no Claude)",
+   "why": "12 ideas unscored; scoreboards blank",
+   "cost": "One small build",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "ARCOS desk",
+   "change": "While \u2022\u20227123 < $200, the 8:27 run starts in PAPER mode and skips real-order checks",
+   "why": "25% of $72.87 = $18 buys nothing",
+   "cost": "Saves usage every morning",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Market & clock",
+   "change": "Clock strong/weak labels follow the rotation map; phase alerts need 2 reads (still open, 12/1 #8)",
+   "why": "Office says Disc strong while rotation has money leaving Disc",
+   "cost": "Small",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Move the midday ARCOS run from 11:27 to 11:15 CT",
+   "why": "Fired 18 min late today",
+   "cost": "None",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}
