@@ -2,6 +2,23 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.3",
+   "date": "2026-12-02",
+   "status": "shipped",
+   "title": "Disclosure at the bottom of every tab",
+   "what": [
+    "Footer disclosure: free, open-source educational tool; not investment, legal or tax advice or a recommendation; the creator is not acting as the user's adviser or broker; hypothetical results; results vary by investor; risk of loss; consult a licensed professional."
+   ],
+   "why": "CEO request.",
+   "files": [
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "4.9.2",
    "date": "2026-12-02",
    "status": "shipped",
