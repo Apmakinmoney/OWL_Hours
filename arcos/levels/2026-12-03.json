@@ -22,5 +22,6 @@
   "notes": "OI basis (12/2 close): flip 666.91 (next 669.03/670.8), put wall 653, call wall 715 (far), magnet 650. Volume basis: put wall 666, call wall 667, flip 667.46. Price closed 666.24, right under the flips: tight chop zone 666-667.5."
  },
  "asOf": "2026-12-02T16:55:00-06:00",
- "source": "Unusual Whales GEX levels (OI + volume basis, 12/2 21:15 UTC) + Robinhood 12/2 session high/low/close; after-hours SPY ~737.8, QQQ ~664.8; CRM -10% AH"
+ "source": "Unusual Whales GEX levels (OI + volume basis, 12/2 21:15 UTC) + Robinhood 12/2 session high/low/close; after-hours SPY ~737.8, QQQ ~664.8; CRM -10% AH",
+ "nightCheck": "Night desk 8 PM CT 12/2: levels confirmed, unchanged. SPY closed 738.82 (flip 738.8); QQQ 666.24 under its 666.9 flip. Jobs report Fri 12/4."
 }
