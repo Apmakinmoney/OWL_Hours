@@ -2,6 +2,27 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.6",
+   "date": "2026-12-03",
+   "status": "shipped",
+   "title": "Rotation score: the clock is graded on the whole move, not day by day",
+   "what": [
+    "A sector call opens at the close of the first official pick naming it 'next' or 'money in' and closes when it hits money-out, misses the money-in list 3 picks in a row, or after 20 trading days.",
+    "Win = its ETF beat SPY from entry to exit; the biggest lead along the way and the days held are kept.",
+    "The app's owner scoreboard leads with the Rotation score and live calls; day-by-day numbers stay for the Quant lab."
+   ],
+   "why": "CEO: judge rotation on the actual move.",
+   "files": [
+    "rotation_job.py",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "robots",
+    "app"
+   ]
+  },
+  {
    "id": "4.9.8",
    "date": "2026-12-03",
    "status": "shipped",

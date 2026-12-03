@@ -2517,10 +2517,11 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var d=rotData,sec=$("rotSec");if(!sec)return;
     if(!isOwner()){sec.hidden=true;if(rotG)while(rotG.firstChild)rotG.removeChild(rotG.firstChild);return}   // 4.6: owner view only (CEO)
     if(!d||!d.sectors)return;sec.hidden=false;
-    var sc=d.score,sb=$("rotScore");
+    var sc=d.score,sb=$("rotScore"),S0=d.sectors||{};
     if(sb){if(!sc||!sc.since){sb.textContent="Arrow track record starts with the first after-close pick."}else{
       var f=function(x,n,w){return x&&x[n]?"<b>"+x[w]+"/"+x[n]+"</b>":"\u2014"},d1=sc.d1||{},d5=sc.d5||{};
-      sb.innerHTML="Arrow track record since "+sc.since+" (owner only): next sector beat SPY "+f(d5,"n","wins")+" over 5 days"+(d5.avgEdge!=null?" (avg "+(d5.avgEdge>0?"+":"")+d5.avgEdge+"%)":"")+
+      var R=sc.rotation,rs="";if(R){rs="<b>Rotation score:</b> "+(R.closed?"<b>"+R.wins+"/"+R.closed+"</b> calls beat SPY over the move (avg "+(R.avgExcess>0?"+":"")+R.avgExcess+"%, "+R.avgDays+" days)":"no finished calls yet")+((R.open||[]).length?" \u00b7 live: "+R.open.filter(function(o){return o.excess!=null}).map(function(o){return (S0[o.sector]?S0[o.sector].name:o.sector)+" "+(o.excess>0?"+":"")+o.excess+"% vs SPY ("+o.days+"d)"}).join(", "):"")+"<br>"}
+      sb.innerHTML=rs+"Day-by-day (Quant lab): next sector beat SPY "+f(d5,"n","wins")+" over 5 days"+(d5.avgEdge!=null?" (avg "+(d5.avgEdge>0?"+":"")+d5.avgEdge+"%)":"")+
         " \u00b7 "+f(d1,"n","wins")+" next day \u00b7 money-in beat money-out "+f(d5,"inOutN","inOutWins")+" (5d) \u00b7 needle swung toward the arrow "+f(d5,"needleN","needleWins")+
         (sc.pending?" \u00b7 "+sc.pending+" pick"+(sc.pending>1?"s":"")+" still scoring":"")}}
     var S=d.sectors,nm=function(k){return S[k]?S[k].name:k},sg=function(v){return (v>0?"+":"")+v.toFixed(2)+"%"};

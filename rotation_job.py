@@ -128,6 +128,75 @@ def score_picks(log, etfmap, hist):
             p[key] = r
 
 
+# ---------- 4.9.6 rotation score (CEO, Dec 3 2026): judge the rotation call over the actual move, not day by day ----------
+# A sector's call opens at the close of the first official pick that names it "next" or "money in", and closes when
+# the clock puts it on the money-out list, leaves it off the money-in list for 3 straight official picks, or after
+# 20 trading days. Win = its ETF beat SPY from entry to exit. Also kept: the biggest lead over SPY along the way.
+MAX_DAYS, MISS_EXIT = 20, 3
+
+
+def rotations(log, etfmap):
+    offi = sorted(log.get("official", []), key=lambda p: p["date"])
+    if not offi:
+        return []
+    secs = {k for p in offi for k in ([p["next"]] if p["next"] else []) + p["in"] + p["out"]}
+    closes = {e: etf_closes(e) for e in {etfmap.get(k) for k in secs if etfmap.get(k)} | {"SPY"}}
+    days = sorted(closes["SPY"])
+    def lead(e, d0, d1):
+        c = closes.get(e) or {}
+        if d0 in c and d1 in c and d0 in closes["SPY"] and d1 in closes["SPY"]:
+            return round((c[d1] / c[d0] - closes["SPY"][d1] / closes["SPY"][d0]) * 100, 2)
+        return None
+    events, open_ = [], {}
+    def close_ev(ev, d, why):
+        ev["exit"], ev["exitWhy"] = d, why
+        events.append(ev); open_.pop(ev["sector"], None)
+    for p in offi:
+        d = p["date"]
+        for k in secs:
+            inn = k == p["next"] or k in p["in"]
+            ev = open_.get(k)
+            if ev:
+                held = sum(1 for x in days if ev["entry"] < x <= d)
+                if k in p["out"]:
+                    close_ev(ev, d, "money out")
+                elif held >= MAX_DAYS:
+                    close_ev(ev, d, f"{MAX_DAYS}-day max")
+                elif not inn:
+                    ev["miss"] = ev.get("miss", 0) + 1
+                    if ev["miss"] >= MISS_EXIT:
+                        close_ev(ev, d, "left the money-in list")
+                else:
+                    ev["miss"] = 0
+                    if k == p["next"]:
+                        ev["calledNext"] = True
+            elif inn and etfmap.get(k):
+                open_[k] = {"sector": k, "etf": etfmap[k], "entry": d, "calledNext": k == p["next"], "miss": 0}
+    events += list(open_.values())
+    last = days[-1] if days else None
+    for ev in events:
+        end = ev.get("exit") or last
+        ev["status"] = "closed" if ev.get("exit") else "open"
+        path = [x for x in days if ev["entry"] <= x <= (end or ev["entry"])]
+        leads = [l for l in (lead(ev["etf"], ev["entry"], x) for x in path[1:]) if l is not None]
+        ev["days"] = max(0, len(path) - 1)
+        ev["excess"] = lead(ev["etf"], ev["entry"], end) if end and end != ev["entry"] else None
+        ev["peakLead"] = max(leads) if leads else None
+        if ev["status"] == "closed" and ev["excess"] is not None:
+            ev["win"] = ev["excess"] > 0
+        ev.pop("miss", None)
+    return sorted(events, key=lambda e: (e["entry"], e["sector"]))
+
+
+def rotation_summary(events):
+    done = [e for e in events if e["status"] == "closed" and "win" in e]
+    w = sum(e["win"] for e in done)
+    return {"closed": len(done), "wins": w, "rate": round(w / len(done), 3) if done else None,
+            "avgExcess": round(sum(e["excess"] for e in done) / len(done), 2) if done else None,
+            "avgDays": round(sum(e["days"] for e in done) / len(done), 1) if done else None,
+            "open": [{k: e.get(k) for k in ("sector", "entry", "days", "excess", "peakLead", "calledNext")} for e in events if e["status"] == "open"]}
+
+
 def summary(log):
     out = {}
     for h in ("d1", "d5"):
@@ -155,8 +224,15 @@ def record(doc, now, frac):
     hist = load("history.json", [])
     hist = hist if isinstance(hist, list) else hist.get("days", [])
     if frac >= 1:
-        score_picks(log, load("config.json", {}).get("sectors", {}), hist)
+        etfmap = load("config.json", {}).get("sectors", {})
+        score_picks(log, etfmap, hist)
+        try:
+            log["rotations"] = rotations(log, etfmap)
+        except Exception as e:
+            print(f"warning: rotation score: {e}", file=sys.stderr)
     log["summary"] = summary(log)
+    if log.get("rotations") is not None:
+        log["summary"]["rotation"] = rotation_summary(log["rotations"])
     json.dump(log, open(LOG, "w"), indent=1)
     return log["summary"]
 
