@@ -1,30 +1,6 @@
 {
- "asOf": "2026-12-01T23:57:12+00:00",
+ "asOf": "2026-12-03T00:07:21+00:00",
  "events": [
-  {
-   "date": "2026-12-01",
-   "kind": "earnings",
-   "title": "MRVL earnings",
-   "symbol": "MRVL",
-   "time": "after close",
-   "eps": 1.1133
-  },
-  {
-   "date": "2026-12-01",
-   "kind": "earnings",
-   "title": "OKTA earnings",
-   "symbol": "OKTA",
-   "time": "after close",
-   "eps": 0.9528
-  },
-  {
-   "date": "2026-12-02",
-   "kind": "earnings",
-   "title": "CRM earnings",
-   "symbol": "CRM",
-   "time": "after close",
-   "eps": 3.4723
-  },
   {
    "date": "2026-12-03",
    "kind": "earnings",
@@ -32,14 +8,6 @@
    "symbol": "S",
    "time": "after close",
    "eps": 0.0941
-  },
-  {
-   "date": "2026-12-03",
-   "kind": "earnings",
-   "title": "SNOW earnings",
-   "symbol": "SNOW",
-   "time": "after close",
-   "eps": 0.6087
   },
   {
    "date": "2026-12-04",
@@ -96,6 +64,22 @@
    "kind": "retail",
    "title": "Retail sales",
    "time": "8:30 am ET"
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "earnings",
+   "title": "NKE earnings",
+   "symbol": "NKE",
+   "time": "after close",
+   "eps": 0.3801
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "earnings",
+   "title": "MU earnings",
+   "symbol": "MU",
+   "time": "after close",
+   "eps": 39.3915
   },
   {
    "date": "2026-12-23",
