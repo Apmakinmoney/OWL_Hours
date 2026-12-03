@@ -16,7 +16,15 @@
     "distancePct": 1.25
    },
    "flow": "12/2-12/18 expiries ask-side calls $51.7M vs puts $18.0M; 12/4 257.5C $1.72M ask",
-   "why": "Above 20/50/200-day; DISC strong on clock; also on 8 PM list. Earnings 2027-02-04"
+   "why": "Above 20/50/200-day; DISC strong on clock; also on 8 PM list. Earnings 2027-02-04",
+   "fill": 258.15,
+   "status": "closed",
+   "exit": 259.4,
+   "exit_reason": "stop",
+   "ret": 0.48,
+   "vsSPY": 0.48,
+   "win": true,
+   "closed": "2026-12-03"
   },
   {
    "date": "2026-12-02",
@@ -33,7 +41,12 @@
     "distancePct": 0.53
    },
    "flow": "Jan-Mar 2027 ask-side calls $34.9M vs puts $9.6M; Mar puts sold to bid $12.2M",
-   "why": "Communication is the clock leader (+12.3% vs SPY 20d). Exit before earnings 2027-02-03 (tentative)"
+   "why": "Communication is the clock leader (+12.3% vs SPY 20d). Exit before earnings 2027-02-03 (tentative)",
+   "fill": 289.89,
+   "status": "open",
+   "mark": 291.71,
+   "ret": 0.63,
+   "vsSPY": 0.63
   },
   {
    "date": "2026-12-02",
@@ -50,7 +63,12 @@
     "distancePct": 2.2
    },
    "flow": "Jan-Mar 2027 ask-side calls $43.8M vs puts $16.4M; Mar puts sold to bid $17.8M",
-   "why": "Communication leadership; above 20d/200d, target 50d 668.8 then 680/700. Exit before earnings 2027-01-27. Also on 8 PM list"
+   "why": "Communication leadership; above 20d/200d, target 50d 668.8 then 680/700. Exit before earnings 2027-01-27. Also on 8 PM list",
+   "fill": 636.52,
+   "status": "open",
+   "mark": 627.51,
+   "ret": -1.42,
+   "vsSPY": -1.42
   },
   {
    "date": "2026-12-02",
@@ -67,7 +85,12 @@
     "distancePct": 1.25
    },
    "flow": "LEAPS: Jan-29 calls $29.5M ask vs $0.33M puts; Dec-28 $17.2M vs $3.0M",
-   "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04"
+   "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04",
+   "fill": 258.15,
+   "status": "open",
+   "mark": 258.78,
+   "ret": 0.24,
+   "vsSPY": 0.24
   },
   {
    "date": "2026-12-03",
@@ -171,5 +194,29 @@
    "flow": "Jun-27 ask-side calls $4.15M vs puts $0.20M; Jan-28 calls $1.50M vs $0.25M",
    "why": "Security spend tailwind from encryption warning; CYB 5d RS +6.2. Review on weekly close <235. Also on 8 PM list. Earnings 2027-03-02 (tentative)"
   }
- ]
+ ],
+ "summary": {
+  "short": {
+   "closed": 1,
+   "wins": 1,
+   "avgRet": 0.48,
+   "avgVsSPY": 0.48,
+   "open": 0
+  },
+  "mid": {
+   "closed": 0,
+   "wins": 0,
+   "avgRet": null,
+   "avgVsSPY": null,
+   "open": 2
+  },
+  "long": {
+   "closed": 0,
+   "wins": 0,
+   "avgRet": null,
+   "avgVsSPY": null,
+   "open": 1
+  }
+ },
+ "scoredAt": "2026-12-03T23:26:41+00:00"
 }

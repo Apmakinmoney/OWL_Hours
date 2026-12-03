@@ -59,7 +59,28 @@
     "MAT",
     "TECH"
    ],
-   "live": 13.7
+   "live": 13.7,
+   "d1": {
+    "to": "2026-12-03",
+    "inOut": 0.52,
+    "inWin": true
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "time": "17:26",
+   "next": "CYB",
+   "in": [
+    "CYB",
+    "SEMI",
+    "MAT"
+   ],
+   "out": [
+    "FIN",
+    "ENGY",
+    "COMM"
+   ],
+   "live": 330.4
   }
  ],
  "intraday": [
@@ -205,8 +226,8 @@
    "wins": 0,
    "rate": 0.0,
    "avgEdge": -0.73,
-   "inOutN": 2,
-   "inOutWins": 1
+   "inOutN": 3,
+   "inOutWins": 2
   },
   "d5": {
    "n": 0,
@@ -219,6 +240,159 @@
    "needleWins": 0
   },
   "since": "2026-11-30",
-  "pending": 3
- }
+  "pending": 4,
+  "rotation": {
+   "closed": 4,
+   "wins": 1,
+   "rate": 0.25,
+   "avgExcess": -0.54,
+   "avgDays": 2.0,
+   "open": [
+    {
+     "sector": "CYB",
+     "entry": "2026-11-30",
+     "days": 3,
+     "excess": 8.57,
+     "peakLead": 8.57,
+     "calledNext": true
+    },
+    {
+     "sector": "HLTH",
+     "entry": "2026-12-02",
+     "days": 1,
+     "excess": -0.76,
+     "peakLead": -0.76,
+     "calledNext": false
+    },
+    {
+     "sector": "STPL",
+     "entry": "2026-12-02",
+     "days": 1,
+     "excess": -0.01,
+     "peakLead": -0.01,
+     "calledNext": false
+    },
+    {
+     "sector": "MAT",
+     "entry": "2026-12-03",
+     "days": 0,
+     "excess": null,
+     "peakLead": null,
+     "calledNext": false
+    },
+    {
+     "sector": "SEMI",
+     "entry": "2026-12-03",
+     "days": 0,
+     "excess": null,
+     "peakLead": null,
+     "calledNext": false
+    }
+   ]
+  }
+ },
+ "rotations": [
+  {
+   "sector": "COMM",
+   "etf": "XLC",
+   "entry": "2026-11-30",
+   "calledNext": false,
+   "exit": "2026-12-03",
+   "exitWhy": "money out",
+   "status": "closed",
+   "days": 3,
+   "excess": -1.43,
+   "peakLead": 0.66,
+   "win": false
+  },
+  {
+   "sector": "CYB",
+   "etf": "CIBR",
+   "entry": "2026-11-30",
+   "calledNext": true,
+   "status": "open",
+   "days": 3,
+   "excess": 8.57,
+   "peakLead": 8.57
+  },
+  {
+   "sector": "SEMI",
+   "etf": "SMH",
+   "entry": "2026-11-30",
+   "calledNext": false,
+   "exit": "2026-12-02",
+   "exitWhy": "money out",
+   "status": "closed",
+   "days": 2,
+   "excess": 0.57,
+   "peakLead": 3.15,
+   "win": true
+  },
+  {
+   "sector": "ENGY",
+   "etf": "XLE",
+   "entry": "2026-12-01",
+   "calledNext": false,
+   "exit": "2026-12-03",
+   "exitWhy": "money out",
+   "status": "closed",
+   "days": 2,
+   "excess": -0.43,
+   "peakLead": 0.9,
+   "win": false
+  },
+  {
+   "sector": "TECH",
+   "etf": "XLK",
+   "entry": "2026-12-01",
+   "calledNext": false,
+   "exit": "2026-12-02",
+   "exitWhy": "money out",
+   "status": "closed",
+   "days": 1,
+   "excess": -0.86,
+   "peakLead": -0.86,
+   "win": false
+  },
+  {
+   "sector": "HLTH",
+   "etf": "XLV",
+   "entry": "2026-12-02",
+   "calledNext": false,
+   "status": "open",
+   "days": 1,
+   "excess": -0.76,
+   "peakLead": -0.76
+  },
+  {
+   "sector": "STPL",
+   "etf": "XLP",
+   "entry": "2026-12-02",
+   "calledNext": false,
+   "status": "open",
+   "days": 1,
+   "excess": -0.01,
+   "peakLead": -0.01
+  },
+  {
+   "sector": "MAT",
+   "etf": "XLB",
+   "entry": "2026-12-03",
+   "calledNext": false,
+   "status": "open",
+   "days": 0,
+   "excess": null,
+   "peakLead": null
+  },
+  {
+   "sector": "SEMI",
+   "etf": "SMH",
+   "entry": "2026-12-03",
+   "calledNext": false,
+   "status": "open",
+   "days": 0,
+   "excess": null,
+   "peakLead": null
+  }
+ ]
 }

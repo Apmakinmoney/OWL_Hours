@@ -120,7 +120,7 @@
    "id": "W261201-5",
    "made": "2026-12-01",
    "forDate": "2026-12-02",
-   "status": "open",
+   "status": "closed",
    "sym": "META",
    "sector": "COMM",
    "side": "long",
@@ -141,7 +141,11 @@
    "earnings": "2027-01-27",
    "fill": 651.3800048828125,
    "mark": 646.3,
-   "ret": -0.78
+   "ret": -3.44,
+   "exit": 629.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-03"
   },
   {
    "id": "W261201-6",
@@ -167,8 +171,8 @@
    "option": null,
    "earnings": "2027-02-24",
    "fill": 153.07000732421875,
-   "mark": 151.72,
-   "ret": -0.88
+   "mark": 150.57,
+   "ret": -1.63
   },
   {
    "id": "W261201-7",
@@ -194,8 +198,8 @@
    "option": null,
    "earnings": "2027-02-02",
    "fill": 453.92498779296875,
-   "mark": 457.75,
-   "ret": 0.84
+   "mark": 490.43,
+   "ret": 8.04
   },
   {
    "id": "W261201-8",
@@ -221,14 +225,14 @@
    "option": null,
    "earnings": "2027-02-04",
    "fill": 89.0,
-   "mark": 90.07,
-   "ret": 1.2
+   "mark": 101.12,
+   "ret": 13.62
   },
   {
    "id": "W261202-1",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "new",
+   "status": "closed",
    "sym": "CRWD",
    "sector": "CYB",
    "side": "long",
@@ -247,13 +251,19 @@
    "flow": "Mar-27 300C $0.87M bought 100% at ask (ascending fills); call wall/magnet 250 (net +21.9K) = target",
    "why": "Cyber is money-in: CRWD +2.7 vs SPY today, 5d +10.7, closed at the high of day. Risk: CRM -10% after hours could weigh on software at the open",
    "option": "CRWD 12/11 245C (~0.40 delta), reference only",
-   "earnings": "2027-03-02 (reported already)"
+   "earnings": "2027-03-02 (reported already)",
+   "fill": 260.75,
+   "exit": 250.0,
+   "exit_reason": "target",
+   "ret": -4.12,
+   "win": false,
+   "day": "2026-12-03"
   },
   {
    "id": "W261202-2",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "new",
+   "status": "open",
    "sym": "UNH",
    "sector": "HLTH",
    "side": "long",
@@ -271,13 +281,16 @@
    "flow": "12/11 362.5C $0.45M at 99% ask (repeated hits); Health is the top money-in sector (rs1 +1.6, breadth 85%)",
    "why": "+2.5 vs SPY today on full volume, held above the 358.3 gamma flip into the close (359.32). Jobs Fri, Fed 12/9",
    "option": "UNH 12/11 362.5C (~0.45 delta), reference only",
-   "earnings": "2027-01-26"
+   "earnings": "2027-01-26",
+   "fill": 360.2650146484375,
+   "mark": 362.97,
+   "ret": 0.75
   },
   {
    "id": "W261202-3",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "new",
+   "status": "closed",
    "sym": "CVX",
    "sector": "ENGY",
    "side": "long",
@@ -295,13 +308,19 @@
    "flow": "Ask-side calls ~$0.76M, no large puts: 12/18 220C $0.32M (99% ask, ascending), Jun-27 230C $0.44M (100% ask)",
    "why": "Energy 5d +4.0 vs SPY with money in (76% breadth); CVX +1.0 vs SPY. Stop under the 212.5 flip cluster; 220 gamma (+32.9K) is the first test",
    "option": "CVX 12/11 217.5C (~0.40 delta), reference only",
-   "earnings": "2027-01-29"
+   "earnings": "2027-01-29",
+   "fill": 211.52999877929688,
+   "exit": 211.8,
+   "exit_reason": "stop",
+   "ret": 0.13,
+   "win": true,
+   "closed": "2026-12-03"
   },
   {
    "id": "W261202-4",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "new",
+   "status": "open",
    "sym": "PWR",
    "sector": "IND",
    "side": "long",
@@ -319,13 +338,16 @@
    "flow": "Sep-27 1020C $0.39M bought 100% at ask (long-dated); live sweep: PWR +4.4% beat its sector",
    "why": "+4.2 vs SPY today on 1.25x volume, 5d +12.5 (grid build-out leader). Stop under the 642 gamma flip",
    "option": null,
-   "earnings": "2027-02-18"
+   "earnings": "2027-02-18",
+   "fill": 687.469970703125,
+   "mark": 680.28,
+   "ret": -1.05
   },
   {
    "id": "W261202-5",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "new",
+   "status": "open",
    "sym": "IBM",
    "sector": "TECH",
    "side": "long",
@@ -343,13 +365,16 @@
    "flow": "Jan-28 400C $1.12M bought 100% at ask (ascending fills)",
    "why": "+2.5 vs SPY today, 5d +4.4, above its 20/50-day. Stop under the 236.8 OI gamma flip",
    "option": null,
-   "earnings": "2027-01-27"
+   "earnings": "2027-01-27",
+   "fill": 265.0,
+   "mark": 274.67,
+   "ret": 3.65
   },
   {
    "id": "W261202-6",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "new",
+   "status": "open",
    "sym": "CRWD",
    "sector": "CYB",
    "side": "long",
@@ -367,21 +392,24 @@
    "flow": "Mar-27 300C $0.87M at 100% ask; call walls 250 (+21.9K) then 300",
    "why": "Cyber leads the money-in list (5d +6.2 vs SPY); CRWD back above its 20-day after earnings. Stop under the 228.7 flip",
    "option": null,
-   "earnings": "2027-03-02"
+   "earnings": "2027-03-02",
+   "fill": 260.75,
+   "mark": 271.62,
+   "ret": 4.17
   }
  ],
  "summary": {
   "day": {
-   "closed": 1,
+   "closed": 2,
    "wins": 0,
-   "avgRet": -0.89,
+   "avgRet": -2.5,
    "open": 0,
    "expired": 2
   },
   "swing": {
-   "closed": 1,
-   "wins": 0,
-   "avgRet": -0.82,
+   "closed": 3,
+   "wins": 1,
+   "avgRet": -1.38,
    "open": 1,
    "expired": 0
   },
@@ -389,9 +417,9 @@
    "closed": 0,
    "wins": 0,
    "avgRet": null,
-   "open": 3,
+   "open": 6,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-02T23:35:22+00:00"
+ "scoredAt": "2026-12-03T23:26:40+00:00"
 }
