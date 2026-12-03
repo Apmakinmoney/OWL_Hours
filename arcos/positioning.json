@@ -68,6 +68,108 @@
    },
    "flow": "LEAPS: Jan-29 calls $29.5M ask vs $0.33M puts; Dec-28 $17.2M vs $3.0M",
    "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04"
+  },
+  {
+   "date": "2026-12-03",
+   "horizon": "short",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "retest-and-hold of 250 after 8:45 CT (pre 258.09)",
+   "stop": 246.5,
+   "target": 268.0,
+   "level": {
+    "kind": "OI gamma magnet / call wall (now support)",
+    "price": 250,
+    "size": "largest +gamma strike (OI, 12/2)",
+    "distancePct": -3.1
+   },
+   "flow": "12/4 ask-side calls $7.0M vs puts $1.7M; 12/4-12/31 calls $12.8M vs puts $3.9M",
+   "why": "Cyber bid on AI-encryption warning (+7.9% pre); CYB #2 on clock; above 20/50/200-day. Also on 8 PM list. SentinelOne reports tonight. Earnings 2027-03-02"
+  },
+  {
+   "date": "2026-12-03",
+   "horizon": "short",
+   "sym": "NVDA",
+   "side": "short",
+   "entry": "failed reclaim of 148-150 after 8:45 CT (pre 147.37)",
+   "stop": 152.2,
+   "target": 141.5,
+   "level": {
+    "kind": "OI gamma flip + magnet (resistance)",
+    "price": 152.04,
+    "size": "flip 152.04, magnet 150; below 148 put wall",
+    "distancePct": 3.2
+   },
+   "flow": "12/4 ask-side puts $57.0M vs calls $50.6M; 12/18 puts $27.4M vs calls $19.4M",
+   "why": "Semis weakest on clock (money out); below 20/50/200-day, RSI 39.7; Huang Senate hearing today. Earnings late Feb"
+  },
+  {
+   "date": "2026-12-03",
+   "horizon": "mid",
+   "sym": "XLU",
+   "side": "long",
+   "entry": "44.00-44.50",
+   "stop": 43.55,
+   "target": 46.0,
+   "level": {
+    "kind": "OI put wall",
+    "price": 44,
+    "size": "put wall 44, gamma flip 43.69; 200-day 44.30 just reclaimed",
+    "distancePct": -0.8
+   },
+   "flow": "30-90d (Jan-Mar) ask-side calls $484K vs puts $11K",
+   "why": "Utilities breadth 100%, money in; clock Night favors defensives. ETF, no earnings"
+  },
+  {
+   "date": "2026-12-03",
+   "horizon": "mid",
+   "sym": "XLV",
+   "side": "long",
+   "entry": "182-184",
+   "stop": 179.8,
+   "target": 190.0,
+   "level": {
+    "kind": "prior swing low over 50-day",
+    "price": 180.56,
+    "size": "12/1 low 180.56, 50-day 178.5; gamma flip 184.07",
+    "distancePct": -1.8
+   },
+   "flow": "30-90d ask-side calls $1.60M vs puts $0.60M; Jun-27 calls $2.07M vs $0.21M",
+   "why": "Healthcare money in, accel 1.9x; above 50/200-day. ETF, no earnings"
+  },
+  {
+   "date": "2026-12-03",
+   "horizon": "long",
+   "sym": "LLY",
+   "side": "long",
+   "entry": "1,395-1,415 (prior close 1410.55)",
+   "stop": 1300.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall / gamma flip",
+    "price": 1400,
+    "size": "put wall 1400, flip 1395",
+    "distancePct": -0.7
+   },
+   "flow": "LEAPS 2028-29 ask-side calls $4.9M vs puts $0.24M; Jan-15 puts $5.1M (near-term hedging)",
+   "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)"
+  },
+  {
+   "date": "2026-12-03",
+   "horizon": "long",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "250-258 zone",
+   "stop": 235.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall",
+    "price": 235,
+    "size": "put wall 235, magnet 250",
+    "distancePct": -8.9
+   },
+   "flow": "Jun-27 ask-side calls $4.15M vs puts $0.20M; Jan-28 calls $1.50M vs $0.25M",
+   "why": "Security spend tailwind from encryption warning; CYB 5d RS +6.2. Review on weekly close <235. Also on 8 PM list. Earnings 2027-03-02 (tentative)"
   }
  ]
 }
