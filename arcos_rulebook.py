@@ -95,7 +95,7 @@ def build():
         "exits": {
             "take_profit_pct": p["take_profit_pct"],
             "stop_pct": p["stop_pct"],
-            "trailing_stop": f"Once up {p['trail_trigger_pct']}%, the stop moves to lock +{p['trail_floor_pct']}%",
+            "trailing_stop": ("Floors: once up +20% the floor is breakeven; once up +35% it is +15%; after the first +50% sale, runners keep a +35% floor (cap +100%)" if p.get('profit_management') else f"Once up {p['trail_trigger_pct']}%, the stop moves to lock +{p['trail_floor_pct']}%"),
             "scale_out": p.get("scale_out"),
             "force_close_ct": p["force_close_ct"],
             "order_types": "When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order.",
@@ -126,11 +126,12 @@ def build():
         },
         "ceo_directives": [p[k] for k in ("orb_entry", "thesis_required", "exits_rulebook_only", "explore_flex", "kronos", "ceo_thesis")
                            if k in p and isinstance(p[k], str)] + ([p["thesis_required"]["strong_thesis"]] if isinstance(p.get("thesis_required"), dict) and p["thesis_required"].get("strong_thesis") else [])
+                          + [f"Profit management - {k.replace('_',' ')}: {v}" for k, v in (p.get("profit_management") or {}).items()]
                           + ([f"No entry until {p['data_release_wait_min']} minutes after any data release."] if p.get("data_release_wait_min") else []),
         "eye_rules": [{"n": e["n"], "name": e["name"], "rule": e["rule"]} for e in play.get("eye_rules", [])],
         "scalp_book": ("Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: "
                        "call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). "
-                       "Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. "
+                       "Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, floors +20%->breakeven, +35%->+15%, runners +35% floor / +100% cap, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. "
                        "Fills are estimates (model-priced). Code: scalp_job.py.") if os.path.exists(os.path.join(ROOT, "scalp_job.py")) else None,
         "paper_tests_not_live": [{"id": c["id"], "change": c["change"], "status": c["status"], "since": c.get("paper_start")} for c in paper],
         "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then "

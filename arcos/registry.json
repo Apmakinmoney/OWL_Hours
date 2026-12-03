@@ -1,6 +1,6 @@
 {
  "note": "ARCOS self-improving engine. 'live' is the rulebook ARCOS trades. 'candidates' are upgrades moving through the loop: research -> backtest -> evaluate -> validate -> paper -> CEO approval -> live. Only the CEO promotes a version to live.",
- "live": "v1.6",
+ "live": "v1.7",
  "versions": {
   "v1.0": {
    "status": "retired",
@@ -368,7 +368,7 @@
    "change": "stop -30 -> -40 via ladder; event-morning rules replace sit-out; chase cap; small-account 1-contract rule; midday 11:15"
   },
   "v1.6": {
-   "status": "live",
+   "status": "retired",
    "since": "2026-12-03",
    "approved_by": "CEO",
    "summary": "CEO Dec 3 2026 midday review: retest-only ORB entries live (v1.3 promoted) + no entry until 15 min after a data release; strong thesis required (major level + news/catalyst + why); exits only by the rulebook; explore book never copies strict and flex trades need CEO multiple-choice approval; Kronos is a cross-check source; paper sizing stays 25%; real account trades as is.",
@@ -483,6 +483,142 @@
     "explore_flex": "Explore never copies a strict trade. No rule is relaxed on its own: when a setup needs flexibility on a rule, ARCOS proposes it to the CEO as a multiple-choice question in the run session and only takes it on his answer.",
     "kronos": "Kronos: Cross-check source: read the Kronos forecast each run, log agree/disagree with ARCOS's read, and flag disagreements; systems check each other.",
     "ceo_thesis": "Read every inbox item routed to ARCOS/Adam each run; when a CEO thesis/tilt is active, report supported or challenged in every summary."
+   },
+   "metrics": {},
+   "change": "stop -30 -> -40 via ladder; event-morning rules replace sit-out; chase cap; small-account 1-contract rule; midday 11:15"
+  },
+  "v1.7": {
+   "status": "live",
+   "since": "2026-12-03",
+   "approved_by": "CEO",
+   "summary": "CEO Dec 3 2026 profit-management grill (20 questions): floor ladder +20->breakeven, +35->+15, +50 TP; runners floor +35% after the first sale and cap +100%; sell before a wall at +35%; flow flip raises the floor to gain-5; after a +50% winner later trades use a -20% stop and risk <= half the win; add once on retest+flow while <= +25%; exits at bid-$0.05; green 0DTE sold at 12:00; swings stop -35% (cut after 2 sessions); hot-streak week stop; Owen scores entry/exit 1-5.",
+   "params": {
+    "universe_0dte": [
+     "SPY",
+     "QQQ"
+    ],
+    "entry_after_ct": "08:45",
+    "triggers": [
+     "opening_range_retest_15_30",
+     "vwap_reclaim_reject",
+     "prior_day_hi_lo_break"
+    ],
+    "confirm": [
+     "vwap_trend_and_owl_lean_agree",
+     "ncp_npp_flow",
+     "price_volume",
+     "trigger"
+    ],
+    "delta": [
+     0.3,
+     0.4
+    ],
+    "fallback_expiry_days": [
+     1,
+     3
+    ],
+    "take_profit_pct": 50,
+    "stop_pct": -40,
+    "force_close_ct": "12:50",
+    "max_0dte_trades_day": 2,
+    "day_stop_pct": -50,
+    "size_full_account_until": 0,
+    "size_pct_after": 25,
+    "max_open_positions": 2,
+    "kill_switch_from_high_pct": -50,
+    "sit_out": [
+     "fed_day_before_1pm",
+     "owl_clarity_below_15",
+     "earnings_hold"
+    ],
+    "swing": {
+     "setups": [
+      "pullback_20_50dma_uptrend",
+      "breakout_on_volume"
+     ],
+     "flow_confirm": true,
+     "dte_weeks": [
+      2,
+      6
+     ],
+     "delta": [
+      0.4,
+      0.6
+     ],
+     "target_r": 2,
+     "scale_half_at_r": 1
+    },
+    "thesis_required": {
+     "fields": [
+      "catalysts",
+      "major_level",
+      "news_or_catalyst",
+      "risks",
+      "horizon",
+      "invalidation",
+      "why_this_trade"
+     ],
+     "exit_on_invalidation": true,
+     "added": "2026-11-29",
+     "approved_by": "CEO",
+     "strong_thesis": "Every trade needs a strong written reason the CEO can check: the major level behind it, the news or catalyst, the flow, and why now. No thesis, no trade."
+    },
+    "trail_trigger_pct": 20,
+    "trail_floor_pct": 0,
+    "full_account_until": 0,
+    "max_pct_per_trade_from_1000": 25,
+    "scale_out": "2+ contracts: sell half at +50%, runners' floor +35%, runners capped at +100%",
+    "analysis_from_ct": "08:30",
+    "momentum_window_ct": [
+     "08:45",
+     "09:30"
+    ],
+    "full_thesis_after_ct": "09:30",
+    "max_pct_per_trade": 25,
+    "invalidation_closes": 2,
+    "second_position": "If the first open trade is losing, no second trade in the same direction (e.g. no QQQ call while a SPY call is red); only an opposite-direction hedge is allowed, then both are managed on their own. If the first trade is green, a second same-direction trade is allowed.",
+    "stop_ladder": {
+     "set_stop_at_pct": -35,
+     "stop_order_pct": -40,
+     "emergency_market_pct": -50,
+     "how": "At -35% ARCOS cancels the resting +50% take-profit order and places a stop sell at -40%. If the contract trades through to -50%, it cancels that order and sells at market. Robinhood allows one sell order per contract, so between runs a red trade rests the -40% stop and a green trade rests the +50% take-profit limit."
+    },
+    "take_profit_order": "limit sell at +50% placed right after the fill",
+    "entry_orders": "limit only (never market to get in): limit at the mid, at most ONE reprice, never more than 5% above the first limit, then cancel",
+    "contracts_spy_qqq": "0DTE and 1DTE both allowed; faster, more frequent trades within the rules",
+    "real_small_account": "If 25% of \u2022\u20227123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
+    "event_mornings": {
+     "applies": "jobs report and CPI days",
+     "trade_from_ct": "08:45",
+     "entries": "limit only",
+     "stop_pct": -20,
+     "size": "half",
+     "max_entries_before_0930": 1,
+     "note": "Replaces the old no-entries-before-9:30 sit-out (CEO Dec 3 2026). The Scalp book uses the -20% stop and half size but no entry cap."
+    },
+    "midday_run_ct": "11:15",
+    "orb_entry": "Retest only: after the first 15-min opening-range break, enter on the first 5-min bar within 30 minutes that tags the OR level and closes back beyond it; never on the first break (was v1.3 paper candidate).",
+    "data_release_wait_min": 15,
+    "exits_rulebook_only": "Exits only by the rulebook (TP +50%, stop ladder -35/-40/-50, floors +20->breakeven / +35->+15, runners +35% floor and +100% cap, wall exit, flow-flip floor, green 0DTE sold at 12:00, 2-close invalidation, 12:50 0DTE close-out, CEO). No invented exits; any other exit needs CEO approval.",
+    "explore_flex": "Explore never copies a strict trade. No rule is relaxed on its own: when a setup needs flexibility on a rule, ARCOS proposes it to the CEO as a multiple-choice question in the run session and only takes it on his answer.",
+    "kronos": "Kronos: Cross-check source: read the Kronos forecast each run, log agree/disagree with ARCOS's read, and flag disagreements; systems check each other.",
+    "ceo_thesis": "Read every inbox item routed to ARCOS/Adam each run; when a CEO thesis/tilt is active, report supported or challenged in every summary.",
+    "profit_management": {
+     "floor_ladder": "Once a trade is up +20% at any check its floor is breakeven; once up +35% the floor is +15%; +50% is the take-profit (1 contract: sell all, even if it gets there fast).",
+     "scale_out": "2+ contracts: sell half at +50%, then the runners' floor is +35% right away; runners are capped at +100% (sell the rest there).",
+     "wall_exit": "Up +35% or more and stalling within 0.2% under a call wall / heavy resistance (calls) or above a put wall / heavy support (puts): sell before the wall.",
+     "flow_flip": "Green trade and the flow flips against it (big opposite sweeps) before price breaks the level: raise the floor to the current gain minus 5 points (e.g. +35% -> floor +30%), never below breakeven.",
+     "after_big_win": "After a winner of +50% or more today, later trades that day use a -20% stop AND total stop risk on them is capped at half of the day's realized win.",
+     "add_to_winner": "Add once only when a retest of the level holds AND fresh flow confirms AND the thesis and technicals line up, only while the trade is green but not more than +25%, all within the 25% max per trade.",
+     "exit_fills": "Exits are limit orders priced to fill: at the bid minus $0.05 per contract (bid 3.00 -> limit 2.95). In a fast tape a market sell is allowed for the exit only (entries stay limit only).",
+     "noon_0dte": "Any green 0DTE still open at 12:00 CT is sold at 12:00; red 0DTE stay on their stop ladder until the 12:50 close-out.",
+     "events": "Green trades are held through jobs/CPI/Fed by the normal rules (floors and take-profit handle them).",
+     "swing_stop": "Swings: stop -35% (not -50%). At or below -35% for 2 sessions = cut; after 1 session ARCOS flags it to the CEO and holds (he manages it).",
+     "hot_streak_stop": "If a book wins 3 trading days in a row with +50% winners and is up 100% or more over those days, it stops trading for the rest of the week. Mixed win/loss weeks keep trading; no weekly % lock otherwise.",
+     "sizing": "Standard risk check on current account value (25% max per trade, compounding).",
+     "goal": "Balance: win rate 55%+ with average win at least 1.5x average loss; reported weekly.",
+     "review": "Owen scores every closed trade 1-5 for entry (vs the level, thesis) and 1-5 for exit (kept vs the best price)."
+    }
    },
    "metrics": {},
    "change": "stop -30 -> -40 via ladder; event-morning rules replace sit-out; chase cap; small-account 1-contract rule; midday 11:15"

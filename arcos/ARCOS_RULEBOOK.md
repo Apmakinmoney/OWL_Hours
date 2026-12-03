@@ -1,4 +1,4 @@
-# ARCOS rulebook - v1.6 (live)
+# ARCOS rulebook - v1.7 (live)
 
 Live since 2026-12-03, approved by the CEO. Built automatically from the live rules; do not edit by hand. All times are US Central (CT).
 
@@ -38,8 +38,8 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 ## Exits
 - Take profit: +50%
 - Stop: -40%
-- Trailing stop: Once up 20%, the stop moves to lock +10%
-- Scale out: 2+ contracts: sell half at +50%, trail the rest (+20%/+10%)
+- Trailing stop: Floors: once up +20% the floor is breakeven; once up +35% it is +15%; after the first +50% sale, runners keep a +35% floor (cap +100%)
+- Scale out: 2+ contracts: sell half at +50%, runners' floor +35%, runners capped at +100%
 - Force close every day trade by 12:50 CT.
 - Orders: When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order.
 - Stop ladder: At -35% ARCOS cancels the resting +50% take-profit order and places a stop sell at -40%. If the contract trades through to -50%, it cancels that order and sells at market. Robinhood allows one sell order per contract, so between runs a red trade rests the -40% stop and a green trade rests the +50% take-profit limit.
@@ -78,11 +78,25 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 
 ## CEO directives (live)
 - Retest only: after the first 15-min opening-range break, enter on the first 5-min bar within 30 minutes that tags the OR level and closes back beyond it; never on the first break (was v1.3 paper candidate).
-- Exits only by the rulebook (TP +50%, stop ladder -35/-40/-50, trail +20/+10, 2-close invalidation, 12:50 0DTE close-out, CEO). No invented exits; any other exit needs CEO approval.
+- Exits only by the rulebook (TP +50%, stop ladder -35/-40/-50, floors +20->breakeven / +35->+15, runners +35% floor and +100% cap, wall exit, flow-flip floor, green 0DTE sold at 12:00, 2-close invalidation, 12:50 0DTE close-out, CEO). No invented exits; any other exit needs CEO approval.
 - Explore never copies a strict trade. No rule is relaxed on its own: when a setup needs flexibility on a rule, ARCOS proposes it to the CEO as a multiple-choice question in the run session and only takes it on his answer.
 - Kronos: Cross-check source: read the Kronos forecast each run, log agree/disagree with ARCOS's read, and flag disagreements; systems check each other.
 - Read every inbox item routed to ARCOS/Adam each run; when a CEO thesis/tilt is active, report supported or challenged in every summary.
 - Every trade needs a strong written reason the CEO can check: the major level behind it, the news or catalyst, the flow, and why now. No thesis, no trade.
+- Profit management - floor ladder: Once a trade is up +20% at any check its floor is breakeven; once up +35% the floor is +15%; +50% is the take-profit (1 contract: sell all, even if it gets there fast).
+- Profit management - scale out: 2+ contracts: sell half at +50%, then the runners' floor is +35% right away; runners are capped at +100% (sell the rest there).
+- Profit management - wall exit: Up +35% or more and stalling within 0.2% under a call wall / heavy resistance (calls) or above a put wall / heavy support (puts): sell before the wall.
+- Profit management - flow flip: Green trade and the flow flips against it (big opposite sweeps) before price breaks the level: raise the floor to the current gain minus 5 points (e.g. +35% -> floor +30%), never below breakeven.
+- Profit management - after big win: After a winner of +50% or more today, later trades that day use a -20% stop AND total stop risk on them is capped at half of the day's realized win.
+- Profit management - add to winner: Add once only when a retest of the level holds AND fresh flow confirms AND the thesis and technicals line up, only while the trade is green but not more than +25%, all within the 25% max per trade.
+- Profit management - exit fills: Exits are limit orders priced to fill: at the bid minus $0.05 per contract (bid 3.00 -> limit 2.95). In a fast tape a market sell is allowed for the exit only (entries stay limit only).
+- Profit management - noon 0dte: Any green 0DTE still open at 12:00 CT is sold at 12:00; red 0DTE stay on their stop ladder until the 12:50 close-out.
+- Profit management - events: Green trades are held through jobs/CPI/Fed by the normal rules (floors and take-profit handle them).
+- Profit management - swing stop: Swings: stop -35% (not -50%). At or below -35% for 2 sessions = cut; after 1 session ARCOS flags it to the CEO and holds (he manages it).
+- Profit management - hot streak stop: If a book wins 3 trading days in a row with +50% winners and is up 100% or more over those days, it stops trading for the rest of the week. Mixed win/loss weeks keep trading; no weekly % lock otherwise.
+- Profit management - sizing: Standard risk check on current account value (25% max per trade, compounding).
+- Profit management - goal: Balance: win rate 55%+ with average win at least 1.5x average loss; reported weekly.
+- Profit management - review: Owen scores every closed trade 1-5 for entry (vs the level, thesis) and 1-5 for exit (kept vs the best price).
 - No entry until 15 minutes after any data release.
 
 ## The CEO's eye rules (judgment checks on every idea)
@@ -95,7 +109,7 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 7. **Time of day** - First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.
 
 ## Scalp book (paper only)
-Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.
+Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, floors +20%->breakeven, +35%->+15%, runners +35% floor / +100% cap, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.
 
 ## How rules change
 One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live.

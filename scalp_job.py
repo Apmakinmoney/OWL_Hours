@@ -11,7 +11,7 @@ How it trades (rules v1.4 where they apply):
   Size      max 25% of book value per trade; max 2 open (one per symbol); max 30 entries a day; 2-minute cooldown per symbol.
   2nd trade If the open trade is losing, the 2nd may only be the OPPOSITE direction (a hedge). If it's winning, same direction only.
   Exits     +50% take profit (half with 2+ contracts, the rest trail) / -40% stop (v1.5 ladder; -20% on jobs/CPI mornings) /
-            trail: once +20%, floor +10% /
+            floors (v1.7): +20% -> breakeven, +35% -> +15%; runners floor +35%, cap +100% /
             thesis exit after TWO 1-min closes back through VWAP / everything closed at 9:30 CT.
   Kill      book -50% from its high stops new entries. control.json shutdown or trading_paused = no new entries.
 
@@ -32,7 +32,20 @@ BOOK = os.path.join(ROOT, "arcos", "virtual_scalp.json")
 CT = ZoneInfo("America/Chicago")
 SYMS = ("SPY", "QQQ")
 OPEN, START, END, CLOSE = "08:30", "08:45", "09:30", "15:00"
-TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -40.0, 20.0, 10.0
+TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -40.0, 20.0, 0.0
+# v1.7 profit management (CEO Dec 3 2026): floors +20%->breakeven, +35%->+15%, TP +50%;
+# after the first sale (2+ contracts) runners' floor +35%, runners capped at +100%; exits fill at the level minus $0.05.
+FLOOR_STEPS = [(35.0, 15.0), (20.0, 0.0)]
+RUNNER_FLOOR, RUNNER_CAP, EXIT_GIVE = 35.0, 100.0, 0.05
+
+
+def floor_pct(pos, e):
+    if pos.get("scaled"):
+        return RUNNER_FLOOR
+    for at, fl in FLOOR_STEPS:
+        if pos["peak"] >= e * (1 + at / 100):
+            return fl
+    return None
 EVENT_STOP = -20.0   # jobs/CPI mornings (CEO Dec 3 2026): -20% stop, half size
 MAX_PCT, MAX_OPEN, MAX_ENTRIES, COOLDOWN_MIN = 25.0, 2, 30, 2
 SPREAD = {"SPY": 0.02, "QQQ": 0.03}   # assumed bid-ask, $/share (engine)
@@ -207,8 +220,12 @@ class Scalper:
                 if pos in self.b["open"]:
                     pos["scaled"] = True
                 continue
-            if pos["peak"] >= e * (1 + TRAIL_AT / 100) and lo_px <= e * (1 + TRAIL_FLOOR / 100):
-                self.close(pos, pos["qty_open"], round(e * (1 + TRAIL_FLOOR / 100), 2), "Trail +10%", now); continue
+            if runner and hi_px >= e * (1 + RUNNER_CAP / 100):
+                self.close(pos, pos["qty_open"], round(e * (1 + RUNNER_CAP / 100), 2), "Runner cap +100%", now); continue
+            fl = floor_pct(pos, e)
+            if fl is not None and lo_px <= e * (1 + fl / 100):
+                px = max(round(e * (1 + fl / 100) - EXIT_GIVE, 2), 0.01)
+                self.close(pos, pos["qty_open"], px, "Breakeven floor" if fl == 0 else f"Floor +{fl:.0f}%", now); continue
             wrong = bars[-1]["c"] < vw if pos["kind"] == "C" else bars[-1]["c"] > vw
             pos["through"] = pos.get("through", 0) + 1 if wrong else 0
             if pos["through"] >= 2:
@@ -281,7 +298,7 @@ def summary(b, today):
         lines.append(f"{r['security']} x{r['qty']} {r['entry']:.2f}→{r['exit']:.2f} {r['pnl_pct']:+.0f}% · {r['exit_reason']}")
     if len(rows) > 12:
         lines.append(f"…and {len(rows) - 12} more in arcos/virtual_scalp.json")
-    lines.append("Paper research only. Rules v1.5: +50% / −40% stop (−20% jobs/CPI mornings), trail +20/+10, 25% max per trade, 8:45–9:30 CT.")
+    lines.append("Paper research only. Rules v1.7: +50% / −40% stop (−20% jobs/CPI mornings), floors +20→BE, +35→+15, runners +35% floor / +100% cap, 25% max per trade, 8:45–9:30 CT.")
     return "\n".join(lines)
 
 
