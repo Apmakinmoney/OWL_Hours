@@ -3,21 +3,44 @@
  "note": "CEO Dec 2 2026: reset to $10,000 virtual so trades size like a real book (v1.4 rules, max 25% per trade). The $500 record (Nov 30-Dec 2: 2 trades, P&L $-85.0) is archived in arcos/archive/. CEO, Nov 30 2026 (trading speedups): a second paper book that collects results faster. Trades SPY, QQQ and the CEO's watch names (GOOGL, MRVL, NBIS, QCOM, SPCX, TSLA, CRWD) with LOOSER rules; every trade is tagged with the rules it relaxed so the Quant lab can see which relaxations pay. Never real money. The strict paper book (virtual.json) stays the official record.",
  "start": 10000.0,
  "started": "2026-12-03",
- "cash": 10000.0,
- "value": 10000.0,
+ "cash": 9328.0,
+ "value": 9328.0,
  "high": 10000.0,
- "asOf": "2026-12-02T23:00:00+00:00",
+ "asOf": "2026-12-03T15:12:00+00:00",
  "open": [],
- "closed": [],
+ "closed": [
+  {
+   "id": "E003",
+   "security": "SPY 12/03 738C (0DTE)",
+   "qty": 24,
+   "entry": 1.01,
+   "exit": 0.73,
+   "exit_reason": "0DTE sideways >10 min stop (-20%): ORB stalled and SPY slipped back under 735.54",
+   "closed": "2026-12-03 09:11 CT",
+   "pnl": -672.0,
+   "pnl_pct": -27.7,
+   "review": "Thesis level (734) never broke; the trade failed on time + theta. ORB first-break on light volume stalled and fell back inside the range (eye rule 4/6 warnings were right). v1.3 retest-only would have skipped this entry."
+  }
+ ],
  "stats": {
-  "trades": 0,
+  "trades": 1,
   "wins": 0,
-  "losses": 0,
+  "losses": 1,
   "win_rate": 0.0,
-  "pnl": 0.0,
-  "pnl_pct": 0.0,
-  "by_relaxation": {}
+  "pnl": -672.0,
+  "pnl_pct": -6.72,
+  "by_relaxation": {
+   "strict": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "pnl": -672.0
+   }
+  }
  },
  "settled_cash": 10000.0,
- "unsettled": []
+ "unsettled": {
+  "amount": 1752.0,
+  "settles": "2026-12-04"
+ }
 }

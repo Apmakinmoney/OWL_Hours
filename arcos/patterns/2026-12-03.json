@@ -1,0 +1,42 @@
+[
+ {
+  "time": "08:45 CT",
+  "symbol": "MU",
+  "sector": "SEMI",
+  "pattern": "up + ask-side call repeated hits",
+  "numbers": "+3.5% at 8:45, Mar 740C $1.18M ask, Dec 4 750C 2x ~$300K; +7% by 10:30 (771); Goldman upgrade to buy, PT $1,100",
+  "price": 744.9
+ },
+ {
+  "time": "08:45 CT",
+  "symbol": "CRWD",
+  "sector": "CYB",
+  "pattern": "news gap + two-sided flow",
+  "numbers": "+12-14% on NSA encryption warning; open: Mar 275C/280C ask ~$350K each vs Jun 240P $636K, Jan 255P $428K ask; 10:00-10:30: calls sold to bid (Jun 400C $459K), puts bought (Mar 252.5P $252K)",
+  "price": 268.8
+ },
+ {
+  "time": "08:50 CT",
+  "symbol": "QQQ",
+  "sector": "TECH",
+  "pattern": "price up vs own flow down",
+  "numbers": "QQQ to 668 while own cum dir delta -540K; by 10:30 QQQ 673 (+1%) with own flow ~flat (+0.1M)",
+  "price": 668.0
+ },
+ {
+  "time": "08:57 CT",
+  "symbol": "SPY",
+  "sector": "INDEX",
+  "pattern": "OR-high break + market tide 6b bullish",
+  "numbers": "break 735.54; tide NCP +45M->+93M, NPP -23.6M in 10 min; stalled 735.3-736.4 then chopped; 738.5 by 10:35",
+  "price": 736.2
+ },
+ {
+  "time": "08:30 CT",
+  "symbol": "NVDA",
+  "sector": "SEMI",
+  "pattern": "headline gap down fully bought",
+  "numbers": "opened 146.76 (-3.3%) on China/military + Huang Senate testimony; back to ~151 by 10:00, 150.2 at 10:30",
+  "price": 150.2
+ }
+]

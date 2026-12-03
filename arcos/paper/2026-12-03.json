@@ -1,0 +1,14 @@
+[
+ {
+  "time": "09:05 CT",
+  "version": "v1.3",
+  "decision": "enter (retest)",
+  "contract": "SPY 12/03 738C",
+  "price": 0.94,
+  "reason": "After the 8:55 break of the OR high 735.54, the 9:00-9:05 5-min bar tagged 734.70 and closed back above at 735.78 = retest entry",
+  "live_decision": "entered on first break 08:58 @ 1.01 (paper) / 0.96 (real)",
+  "live_exit": "09:11 @ 0.73 paper / 0.74 real (0DTE sideways -20% stop)",
+  "candidate_exit": "est. ~0.73 at 09:11-09:15 on the same sideways stop (approx -22%); counts as v1.3 paper trade #1, a loss",
+  "note": "estimated from Robinhood quotes at 09:05 (0.93/0.94) and 09:11 (0.73/0.74)"
+ }
+]

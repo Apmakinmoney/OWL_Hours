@@ -1,42 +1,42 @@
 {
  "note": "ARCOS account snapshot for the Prime Suite. Written by Adam's runs (read-only Robinhood). Account shown masked only.",
- "account": "••7123",
- "asOf": "2026-12-02T17:47:11Z",
- "value": 72.87,
- "cash": 72.87,
- "dayPnl": -41.0,
+ "account": "\u2022\u20227123",
+ "asOf": "2026-12-03T16:37:00Z",
+ "value": 78.82,
+ "cash": 78.82,
+ "dayPnl": -22.05,
  "open": 0,
  "positions": [],
  "vetoes": [
-  "Sal: SPY 735P room to 738/737 put wall (1 objection, passed)",
-  "Strict/real day limit: 2 trades used (P002, T002)"
+  "Sal: T003 SPY 738C 1 objection (eye rule 6 grind through OR high) - passed",
+  "Sal: QQQ call 10:30 - 2 objections (own flow flat = eye 3; 0.5% above PDH support) - no trade",
+  "Hana: wash-sale note on SPY call re-entry within 30 days of T001 loss (different strike/expiry)"
  ],
  "high": 113.92,
- "live": "v1.1",
+ "live": "v1.5",
  "source": "Robinhood get_portfolio + get_option_positions",
- "mode": "REAL",
+ "mode": "PAPER (real can't trade: settled cash ~$4.87 after T003; $74 unsettled until 12/04)",
  "paper": {
-  "value": 340.0,
-  "pnl": -160.0,
-  "pnl_pct": -32.0,
-  "win_rate": 50.0,
-  "open": []
- },
- "explore": {
-  "value": 415,
-  "pnl": -85.0,
-  "pnl_pct": -17.0,
+  "value": 9328.0,
+  "pnl": -672.0,
+  "pnl_pct": -6.72,
   "win_rate": 0.0,
   "open": []
  },
- "stopped_for_day": "2026-12-01 (CEO order 10:05 CT)",
+ "explore": {
+  "value": 9328.0,
+  "pnl": -672.0,
+  "pnl_pct": -6.72,
+  "win_rate": 0.0,
+  "open": []
+ },
  "closed_today": [
-  "T001 SPY 12/01 740C x1 @ 0.97 -> 0.51 (-$46, -47%) · Thesis invalidated: 5-min close 736.54 < 736.60"
+  "T003 SPY 12/03 738C x1 @ 0.96 -> 0.74 (-$22, -23%) - 0DTE sideways >10 min stop (-20%)"
  ],
  "active": {
-  "value": 755.0,
-  "pnl": -245.0,
-  "pnl_pct": -24.5
+  "value": 18656.0,
+  "pnl": -1344.0,
+  "pnl_pct": -6.72
  },
  "creator": {
   "trades": 2,
@@ -44,5 +44,12 @@
   "losses": 0,
   "pnl": 47.96
  },
- "vol": "NORMAL"
+ "vol": "NORMAL",
+ "scalp": {
+  "value": 500.0,
+  "pnl": 0.0,
+  "pnl_pct": 0.0,
+  "win_rate": 0.0
+ },
+ "thesis_binder": "https://claude.ai/artifact/KL6Rvrxg9z1wzoXR8ekTsp"
 }
