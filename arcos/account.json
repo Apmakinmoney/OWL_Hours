@@ -1,7 +1,7 @@
 {
  "note": "ARCOS account snapshot for the Prime Suite. Written by Adam's runs (read-only Robinhood). Account shown masked only.",
  "account": "\u2022\u20227123",
- "asOf": "2026-12-03T16:37:00Z",
+ "asOf": "2026-12-03T17:17:11+00:00",
  "value": 78.82,
  "cash": 78.82,
  "dayPnl": -22.05,
@@ -10,12 +10,13 @@
  "vetoes": [
   "Sal: T003 SPY 738C 1 objection (eye rule 6 grind through OR high) - passed",
   "Sal: QQQ call 10:30 - 2 objections (own flow flat = eye 3; 0.5% above PDH support) - no trade",
-  "Hana: wash-sale note on SPY call re-entry within 30 days of T001 loss (different strike/expiry)"
+  "Hana: wash-sale note on SPY call re-entry within 30 days of T001 loss (different strike/expiry)",
+  "Midday 11:17: Owl clarity 9% (<15%) sit-out; SPY grind into 740 (eye 6), QQQ flow mixed (eye 3) - no strict/real entry"
  ],
  "high": 113.92,
  "live": "v1.5",
  "source": "Robinhood get_portfolio + get_option_positions",
- "mode": "PAPER (real can't trade: settled cash ~$4.87 after T003; $74 unsettled until 12/04)",
+ "mode": "PAPER (real can't trade: settled cash ~$4.87; $74 unsettled until 12/04)",
  "paper": {
   "value": 9328.0,
   "pnl": -672.0,

@@ -38,5 +38,21 @@
   "pattern": "headline gap down fully bought",
   "numbers": "opened 146.76 (-3.3%) on China/military + Huang Senate testimony; back to ~151 by 10:00, 150.2 at 10:30",
   "price": 150.2
+ },
+ {
+  "time": "11:17 CT",
+  "symbol": "DELL",
+  "sector": "TECH",
+  "pattern": "new high + ask-side call repeated hits",
+  "numbers": "+8.0% (vsSPY +7.9), Jan 15 400C $467K ask-side",
+  "price": 384.73
+ },
+ {
+  "time": "11:17 CT",
+  "symbol": "SNDK",
+  "sector": "TECH",
+  "pattern": "up big + ask-side call repeated hits",
+  "numbers": "+12% (beatSector), Feb 101.25C $731K ask, Mar 112.5C $310K ask",
+  "price": 101.42
  }
 ]
