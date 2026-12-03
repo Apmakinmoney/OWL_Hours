@@ -1,20 +1,22 @@
 {
- "date": "2026-12-02",
- "asOf": "2026-12-02T14:47:43+00:00",
- "title": "Dawn (recovery), middle \u00b7 moderate signals",
- "angle": 55.0,
- "clarity": 0.4,
+ "date": "2026-12-03",
+ "asOf": "2026-12-03T14:50:25+00:00",
+ "title": "Night (contraction), middle \u00b7 mixed signals",
+ "angle": 309.1,
+ "clarity": 0.15,
  "lines": [
-  "Strongest vs the S&P: Discretionary, Cybersecurity (Dawn); Communication (Midday).",
-  "Flipped since the prior close: Financials flat, Real estate flat, Gold miners flat, Staples flat."
+  "Strongest vs the S&P: Discretionary, Cybersecurity (Dawn); Communication (Midday); Gold miners, Staples (Dusk); Utilities (Night).",
+  "Weakest: Tech, Semiconductors.",
+  "Night means fear is high: money is crowding into the safest sectors. Watch for the turn. In our 2017\u20132026 test, the month after a Night reading was often a good one for the S&P, so Night has been more of an early warning of a bounce than a signal to hide. Past patterns can break.",
+  "The sectors are pulling in different directions, so the needle is a low-conviction read. Wait for agreement before trusting one strong day."
  ],
  "watch": [
-  "Next on the clock is Midday (expansion). Its leaders are Semiconductors, Communication, Industrials, Materials. If they keep strengthening while today's leaders fade, the needle moves on.",
-  "VIX 22.0: nervous options market."
+  "Next on the clock is Dawn (recovery). Its leaders are Financials, Real estate, Discretionary, Tech, Cybersecurity. If they keep strengthening while today's leaders fade, the needle moves on.",
+  "VIX 19.3: normal options market."
  ],
  "events": [
-  "CRM earnings (after close)"
+  "S earnings (after close)"
  ],
- "crypto": "BTC -2.2%, ETH -2.2%, XRP -2.0%",
- "basedOn": "2026-12-01T23:53:46+00:00"
+ "crypto": "BTC -13.2%, ETH -9.9%, XRP -7.9%",
+ "basedOn": "2026-12-03T00:03:53+00:00"
 }
