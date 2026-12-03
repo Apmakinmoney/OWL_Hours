@@ -2,6 +2,37 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.8",
+   "date": "2026-12-03",
+   "status": "shipped",
+   "title": "ARCOS rules v1.5 from the morning grill: stop ladder, chase cap, event mornings, real account trades, positioning scored",
+   "what": [
+    "Stop ladder: at -35% the +50% take-profit order is swapped for a stop at -40%; through -50% = cancel and sell at market. Take profit = +50% limit placed right after the fill.",
+    "Entries limit only: at the mid, one reprice max, never more than 5% above the first limit, then cancel.",
+    "SPY/QQQ 0DTE and 1DTE both allowed, faster and more frequent within the rules.",
+    "Real account (~$100) trades: if 25% can't buy a contract, ARCOS may buy ONE contract up to its settled cash. Strict paper book runs every check.",
+    "Jobs/CPI mornings: trade from 8:45 (no more sit-out), limit entries, -20% stop, half size, max 1 entry before 9:30. Scalp robot uses -20% and half size those mornings.",
+    "v1.3 retest-only ORB re-run vs v1.4: passes every gate (expectancy -3.73% -> -2.82%); now shadow-traded on paper.",
+    "Morning positioning ideas scored free by the rotation robot after the close (short 5d / mid 40d / long 180d, vs SPY).",
+    "ARCOS runs now 8:15 + 11:15 CT. Clock labels + 2-read phase alerts sent to the Quant lab to test. Version label v4.9.8."
+   ],
+   "why": "CEO Dec 3 2026 morning grill (10 questions) + daily review 12/02 picks 1A 2A 3A 4A 5B 6A.",
+   "files": [
+    "arcos/registry.json",
+    "scalp_job.py",
+    "rotation_job.py",
+    ".github/workflows/rotation.yml",
+    "arcos_rulebook.py",
+    "arcos/ARCOS_RULEBOOK.md",
+    "hq/reviews/2026-12-02.json",
+    "hq/inbox.json"
+   ],
+   "areas": [
+    "arcos",
+    "robots"
+   ]
+  },
+  {
    "id": "4.9.7",
    "date": "2026-12-02",
    "status": "shipped",

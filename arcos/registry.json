@@ -1,6 +1,6 @@
 {
  "note": "ARCOS self-improving engine. 'live' is the rulebook ARCOS trades. 'candidates' are upgrades moving through the loop: research -> backtest -> evaluate -> validate -> paper -> CEO approval -> live. Only the CEO promotes a version to live.",
- "live": "v1.4",
+ "live": "v1.5",
  "versions": {
   "v1.0": {
    "status": "retired",
@@ -164,7 +164,7 @@
    "retired": "2026-12-03"
   },
   "v1.4": {
-   "status": "live",
+   "status": "retired",
    "since": "2026-12-03",
    "approved_by": "CEO",
    "summary": "CEO directive Dec 2 2026 (trading grill): TP +50% / stop -30%, max 25% per trade from day one, thesis exit needs two 5-min closes past the level, analysis from 8:30 with entries from 8:45 (8:45-9:30 momentum, after 9:30 full-thesis only), losing first trade = only an opposite hedge as the 2nd position. Applies to REAL and every paper book.",
@@ -254,7 +254,118 @@
    "metrics": {},
    "change": "CEO multi-change directive (exception to one-change-per-version, CEO's call): tp 30->50, stop -50->-30, sizing 25% now, 2-close invalidation, 8:45 entries, hedge rule",
    "evidence": "Quant lab backtest Feb 24-Dec 2 2026 (196 days, price-only proxy): v1.1 expectancy -5.69%/trade, PF 0.72, max DD -167.5%; +50/-30 expectancy -2.29%, PF 0.87, max DD -114.3%; +50/-30 with 8:45 entries -3.73%, PF 0.79. Flow confirm not modelled.",
-   "notes": "Real account (~$73) at 25% max per trade rarely fits a contract; when it can't, the strict paper book trades (existing rule)."
+   "notes": "Real account (~$73) at 25% max per trade rarely fits a contract; when it can't, the strict paper book trades (existing rule).",
+   "retired": "2026-12-03"
+  },
+  "v1.5": {
+   "status": "live",
+   "since": "2026-12-03",
+   "approved_by": "CEO",
+   "summary": "CEO Dec 3 2026 morning grill: stop ladder (-35% set stop, -40% stop, -50% market out), +50% limit take profit, entry chase cap (1 reprice, max +5%), 0DTE + 1DTE, real account may buy 1 contract up to its cash, jobs/CPI mornings trade from 8:45 with -20% stop, half size, max 1 entry before 9:30; midday run 11:15.",
+   "params": {
+    "universe_0dte": [
+     "SPY",
+     "QQQ"
+    ],
+    "entry_after_ct": "08:45",
+    "triggers": [
+     "opening_range_breakout_15_30",
+     "vwap_reclaim_reject",
+     "prior_day_hi_lo_break"
+    ],
+    "confirm": [
+     "vwap_trend_and_owl_lean_agree",
+     "ncp_npp_flow",
+     "price_volume",
+     "trigger"
+    ],
+    "delta": [
+     0.3,
+     0.4
+    ],
+    "fallback_expiry_days": [
+     1,
+     3
+    ],
+    "take_profit_pct": 50,
+    "stop_pct": -40,
+    "force_close_ct": "12:50",
+    "max_0dte_trades_day": 2,
+    "day_stop_pct": -50,
+    "size_full_account_until": 0,
+    "size_pct_after": 25,
+    "max_open_positions": 2,
+    "kill_switch_from_high_pct": -50,
+    "sit_out": [
+     "fed_day_before_1pm",
+     "owl_clarity_below_15",
+     "earnings_hold"
+    ],
+    "swing": {
+     "setups": [
+      "pullback_20_50dma_uptrend",
+      "breakout_on_volume"
+     ],
+     "flow_confirm": true,
+     "dte_weeks": [
+      2,
+      6
+     ],
+     "delta": [
+      0.4,
+      0.6
+     ],
+     "target_r": 2,
+     "scale_half_at_r": 1
+    },
+    "thesis_required": {
+     "fields": [
+      "catalysts",
+      "risks",
+      "horizon",
+      "invalidation"
+     ],
+     "exit_on_invalidation": true,
+     "added": "2026-11-29",
+     "approved_by": "CEO"
+    },
+    "trail_trigger_pct": 20,
+    "trail_floor_pct": 10,
+    "full_account_until": 0,
+    "max_pct_per_trade_from_1000": 25,
+    "scale_out": "2+ contracts: sell half at +50%, trail the rest (+20%/+10%)",
+    "analysis_from_ct": "08:30",
+    "momentum_window_ct": [
+     "08:45",
+     "09:30"
+    ],
+    "full_thesis_after_ct": "09:30",
+    "max_pct_per_trade": 25,
+    "invalidation_closes": 2,
+    "second_position": "If the first open trade is losing, no second trade in the same direction (e.g. no QQQ call while a SPY call is red); only an opposite-direction hedge is allowed, then both are managed on their own. If the first trade is green, a second same-direction trade is allowed.",
+    "stop_ladder": {
+     "set_stop_at_pct": -35,
+     "stop_order_pct": -40,
+     "emergency_market_pct": -50,
+     "how": "At -35% ARCOS cancels the resting +50% take-profit order and places a stop sell at -40%. If the contract trades through to -50%, it cancels that order and sells at market. Robinhood allows one sell order per contract, so between runs a red trade rests the -40% stop and a green trade rests the +50% take-profit limit."
+    },
+    "take_profit_order": "limit sell at +50% placed right after the fill",
+    "entry_orders": "limit only (never market to get in): limit at the mid, at most ONE reprice, never more than 5% above the first limit, then cancel",
+    "contracts_spy_qqq": "0DTE and 1DTE both allowed; faster, more frequent trades within the rules",
+    "real_small_account": "If 25% of ••7123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
+    "event_mornings": {
+     "applies": "jobs report and CPI days",
+     "trade_from_ct": "08:45",
+     "entries": "limit only",
+     "stop_pct": -20,
+     "size": "half",
+     "max_entries_before_0930": 1,
+     "note": "Replaces the old no-entries-before-9:30 sit-out (CEO Dec 3 2026). The Scalp book uses the -20% stop and half size but no entry cap."
+    },
+    "midday_run_ct": "11:15"
+   },
+   "metrics": {},
+   "change": "stop -30 -> -40 via ladder; event-morning rules replace sit-out; chase cap; small-account 1-contract rule; midday 11:15"
   }
  },
  "candidates": [
@@ -338,81 +449,42 @@
   },
   {
    "id": "v1.3",
-   "parent": "v1.4",
+   "parent": "v1.5",
    "change": "ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break",
    "hypothesis": "ARCOS's ORB losses (T001, P001, E001) came from buying the extension at the first break; the CEO's winners enter at a defended level. Waiting for the retest should cut failed-breakout stop-outs.",
-   "status": "research",
+   "status": "paper",
    "source": "Quant lab (Felix/Noor), Dec 2 2026; matches the Architect item the CEO picked A ('Retest-only ORB entries')",
-   "paper_start": null,
+   "paper_start": "2026-12-03",
    "paper_days_done": 0,
    "metrics": {
     "live": {
-     "trades": 265,
-     "win_rate": 60.4,
-     "avg_win_pct": 24.4,
-     "avg_loss_pct": -51.6,
-     "expectancy_pct": -5.69,
-     "profit_factor": 0.72,
-     "sharpe_daily_ann": -2.88,
-     "max_dd_pct": -167.5
+     "trades": 337,
+     "win_rate": 43.3,
+     "avg_win_pct": 32.7,
+     "avg_loss_pct": -31.5,
+     "expectancy_pct": -3.73,
+     "expectancy_usd_per_100": -3.73,
+     "profit_factor": 0.79,
+     "sharpe_daily_ann": -2.26,
+     "max_dd_pct": -155.1,
+     "total_usd_per_100": -1256.6
     },
     "candidate": {
-     "trades": 261,
-     "win_rate": 63.6,
-     "avg_win_pct": 24.1,
-     "avg_loss_pct": -51.6,
-     "expectancy_pct": -3.44,
-     "profit_factor": 0.82,
-     "sharpe_daily_ann": -1.67,
-     "max_dd_pct": -104.6
+     "trades": 326,
+     "win_rate": 45.4,
+     "avg_win_pct": 31.7,
+     "avg_loss_pct": -31.6,
+     "expectancy_pct": -2.82,
+     "expectancy_usd_per_100": -2.82,
+     "profit_factor": 0.84,
+     "sharpe_daily_ann": -1.71,
+     "max_dd_pct": -122.8,
+     "total_usd_per_100": -919.6
     }
    },
-   "validation": {
-    "oos": {
-     "split": "2026-09-10",
-     "live": {
-      "trades": 79,
-      "win_rate": 54.4,
-      "avg_win_pct": 25.5,
-      "avg_loss_pct": -51.5,
-      "expectancy_pct": -9.61,
-      "profit_factor": 0.59,
-      "sharpe_daily_ann": -4.81,
-      "max_dd_pct": -78.9
-     },
-     "candidate": {
-      "trades": 76,
-      "win_rate": 63.2,
-      "avg_win_pct": 23.2,
-      "avg_loss_pct": -51.5,
-      "expectancy_pct": -4.28,
-      "profit_factor": 0.77,
-      "sharpe_daily_ann": -2.0,
-      "max_dd_pct": -38.6
-     },
-     "pass": true
-    },
-    "walk_forward": {
-     "windows": 5,
-     "candidate_wins": 4,
-     "pass": true
-    },
-    "monte_carlo": {
-     "shuffles": 1000,
-     "live_dd_p5": -194.5,
-     "cand_dd_p5": -145.7,
-     "pass": true
-    },
-    "gates_all_pass": true,
-    "run": "2026-12-02",
-    "sample": {
-     "from": "2026-02-24",
-     "to": "2026-12-02",
-     "days": 196
-    },
-    "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)"
-   },
-   "notes": "Passed all backtest gates on 2026-12-02 (exp -3.44% vs -5.69%/trade, PF 0.82 vs 0.72, max DD -105 vs -168 pts, OOS ✅ WF 4/5 ✅ MC ✅). Held in research because v1.2 holds the only paper slot (max 1); moves to paper when v1.2 finishes. Caution: still negative expectancy on the price-only proxy (no flow/Level-2 confirm modelled); Tara wants a second look with real option prints before paper. Tara review: 0 look-ahead mismatches (signals identical when future bars are truncated), half days + FOMC days skipped, SPY/QQQ only (no survivorship). By trigger: ORB retest +5.0%/trade (65) vs live first-break ORB -5.3% (108). Re-based on v1.4 (Dec 2 2026): its backtest was vs v1.1; the engine must re-run it vs v1.4 before paper."
+   "validation": {},
+   "notes": "CEO picked A (review 12/02 #1). Re-run vs v1.4 on Dec 3 2026: PASS on every gate (expectancy -3.73% -> -2.82%, PF 0.79 -> 0.84, max DD -155% -> -123%). Shadow-traded on paper from Dec 3; needs 30 paper trades.",
+   "paper_trades_done": 0
   }
  ],
  "gates": {

@@ -10,7 +10,8 @@ How it trades (rules v1.4 where they apply):
   Contract  0DTE, delta ~0.35 (drops to 0.30/0.25/0.20 only if 25% of the book can't buy one contract).
   Size      max 25% of book value per trade; max 2 open (one per symbol); max 30 entries a day; 2-minute cooldown per symbol.
   2nd trade If the open trade is losing, the 2nd may only be the OPPOSITE direction (a hedge). If it's winning, same direction only.
-  Exits     +50% take profit (half with 2+ contracts, the rest trail) / -30% stop / trail: once +20%, floor +10% /
+  Exits     +50% take profit (half with 2+ contracts, the rest trail) / -40% stop (v1.5 ladder; -20% on jobs/CPI mornings) /
+            trail: once +20%, floor +10% /
             thesis exit after TWO 1-min closes back through VWAP / everything closed at 9:30 CT.
   Kill      book -50% from its high stops new entries. control.json shutdown or trading_paused = no new entries.
 
@@ -31,7 +32,8 @@ BOOK = os.path.join(ROOT, "arcos", "virtual_scalp.json")
 CT = ZoneInfo("America/Chicago")
 SYMS = ("SPY", "QQQ")
 OPEN, START, END, CLOSE = "08:30", "08:45", "09:30", "15:00"
-TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -30.0, 20.0, 10.0
+TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -40.0, 20.0, 10.0
+EVENT_STOP = -20.0   # jobs/CPI mornings (CEO Dec 3 2026): -20% stop, half size
 MAX_PCT, MAX_OPEN, MAX_ENTRIES, COOLDOWN_MIN = 25.0, 2, 30, 2
 SPREAD = {"SPY": 0.02, "QQQ": 0.03}   # assumed bid-ask, $/share (engine)
 FEE = 0.03 / 100                       # $0.03 per contract per side, in $/share
@@ -125,8 +127,10 @@ def control():
 
 # ------------------------------------------------------------------ engine
 class Scalper:
-    def __init__(self, book, today, log=print):
+    def __init__(self, book, today, log=print, event=False):
         self.b, self.today, self.log = book, today, log
+        self.event = event
+        self.stop = EVENT_STOP if event else STOP
         self.entries = book["days"].get(today, {}).get("entries", 0)
         self.last_exit = {}
         self.seq = len(book["closed"]) + len(book["open"])
@@ -195,8 +199,8 @@ class Scalper:
             if force:
                 self.close(pos, pos["qty_open"], self.mark(pos, S, now, iv), "Time stop 9:30", now); continue
             runner = pos.get("scaled", False)
-            if not runner and lo_px <= e * (1 + STOP / 100):          # stop first if both touched (conservative)
-                self.close(pos, pos["qty_open"], round(e * (1 + STOP / 100) - 0.01, 2), "Stop -30%", now); continue
+            if not runner and lo_px <= e * (1 + self.stop / 100):     # stop first if both touched (conservative)
+                self.close(pos, pos["qty_open"], round(e * (1 + self.stop / 100) - 0.01, 2), f"Stop {self.stop:.0f}%", now); continue
             if not runner and hi_px >= e * (1 + TP / 100):
                 q = pos["qty_open"] // 2 if pos["qty_open"] >= 2 else pos["qty_open"]
                 self.close(pos, q, round(e * (1 + TP / 100), 2), "TP +50%", now)
@@ -234,7 +238,7 @@ class Scalper:
         if not self.allowed_kind(kind, prices, now, ivs):
             return
         S, T = bars[-1]["c"], t_years(now)
-        budget = self.b["value"] * MAX_PCT / 100
+        budget = self.b["value"] * MAX_PCT / 100 * (0.5 if self.event else 1)
         for target in (0.35, 0.30, 0.25, 0.20):
             K, mid = pick_strike(S, T, iv, kind, target)
             if K is None:
@@ -277,7 +281,7 @@ def summary(b, today):
         lines.append(f"{r['security']} x{r['qty']} {r['entry']:.2f}→{r['exit']:.2f} {r['pnl_pct']:+.0f}% · {r['exit_reason']}")
     if len(rows) > 12:
         lines.append(f"…and {len(rows) - 12} more in arcos/virtual_scalp.json")
-    lines.append("Paper research only. Rules v1.4: +50/−30, trail +20/+10, 25% max per trade, 8:45–9:30 CT.")
+    lines.append("Paper research only. Rules v1.5: +50% / −40% stop (−20% jobs/CPI mornings), trail +20/+10, 25% max per trade, 8:45–9:30 CT.")
     return "\n".join(lines)
 
 
@@ -289,6 +293,14 @@ def commit(msg, today, final=False):
         open(os.path.join(ROOT, p), "w").write(summary(load_book(), today) + "\n")
         paths.append(p)
     subprocess.run(["bash", ".github/push.sh", msg] + paths, cwd=ROOT, check=False)
+
+
+def event_morning(today):
+    try:
+        cal = json.load(open(os.path.join(ROOT, "calendar.json")))
+        return any(e.get("date") == today and e.get("kind") in ("jobs", "cpi") for e in cal.get("events", []))
+    except Exception:
+        return False
 
 
 def run():
@@ -309,7 +321,9 @@ def run():
     if now < start:
         print(f"Waiting for 8:45 CT ({(start - now).seconds // 60} min)."); time.sleep((start - now).total_seconds())
     book["lastRun"] = today; save_book(book)
-    sc = Scalper(book, today); last_commit = time.time(); misses = 0
+    sc = Scalper(book, today, event=event_morning(today)); last_commit = time.time(); misses = 0
+    if sc.event:
+        print("Jobs/CPI morning: -20% stop, half size.")
     while True:
         tick = time.time(); now = datetime.now(CT); done = now >= end
         try:

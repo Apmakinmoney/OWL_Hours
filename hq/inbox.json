@@ -72,7 +72,7 @@
    "type": "task",
    "route": "Quant lab",
    "assignee": "Iris",
-   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet \u2014 equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days \u2014 where did he win and ARCOS sit out or lose, and why \u2014 and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
+   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet — equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days — where did he win and ARCOS sit out or lose, and why — and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
   },
   {
    "id": "vision-V-20261202-1",
@@ -123,6 +123,16 @@
    "assignee": "ARCOS Prime",
    "text": "Build (Architect list, CEO picked A): CEO asks the Architect: what should the Prime Suite (Hub, Neural Core, Human Form, ARCOS Desk) become? Keep, merge or cut each screen, judged by what a real fund's command desk needs. ARCOS Prime's draft: Hub becomes the desktop Command view, ARCOS Desk stays as the live trading screen (3 P&L buckets), Neural Core and Human Form are cut or kept only as visuals.",
    "status": "new"
+  },
+  {
+   "id": "ceo-20261203-clock",
+   "at": "2026-12-03T13:30:05+00:00",
+   "channel": "chat",
+   "type": "task",
+   "route": "Quant lab",
+   "assignee": "Iris",
+   "status": "new",
+   "text": "Test first (CEO picked B, review 2026-12-02 #5): make the clock's strong/weak sector labels follow the rotation map, and send phase-change alerts only after 2 readings in a row agree. Measure the false-alert rate over the last 30 days vs now and bring the result back for approval."
   }
  ]
 }

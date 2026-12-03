@@ -231,6 +231,59 @@ def score_watchbook():
     return summ
 
 
+# ---------- 4.9.8 morning-positioning scoring (CEO picked A, review 12/02 #3): free, after the close ----------
+# The 7:22 morning brief appends short / mid / long ideas to arcos/positioning.json. Each is filled at the next open
+# after its date and scored on daily bars: stop before target on the same day (conservative); short = 5 trading days,
+# mid = 40, long = marked vs SPY at 30/90/180 and closed at 180. Non-numeric stops/targets are simply not checked.
+POS = os.path.join(HERE, "arcos", "positioning.json")
+HZ = {"short": 5, "mid": 40, "long": 180}
+
+
+def _num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def score_positioning(cache=None):
+    doc = load("arcos/positioning.json", None)
+    ideas = (doc or {}).get("ideas") if isinstance(doc, dict) else None
+    if not ideas: return None
+    cache = cache if cache is not None else {}
+    get = lambda sym: cache.setdefault(sym, bars_dated(sym))
+    spyc = {d: c for d, o, h, l, c in get("SPY")}
+    for p in ideas:
+        if p.get("status") == "closed" or not p.get("sym") or not p.get("date"): continue
+        b = [x for x in get(p["sym"]) if x[0] > p["date"]]
+        if not b: continue
+        lg = p.get("side", "long") == "long"; hz = HZ.get(p.get("horizon"), 40)
+        stop, tgt = _num(p.get("stop")), _num(p.get("target"))
+        p.setdefault("fill", round(b[0][1], 2)); d0 = b[0][0]
+        def ret(px): return round(100 * ((px / p["fill"] - 1) if lg else (1 - px / p["fill"])), 2)
+        def vs(px, d):
+            return round(ret(px) - 100 * (spyc[d] / spyc[d0] - 1), 2) if d in spyc and d0 in spyc else None
+        for i, (d, o, h, l, c) in enumerate(b[:hz]):
+            if stop is not None and (l <= stop if lg else h >= stop): px, why = stop, "stop"
+            elif tgt is not None and (h >= tgt if lg else l <= tgt): px, why = tgt, "target"
+            elif i == hz - 1: px, why = c, f"time ({hz} days)"
+            else: continue
+            p.update(status="closed", exit=round(px, 2), exit_reason=why, ret=ret(px), vsSPY=vs(px, d), win=ret(px) > 0, closed=d); break
+        else:
+            p.update(status="open", mark=round(b[-1][4], 2), ret=ret(b[-1][4]), vsSPY=vs(b[-1][4], b[-1][0]))
+    summ = {}
+    for h in HZ:
+        cl = [p for p in ideas if p.get("horizon") == h and p.get("status") == "closed"]
+        op = [p for p in ideas if p.get("horizon") == h and p.get("status") == "open"]
+        summ[h] = {"closed": len(cl), "wins": sum(1 for p in cl if p.get("win")),
+                   "avgRet": round(sum(p["ret"] for p in cl) / len(cl), 2) if cl else None,
+                   "avgVsSPY": round(sum(p["vsSPY"] for p in cl if p.get("vsSPY") is not None) / max(1, sum(1 for p in cl if p.get("vsSPY") is not None)), 2) if cl else None,
+                   "open": len(op)}
+    doc["summary"] = summ; doc["scoredAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    json.dump(doc, open(POS, "w"), indent=1, ensure_ascii=False)
+    return summ
+
+
 def main():
     now = datetime.now(CT)
     sp = load("sp500.json", {}).get("stocks", [])
@@ -311,6 +364,10 @@ def main():
             doc["watchbook"] = score_watchbook()
         except Exception as e:
             print(f"warning: watchbook scoring failed: {e}", file=sys.stderr)
+        try:
+            doc["positioning"] = score_positioning()
+        except Exception as e:
+            print(f"warning: positioning scoring failed: {e}", file=sys.stderr)
     try:
         doc["score"] = record(doc, now, frac)
     except Exception as e:

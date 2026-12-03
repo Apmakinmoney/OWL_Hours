@@ -8,7 +8,7 @@
     "Real account under $200: start the 8:27 run in PAPER mode (25% of $72.87 = $18, buys nothing under v1.4)"
    ],
    "weak": [
-    "Real T002 SPY 12/02 735P 0DTE 0.81 -> 0.40 (-$41, -50.6%) at 9:49 CT; 2nd real loss in 2 days; \u2022\u20227123 $72.87 is -36% from the $113.92 high (kill switch ~$57)",
+    "Real T002 SPY 12/02 735P 0DTE 0.81 -> 0.40 (-$41, -50.6%) at 9:49 CT; 2nd real loss in 2 days; ••7123 $72.87 is -36% from the $113.92 high (kill switch ~$57)",
     "Explore book 0W/2L, no relaxation has paid (still open)",
     "$500 books ended at -$245 (-24.5%) combined"
    ]
@@ -64,7 +64,7 @@
    "change": "Re-run v1.3 retest-only ORB vs v1.4 and put it in the free paper slot",
    "why": "Only ARCOS win was a retest; 3 first-break entries lost",
    "cost": "One engine run, small usage",
-   "status": "awaiting CEO"
+   "status": "built"
   },
   {
    "n": 2,
@@ -72,7 +72,7 @@
    "change": "Entry chase limit: max one reprice, never >5% above the first limit",
    "why": "T002 chased 0.70 -> 0.81 (+16%) then lost 50%",
    "cost": "Fewer fills; trading rule, default B",
-   "status": "awaiting CEO"
+   "status": "built"
   },
   {
    "n": 3,
@@ -80,15 +80,15 @@
    "change": "Score night-watchlist and morning-positioning ideas at every close (robot, no Claude)",
    "why": "12 ideas unscored; scoreboards blank",
    "cost": "One small build",
-   "status": "awaiting CEO"
+   "status": "built"
   },
   {
    "n": 4,
    "dept": "ARCOS desk",
-   "change": "While \u2022\u20227123 < $200, the 8:27 run starts in PAPER mode and skips real-order checks",
+   "change": "While ••7123 < $200, the 8:27 run starts in PAPER mode and skips real-order checks",
    "why": "25% of $72.87 = $18 buys nothing",
    "cost": "Saves usage every morning",
-   "status": "awaiting CEO"
+   "status": "built"
   },
   {
    "n": 5,
@@ -96,7 +96,7 @@
    "change": "Clock strong/weak labels follow the rotation map; phase alerts need 2 reads (still open, 12/1 #8)",
    "why": "Office says Disc strong while rotation has money leaving Disc",
    "cost": "Small",
-   "status": "awaiting CEO"
+   "status": "quant lab"
   },
   {
    "n": 6,
@@ -104,8 +104,20 @@
    "change": "Move the midday ARCOS run from 11:27 to 11:15 CT",
    "why": "Fired 18 min late today",
    "cost": "None",
-   "status": "awaiting CEO"
+   "status": "built"
   }
  ],
- "picks": null
+ "picks": {
+  "picks": {
+   "1": "A",
+   "2": "A",
+   "3": "A",
+   "4": "A",
+   "5": "B",
+   "6": "A"
+  },
+  "at": "2026-12-03T13:30:05+00:00",
+  "via": "ARCOS Prime chat",
+  "note": "#4 superseded by CEO funding ••7123 to $100 and the small-account 1-contract rule (v1.5): real trades when it can, strict paper runs every check. #1, #2, #4, #6 built in 4.9.8; #3 robot built in 4.9.8; #5 sent to the Quant lab."
+ }
 }

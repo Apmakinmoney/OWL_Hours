@@ -74,7 +74,7 @@ def build():
         "universe": {"etfs": uni["etfs"], "stocks": uni["stocks"], "never": uni["never"], "zero_dte_only": p["universe_0dte"]},
         "contracts": {
             "default_expiry": o.get("dte"),
-            "zero_dte": f"Only on {', '.join(p['universe_0dte'])} with very strong momentum; otherwise {p['fallback_expiry_days'][0]}-{p['fallback_expiry_days'][1]} day expiry",
+            "zero_dte": p.get("contracts_spy_qqq") or f"Only on {', '.join(p['universe_0dte'])} with very strong momentum; otherwise {p['fallback_expiry_days'][0]}-{p['fallback_expiry_days'][1]} day expiry",
             "delta_spy_qqq": f"{p['delta'][0]}-{p['delta'][1]}",
             "delta_stocks": o.get("delta"),
             "liquidity": o.get("liquidity"),
@@ -99,11 +99,16 @@ def build():
             "scale_out": p.get("scale_out"),
             "force_close_ct": p["force_close_ct"],
             "order_types": "When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order.",
+            "stop_ladder": (p.get("stop_ladder") or {}).get("how"),
+            "take_profit_order": p.get("take_profit_order"),
+            "entry_orders": p.get("entry_orders"),
         },
         "risk": {
             "max_open_positions": p["max_open_positions"],
             "max_0dte_trades_per_day": p["max_0dte_trades_day"],
             "second_position": p.get("second_position"),
+            "real_small_account": p.get("real_small_account"),
+            "event_mornings": p.get("event_mornings"),
             "day_stop_pct": p["day_stop_pct"],
             "kill_switch_from_high_pct": p["kill_switch_from_high_pct"],
             "sizing": (f"Max {p['max_pct_per_trade']}% of the account per trade, from day one" if p.get("max_pct_per_trade") else
@@ -122,7 +127,7 @@ def build():
         "eye_rules": [{"n": e["n"], "name": e["name"], "rule": e["rule"]} for e in play.get("eye_rules", [])],
         "scalp_book": ("Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: "
                        "call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). "
-                       "Same exits (+50/-30, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. "
+                       "Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. "
                        "Fills are estimates (model-priced). Code: scalp_job.py.") if os.path.exists(os.path.join(ROOT, "scalp_job.py")) else None,
         "paper_tests_not_live": [{"id": c["id"], "change": c["change"], "status": c["status"], "since": c.get("paper_start")} for c in paper],
         "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then "
@@ -190,6 +195,12 @@ def to_md(d):
         a(f"- Scale out: {x['scale_out']}")
     a(f"- Force close every day trade by {x['force_close_ct']} CT.")
     a(f"- Orders: {x['order_types']}")
+    if x.get("stop_ladder"):
+        a(f"- Stop ladder: {x['stop_ladder']}")
+    if x.get("take_profit_order"):
+        a(f"- Take-profit order: {x['take_profit_order']}")
+    if x.get("entry_orders"):
+        a(f"- Entry orders: {x['entry_orders']}")
     a("")
     r = d["risk"]
     a("## Risk limits")
@@ -200,6 +211,12 @@ def to_md(d):
     a(f"- Sizing: {r['sizing']}")
     if r.get("second_position"):
         a(f"- Second position: {r['second_position']}")
+    if r.get("real_small_account"):
+        a(f"- Small real account: {r['real_small_account']}")
+    if r.get("event_mornings"):
+        ev = r["event_mornings"]
+        a(f"- Jobs/CPI mornings: trade from {ev['trade_from_ct']} CT, {ev['entries']} entries, stop {ev['stop_pct']}%, {ev['size']} size, "
+          f"max {ev['max_entries_before_0930']} entry before 9:30.")
     a("")
     a("## Sit out")
     for s in d["sit_out"]:

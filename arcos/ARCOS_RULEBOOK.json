@@ -1,6 +1,6 @@
 {
  "name": "ARCOS rulebook",
- "version": "v1.4",
+ "version": "v1.5",
  "live_since": "2026-12-03",
  "approved_by": "CEO",
  "source_updated": "2026-12-03",
@@ -66,7 +66,7 @@
  },
  "contracts": {
   "default_expiry": "1-10 days for day/short swings (SPY/QQQ default 1DTE)",
-  "zero_dte": "Only on SPY, QQQ with very strong momentum; otherwise 1-3 day expiry",
+  "zero_dte": "0DTE and 1DTE both allowed; faster, more frequent trades within the rules",
   "delta_spy_qqq": "0.3-0.4",
   "delta_stocks": "0.35-0.50 for single stocks, 0.30-0.40 for SPY/QQQ",
   "liquidity": "bid-ask spread <= 10% of mid and open interest >= 500 on the contract"
@@ -103,23 +103,35 @@
  },
  "exits": {
   "take_profit_pct": 50,
-  "stop_pct": -30,
+  "stop_pct": -40,
   "trailing_stop": "Once up 20%, the stop moves to lock +10%",
   "scale_out": "2+ contracts: sell half at +50%, trail the rest (+20%/+10%)",
   "force_close_ct": "12:50",
-  "order_types": "When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order."
+  "order_types": "When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order.",
+  "stop_ladder": "At -35% ARCOS cancels the resting +50% take-profit order and places a stop sell at -40%. If the contract trades through to -50%, it cancels that order and sells at market. Robinhood allows one sell order per contract, so between runs a red trade rests the -40% stop and a green trade rests the +50% take-profit limit.",
+  "take_profit_order": "limit sell at +50% placed right after the fill",
+  "entry_orders": "limit only (never market to get in): limit at the mid, at most ONE reprice, never more than 5% above the first limit, then cancel"
  },
  "risk": {
   "max_open_positions": 2,
   "max_0dte_trades_per_day": 2,
   "second_position": "If the first open trade is losing, no second trade in the same direction (e.g. no QQQ call while a SPY call is red); only an opposite-direction hedge is allowed, then both are managed on their own. If the first trade is green, a second same-direction trade is allowed.",
+  "real_small_account": "If 25% of ••7123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
+  "event_mornings": {
+   "applies": "jobs report and CPI days",
+   "trade_from_ct": "08:45",
+   "entries": "limit only",
+   "stop_pct": -20,
+   "size": "half",
+   "max_entries_before_0930": 1,
+   "note": "Replaces the old no-entries-before-9:30 sit-out (CEO Dec 3 2026). The Scalp book uses the -20% stop and half size but no entry cap."
+  },
   "day_stop_pct": -50,
   "kill_switch_from_high_pct": -50,
   "sizing": "Max 25% of the account per trade, from day one"
  },
  "sit_out": [
   "Fed decision day: no new trades before 1:00 pm CT",
-  "CPI or jobs report day: no new trades before 9:30 am CT",
   "Owl clock clarity under 15%: no clear lean, sit out",
   "Never hold an option through that company's earnings release"
  ],
@@ -204,7 +216,14 @@
    "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday."
   }
  ],
- "scalp_book": "Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50/-30, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.",
- "paper_tests_not_live": [],
+ "scalp_book": "Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.",
+ "paper_tests_not_live": [
+  {
+   "id": "v1.3",
+   "change": "ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break",
+   "status": "paper",
+   "since": "2026-12-03"
+  }
+ ],
  "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live."
 }

@@ -1,4 +1,4 @@
-# ARCOS rulebook - v1.4 (live)
+# ARCOS rulebook - v1.5 (live)
 
 Live since 2026-12-03, approved by the CEO. Built automatically from the live rules; do not edit by hand. All times are US Central (CT).
 
@@ -15,7 +15,7 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 
 ## Picking the contract
 - Expiry: 1-10 days for day/short swings (SPY/QQQ default 1DTE)
-- 0DTE: Only on SPY, QQQ with very strong momentum; otherwise 1-3 day expiry
+- 0DTE: 0DTE and 1DTE both allowed; faster, more frequent trades within the rules
 - Delta: 0.35-0.50 for single stocks, 0.30-0.40 for SPY/QQQ
 - Liquidity: bid-ask spread <= 10% of mid and open interest >= 500 on the contract
 
@@ -37,11 +37,14 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 
 ## Exits
 - Take profit: +50%
-- Stop: -30%
+- Stop: -40%
 - Trailing stop: Once up 20%, the stop moves to lock +10%
 - Scale out: 2+ contracts: sell half at +50%, trail the rest (+20%/+10%)
 - Force close every day trade by 12:50 CT.
 - Orders: When the CEO says 'get me out': market order. When ARCOS sets the price itself: limit order.
+- Stop ladder: At -35% ARCOS cancels the resting +50% take-profit order and places a stop sell at -40%. If the contract trades through to -50%, it cancels that order and sells at market. Robinhood allows one sell order per contract, so between runs a red trade rests the -40% stop and a green trade rests the +50% take-profit limit.
+- Take-profit order: limit sell at +50% placed right after the fill
+- Entry orders: limit only (never market to get in): limit at the mid, at most ONE reprice, never more than 5% above the first limit, then cancel
 
 ## Risk limits
 - Max open positions: 2
@@ -50,10 +53,11 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 - Kill switch: stop everything at -50% from the account high
 - Sizing: Max 25% of the account per trade, from day one
 - Second position: If the first open trade is losing, no second trade in the same direction (e.g. no QQQ call while a SPY call is red); only an opposite-direction hedge is allowed, then both are managed on their own. If the first trade is green, a second same-direction trade is allowed.
+- Small real account: If 25% of ••7123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')
+- Jobs/CPI mornings: trade from 08:45 CT, limit only entries, stop -20%, half size, max 1 entry before 9:30.
 
 ## Sit out
 - Fed decision day: no new trades before 1:00 pm CT
-- CPI or jobs report day: no new trades before 9:30 am CT
 - Owl clock clarity under 15%: no clear lean, sit out
 - Never hold an option through that company's earnings release
 
@@ -82,7 +86,10 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 7. **Time of day** - First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.
 
 ## Scalp book (paper only)
-Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50/-30, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.
+Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.
+
+## Paper tests (NOT live - do not trade these)
+- v1.3: ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break (paper since 2026-12-03)
 
 ## How rules change
 One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live.
