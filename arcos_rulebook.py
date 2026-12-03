@@ -124,6 +124,9 @@ def build():
             "target_R": sw.get("target_r"),
             "sell_half_at_R": sw.get("scale_half_at_r"),
         },
+        "ceo_directives": [p[k] for k in ("orb_entry", "thesis_required", "exits_rulebook_only", "explore_flex", "kronos", "ceo_thesis")
+                           if k in p and isinstance(p[k], str)] + ([p["thesis_required"]["strong_thesis"]] if isinstance(p.get("thesis_required"), dict) and p["thesis_required"].get("strong_thesis") else [])
+                          + ([f"No entry until {p['data_release_wait_min']} minutes after any data release."] if p.get("data_release_wait_min") else []),
         "eye_rules": [{"n": e["n"], "name": e["name"], "rule": e["rule"]} for e in play.get("eye_rules", [])],
         "scalp_book": ("Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: "
                        "call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). "
@@ -236,6 +239,11 @@ def to_md(d):
             a("- Options flow must confirm.")
         a(f"- Expiry {s['expiry_weeks'][0]}-{s['expiry_weeks'][1]} weeks, delta {s['delta'][0]}-{s['delta'][1]}")
         a(f"- Target {s['target_R']}R; sell half at {s['sell_half_at_R']}R")
+        a("")
+    if d.get("ceo_directives"):
+        a("## CEO directives (live)")
+        for x in d["ceo_directives"]:
+            a(f"- {x}")
         a("")
     if d["eye_rules"]:
         a("## The CEO's eye rules (judgment checks on every idea)")

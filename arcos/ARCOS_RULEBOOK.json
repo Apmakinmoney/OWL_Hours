@@ -1,6 +1,6 @@
 {
  "name": "ARCOS rulebook",
- "version": "v1.5",
+ "version": "v1.6",
  "live_since": "2026-12-03",
  "approved_by": "CEO",
  "source_updated": "2026-12-03",
@@ -542,7 +542,7 @@
   ],
   "full_thesis_after_ct": "09:30",
   "triggers": [
-   "Opening-range break: price breaks the first 15-30 minute high (calls) or low (puts) on volume",
+   "opening_range_retest_15_30",
    "VWAP reclaim (calls) or VWAP rejection (puts)",
    "Break of the prior day's high (calls) or low (puts)"
   ],
@@ -556,9 +556,12 @@
   "heavy_level_rule": "Enter just above a heavy support level (dealer gamma / heavy options levels, prior day high/low, VWAP) for calls, or just below heavy resistance for puts. Log the level as proof on every trade.",
   "thesis_required": [
    "catalysts",
+   "major_level",
+   "news_or_catalyst",
    "risks",
    "horizon",
-   "invalidation"
+   "invalidation",
+   "why_this_trade"
   ],
   "exit_if_thesis_invalidated": true,
   "invalidation_closes": 2
@@ -641,6 +644,15 @@
   "target_R": 2,
   "sell_half_at_R": 1
  },
+ "ceo_directives": [
+  "Retest only: after the first 15-min opening-range break, enter on the first 5-min bar within 30 minutes that tags the OR level and closes back beyond it; never on the first break (was v1.3 paper candidate).",
+  "Exits only by the rulebook (TP +50%, stop ladder -35/-40/-50, trail +20/+10, 2-close invalidation, 12:50 0DTE close-out, CEO). No invented exits; any other exit needs CEO approval.",
+  "Explore never copies a strict trade. No rule is relaxed on its own: when a setup needs flexibility on a rule, ARCOS proposes it to the CEO as a multiple-choice question in the run session and only takes it on his answer.",
+  "Kronos: Cross-check source: read the Kronos forecast each run, log agree/disagree with ARCOS's read, and flag disagreements; systems check each other.",
+  "Read every inbox item routed to ARCOS/Adam each run; when a CEO thesis/tilt is active, report supported or challenged in every summary.",
+  "Every trade needs a strong written reason the CEO can check: the major level behind it, the news or catalyst, the flow, and why now. No thesis, no trade.",
+  "No entry until 15 minutes after any data release."
+ ],
  "eye_rules": [
   {
    "n": 1,
@@ -679,13 +691,6 @@
   }
  ],
  "scalp_book": "Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.",
- "paper_tests_not_live": [
-  {
-   "id": "v1.3",
-   "change": "ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break",
-   "status": "paper",
-   "since": "2026-12-03"
-  }
- ],
+ "paper_tests_not_live": [],
  "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live."
 }

@@ -1,4 +1,4 @@
-# ARCOS rulebook - v1.5 (live)
+# ARCOS rulebook - v1.6 (live)
 
 Live since 2026-12-03, approved by the CEO. Built automatically from the live rules; do not edit by hand. All times are US Central (CT).
 
@@ -23,7 +23,7 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 - Start reading the market at 08:30 CT (the open); no entries before 08:45 CT.
 - 08:45-09:30 CT is the momentum window (fast in-and-out trades). After 09:30 CT, full-thesis trades only.
 - Triggers (one must fire):
-  - Opening-range break: price breaks the first 15-30 minute high (calls) or low (puts) on volume
+  - opening_range_retest_15_30
   - VWAP reclaim (calls) or VWAP rejection (puts)
   - Break of the prior day's high (calls) or low (puts)
 - Confirmations (all must agree):
@@ -33,7 +33,7 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
   - One of the entry triggers has fired
 - **Core flow signal:** Calls bought at the ask + puts sold, while volume and net call premium rise together = likely UP. The mirror (puts bought + calls sold, volume and net put premium rising) = likely DOWN. Most trades should come from this pattern.
 - **Heavy-level rule:** Enter just above a heavy support level (dealer gamma / heavy options levels, prior day high/low, VWAP) for calls, or just below heavy resistance for puts. Log the level as proof on every trade.
-- **Thesis first:** before any order, write down catalysts, risks, horizon, invalidation. No thesis = no trade. If the invalidation hits, exit (it must close past the level 2 bars in a row on the 5-minute chart).
+- **Thesis first:** before any order, write down catalysts, major_level, news_or_catalyst, risks, horizon, invalidation, why_this_trade. No thesis = no trade. If the invalidation hits, exit (it must close past the level 2 bars in a row on the 5-minute chart).
 
 ## Exits
 - Take profit: +50%
@@ -76,6 +76,15 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 - Expiry 2-6 weeks, delta 0.4-0.6
 - Target 2R; sell half at 1R
 
+## CEO directives (live)
+- Retest only: after the first 15-min opening-range break, enter on the first 5-min bar within 30 minutes that tags the OR level and closes back beyond it; never on the first break (was v1.3 paper candidate).
+- Exits only by the rulebook (TP +50%, stop ladder -35/-40/-50, trail +20/+10, 2-close invalidation, 12:50 0DTE close-out, CEO). No invented exits; any other exit needs CEO approval.
+- Explore never copies a strict trade. No rule is relaxed on its own: when a setup needs flexibility on a rule, ARCOS proposes it to the CEO as a multiple-choice question in the run session and only takes it on his answer.
+- Kronos: Cross-check source: read the Kronos forecast each run, log agree/disagree with ARCOS's read, and flag disagreements; systems check each other.
+- Read every inbox item routed to ARCOS/Adam each run; when a CEO thesis/tilt is active, report supported or challenged in every summary.
+- Every trade needs a strong written reason the CEO can check: the major level behind it, the news or catalyst, the flow, and why now. No thesis, no trade.
+- No entry until 15 minutes after any data release.
+
 ## The CEO's eye rules (judgment checks on every idea)
 1. **One day isn't a trend** - A weak-all-week sector that jumps today is a bounce until it closes above yesterday's high and holds the next morning. Don't flip the long-term read on one morning.
 2. **Compare to SPY** - A move only matters relative to the market. Up 2% with SPY up 0.1% = real buyers; up 2% with SPY up 2% = beta.
@@ -87,9 +96,6 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 
 ## Scalp book (paper only)
 Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, trail +20/+10, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.
-
-## Paper tests (NOT live - do not trade these)
-- v1.3: ORB entries only on a retest: after the opening-range break, enter on the first 5-min bar (within 30 min) that tags the OR level and closes back beyond it; no entry on the first break (paper since 2026-12-03)
 
 ## How rules change
 One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live.

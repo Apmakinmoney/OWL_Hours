@@ -82,7 +82,9 @@
    "route": "ARCOS Prime",
    "assignee": "ARCOS Prime",
    "text": "Build (Architect list, CEO picked A): Retest-only ORB entries + no entry until 15 min after any data release",
-   "status": "new"
+   "status": "done",
+   "answer": "CEO approved Dec 3: retest-only ORB is LIVE in v1.6 (v1.3 promoted), plus no entry until 15 min after any data release.",
+   "answered_at": "2026-12-03T20:11:46+00:00"
   },
   {
    "id": "vision-V-20261202-2",
@@ -92,7 +94,9 @@
    "route": "ARCOS Prime",
    "assignee": "ARCOS Prime",
    "text": "Build (Architect list, CEO picked A): 10% max risk per paper trade until CPI 12/10",
-   "status": "new"
+   "status": "done",
+   "answer": "CEO declined Dec 3: paper sizing stays at 25% max per trade.",
+   "answered_at": "2026-12-03T20:11:46+00:00"
   },
   {
    "id": "vision-V-20261202-3",
@@ -102,7 +106,9 @@
    "route": "ARCOS Prime",
    "assignee": "ARCOS Prime",
    "text": "Build (Architect list, CEO picked A): Explore book must use >=1 relaxation per trade or stay flat",
-   "status": "new"
+   "status": "done",
+   "answer": "CEO Dec 3: no rule is 'relaxed'. Explore never copies a strict trade; when a setup needs flexibility, ARCOS asks the CEO with a multiple-choice question in the run session and only takes it on his answer (v1.6).",
+   "answered_at": "2026-12-03T20:11:46+00:00"
   },
   {
    "id": "vision-V-20261202-4",
@@ -112,7 +118,9 @@
    "route": "ARCOS Prime",
    "assignee": "ARCOS Prime",
    "text": "Build (Architect list, CEO picked A): Kronos display-only until direction hit >50% over 40+ forecasts",
-   "status": "new"
+   "status": "done",
+   "answer": "CEO Dec 3: keep using Kronos as a cross-check source. Every system checks the others: ARCOS logs agree/disagree with Kronos each run and flags disagreements.",
+   "answered_at": "2026-12-03T20:11:46+00:00"
   },
   {
    "id": "vision-CEO-Q-20261201-PS",
@@ -122,7 +130,9 @@
    "route": "ARCOS Prime",
    "assignee": "ARCOS Prime",
    "text": "Build (Architect list, CEO picked A): CEO asks the Architect: what should the Prime Suite (Hub, Neural Core, Human Form, ARCOS Desk) become? Keep, merge or cut each screen, judged by what a real fund's command desk needs. ARCOS Prime's draft: Hub becomes the desktop Command view, ARCOS Desk stays as the live trading screen (3 P&L buckets), Neural Core and Human Form are cut or kept only as visuals.",
-   "status": "new"
+   "status": "done",
+   "answer": "CEO Dec 3: keep all four screens (Hub, Neural Core, Human Form, ARCOS Desk).",
+   "answered_at": "2026-12-03T20:11:46+00:00"
   },
   {
    "id": "ceo-20261203-clock",
@@ -141,7 +151,8 @@
    "assignee": "Adam",
    "status": "new",
    "date": "2026-12-03",
-   "text": "CEO thesis: BEARISH TILT on the market and tech (see arcos/ceo_watch.json ceo_thesis). Look at puts first; calls need one extra confirmation except cyber; every rule still applies; report supported/challenged each run until the CEO lifts it or Dec 10."
+   "text": "CEO thesis: BEARISH TILT on the market and tech (see arcos/ceo_watch.json ceo_thesis). Look at puts first; calls need one extra confirmation except cyber; every rule still applies; report supported/challenged each run until the CEO lifts it or Dec 10.",
+   "answer": "Dec 3 midday: CHALLENGED - QQQ +1.1%, SPY flat at 739.5; no trades. Reported every run until the CEO lifts it or Dec 10."
   }
  ]
 }
