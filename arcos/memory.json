@@ -81,6 +81,15 @@
    "setup": "First engine backtest: price-only proxy of the live rules, 197 days SPY/QQQ 5-min, BS-priced 0DTE",
    "result": "265 trades, 60% win, avg win +24% vs avg loss -52%, expectancy -5.7%/trade after costs, PF 0.72. Today's sim also stopped out (QQQ 660P, 09:25 -> 09:40, -51%), same as the real T002.",
    "lesson": "Without flow confirm, ARCOS's triggers lose: the -50% stop is twice the size of the average win (+30% TP / +10% trail floor). Edge must come from entry quality: first-break ORB entries averaged -5.3%/trade (108 trades) while ORB RETEST entries averaged +5.0%/trade (65 trades), the only positive trigger besides PDH breaks (+2.6%)."
+  },
+  {
+   "date": "2026-12-03",
+   "trade_id": "CEO-PROCESS",
+   "version": "creator process v1",
+   "source": "CEO",
+   "setup": "How the CEO reads the market before every position",
+   "result": "teaching",
+   "lesson": "Before any trade, walk the CEO's 5-step read in arcos/creator_playbook.json (creator_process): dollar, VIX, headlines, pre/post-market trend, THEN the position. Put the 'Creator read:' line at the top of every summary; if dollar, VIX and headlines disagree with the trade, it needs extra confirmation or it's a pass."
   }
  ]
 }

@@ -46,5 +46,37 @@
    "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.",
    "check": "midday entries need every rule plus a clean level; flag midday breakouts as suspect"
   }
- ]
+ ],
+ "creator_process": {
+  "set": "2026-12-03",
+  "note": "How the CEO (a profitable trader) reads the market before taking any position. Every ARCOS check, the morning brief and the evening report walk these 5 steps in this order and show one line each before naming a trade.",
+  "steps": [
+   {
+    "n": 1,
+    "name": "Dollar",
+    "read": "DXY / UUP direction and % move (pre-market and vs yesterday). Rising dollar = pressure on stocks, tech and gold; falling dollar = tailwind."
+   },
+   {
+    "n": 2,
+    "name": "VIX",
+    "read": "VIX level and term structure (1D/9D/30D/3M) and the regime. Rising or inverted = defense first; falling = risk-on."
+   },
+   {
+    "n": 3,
+    "name": "Headlines",
+    "read": "The morning's market-moving news (CNBC, arcos/news/<date>.json): macro, geopolitics, earnings, the name itself. Is the move news-driven or flow-driven?"
+   },
+   {
+    "n": 4,
+    "name": "Pre- and post-market trend",
+    "read": "Last night's after-hours moves and this morning's pre-market for SPY, QQQ, the sector ETF and the name: gap size, direction, and whether pre-market is holding or fading into the open."
+   },
+   {
+    "n": 5,
+    "name": "Then the position",
+    "read": "Only after 1-4 line up, look for the setup and flow (strict rules, eye rules, heavy level). If the dollar, VIX and headlines disagree with the trade's direction, it needs extra confirmation or it's a pass."
+   }
+  ],
+  "summary_line": "Creator read: $ <up/down x%> · VIX <x, regime> · news <one line> · pre/post <one line> → lean <bull/bear/neutral>"
+ }
 }
