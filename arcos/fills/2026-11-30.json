@@ -1,0 +1,28 @@
+{
+ "date": "2026-11-30",
+ "asOf": "2026-12-03T22:15:00Z",
+ "accounts": {
+  "ARCOS ••7123": [],
+  "CREATOR ••0204": [
+   {
+    "order_id": "6b0d8a8b-5482-4325-b879-2fa77a306a74",
+    "side": "buy",
+    "contract": "SPCX 11/30 134C",
+    "qty": 1,
+    "price": 2.76,
+    "time_ct": "08:39",
+    "tag": "CREATOR"
+   },
+   {
+    "order_id": "6b0d8f48-6a67-4ce0-b30c-a5ac5ddf4b88",
+    "side": "sell",
+    "contract": "SPCX 11/30 134C",
+    "qty": 1,
+    "price": 2.79,
+    "time_ct": "08:59",
+    "tag": "CREATOR"
+   }
+  ]
+ },
+ "note": "First-run backfill (pulled 2026-12-03)."
+}

@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-01",
+ "asOf": "2026-12-03T22:15:00Z",
+ "accounts": {
+  "ARCOS ••7123": [
+   {
+    "order_id": "6b0ee0ef-0d1d-48b1-9587-b41be9485a15",
+    "side": "buy",
+    "contract": "SPY 12/01 740C",
+    "qty": 1,
+    "price": 0.97,
+    "time_ct": "09:00",
+    "tag": "ARCOS"
+   },
+   {
+    "order_id": "6b0ee23f-f9e3-487c-b12e-aadc946684a6",
+    "side": "sell",
+    "contract": "SPY 12/01 740C",
+    "qty": 1,
+    "price": 0.51,
+    "time_ct": "09:05",
+    "tag": "ARCOS"
+   }
+  ],
+  "CREATOR ••0204": [
+   {
+    "order_id": "6b0ede50-6629-46d4-9a91-5f36d4d24e2c",
+    "side": "buy",
+    "contract": "GOOGL 12/02 300C",
+    "qty": 1,
+    "price": 1.95,
+    "time_ct": "08:48",
+    "tag": "CREATOR"
+   },
+   {
+    "order_id": "6b0edf0a-382b-4c4e-9cf7-1ff6c6d626d0",
+    "side": "sell",
+    "contract": "GOOGL 12/02 300C",
+    "qty": 1,
+    "price": 2.4,
+    "time_ct": "08:51",
+    "tag": "CREATOR"
+   }
+  ]
+ },
+ "note": "First-run backfill (pulled 2026-12-03)."
+}

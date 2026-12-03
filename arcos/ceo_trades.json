@@ -24,7 +24,14 @@
    "pnl": 2.96,
    "pnl_pct": 1.1,
    "result": "Small green close (+~$3) on a 0DTE that was down 33% after entry",
-   "ceo_note": "CEO corrected the log (Nov 30): exit was 2.79, not ~2.88. $0.04 = regulatory fees on the buy."
+   "ceo_note": "CEO corrected the log (Nov 30): exit was 2.79, not ~2.88. $0.04 = regulatory fees on the buy.",
+   "exit_time_ct": "08:59",
+   "order_ids": [
+    "6b0d8a8b-5482-4325-b879-2fa77a306a74",
+    "6b0d8f48-6a67-4ce0-b30c-a5ac5ddf4b88"
+   ],
+   "account": "••0204",
+   "verified": "robinhood-pull 2026-12-03"
   },
   {
    "id": "CEO-002",
@@ -34,8 +41,8 @@
    "qty": 1,
    "entry": 1.95,
    "exit": 2.4,
-   "entry_time_ct": "~08:48",
-   "exit_time_ct": "~08:51",
+   "entry_time_ct": "08:48",
+   "exit_time_ct": "08:51",
    "pnl": 45.0,
    "pnl_pct": 23.1,
    "context": "GOOGL on the CEO watchlist since 11/30 (heavy Jan-27 300C flow). Opened +0.3% at 294.69; ~297.4 at entry, pushing the opening-range high (297.36); broke it at 8:49 and was 298.47 at exit. The 300 strike was the round-number magnet just overhead.",
@@ -46,7 +53,13 @@
     "An opening-range-high break toward a round-number strike pays fast on 1DTE",
     "Taking +23% in minutes is a valid exit; ARCOS's trail (+20% → floor +10%) would have held it"
    ],
-   "source": "CEO-reported, personal account (not ••7123)"
+   "source": "CEO-reported, personal account (not ••7123)",
+   "order_ids": [
+    "6b0ede50-6629-46d4-9a91-5f36d4d24e2c",
+    "6b0edf0a-382b-4c4e-9cf7-1ff6c6d626d0"
+   ],
+   "account": "••0204",
+   "verified": "robinhood-pull 2026-12-03"
   }
  ]
 }

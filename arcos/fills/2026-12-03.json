@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-03",
+ "asOf": "2026-12-03T22:15:00Z",
+ "accounts": {
+  "ARCOS ••7123": [
+   {
+    "order_id": "6b1183ab-d148-473d-ae1b-6b513c2a7c09",
+    "side": "buy",
+    "contract": "SPY 12/03 738C",
+    "qty": 1,
+    "price": 0.96,
+    "time_ct": "08:58",
+    "tag": "ARCOS"
+   },
+   {
+    "order_id": "6b1186a3-ff82-4328-9f53-8becd0c9178d",
+    "side": "sell",
+    "contract": "SPY 12/03 738C",
+    "qty": 1,
+    "price": 0.74,
+    "time_ct": "09:11",
+    "tag": "ARCOS"
+   }
+  ],
+  "CREATOR ••0204": []
+ },
+ "note": "CREATOR accounts checked (••6761, ••5025, ••0204, ••2099): no option fills today. ARCOS fills match T003 in account.json."
+}

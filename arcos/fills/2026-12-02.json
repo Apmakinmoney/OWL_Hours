@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-02",
+ "asOf": "2026-12-03T22:15:00Z",
+ "accounts": {
+  "ARCOS ••7123": [
+   {
+    "order_id": "6b103977-4ff6-4b85-87b1-19fb7737dae7",
+    "side": "buy",
+    "contract": "SPY 12/02 735P",
+    "qty": 1,
+    "price": 0.81,
+    "time_ct": "09:29",
+    "tag": "ARCOS"
+   },
+   {
+    "order_id": "6b103e21-9ee3-411b-b3e1-89311bd5c87a",
+    "side": "sell",
+    "contract": "SPY 12/02 735P",
+    "qty": 1,
+    "price": 0.4,
+    "time_ct": "09:49",
+    "tag": "ARCOS"
+   }
+  ],
+  "CREATOR ••0204": []
+ },
+ "note": "First-run backfill (pulled 2026-12-03)."
+}
