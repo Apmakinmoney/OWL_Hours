@@ -13,42 +13,42 @@
    "date": "2026-11-30",
    "time_ct": "09:13",
    "symbol": "NBIS",
-   "note": "Up ~$7 on the day (89.46 \u2192 ~96.58); CEO flagged the move.",
+   "note": "Up ~$7 on the day (89.46 → ~96.58); CEO flagged the move.",
    "checked_price": 96.58
   },
   {
    "date": "2026-11-30",
    "time_ct": "09:13",
    "symbol": "BE",
-   "note": "Up ~$11 (163.02 \u2192 ~174.36); CEO flagged the move.",
+   "note": "Up ~$11 (163.02 → ~174.36); CEO flagged the move.",
    "checked_price": 174.36
   },
   {
    "date": "2026-11-30",
    "time_ct": "09:13",
    "symbol": "GS",
-   "note": "Up ~$18 (812.87 \u2192 ~831); financials strength.",
+   "note": "Up ~$18 (812.87 → ~831); financials strength.",
    "checked_price": 831.0
   },
   {
    "date": "2026-11-30",
    "time_ct": "09:13",
    "symbol": "ASML",
-   "note": "Up ~$8 (1325.82 \u2192 ~1333.46); semis.",
+   "note": "Up ~$8 (1325.82 → ~1333.46); semis.",
    "checked_price": 1333.46
   },
   {
    "date": "2026-11-30",
    "time_ct": "09:13",
    "symbol": "TSM",
-   "note": "Up ~$13 (353.34 \u2192 ~366.12); semis strength.",
+   "note": "Up ~$13 (353.34 → ~366.12); semis strength.",
    "checked_price": 366.12
   },
   {
    "date": "2026-11-30",
    "time_ct": "09:21",
    "symbol": "GOOGL",
-   "note": "CEO: keep on watchlist. Up ~$12 (274.96 \u2192 ~286.95, +4.4%). Heavy two-sided flow in Jan 2027 300 calls (~$15M premium, 33K+ contracts vs 46.6K OI). Added to the app's featured watchlist.",
+   "note": "CEO: keep on watchlist. Up ~$12 (274.96 → ~286.95, +4.4%). Heavy two-sided flow in Jan 2027 300 calls (~$15M premium, 33K+ contracts vs 46.6K OI). Added to the app's featured watchlist.",
    "checked_price": 286.95
   },
   {
@@ -71,5 +71,20 @@
    "TSLA",
    "CRWD"
   ]
+ },
+ "ceo_thesis": {
+  "set": "2026-12-03",
+  "by": "CEO",
+  "stance": "BEARISH TILT: market overall and tech",
+  "why": "CEO read: reports that Nvidia chips reached China's military AI and that Chinese satellites supported Iran's strikes on US forces raise geopolitical and export-control risk for tech; risk-off rotation (cyber up, SPY down pre-market Dec 3).",
+  "how_arcos_applies_it": [
+   "Put candidates (SPY, QQQ, tech names: NVDA, AMD, AVGO, MU, SMCI, TSM, ASML, AAPL, MSFT, META, GOOGL, AMZN) get looked at FIRST at every check.",
+   "Puts still need every strict rule: bearish 6b flow, price below VWAP, below heavy resistance, eye rules, vol regime.",
+   "Calls are not banned but need one extra confirmation (a second approved setup or a retest that holds) while this thesis is on, except cybersecurity (CRWD, PANW), which is the risk-off winner in this thesis.",
+   "Explore book: lean puts; tag trades 'ceo_thesis'."
+  ],
+  "invalidation": "Thesis is challenged if SPY reclaims and holds its prior-day high for a full 30 minutes with bullish 6b flow (NCP rising, ask-side calls), or QQQ makes a new 5-day high. ARCOS reports 'CEO thesis challenged' and keeps applying it until the CEO lifts it.",
+  "review": "Every summary gets one line: 'CEO thesis (bearish tilt): supported / challenged — evidence'. Lift with 'thesis off' in #ceo-desk or chat.",
+  "expires": "2026-12-10 unless the CEO renews it"
  }
 }

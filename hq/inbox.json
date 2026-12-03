@@ -133,6 +133,15 @@
    "assignee": "Iris",
    "status": "new",
    "text": "Test first (CEO picked B, review 2026-12-02 #5): make the clock's strong/weak sector labels follow the rotation map, and send phase-change alerts only after 2 readings in a row agree. Measure the false-alert rate over the last 30 days vs now and bring the result back for approval."
+  },
+  {
+   "id": "ceo-20261203-0758",
+   "type": "task",
+   "route": "ARCOS",
+   "assignee": "Adam",
+   "status": "new",
+   "date": "2026-12-03",
+   "text": "CEO thesis: BEARISH TILT on the market and tech (see arcos/ceo_watch.json ceo_thesis). Look at puts first; calls need one extra confirmation except cyber; every rule still applies; report supported/challenged each run until the CEO lifts it or Dec 10."
   }
  ]
 }
