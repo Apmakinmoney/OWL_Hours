@@ -1,5 +1,5 @@
 {
- "note": "ARCOS universe (CEO, Dec 3 2026): every S&P 500 stock plus SPCX, NBIS, ASML, TSM and BE, plus SPY and QQQ (508 names). 'core' keeps the original 44 high-liquidity names checked first. Never HOOD. Options only where the liquidity rule passes (spread <= 10% of mid, open interest >= 500). No crypto, no futures.",
+ "note": "ARCOS universe (CEO, Dec 3 2026): every S&P 500 stock plus SPCX, NBIS, ASML, TSM and BE, plus SPY and QQQ (508 names). 'core' keeps the original 44 high-liquidity names checked first. Never HOOD (restricted list). Options only where the liquidity rule passes (spread <= 10% of mid, open interest >= 500). No crypto, no futures. No ETF options except SPY and QQQ.",
  "etfs": [
   "SPY",
   "QQQ"
@@ -572,5 +572,13 @@
   "ASML",
   "TSM",
   "BE"
- ]
+ ],
+ "restricted": {
+  "HOOD": "Restricted list: never trade, in any book, under any rule change."
+ },
+ "blocked": {
+  "crypto": "never",
+  "futures": "never",
+  "other_etf_options": "never (only SPY and QQQ ETF options are allowed; sector, metal and other ETFs are read for data only)"
+ }
 }
