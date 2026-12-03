@@ -1,5 +1,5 @@
 {
- "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
  "days": [
   {
    "date": "2026-12-01",
@@ -19,6 +19,17 @@
    "scalp_value": 500.0,
    "creator_day": 0.0,
    "note": "Last day of the $500 paper books (strict 340 + explore 415). Strict + explore reset to $10,000 each and scalp starts at $500 on 2026-12-03: a reset, not a gain. Real value includes a ~$59.92 deposit (not counted in real_day)."
+  },
+  {
+   "date": "2026-12-03",
+   "real_day": -22.05,
+   "real_value": 78.82,
+   "paper_day": -1344.0,
+   "paper_value": 18656.0,
+   "scalp_day": 0.0,
+   "scalp_value": 500.0,
+   "creator_day": 0.0,
+   "note": "First day of the $10,000 strict + explore paper books (reset from $755 combined; a reset, not a gain) and of the ~$100 real funding (~$28.00 deposit today, not counted in real_day). Scalp book started at $500 but its robot ran at 10:02 CT, after its 8:45-9:30 window: 0 trades."
   }
  ]
 }

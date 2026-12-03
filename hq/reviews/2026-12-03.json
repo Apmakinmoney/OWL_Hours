@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-03",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Real 1-contract rule executed clean: limit entry 0.96, +50% limit (1.44) resting within a minute, closed 9:11 CT",
+    "Midday run sat out correctly on clock clarity 9% (<15%)",
+    "CEO feedback codified same day: v1.6 bans invented exits and first-break ORB"
+   ],
+   "weak": [
+    "T003/P003/E003 exited 9:11 on 'sideways >10 min -20%', not in v1.5; SPY later hit 740.74 (real -$22.05, paper -$1,344)",
+    "E003 copied P003 1:1 (24 contracts, same contract/time): explore added no new information",
+    "First-break ORB entry 8:58 on light volume, the failure the v1.3 lab warned about"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.3 retest shadow trade #1 logged in arcos/paper/2026-12-03.json (est -$504 vs live -$672)",
+    "v1.3 promoted to live in v1.6 after passing all gates"
+   ],
+   "weak": [
+    "arcos/creator_playbook.json setups empty, updated null",
+    "Kronos direction hit rate 27.8% overall, QQQ 16.7% (36 forecasts)",
+    "v1.7 floor ladder went live without a backtest"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "4.9.9 robot starter (7:55/10:55) + ARCOS data gate shipped same day as the 7:15-9:48 CT GitHub timer gap",
+    "Tess app tests passed on all 3 pushes"
+   ],
+   "weak": [
+    "Scalp robot ran 10:02 CT, after its 8:45-9:30 window; virtual_scalp.json lastRun null, 0 trades",
+    "Owl office 4:30 pm robot did not run (last run 9:15 CT)",
+    "positioning.json has no scoring summary yet"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Rotation called Cyber next at all 3 intraday reads; CYB +11.6% vs SPY, CRWD +13.5%",
+    "CRWD was on both the night watchlist and the morning positioning"
+   ],
+   "weak": [
+    "Clock clarity 15% official / 9% live: no usable lean",
+    "Flow ring: UW ETF tide has no data for CIBR, SMH, GDX (CYB, SEMI, GOLD missing)",
+    "Arrow 1-day 0/1; CEO bearish tilt challenged (SPY tide NCP +$94M vs NPP -$71M, QQQ +0.9%)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "7/7 Claude scheduled runs fired and succeeded, no usage-limit failures",
+    "Nightly fills pull matched ARCOS fills to T003; no creator fills"
+   ],
+   "weak": [
+    "4:30 office robot missing; report built locally",
+    "Dec 1 review items still awaiting CEO (still open)",
+    "Evening prompt hard-codes v1.5 / 46 names; live is v1.7 / 508"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Quant lab",
+   "change": "Backtest v1.7 profit floors (+20->BE, +35->+15) vs v1.6 exits on the 197-day sample",
+   "why": "v1.7 went live Dec 3 without a backtest",
+   "cost": "~1 extra engine run (~5 min Claude usage)",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Quant lab",
+   "change": "Fill creator_playbook.json setups from CEO-001/002 so explore can hunt the CEO's setups",
+   "why": "Playbook empty; no creator matches possible",
+   "cost": "small, one-time",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Engineering",
+   "change": "Robot starter verifies the Scalp book ran by 9:00 (lastRun set) and starts the 4:30 office robot, LATE notice if not",
+   "why": "Scalp 0 trades on day 1; office robot missed",
+   "cost": "no new runs, tiny usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Market & clock",
+   "change": "Flow ring for CYB, SEMI, GOLD from member-stock flow",
+   "why": "ETF tide returns nothing for CIBR/SMH/GDX; next sector has no flow proof",
+   "cost": "~6 extra UW calls a night",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Quant lab",
+   "change": "Kronos logged but dropped from ARCOS summaries until direction hit rate >50% over 30 calls",
+   "why": "Hit rate 28% (QQQ 17%)",
+   "cost": "no usage change",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Evening report reads live rules version and universe size from registry.json / universe.json",
+   "why": "Prompt drift (v1.5/46 vs v1.7/508)",
+   "cost": "no usage change",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 740.74,
+  "priorLow": 732.98,
+  "priorClose": 739.08,
+  "heavySupport": 739,
+  "heavyResistance": 740,
+  "gammaFlip": 738.62,
+  "callWall": 775,
+  "putWall": 739,
+  "notes": "OI basis (12/3 close): flip 738.62 (next 734.07/733.55), put wall 739, call wall 775 (far), magnet 700. Volume basis (12/3 flow): put wall 739, call wall + magnet 740, flip 743.25 (next 734.4). Closed 739.08 pinned between 739 support and 740 resistance; 734 is the next floor below."
+ },
+ "QQQ": {
+  "priorHigh": 675.47,
+  "priorLow": 663.42,
+  "priorClose": 672.11,
+  "heavySupport": 671,
+  "heavyResistance": 673,
+  "gammaFlip": 670.34,
+  "callWall": 673,
+  "putWall": 672,
+  "notes": "OI basis (12/3 close): flip 670.34 (next 669.11/667.79), put wall 672, call wall 673, magnet 672. Volume basis: put wall 671, call wall + magnet 673, flip 672.12. Tight 671-673 pin; below 670.3 dealers flip short gamma."
+ },
+ "asOf": "2026-12-03T16:55:00-06:00",
+ "source": "Unusual Whales GEX levels (OI + volume basis, 12/3 21:15 UTC) + Robinhood 12/3 session high/low/close; after-hours SPY ~739.0, QQQ ~672.8. Jobs report Fri 12/4 7:30 CT: event-morning rules (stop -20%, half size, max 1 entry before 9:30)."
+}
