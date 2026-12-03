@@ -313,6 +313,11 @@ def run():
     if book.get("lastRun") == today:
         print("Already ran today (a backup copy steps aside)."); return
     if now > end:
+        try:
+            import late_notice
+            late_notice.notify("Scalp book", start.replace(second=0), "the whole 8:45-9:30 Scalp window (no scalps today)")
+        except Exception as e:
+            print(f"warning: late notice failed: {e}")
         print("After 9:30 CT: window closed."); return
     if (start - now) > timedelta(minutes=70):
         print("More than 70 minutes early: the other cron covers it."); return
@@ -320,6 +325,12 @@ def run():
         print("Shutdown switch on."); return
     if now < start:
         print(f"Waiting for 8:45 CT ({(start - now).seconds // 60} min)."); time.sleep((start - now).total_seconds())
+    else:
+        try:
+            import late_notice
+            late_notice.notify("Scalp book", start.replace(second=0), "Scalp book trades")
+        except Exception as e:
+            print(f"warning: late notice failed: {e}")
     book["lastRun"] = today; save_book(book)
     sc = Scalper(book, today, event=event_morning(today)); last_commit = time.time(); misses = 0
     if sc.event:

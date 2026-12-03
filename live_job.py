@@ -2,7 +2,7 @@
 
 Runs inside one GitHub Actions job per window and loops once a minute:
   morning window  8:20-10:50 CT (ARCOS momentum window + 10:30 re-check)
-  midday window  11:35-12:55 CT (ARCOS 11:45 manage run + 12:50 close-out)
+  midday window  11:10-12:55 CT (ARCOS 11:15 manage run + 12:50 close-out)
 Each minute it fetches Finnhub quotes for SPY, QQQ, the CEO's pattern-watch names and the top 3 names in the
 rotation robot's NEXT sector; every 5th minute it also sweeps all S&P 500 stocks (Yahoo, batched) and flags the
 movers (top up/down, fastest 15-min moves, new highs/lows of the day, beating their sector) for ARCOS; keeps a 1-minute price
@@ -19,8 +19,8 @@ from zoneinfo import ZoneInfo
 CT = ZoneInfo("America/Chicago")
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = os.environ.get("FINNHUB_API_KEY", "")
-WINDOWS = [((8, 20), (10, 50)), ((11, 35), (12, 55))]
-MAX_LEAD_MIN = 30          # a run that fires up to 30 min early waits for its window; earlier than that it exits
+WINDOWS = [((8, 20), (10, 50)), ((11, 10), (12, 55))]   # 4.9.9: midday from 11:10 (ARCOS midday run is 11:15)
+MAX_LEAD_MIN = 45          # a run that fires up to 30 min early waits for its window; earlier than that it exits
 PATH_MAX = 160             # minutes of path kept per symbol
 
 
@@ -154,6 +154,12 @@ def main():
     start, end = w
     if now < start:
         print(f"Waiting for the window to open at {start:%H:%M} CT."); time.sleep((start - now).total_seconds())
+    else:
+        try:
+            import late_notice
+            late_notice.notify("Quinn Live (1-minute prices)", start, "1-minute prices for ARCOS")
+        except Exception as e:
+            print(f"warning: late notice failed: {e}", file=sys.stderr)
     syms, paths, last, sp, n = symbols(), {}, {}, None, 0
     print(f"Quinn Live {start:%H:%M}-{end:%H:%M} CT: {', '.join(syms)}")
     while datetime.now(CT) < end:

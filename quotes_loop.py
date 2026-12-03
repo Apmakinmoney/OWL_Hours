@@ -63,6 +63,12 @@ def main():
         print(f"Waiting {wait / 60:.0f} min for the 8:15 am window."); time.sleep(wait)
     elif start >= w1:
         print("Session over."); return
+    elif start.hour < 11:   # morning run started after 8:15: tell the CEO desk (the midday relay run is expected later)
+        try:
+            import late_notice
+            late_notice.notify("Quinn quotes (prices + VIX regime)", w0, "index/sector prices and the VIX regime")
+        except Exception as e:
+            print(f"warning: late notice failed: {e}", file=sys.stderr)
     stop = min(w1, ct_now() + MAX_RUN)
     n = 0
     while True:

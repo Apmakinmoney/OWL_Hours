@@ -2,6 +2,31 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "4.9.9",
+   "date": "2026-12-03",
+   "status": "shipped",
+   "title": "Never trade blind: robot starter, ARCOS data gate, late notices to #ceo-desk",
+   "what": [
+    "Cause (Dec 3 2026): GitHub's scheduler fired nothing from ~7:15 to 9:48 CT, so quotes, 1-minute prices and the Scalp book started 1-2.5 h late while the on-time 8:15 ARCOS run traded with stale data.",
+    "New Claude scheduled task 'robot starter' at 7:55 and 10:55 CT starts the data robots directly (instant workflow dispatch), confirms they run, retries once, and sends a LATE notice to #ceo-desk + phone if not.",
+    "ARCOS data gate: no new entries while 1-minute prices or the VIX regime are stale; the run restarts the robots itself and posts DATA LATE to #ceo-desk.",
+    "Robots post their own late notice (late_notice.py) if they start after their window opens. Quinn Live midday window now 11:10 (ARCOS midday run is 11:15); early-start lead 45 min. GitHub timers stay as backup.",
+    "Version label v4.9.9."
+   ],
+   "why": "CEO Dec 3 2026: 'we should never be trading blind' and 'as soon as you're late, send a notice to me directly, to the CEO desk in Discord'.",
+   "files": [
+    "late_notice.py",
+    "live_job.py",
+    "quotes_loop.py",
+    "scalp_job.py",
+    ".github/workflows/live.yml"
+   ],
+   "areas": [
+    "robots",
+    "arcos"
+   ]
+  },
+  {
    "id": "4.9.6",
    "date": "2026-12-03",
    "status": "shipped",

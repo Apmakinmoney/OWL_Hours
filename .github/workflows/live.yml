@@ -4,8 +4,8 @@ on:
   schedule:
     # Two crons per window so it works in both winter (UTC-6) and summer (UTC-5) time; live_job.py waits for or
     # skips the window, and the concurrency group stops a second copy from overlapping.
-    - cron: "20 13,14 * * 1-5"    # morning window 8:20-10:50 CT
-    - cron: "35 16,17 * * 1-5"    # midday window 11:35-12:55 CT
+    - cron: "20 13,14 * * 1-5"    # morning window 8:20-10:50 CT (backup; the 7:55 robot starter is primary)
+    - cron: "5 16,17 * * 1-5"     # midday window 11:10-12:55 CT (backup; the 10:55 robot starter is primary)
   workflow_dispatch:
     inputs:
       force_sweep:
