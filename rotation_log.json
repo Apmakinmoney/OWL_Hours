@@ -152,6 +152,21 @@
     "MAT",
     "DISC"
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "time": "10:32",
+   "next": "CYB",
+   "in": [
+    "CYB",
+    "SEMI",
+    "TECH"
+   ],
+   "out": [
+    "FIN",
+    "COMM",
+    "ENGY"
+   ]
   }
  ],
  "summary": {
