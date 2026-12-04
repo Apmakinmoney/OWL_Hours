@@ -1,14 +1,6 @@
 {
- "asOf": "2026-12-03T00:07:21+00:00",
+ "asOf": "2026-12-04T00:01:02+00:00",
  "events": [
-  {
-   "date": "2026-12-03",
-   "kind": "earnings",
-   "title": "S earnings",
-   "symbol": "S",
-   "time": "after close",
-   "eps": 0.0941
-  },
   {
    "date": "2026-12-04",
    "kind": "jobs",
@@ -48,7 +40,7 @@
    "kind": "earnings",
    "title": "COST earnings",
    "symbol": "COST",
-   "time": "",
+   "time": "after close",
    "eps": 5.0201
   },
   {
@@ -94,26 +86,8 @@
    "time": "8:30 am ET"
   }
  ],
- "prints": {
-  "cpi": {
-   "label": "CPI inflation, year over year",
-   "value": 4.1,
-   "unit": "%",
-   "date": "2026-10-01"
-  },
-  "unrate": {
-   "label": "Unemployment rate",
-   "value": 4.1,
-   "unit": "%",
-   "date": "2026-10-01",
-   "prev": 4.2
-  },
-  "payrolls": {
-   "label": "Jobs added last month",
-   "value": 165,
-   "unit": "k",
-   "date": "2026-10-01"
-  }
- },
- "warnings": []
+ "prints": {},
+ "warnings": [
+  "FRED prints: HTTP Error 500: Internal Server Error"
+ ]
 }
