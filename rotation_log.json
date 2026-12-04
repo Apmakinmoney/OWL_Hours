@@ -218,6 +218,19 @@
     "FIN",
     "COMM"
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "time": "09:12",
+   "next": null,
+   "in": [
+    "CYB",
+    "STPL",
+    "HLTH"
+   ],
+   "out": [
+    "SEMI"
+   ]
   }
  ],
  "summary": {
