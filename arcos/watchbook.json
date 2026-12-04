@@ -151,7 +151,7 @@
    "id": "W261201-6",
    "made": "2026-12-01",
    "forDate": "2026-12-02",
-   "status": "open",
+   "status": "closed",
    "sym": "NVDA",
    "sector": "SEMI",
    "side": "long",
@@ -172,7 +172,10 @@
    "earnings": "2027-02-24",
    "fill": 153.07000732421875,
    "mark": 150.57,
-   "ret": -1.63
+   "ret": -5.93,
+   "exit": 144.0,
+   "exit_reason": "stop",
+   "win": false
   },
   {
    "id": "W261201-7",
@@ -198,8 +201,8 @@
    "option": null,
    "earnings": "2027-02-02",
    "fill": 453.92498779296875,
-   "mark": 490.43,
-   "ret": 8.04
+   "mark": 451.14,
+   "ret": -0.61
   },
   {
    "id": "W261201-8",
@@ -225,8 +228,8 @@
    "option": null,
    "earnings": "2027-02-04",
    "fill": 89.0,
-   "mark": 101.12,
-   "ret": 13.62
+   "mark": 102.46,
+   "ret": 15.12
   },
   {
    "id": "W261202-1",
@@ -283,8 +286,8 @@
    "option": "UNH 12/11 362.5C (~0.45 delta), reference only",
    "earnings": "2027-01-26",
    "fill": 360.2650146484375,
-   "mark": 362.97,
-   "ret": 0.75
+   "mark": 362.16,
+   "ret": 0.53
   },
   {
    "id": "W261202-3",
@@ -340,8 +343,8 @@
    "option": null,
    "earnings": "2027-02-18",
    "fill": 687.469970703125,
-   "mark": 680.28,
-   "ret": -1.05
+   "mark": 654.85,
+   "ret": -4.74
   },
   {
    "id": "W261202-5",
@@ -367,8 +370,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 274.67,
-   "ret": 3.65
+   "mark": 270.61,
+   "ret": 2.12
   },
   {
    "id": "W261202-6",
@@ -394,8 +397,8 @@
    "option": null,
    "earnings": "2027-03-02",
    "fill": 260.75,
-   "mark": 271.62,
-   "ret": 4.17
+   "mark": 267.31,
+   "ret": 2.52
   }
  ],
  "summary": {
@@ -414,12 +417,12 @@
    "expired": 0
   },
   "long": {
-   "closed": 0,
+   "closed": 1,
    "wins": 0,
-   "avgRet": null,
-   "open": 6,
+   "avgRet": -5.93,
+   "open": 5,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-03T23:26:40+00:00"
+ "scoredAt": "2026-12-04T22:38:37+00:00"
 }

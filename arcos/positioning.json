@@ -43,10 +43,14 @@
    "flow": "Jan-Mar 2027 ask-side calls $34.9M vs puts $9.6M; Mar puts sold to bid $12.2M",
    "why": "Communication is the clock leader (+12.3% vs SPY 20d). Exit before earnings 2027-02-03 (tentative)",
    "fill": 289.89,
-   "status": "open",
+   "status": "closed",
    "mark": 291.71,
-   "ret": 0.63,
-   "vsSPY": 0.63
+   "ret": -0.65,
+   "vsSPY": 0.85,
+   "exit": 288.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-04"
   },
   {
    "date": "2026-12-02",
@@ -66,9 +70,9 @@
    "why": "Communication leadership; above 20d/200d, target 50d 668.8 then 680/700. Exit before earnings 2027-01-27. Also on 8 PM list",
    "fill": 636.52,
    "status": "open",
-   "mark": 627.51,
-   "ret": -1.42,
-   "vsSPY": -1.42
+   "mark": 625.7,
+   "ret": -1.7,
+   "vsSPY": -0.2
   },
   {
    "date": "2026-12-02",
@@ -88,9 +92,9 @@
    "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04",
    "fill": 258.15,
    "status": "open",
-   "mark": 258.78,
-   "ret": 0.24,
-   "vsSPY": 0.24
+   "mark": 254.52,
+   "ret": -1.41,
+   "vsSPY": 0.09
   },
   {
    "date": "2026-12-03",
@@ -107,7 +111,15 @@
     "distancePct": -3.1
    },
    "flow": "12/4 ask-side calls $7.0M vs puts $1.7M; 12/4-12/31 calls $12.8M vs puts $3.9M",
-   "why": "Cyber bid on AI-encryption warning (+7.9% pre); CYB #2 on clock; above 20/50/200-day. Also on 8 PM list. SentinelOne reports tonight. Earnings 2027-03-02"
+   "why": "Cyber bid on AI-encryption warning (+7.9% pre); CYB #2 on clock; above 20/50/200-day. Also on 8 PM list. SentinelOne reports tonight. Earnings 2027-03-02",
+   "fill": 270.98,
+   "status": "closed",
+   "exit": 268.0,
+   "exit_reason": "target",
+   "ret": -1.1,
+   "vsSPY": -1.1,
+   "win": false,
+   "closed": "2026-12-04"
   },
   {
    "date": "2026-12-03",
@@ -124,7 +136,15 @@
     "distancePct": 3.2
    },
    "flow": "12/4 ask-side puts $57.0M vs calls $50.6M; 12/18 puts $27.4M vs calls $19.4M",
-   "why": "Semis weakest on clock (money out); below 20/50/200-day, RSI 39.7; Huang Senate hearing today. Earnings late Feb"
+   "why": "Semis weakest on clock (money out); below 20/50/200-day, RSI 39.7; Huang Senate hearing today. Earnings late Feb",
+   "fill": 140.05,
+   "status": "closed",
+   "exit": 141.5,
+   "exit_reason": "target",
+   "ret": -1.04,
+   "vsSPY": -1.04,
+   "win": false,
+   "closed": "2026-12-04"
   },
   {
    "date": "2026-12-03",
@@ -141,7 +161,12 @@
     "distancePct": -0.8
    },
    "flow": "30-90d (Jan-Mar) ask-side calls $484K vs puts $11K",
-   "why": "Utilities breadth 100%, money in; clock Night favors defensives. ETF, no earnings"
+   "why": "Utilities breadth 100%, money in; clock Night favors defensives. ETF, no earnings",
+   "fill": 44.84,
+   "status": "open",
+   "mark": 44.41,
+   "ret": -0.96,
+   "vsSPY": -0.96
   },
   {
    "date": "2026-12-03",
@@ -158,7 +183,12 @@
     "distancePct": -1.8
    },
    "flow": "30-90d ask-side calls $1.60M vs puts $0.60M; Jun-27 calls $2.07M vs $0.21M",
-   "why": "Healthcare money in, accel 1.9x; above 50/200-day. ETF, no earnings"
+   "why": "Healthcare money in, accel 1.9x; above 50/200-day. ETF, no earnings",
+   "fill": 184.87,
+   "status": "open",
+   "mark": 185.38,
+   "ret": 0.28,
+   "vsSPY": 0.28
   },
   {
    "date": "2026-12-03",
@@ -175,7 +205,12 @@
     "distancePct": -0.7
    },
    "flow": "LEAPS 2028-29 ask-side calls $4.9M vs puts $0.24M; Jan-15 puts $5.1M (near-term hedging)",
-   "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)"
+   "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)",
+   "fill": 1416.07,
+   "status": "open",
+   "mark": 1424.07,
+   "ret": 0.56,
+   "vsSPY": 0.56
   },
   {
    "date": "2026-12-03",
@@ -192,31 +227,36 @@
     "distancePct": -8.9
    },
    "flow": "Jun-27 ask-side calls $4.15M vs puts $0.20M; Jan-28 calls $1.50M vs $0.25M",
-   "why": "Security spend tailwind from encryption warning; CYB 5d RS +6.2. Review on weekly close <235. Also on 8 PM list. Earnings 2027-03-02 (tentative)"
+   "why": "Security spend tailwind from encryption warning; CYB 5d RS +6.2. Review on weekly close <235. Also on 8 PM list. Earnings 2027-03-02 (tentative)",
+   "fill": 270.98,
+   "status": "open",
+   "mark": 267.31,
+   "ret": -1.35,
+   "vsSPY": -1.35
   }
  ],
  "summary": {
   "short": {
-   "closed": 1,
+   "closed": 3,
    "wins": 1,
-   "avgRet": 0.48,
-   "avgVsSPY": 0.48,
+   "avgRet": -0.55,
+   "avgVsSPY": -0.55,
    "open": 0
   },
   "mid": {
-   "closed": 0,
+   "closed": 1,
    "wins": 0,
-   "avgRet": null,
-   "avgVsSPY": null,
-   "open": 2
+   "avgRet": -0.65,
+   "avgVsSPY": 0.85,
+   "open": 3
   },
   "long": {
    "closed": 0,
    "wins": 0,
    "avgRet": null,
    "avgVsSPY": null,
-   "open": 1
+   "open": 3
   }
  },
- "scoredAt": "2026-12-03T23:26:41+00:00"
+ "scoredAt": "2026-12-04T22:38:38+00:00"
 }
