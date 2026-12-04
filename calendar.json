@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T00:01:02+00:00",
+ "asOf": "2026-12-04T23:07:24+00:00",
  "events": [
   {
    "date": "2026-12-04",
@@ -86,8 +86,26 @@
    "time": "8:30 am ET"
   }
  ],
- "prints": {},
- "warnings": [
-  "FRED prints: HTTP Error 500: Internal Server Error"
- ]
+ "prints": {
+  "cpi": {
+   "label": "CPI inflation, year over year",
+   "value": 4.1,
+   "unit": "%",
+   "date": "2026-10-01"
+  },
+  "unrate": {
+   "label": "Unemployment rate",
+   "value": 4.0,
+   "unit": "%",
+   "date": "2026-11-01",
+   "prev": 4.1
+  },
+  "payrolls": {
+   "label": "Jobs added last month",
+   "value": -6,
+   "unit": "k",
+   "date": "2026-11-01"
+  }
+ },
+ "warnings": []
 }
