@@ -1,0 +1,39 @@
+name: ARCOS COT weekly update
+
+# CFTC publishes Commitments of Traders on Friday 3:30 pm ET (Tuesday data); holiday weeks publish later.
+# Runs Friday evening, Saturday and Monday as a catch-up. Pure Python, free, no AI, no API key.
+on:
+  schedule:
+    - cron: "15 22 * * 5"
+    - cron: "0 15 * * 6"
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: arcos-cot, cancel-in-progress: false }
+
+jobs:
+  cot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: CEO kill switch
+        id: ctl
+        run: |
+          off=$(python3 -c "import json;d=json.load(open('control.json'));print('1' if d.get('shutdown') else '0')" 2>/dev/null || echo 0)
+          echo "off=$off" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
+        with: { python-version: "3.12" }
+      - name: Install
+        if: steps.ctl.outputs.off != '1'
+        run: pip install -q -r arcos-cot/requirements.txt
+      - name: Pull CFTC data, compute, build workbook
+        if: steps.ctl.outputs.off != '1'
+        run: python arcos-cot/run.py
+      - name: Save
+        if: steps.ctl.outputs.off != '1'
+        run: bash .github/push.sh "ARCOS COT weekly update" arcos-cot/data
