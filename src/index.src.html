@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.2";
+window.OWL_VERSION="5.1.3";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -70,6 +70,8 @@ body.navOpen .navShade{opacity:1;pointer-events:auto}
 body:not([data-eng="1"]) .sideNav .labTab{display:none}
 body:not([data-tier="creator"]) .sideNav .visTab{display:none}
 @media (prefers-reduced-motion:reduce){.sideNav,.navShade{transition:none}}
+/* 5.1.3 (CEO): customers don't see the needle-drift history or the daily read */
+body[data-mode="customer"] .drift,body[data-mode="customer"] #readCard{display:none!important}
 html,body{height:auto;margin:0}
 body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--sans)}
 .wrap{max-width:1200px;margin:0 auto;padding:22px 18px 40px}
@@ -752,9 +754,9 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       <div class="badge" id="badge"><i></i><span id="modeText">Live</span></div>
       <svg id="wheel" viewBox="0 0 700 700" role="img" aria-label="Owl Hours market clock"></svg>
       <div class="readouts">
-        <div><span>Leaning toward</span><b id="phaseName">—</b></div>
+        <div title="Where the sector dots point the needle"><span>The clock reads</span><b id="phaseName">—</b></div>
         <div><span>Needle</span><b id="angleVal">—</b></div>
-        <div><span>Signal clarity</span><b id="clarityVal">—</b><div class="bar"><i id="clarityBar"></i></div></div>
+        <div title="How much the sectors agree. Weak = they point different ways."><span>Signal strength</span><b id="clarityVal">—</b><div class="bar"><i id="clarityBar"></i></div></div>
       </div>
       <div class="drivers" id="drivers" hidden></div>
       <div class="secTip" id="secTip" hidden></div>
@@ -1162,7 +1164,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       n.setAttribute("transform","rotate("+e.angle.toFixed(1)+" 26 26)");
       var cu=document.body.dataset.mode==="customer";
       $("miniPhase").textContent=HOUR[ph]+(cu?"":" \u00b7 "+Math.round(e.angle)+"\u00b0");
-      $("miniSub").textContent=who+", "+ph.toLowerCase()+(cu?", "+(e.clarity>=0.6?"clear":e.clarity>=0.35?"moderate":"mixed")+" signals":", clarity "+Math.round(e.clarity*100)+"%");
+      $("miniSub").textContent=who+", "+ph.toLowerCase()+(cu?", "+(e.clarity>=0.6?"strong":e.clarity>=0.35?"some":"weak")+" signal":", clarity "+Math.round(e.clarity*100)+"%");
       var arc=$("miniArc"),c=phaseObj(e.angle).c;arc.setAttribute("stroke",c);
       var a0=phaseObj(e.angle).from,a1=phaseObj(e.angle).to;
       function P(a){var t=a*Math.PI/180;return (26+21*Math.sin(t)).toFixed(1)+","+(26-21*Math.cos(t)).toFixed(1)}
@@ -2512,7 +2514,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var em=estimate(market),ey=estimate(live);
     function part(lbl,x){var sp=document.createElement("span");sp.appendChild(document.createTextNode(lbl+" "));var b=document.createElement("b");b.textContent=x.angle==null?"no signal":HOUR[phaseOf(x.angle)]+(document.body.dataset.mode==="customer"?"":", "+Math.round(x.angle)+"\u00b0");sp.appendChild(b);return sp}
     var showMine=typeof playing!=="function"||playing();if(!showMine&&owlCall)ey=estimate(owlCall.m);
-    ml.appendChild(part("Market:",em));if(showMine||owlCall){ml.appendChild(document.createTextNode(" \u00b7 "));ml.appendChild(part(showMine?"Your calls:":"Owl\u2019s call:",ey))}
+    ml.appendChild(part("Today\u2019s prices:",em));if(showMine||owlCall){ml.appendChild(document.createTextNode(" \u00b7 "));ml.appendChild(part(showMine?"Your calls:":"Owl\u2019s call:",ey))}
     if((showMine||owlCall)&&em.angle!=null&&ey.angle!=null)ml.appendChild(document.createTextNode(" \u00b7 "+Math.round(Math.abs(((em.angle-ey.angle+540)%360)-180))+"\u00b0 apart"));
     var info=[];
     if(mkt.asOf)info.push((/[Oo]pen/.test(session().state)?"Live as of ":"Last update ")+new Date(mkt.asOf).toLocaleString([],{weekday:"short",hour:"numeric",minute:"2-digit"}));
@@ -2891,7 +2893,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     [["btc","Bitcoin"],["eth","Ethereum"],["xrp","XRP"]].forEach(function(k){var c=C[k[0]];it.push([k[1],c&&c.price,c&&c.chg24,cOld])});
     b.textContent="";it.forEach(function(x){var d=mkEl("div");d.appendChild(mkEl("span",null,x[0]));d.appendChild(mkEl("b",null,typeof x[1]==="number"?money(x[1]):"\u2014"));
       if(x[3])d.appendChild(mkEl("small","dn","delayed"));else if(typeof x[2]==="number")d.appendChild(mkEl("small",x[2]>=0?"up":"dn",(x[2]>=0?"+":"\u2212")+Math.abs(x[2]).toFixed(2)+"%"));b.appendChild(d)});
-    var V=tickQ&&tickQ.vol;if(V&&V.readings){var R=V.readings,rg=(V.regime||{}).name||"",vp=mkEl("p","pxVol");vp.appendChild(mkEl("b",rg==="STRESS"||rg==="ELEVATED"?"dn":rg==="EVENT"?"warn":"up","Volatility: "+rg));
+    var V=tickQ&&tickQ.vol;if(V&&V.readings){var R=V.readings,rg=(V.regime||{}).name||"",vp=mkEl("p","pxVol");var MOOD={CALM:"Calm",NORMAL:"Normal",ELEVATED:"Choppy",STRESS:"Bumpy",EVENT:"News day"};vp.appendChild(mkEl("b",rg==="CALM"||rg==="NORMAL"?"up":"warn","Market mood: "+(MOOD[rg]||rg)));
       vp.appendChild(document.createTextNode(" \u00b7 "+[["VIX1D","1D"],["VIX9D","9D"],["VIX","30D"],["VIX3M","3M"],["VIX6M","6M"]].filter(function(k){return R[k[0]]}).map(function(k){return k[1]+" "+R[k[0]].price}).join(" \u00b7 ")+(V.curve?" \u00b7 curve "+V.curve:"")));b.appendChild(vp)}
     var t=tickQ&&tickQ.asOf?new Date(tickQ.asOf):null;b.appendChild(mkEl("p",null,"Index ETFs and metals: "+(t?t.toLocaleString([],{weekday:"short",hour:"numeric",minute:"2-digit"}):"\u2014")+" \u00b7 crypto 24h, hourly."));
   }
@@ -3165,7 +3167,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   }
 
   /* sectors: heatmap, spotlight, holdings */
-  var heatMode="5";
+  var heatMode="1";
   function heatVal(id){
     if(heatMode==="1")return relToday(id);
     var ls=latData&&latData.sectors&&latData.sectors[id];if(!ls)return null;
@@ -3634,7 +3636,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 
   /* ================= Layer 3.75: plain words, ticker, clock-first ================= */
   function cust(){return document.body.dataset.mode==="customer"}
-  function clarityWord(c){return c>=0.6?"Clear":c>=0.35?"Moderate":"Mixed"}
+  function clarityWord(c){return c>=0.6?"Strong":c>=0.35?"Some":"Weak"}
   var TICK_ORDER=["SPY","QQQ","DIA","IWM","XLK","XLF","XLY","XLC","XLV","XLI","XLP","XLE","XLU","XLRE","XLB","SMH","CIBR","GDX","GLD","SLV"];
   var TICK_NAME={SPY:"S&P 500",QQQ:"Nasdaq 100",DIA:"Dow",IWM:"Russell 2000",GLD:"Gold ETF",SLV:"Silver ETF"};
   var tickQ=null,tickSig="";
@@ -3674,7 +3676,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   function plainClock(){
     if(!cust())return;var e=estimate(currentMap());
     if(e.angle!=null){var cv=$("clarityVal");if(cv)cv.textContent=clarityWord(e.clarity);
-      if(typeof centerAngle!=="undefined"&&centerAngle)centerAngle.textContent=HOUR[phaseOf(e.angle)]+" · "+clarityWord(e.clarity).toLowerCase()+" signals"}
+      if(typeof centerAngle!=="undefined"&&centerAngle)centerAngle.textContent=HOUR[phaseOf(e.angle)]+" · "+clarityWord(e.clarity).toLowerCase()+" signal"}
     var tx=$("driftText"),H0=curHist().filter(function(h){return h.angle!=null});
     if(tx&&H0.length>1){var a=H0[0],z=H0[H0.length-1],pa=phaseOf(a.angle),pz=phaseOf(z.angle);
       tx.textContent=pa===pz?"Over the last "+Math.round((dms(z.date)-dms(a.date))/86400000)+" days the market has stayed in "+HOUR[pz]+" ("+pz.toLowerCase()+").":"Over the last "+Math.round((dms(z.date)-dms(a.date))/86400000)+" days the market moved from "+HOUR[pa]+" ("+pa.toLowerCase()+") into "+HOUR[pz]+" ("+pz.toLowerCase()+")."}
