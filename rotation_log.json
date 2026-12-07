@@ -395,6 +395,24 @@
     "TECH"
    ],
    "compass": "COMM"
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:59",
+   "next": null,
+   "in": [
+    "COMM",
+    "HLTH",
+    "STPL"
+   ],
+   "out": [
+    "CYB",
+    "SEMI",
+    "TECH"
+   ],
+   "compass": "COMM",
+   "compassDay": "COMM",
+   "compassWave": "COMM"
   }
  ],
  "summary": {
@@ -407,7 +425,7 @@
    "inOutWins": 2,
    "compassN": 0,
    "compassWins": 0,
-   "compassEdge": null
+   "compassAvg": null
   },
   "d5": {
    "n": 0,
@@ -418,9 +436,20 @@
    "inOutWins": 0,
    "compassN": 0,
    "compassWins": 0,
-   "compassEdge": null,
+   "compassAvg": null,
    "needleN": 0,
    "needleWins": 0
+  },
+  "d20": {
+   "n": 0,
+   "wins": 0,
+   "rate": null,
+   "avgEdge": null,
+   "inOutN": 0,
+   "inOutWins": 0,
+   "compassN": 0,
+   "compassWins": 0,
+   "compassAvg": null
   },
   "since": "2026-11-30",
   "pending": 5,
