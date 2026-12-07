@@ -111,6 +111,9 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 ## Scalp book (paper only)
 Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, floors +20%->breakeven, +35%->+15%, runners +35% floor / +100% cap, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.
 
+## Paper tests (NOT live - do not trade these)
+- v1.8: Prior-day high/low entries only on a retest (break first, then a 5-min bar within 30 min tags the PDH/PDL and closes back beyond it); never on the first break (paper since 2026-12-08)
+
 ## How rules change
 One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live.
 

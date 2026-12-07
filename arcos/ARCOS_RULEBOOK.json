@@ -3,7 +3,7 @@
  "version": "v1.7",
  "live_since": "2026-12-03",
  "approved_by": "CEO",
- "source_updated": "2026-12-03",
+ "source_updated": "2026-12-08",
  "mandate": "ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls and long puts only - never spreads, never selling options, no crypto. Every trade is logged with entry, exit, P&L and the reason.",
  "universe": {
   "etfs": [
@@ -705,6 +705,13 @@
   }
  ],
  "scalp_book": "Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, floors +20%->breakeven, +35%->+15%, runners +35% floor / +100% cap, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.",
- "paper_tests_not_live": [],
+ "paper_tests_not_live": [
+  {
+   "id": "v1.8",
+   "change": "Prior-day high/low entries only on a retest (break first, then a 5-min bar within 30 min tags the PDH/PDL and closes back beyond it); never on the first break",
+   "status": "paper",
+   "since": "2026-12-08"
+  }
+ ],
  "how_rules_change": "One change per version. A candidate must pass backtest, walk-forward and Monte Carlo gates, then 10 paper days, then the CEO approves it. Only the CEO promotes a version to live."
 }
