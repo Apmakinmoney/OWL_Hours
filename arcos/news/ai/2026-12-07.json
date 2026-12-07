@@ -58,5 +58,65 @@
  "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html": {
   "cause": "macro",
   "line": "India's economic expansion supports potential central bank interest rate hikes."
+ },
+ "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html": {
+  "cause": "macro",
+  "line": "Bank of Japan warns core inflation may exceed 3% in 2027"
+ },
+ "https://www.cnbc.com/2026/11/24/consumer-confidence-november-election-midterm.html": {
+  "cause": "macro",
+  "line": "Consumer confidence rises amid midterm wins despite inflation fears"
+ },
+ "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html": {
+  "cause": "macro",
+  "line": "France faces recession risks but measures exist to prevent it"
+ },
+ "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html": {
+  "cause": "analyst",
+  "line": "Jensen Huang's departure odds rise following congressional testimony"
+ },
+ "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html": {
+  "cause": "market",
+  "line": "S&P 500 correction shows bear markets and recessions aren't linked"
+ },
+ "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html": {
+  "cause": "product",
+  "line": "Nvidia volatility highlights risks associated with single-stock ETFs"
+ },
+ "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html": {
+  "cause": "other",
+  "line": "Fund managers suggest high US credit yields despite correlation risks"
+ },
+ "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html": {
+  "cause": "analyst",
+  "line": "Nvidia swings challenge Kevin Warsh's approach to market signals"
+ },
+ "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html": {
+  "cause": "product",
+  "line": "Jensen Huang's return signals the US-China AI race extends beyond chips"
+ },
+ "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html": {
+  "cause": "macro",
+  "line": "Fed official indicates higher rates will likely address inflation over time"
+ },
+ "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html": {
+  "cause": "legal",
+  "line": "Warsh urges Fed officials to talk less while they talk more"
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/citi-just-sent-brutal-warning-173311726.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Citi warns Nvidia investors of significant stock volatility risks"
+ },
+ "https://finance.yahoo.com/technology/articles/blue-origin-takes-10-billion-173142082.html?.tsrc=rss": {
+  "cause": "deal",
+  "line": "Blue Origin raised $10 billion from outsiders to compete with SpaceX"
+ },
+ "https://www.fool.com/investing/2026/12/07/apple-vs-alphabet-billionaires-are-buying-one-and-selling-the-other-ahead-of-2027/?.tsrc=rss": {
+  "cause": "other",
+  "line": "Billionaires are buying Apple while selling Alphabet ahead of 2027"
+ },
+ "https://wwd.com/sourcing-journal/industry-news/could-nvidia-prompt-industry-to-rethink-ai-investments-1239483573/?.tsrc=rss": {
+  "cause": "product",
+  "line": "Nvidia espionage scandal may cause apparel industry to rethink AI investments"
  }
 }
