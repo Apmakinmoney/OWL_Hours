@@ -1,0 +1,44 @@
+name: Report robots (plain-number reports that never miss)
+
+on:
+  schedule:
+    # Central winter time = UTC-6. Each cron maps to one report (see the case below).
+    - cron: "22 13 * * 1-5"   # 7:22 CT  brief      -> #ceo-desk
+    - cron: "45 22 * * 1-5"   # 4:45 CT  evening    -> #morgan-reports
+    - cron: "0 2 * * 1,4"     # 8:00 PM CT Sun + Wed watchlist -> #arcos-trading
+    - cron: "10 23 * * 5"     # 5:10 CT Fri exec    -> #exec-meeting
+    - cron: "37 0 * * 1"      # 6:37 PM CT Sun cio  -> #cio-cfo-sunday
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "brief · evening · watchlist · exec · cio"
+        default: "brief"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency: { group: report-robots, cancel-in-progress: false }
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Build and post the report
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          case "${{ github.event.schedule }}" in
+            "22 13 * * 1-5") MODE=brief ;;
+            "45 22 * * 1-5") MODE=evening ;;
+            "0 2 * * 1,4") MODE=watchlist ;;
+            "10 23 * * 5") MODE=exec ;;
+            "37 0 * * 1") MODE=cio ;;
+          esac
+          python reports_job.py "$MODE"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
