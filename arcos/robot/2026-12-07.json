@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-07",
+ "signals": [],
+ "messages": [
+  "⚠️ DATA LATE 07:56 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh."
+ ],
+ "regime": "STRESS",
+ "vol": {
+  "VIX1D": {
+   "price": 21.0,
+   "prev": 15.13,
+   "pct": 38.8
+  },
+  "VIX9D": {
+   "price": 22.55,
+   "prev": 17.99,
+   "pct": 25.35
+  },
+  "VIX": {
+   "price": 22.8,
+   "prev": 21.67,
+   "pct": 5.21
+  },
+  "VIX3M": {
+   "price": 22.54,
+   "prev": 20.31,
+   "pct": 10.98
+  },
+  "VIX6M": {
+   "price": 23.48,
+   "prev": 21.91,
+   "pct": 7.17
+  }
+ },
+ "day": {
+  "entries": 0,
+  "trades": 0,
+  "wins": 0,
+  "pnl": 0.0,
+  "big_win": 0.0,
+  "fires": 0,
+  "checks": 1,
+  "stale": 1
+ }
+}
