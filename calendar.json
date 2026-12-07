@@ -11,7 +11,8 @@
    "date": "2026-12-09",
    "kind": "fed",
    "title": "Fed rate decision",
-   "time": "2:00 pm ET"
+   "time": "2:00 pm ET",
+   "checked": true
   },
   {
    "date": "2026-12-09",
@@ -19,7 +20,8 @@
    "title": "ADBE earnings",
    "symbol": "ADBE",
    "time": "after close",
-   "eps": 6.4551
+   "eps": 6.4551,
+   "checked": true
   },
   {
    "date": "2026-12-09",
@@ -27,13 +29,15 @@
    "title": "AVGO earnings",
    "symbol": "AVGO",
    "time": "after close",
-   "eps": 3.8908
+   "eps": 3.8908,
+   "checked": true
   },
   {
    "date": "2026-12-10",
    "kind": "cpi",
    "title": "CPI inflation report",
-   "time": "8:30 am ET"
+   "time": "8:30 am ET",
+   "checked": true
   },
   {
    "date": "2026-12-10",
@@ -41,29 +45,31 @@
    "title": "COST earnings",
    "symbol": "COST",
    "time": "after close",
-   "eps": 5.0201
+   "eps": 5.0201,
+   "checked": true
   },
   {
    "date": "2026-12-14",
    "kind": "earnings",
    "title": "ORCL earnings",
    "symbol": "ORCL",
-   "time": "",
-   "eps": 1.9338
+   "time": "after close",
+   "eps": 1.9338,
+   "checked": true
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "ppi",
+   "title": "PPI (wholesale inflation)",
+   "time": "8:30 am ET",
+   "checked": true
   },
   {
    "date": "2026-12-16",
    "kind": "retail",
    "title": "Retail sales",
-   "time": "8:30 am ET"
-  },
-  {
-   "date": "2026-12-16",
-   "kind": "earnings",
-   "title": "NKE earnings",
-   "symbol": "NKE",
-   "time": "after close",
-   "eps": 0.3801
+   "time": "8:30 am ET",
+   "checked": true
   },
   {
    "date": "2026-12-17",
@@ -71,19 +77,59 @@
    "title": "MU earnings",
    "symbol": "MU",
    "time": "after close",
-   "eps": 39.3915
+   "eps": 39.3915,
+   "checked": true
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "earnings",
+   "title": "NKE earnings",
+   "symbol": "NKE",
+   "time": "after close",
+   "eps": 0.3801,
+   "checked": true
   },
   {
    "date": "2026-12-23",
    "kind": "gdp",
    "title": "GDP",
-   "time": "8:30 am ET"
+   "time": "8:30 am ET",
+   "checked": true
   },
   {
    "date": "2026-12-23",
    "kind": "pce",
    "title": "PCE inflation (Fed's favorite)",
-   "time": "8:30 am ET"
+   "time": "8:30 am ET",
+   "unconfirmed": true
+  },
+  {
+   "date": "2027-01-08",
+   "kind": "jobs",
+   "title": "Jobs report",
+   "time": "8:30 am ET",
+   "checked": true
+  },
+  {
+   "date": "2027-01-13",
+   "kind": "cpi",
+   "title": "CPI inflation report",
+   "time": "8:30 am ET",
+   "checked": true
+  },
+  {
+   "date": "2027-01-14",
+   "kind": "ppi",
+   "title": "PPI (wholesale inflation)",
+   "time": "8:30 am ET",
+   "checked": true
+  },
+  {
+   "date": "2027-01-15",
+   "kind": "retail",
+   "title": "Retail sales",
+   "time": "8:30 am ET",
+   "checked": true
   }
  ],
  "prints": {
@@ -107,5 +153,13 @@
    "date": "2026-11-01"
   }
  },
- "warnings": []
+ "warnings": [
+  "Fact-check: PCE inflation (Fed's favorite) on 2026-12-23 is not on the official schedule (shown as unconfirmed)",
+  "Fact-check: added CPI inflation report on 2027-01-13 from the official schedule",
+  "Fact-check: added Jobs report on 2027-01-08 from the official schedule",
+  "Fact-check: added PPI (wholesale inflation) on 2026-12-15 from the official schedule",
+  "Fact-check: added PPI (wholesale inflation) on 2027-01-14 from the official schedule",
+  "Fact-check: added Retail sales on 2027-01-15 from the official schedule",
+  "Fact-check: NKE earnings moved 2026-12-16 -> 2026-12-17 (Robinhood earnings calendar (verified), checked 2026-12-07)"
+ ]
 }

@@ -2,6 +2,32 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.6",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Fact-check: calendar dates checked against official schedules",
+   "what": [
+    "Hand check today vs Fed, BLS, Census, BEA and a verified earnings calendar: Fed 12/9, CPI 12/10, Retail 12/16, GDP 12/23 correct.",
+    "Fixed: Nike earnings were 12/16, really 12/17 after close. Oracle had no time, now after close.",
+    "Flagged: PCE on 12/23 is not on BEA's schedule (BEA lists it 'to be announced'), so the app shows 'date not confirmed'.",
+    "Added what was missing: PPI 12/15 and 1/14, Jobs 1/8, CPI 1/13, Retail 1/15.",
+    "The calendar robot now runs this check every time: official dates in calendar_job.py, hand-checked earnings fixes in calendar_fixes.json."
+   ],
+   "why": "CEO: fact-check all upcoming reports so the info is accurate.",
+   "files": [
+    "calendar_job.py",
+    "calendar_fixes.json",
+    "calendar.json",
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "robots",
+    "app"
+   ]
+  },
+  {
    "id": "5.1.5",
    "date": "2026-12-07",
    "status": "shipped",

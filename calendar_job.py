@@ -1,7 +1,7 @@
 """Economic and earnings calendar for Owl Hours. Runs after the daily job (see .github/workflows/daily.yml).
 
 Writes calendar.json:
-  events   upcoming CPI, jobs, GDP, PCE and retail-sales release dates (FRED), Fed decision days, big-name earnings (Finnhub)
+  events   upcoming CPI, jobs, PPI, GDP, PCE and retail-sales release dates (FRED, fact-checked against official schedules), Fed decision days, big-name earnings (Finnhub)
   prints   latest CPI inflation (year over year), unemployment rate and payroll change (FRED)
 Keys: FRED_API_KEY and FINNHUB_API_KEY. If one source fails the rest still save, and the failure is listed under "warnings".
 """
@@ -88,6 +88,58 @@ def earnings(today, opener):
     return out
 
 
+# 5.1.6 fact-check (CEO: accurate info). Official release dates, checked by hand against the publishers on 2026-12-07:
+# BLS schedule (CPI, jobs, PPI), Census retail release schedule, BEA release schedule. Extend these lists when new
+# schedules post. A FRED date that is not on the official list is kept but marked unconfirmed; an official date FRED
+# missed is added. Kinds with no list here are passed through unchecked.
+OFFICIAL = {
+    "cpi":    ["2026-12-10", "2027-01-13", "2027-02-11", "2027-03-10"],
+    "jobs":   ["2026-12-04", "2027-01-08", "2027-02-05", "2027-03-05"],
+    "ppi":    ["2026-12-15", "2027-01-14", "2027-02-12"],
+    "retail": ["2026-12-16", "2027-01-15"],
+    "gdp":    ["2026-12-23", "2027-01-28"],
+    "pce":    ["2027-01-28"],  # Nov 2026 Personal Income and Outlays: BEA lists it as To Be Announced
+}
+OFFICIAL_THROUGH = "2027-03-10"   # past this date the lists above are incomplete, so nothing is flagged
+TITLES = {k: v for v in RELEASES.values() for k in [v[1]]}
+TITLES["ppi"] = ("PPI (wholesale inflation)", "ppi")
+FIXES_PATH = "calendar_fixes.json"   # hand-checked earnings corrections: {"earnings": {"SYM": {"date","time","source"}}}
+
+
+def fact_check(events, today, warnings, fixes=None, horizon=45):
+    """Check macro dates against OFFICIAL and apply hand-checked earnings fixes. Returns events; adds notes to warnings."""
+    t, h = today.isoformat(), (today + timedelta(days=horizon)).isoformat()
+    macro = {k: set(e["date"] for e in events if e["kind"] == k) for k in OFFICIAL}
+    out = []
+    for e in events:
+        k = e["kind"]
+        if k in OFFICIAL and t <= e["date"] <= OFFICIAL_THROUGH:
+            if e["date"] in OFFICIAL[k]: e["checked"] = True
+            else:
+                e["unconfirmed"] = True
+                warnings.append(f"Fact-check: {e['title']} on {e['date']} is not on the official schedule (shown as unconfirmed)")
+        out.append(e)
+    for k, dates in OFFICIAL.items():
+        for d in dates:
+            if t <= d <= h and d not in macro[k]:
+                out.append({"date": d, "kind": k, "title": TITLES[k][0], "time": "8:30 am ET", "checked": True})
+                warnings.append(f"Fact-check: added {TITLES[k][0]} on {d} from the official schedule")
+    for sym, f in ((fixes or {}).get("earnings") or {}).items():
+        if not f.get("date") or f["date"] < t: continue
+        for e in out:
+            if e["kind"] == "earnings" and e.get("symbol") == sym:
+                if e["date"] != f["date"]: warnings.append(f"Fact-check: {sym} earnings moved {e['date']} -> {f['date']} ({f.get('source','hand check')})")
+                e["date"] = f["date"]
+                if f.get("time"): e["time"] = f["time"]
+                e["checked"] = True
+    return out
+
+
+def load_fixes(path=FIXES_PATH):
+    try: return json.load(open(path))
+    except Exception: return {}
+
+
 def main(opener=urllib.request.urlopen, path="calendar.json", today=None):
     today = today or datetime.now(timezone.utc).date()
     events, warnings, pr = [], [], {}
@@ -107,8 +159,10 @@ def main(opener=urllib.request.urlopen, path="calendar.json", today=None):
     else:
         warnings.append("No FINNHUB_API_KEY, so earnings were skipped")
     for e in events:
-        if e["kind"] in ("cpi", "jobs", "pce", "retail", "gdp"): e["time"] = "8:30 am ET"
-    events.sort(key=lambda e: (e["date"], {"fed": 0, "cpi": 1, "jobs": 1, "pce": 2, "gdp": 2, "retail": 3}.get(e["kind"], 5), e["title"]))
+        if e["kind"] in ("cpi", "jobs", "pce", "retail", "gdp", "ppi"): e["time"] = "8:30 am ET"
+        if e["kind"] == "fed": e["checked"] = True   # FOMC list is copied from federalreserve.gov
+    events = fact_check(events, today, warnings, load_fixes())
+    events.sort(key=lambda e: (e["date"], {"fed": 0, "cpi": 1, "jobs": 1, "ppi": 1, "pce": 2, "gdp": 2, "retail": 3}.get(e["kind"], 5), e["title"]))
     cutoff = (today + timedelta(days=45)).isoformat()
     events = [e for e in events if e["date"] <= cutoff]
     data = {"asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"), "events": events, "prints": pr, "warnings": warnings}

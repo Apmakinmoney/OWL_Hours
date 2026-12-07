@@ -1,0 +1,35 @@
+{
+ "note": "Hand-checked earnings corrections. The calendar robot applies these over Finnhub until the date passes.",
+ "earnings": {
+  "NKE": {
+   "date": "2026-12-17",
+   "time": "after close",
+   "source": "Robinhood earnings calendar (verified), checked 2026-12-07"
+  },
+  "ORCL": {
+   "date": "2026-12-14",
+   "time": "after close",
+   "source": "Robinhood earnings calendar (verified), checked 2026-12-07"
+  },
+  "ADBE": {
+   "date": "2026-12-09",
+   "time": "after close",
+   "source": "Robinhood earnings calendar (verified), checked 2026-12-07"
+  },
+  "AVGO": {
+   "date": "2026-12-09",
+   "time": "after close",
+   "source": "Robinhood earnings calendar (verified), checked 2026-12-07"
+  },
+  "COST": {
+   "date": "2026-12-10",
+   "time": "after close",
+   "source": "Robinhood earnings calendar (verified), checked 2026-12-07"
+  },
+  "MU": {
+   "date": "2026-12-17",
+   "time": "after close",
+   "source": "Robinhood earnings calendar (verified), checked 2026-12-07"
+  }
+ }
+}
