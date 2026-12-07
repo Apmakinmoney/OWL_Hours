@@ -2,6 +2,29 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.5",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "COT positioning card on Macro (research only)",
+   "what": [
+    "New card on the Macro tab for owner/engineering: S&P, Nasdaq, Dollar, Gold, Silver, Crude.",
+    "Each market: lean (up / down / no clear lean), big-money net and weekly change, and a bar showing where that sits vs the last 3 years.",
+    "Tap a market for every group's positions, the evidence, what argues against it, and what would prove it wrong.",
+    "Reads arcos-cot/data/cot_latest.json. Code lives in cot.js and loads only when the Macro tab opens. Labeled research only, not a trade signal; shows a warning if a market's data isn't verified.",
+    "Phone menu button now scrolls away with the header instead of floating over content."
+   ],
+   "why": "CEO: COT dashboard card, research only.",
+   "files": [
+    "cot.js",
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.4",
    "date": "2026-12-07",
    "status": "shipped",
