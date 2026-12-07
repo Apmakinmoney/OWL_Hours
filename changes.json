@@ -2,6 +2,32 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.4",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Prime Suite trimmed: Command view + ARCOS Desk + Forecast",
+   "what": [
+    "Architect-approved pick A (V CEO-Q-20261201-PS).",
+    "Prime Hub is now the Command view (desktop command screen), with links straight to ARCOS Desk and Forecast.",
+    "Neural Core and Human Form are cut (pages removed).",
+    "ARCOS Desk stays as the live trading screen. Tess now checks 4 Prime pages."
+   ],
+   "why": "CEO: real fund command desk needs, not visuals.",
+   "files": [
+    "prime/hub.html",
+    "prime/index.html",
+    "prime/core.html",
+    "prime/human.html",
+    "src/index.src.html",
+    "index.html",
+    "sw.js",
+    "tests/robot_tester.py"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.3",
    "date": "2026-12-07",
    "status": "shipped",

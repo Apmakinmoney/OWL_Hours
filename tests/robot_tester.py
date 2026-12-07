@@ -77,7 +77,7 @@ def main():
             ctx = br.new_context(viewport={"width": 390, "height": 844}, service_workers="block")
             run(ctx.new_page(), url, mode, fails, notes)
             ctx.close()
-        for pg_name in ("index", "hub", "core", "human", "desk", "forecast"):
+        for pg_name in ("index", "hub", "desk", "forecast"):
             ctx = br.new_context(viewport={"width": 390, "height": 844})
             page = ctx.new_page(); errs = []
             page.on("pageerror", lambda e: errs.append(str(e)))
@@ -88,7 +88,7 @@ def main():
             for e in errs:
                 fails.append(f"prime/{pg_name}: JS error: {e[:200]}")
             ctx.close()
-        notes.append("prime suite: 6 pages checked")
+        notes.append("prime suite: 4 pages checked")
         br.close()
     srv.shutdown()
     print("\n".join(notes))
