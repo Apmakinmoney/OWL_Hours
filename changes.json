@@ -2,6 +2,27 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.1",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Clock dots: fill = live vs SPY, ring = the call",
+   "what": [
+    "Cause: dot color came from the call in the current view, not today's prices, so Health Care showed red while beating SPY.",
+    "Fill now = today vs SPY: bright green >= +0.5%, green > 0, red < 0, bright red <= -0.5%, dark = no prices yet.",
+    "Ring now = the call: green ring = money in, red ring = money out; thicker ring = stronger call. Selected sector keeps the brass ring.",
+    "Guide, lesson and tour text updated to explain fill vs ring."
+   ],
+   "why": "CEO option B: Health Care showed red when it was green.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.0",
    "date": "2026-12-07",
    "status": "shipped",
