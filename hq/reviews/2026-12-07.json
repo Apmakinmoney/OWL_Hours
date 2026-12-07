@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-07",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Sat out the ELEVATED down day: 186 checks, 0 forced entries while QQQ -1.6%",
+    "12:50 close-out correctly skipped (nothing open)"
+   ],
+   "weak": [
+    "Real \u2022\u20227123 at $0.54 (was $78.82 Dec 3, no trades): no real trade possible Dec 4-7",
+    "Scalp S0001 QQQ 652C 0DTE at 09:07 on a gap-down day against the CEO bear tilt, about 0.6% out of the money, stopped -40% in 4 min (-$48)",
+    "Explore book idle since Dec 3, no relaxed trades (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.8 PDH/PDL retest-only passed all gates (PF 0.73->0.86, max DD -189%->-119%), paper from 12/8",
+    "Memory lessons logged for S0001 and the no-trade day"
+   ],
+   "weak": [
+    "v1.8 still negative expectancy in backtest (-2.84%/trade; live -6.0%)",
+    "Kronos direction hit 36.7% over 60 forecasts (still open)",
+    "creator_playbook.json setups still empty (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Robot starter dispatched quotes/live/scalp/robot at 7:56 CT; scalp traded inside its window (fixes Dec 3)",
+    "Tess app tests 17/17 passing across the 5.1.x ships"
+   ],
+   "weak": [
+    "Daily data workflow (22:15 UTC) not fired by 4:50 pm CT: latest.json/calendar/paper 71h old but labelled fresh",
+    "Intel robots failed twice 11:45 CT; Kronos startup_failure 1:20 pm CT",
+    "Sage backtest 241h old (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Out-call matched: SMH -4.0%, CIBR -3.4%, XLK -2.2% vs SPY -0.95%; COMM +1.7% with +$52.6M net premium",
+    "Flow ring refreshed for 11 of 14 sectors"
+   ],
+   "weak": [
+    "Flow ring missing CYB, SEMI, GOLD (still open)",
+    "Positioning CRWD long closed 245.56, right at its 244 stop",
+    "Clock clarity 16% and data 71h stale"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All 5 weekday Claude runs today succeeded; evening report + PDF filed",
+    "Tomorrow's SPY/QQQ levels written (arcos/levels/2026-12-08.json)"
+   ],
+   "weak": [
+    "Usage limit killed Fri exec meeting, Sun CIO/CFO, Sun Architect, Sun 8 PM watchlist (no Monday picks)",
+    "No Dec 4 evening report, review or P&L snapshot on file",
+    "ARCOS executor has no run recorded today; Dec 1 and Dec 3 review items still awaiting CEO (still open)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Operations",
+   "change": "Merge Sunday CIO/CFO + Architect into one run and move the watchlist to 8:30",
+   "why": "4 usage-limit failures Fri-Sun; no Monday watchlist",
+   "cost": "saves ~1 Claude run a week",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "ARCOS desk",
+   "change": "Real \u2022\u20227123 paper-only mode until refunded (executor skips, reports say unfunded)",
+   "why": "$0.54 can't buy 1 contract",
+   "cost": "none; refund is the CEO's call",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Engineering",
+   "change": "Office robot flags a robot late when it misses its schedule and auto-starts daily.yml at 4:30 if not fired",
+   "why": "clock 71h stale but labelled fresh",
+   "cost": "tiny, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Quant lab",
+   "change": "Scalp book follows the CEO bear tilt (calls need 1 extra confirmation) and delta 0.30-0.40",
+   "why": "S0001 call on gap-down day, about 0.6% out of the money, -40% in 4 min",
+   "cost": "fewer scalps",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Quant lab",
+   "change": "Fill creator_playbook from CEO-001/002 and backtest the CEO's setups as v1.9",
+   "why": "CREATOR +$48 2W/0L while every ARCOS rule set loses",
+   "cost": "~1 engine run",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Market & clock",
+   "change": "Flow ring for CYB, SEMI, GOLD from member-stock flow",
+   "why": "ETF tide still empty for CIBR/SMH/GDX",
+   "cost": "~6 extra UW calls a night",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}
