@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.9";
+window.OWL_VERSION="5.1.10";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -93,6 +93,13 @@ body[data-mode="customer"] .drift,body[data-mode="customer"] #readCard{display:n
 .pane[data-pane="record"] .setSec h3{font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:14px 0 2px}
 .pane[data-pane="record"] .setSec h3+.setRow{border-top:0}.pane[data-pane="record"] .setRow{padding:7px 0}
 .pane[data-pane="record"] .gradeCard h3{margin-top:12px}
+/* 5.1.10 interactive watchlist */
+.wlHb{display:flex;gap:6px}.wlSort{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 2px}.wlSort button[aria-pressed="true"]{background:var(--brass);color:#1b1406;border-color:var(--brass)}
+.wlSum{margin:2px 0 6px;font-size:13px;color:var(--muted)}.wlSum .up{color:var(--up);font-weight:600}.wlSum .dn{color:var(--down);font-weight:600}
+.wlPct.tap{cursor:pointer;border-radius:8px;padding:1px 6px;background:rgba(127,140,180,.12)}
+.wlFlU .wlMain{animation:wlFU 1.6s ease}.wlFlD .wlMain{animation:wlFD 1.6s ease}
+@keyframes wlFU{0%{box-shadow:0 0 0 2px #4fd1a5,0 0 18px #4fd1a5}100%{box-shadow:none}}@keyframes wlFD{0%{box-shadow:0 0 0 2px #ff7b66,0 0 18px #ff7b66}100%{box-shadow:none}}
+@media (prefers-reduced-motion:reduce){.wlFlU .wlMain,.wlFlD .wlMain{animation:none}}
 html,body{height:auto;margin:0}
 body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--sans)}
 .wrap{max-width:1200px;margin:0 auto;padding:22px 18px 40px}
@@ -3746,12 +3753,19 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   function paintWatch(){
     var b=$("watchSec");if(!b)return;b.textContent="";
     var hd=mkEl("div","calHead");hd.appendChild(mkEl("h3",null,isOwner()?"My watchlist":"Watchlist"));
-    var ed=mkEl("button","small",editingWL?"Done":"Edit");ed.type="button";ed.addEventListener("click",function(){editingWL=!editingWL;paintWatch()});hd.appendChild(ed);b.appendChild(hd);
-    var L=wlGet();
+    /* 5.1.10 (CEO): interactive watchlist: + Add always there, sort chips, tap % for $ change, summary, flash on price moves */
+    var hb=mkEl("div","wlHb");if(!editingWL&&wlGet().length<10){var qa=mkEl("button","small","+ Add");qa.type="button";qa.addEventListener("click",openPicker);hb.appendChild(qa)}
+    var ed=mkEl("button","small",editingWL?"Done":"Edit");ed.type="button";ed.addEventListener("click",function(){editingWL=!editingWL;paintWatch()});hb.appendChild(ed);hd.appendChild(hb);b.appendChild(hd);
+    var L0=wlGet(),QQ={};L0.forEach(function(x){QQ[x]=x==="VIX"?vixRow():quoteOf(x)});
+    var mv=L0.filter(function(x){return QQ[x]&&typeof QQ[x].pct==="number"}),up=mv.filter(function(x){return QQ[x].pct>0}).length,dnn=mv.filter(function(x){return QQ[x].pct<0}).length;
+    if(mv.length&&!editingWL){var bst=mv.slice().sort(function(a,c){return QQ[c].pct-QQ[a].pct})[0],sm=mkEl("p","wlSum");sm.appendChild(mkEl("span","up",up+" up"));sm.appendChild(document.createTextNode(" \u00b7 "));sm.appendChild(mkEl("span","dn",dnn+" down"));sm.appendChild(document.createTextNode(" \u00b7 best today: "+bst+" "+(QQ[bst].pct>=0?"+":"\u2212")+Math.abs(QQ[bst].pct).toFixed(2)+"%"));b.appendChild(sm)}
+    if(!editingWL){var sr=mkEl("div","wlSort");[["mine","My order"],["up","Top gainers"],["dn","Biggest drops"],["az","A\u2013Z"]].forEach(function(o){var c=mkEl("button","small",o[1]);c.type="button";c.setAttribute("aria-pressed",String(wlSort===o[0]));c.addEventListener("click",function(){wlSort=o[0];buzz(5);paintWatch()});sr.appendChild(c)});b.appendChild(sr)}
+    var L=editingWL||wlSort==="mine"?L0:L0.slice().sort(function(a,c){if(wlSort==="az")return a<c?-1:1;var pa=QQ[a]&&typeof QQ[a].pct==="number"?QQ[a].pct:null,pc=QQ[c]&&typeof QQ[c].pct==="number"?QQ[c].pct:null;if(pa==null)return 1;if(pc==null)return -1;return wlSort==="up"?pc-pa:pa-pc});
     b.appendChild(mkEl("p","sub",editingWL?"Reorder with the arrows, remove with ×, or add up to 10.":"Prices refresh about every 15 minutes in market hours. Tap a name for valuation, chart, analysts, earnings and news."));
     var list=mkEl("div","wlList");
     L.forEach(function(sym,i){
-      var r=coRow(sym),q=sym==="VIX"?vixRow():quoteOf(sym),row=mkEl("div","wlRow");
+      var r=coRow(sym),q=QQ[sym],row=mkEl("div","wlRow"),i=L0.indexOf(sym);
+      if(q&&wlPrev[sym]!=null&&wlPrev[sym]!==q.price)row.classList.add(q.price>wlPrev[sym]?"wlFlU":"wlFlD");if(q)wlPrev[sym]=q.price;
       var main=mkEl("button","wlMain");main.type="button";
       var tag=mkEl("span","wlTk",sym);var sc=r&&r.sector;if(sc)tag.style.setProperty("--sc",SEC_COLOR[sc]||"#5b8cff");main.appendChild(tag);
       var mid=mkEl("div","wlMid");mid.appendChild(mkEl("b",null,wlName(sym)));
@@ -3760,7 +3774,8 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       mid.appendChild(mkEl("small","wlNews",nw?nw.title:(sub2?sub2.n:(r&&r.kind==="etf"?"ETF":sym==="VIX"?"Volatility index, daily close":""))));main.appendChild(mid);
       var rt=mkEl("div","wlR");
       if(q){rt.appendChild(mkEl("b",null,(sym==="VIX"?"":"$")+(q.price>=1000?Math.round(q.price).toLocaleString():q.price.toFixed(2))));
-        if(typeof q.pct==="number")rt.appendChild(mkEl("span","wlPct "+(q.pct>=0?"up":"dn"),(q.pct>=0?"+":"−")+Math.abs(q.pct).toFixed(2)+"%"));else rt.appendChild(mkEl("span","wlPct","daily"));
+        if(typeof q.pct==="number"){var chg=q.price-q.price/(1+q.pct/100),pp=mkEl("span","wlPct tap "+(q.pct>=0?"up":"dn"),wlUsd&&sym!=="VIX"?(chg>=0?"+$":"\u2212$")+Math.abs(chg).toFixed(2):(q.pct>=0?"+":"−")+Math.abs(q.pct).toFixed(2)+"%");pp.setAttribute("role","button");pp.title="Tap for % or $ change";
+          pp.addEventListener("click",function(ev){ev.stopPropagation();wlUsd=!wlUsd;buzz(5);paintWatch()});rt.appendChild(pp)}else rt.appendChild(mkEl("span","wlPct","daily"));
         if(typeof q.pct==="number"&&Math.abs(q.pct)>=3&&/[Oo]pen/.test(session().state)){var k="oh_big_"+sym+"_"+etYMD();if(!bigSaid[k]&&lsGet(k)!=="1"&&owlTopApi){bigSaid[k]=1;lsSet(k,"1");setTimeout(function(){owlTopApi.say(wlName(sym)+" is "+(q.pct>0?"up ":"down ")+Math.abs(q.pct).toFixed(1)+"% today."+(nw?" Latest: "+nw.title:""))},1500+i*400)}}}
       else rt.appendChild(mkEl("span","wlPct","—"));
       main.appendChild(rt);main.addEventListener("click",function(){if(!editingWL)openCompany(sym)});row.appendChild(main);
@@ -3772,7 +3787,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     if(editingWL){var add=mkEl("button",null,"+ Add a company");add.type="button";add.style.marginTop="10px";add.addEventListener("click",openPicker);b.appendChild(add)}
     if(coData&&coData.asOf)b.appendChild(mkEl("p","ccN","Headlines and company details from Finnhub, updated hourly; valuation and charts once a day. Headlines open at the original source."));
   }
-  var editingWL=false;
+  var editingWL=false,wlSort="mine",wlUsd=false,wlPrev={};
   function openPicker(){
     var have=wlGet(),opts=((coData&&coData.universe)||[]).map(function(u){return u.sym}).concat(["VIX"]).filter(function(s){return have.indexOf(s)<0});
     var box=mkEl("div"),g=mkEl("div","pickGrid");
