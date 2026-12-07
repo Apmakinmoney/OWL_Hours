@@ -2,6 +2,26 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.11",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "No more 'No signal': the app opens on the market, an empty game says 'Your turn'",
+   "what": [
+    "Cause: the app reopened on 'My game' with no calls set, so the clock said 'No signal' and looked dead.",
+    "The app now opens on 'My game' only if you've made at least one call; otherwise it opens on the market read.",
+    "An empty game now says 'Your turn: make your calls on Sectors'. If prices haven't loaded it says 'Waiting for prices'. 'No signal' is gone everywhere."
+   ],
+   "why": "CEO: 'Owl Hours is dying, no signal'.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.10",
    "date": "2026-12-07",
    "status": "shipped",
