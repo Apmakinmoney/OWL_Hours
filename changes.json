@@ -2,6 +2,28 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.2",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Drop 2: side menu (always open on desktop, top-left button on phones)",
+   "what": [
+    "New side menu built from the tab bar: Clock, Sectors, Macro, Letter, Lab (engineering), Vision (creator only); Profile and the light/dark switch sit at the bottom.",
+    "Desktop (1100px+): the menu is always open on the left and replaces the top tab bar.",
+    "Phones and tablets: a menu button top-left slides the menu out; tap outside, the X or Esc to close. Bottom tabs stay.",
+    "Header version label now reads the live version instead of a hard-coded one."
+   ],
+   "why": "CEO: Drop 2 of the interface rebuild.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "desktop.css",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.1",
    "date": "2026-12-07",
    "status": "shipped",

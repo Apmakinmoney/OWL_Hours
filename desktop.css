@@ -1,18 +1,17 @@
-/* Owl Hours 4.9 · desktop layout. Loaded only on screens 1100px and wider (see the <link media> in index.html).
+/* Owl Hours 4.9 / 5.1.2 · desktop layout. Loaded only on screens 1100px and wider (see the <link media> in index.html).
    Phones and tablets never load this file, so the app view is unchanged. */
 
-/* Wider page, room for the top bar */
-.wrap{max-width:1480px;padding:84px 32px 48px}
-.mini{margin:0 -32px 14px;padding:10px 32px;top:64px}
+/* 5.1.2 Drop 2: the side menu is always open on desktop; the top tab bar and the menu button go away */
+.sideNav{transform:none;width:232px;max-width:none;z-index:40;transition:none}
+.navShade,.menuBtn,.snX{display:none!important}
+body.navOpen .navShade{display:none}
+.tabbar{display:none!important}
+body{padding-left:232px}
+header{padding-left:0}
 
-/* Tab bar moves to a top navigation bar */
-.tabbar{top:0;bottom:auto;left:0;right:0;transform:none;width:auto;border:0;border-bottom:1px solid #26335e;border-radius:0;
-  display:flex!important;justify-content:center;gap:4px;padding:8px 24px}
-.tabbar button{flex-direction:row;gap:8px;min-height:44px;padding:0 18px;font-size:14px}
-.tabbar button svg{width:20px;height:20px}
-body[data-tier="creator"] .tabbar button{font-size:14px}
-body:not([data-eng="1"]) .tabbar .labTab{display:none!important}
-body:not([data-tier="creator"]) .tabbar .visTab{display:none!important}
+/* Wider page */
+.wrap{max-width:1480px;padding:28px 32px 48px}
+.mini{margin:0 -32px 14px;padding:10px 32px;top:0}
 
 /* Header: keep the title clear of the owl's speech bubble */
 header{align-items:center}
@@ -20,7 +19,7 @@ header h1{font-size:40px}
 
 /* Clock tab: wheel on the left, the read on the right */
 .pane[data-pane="clock"]>section.dial{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(360px,.9fr);column-gap:32px;row-gap:12px;align-items:start}
-.pane[data-pane="clock"]>section.dial>#wheel{grid-column:1;grid-row:1 / span 30;width:100%;max-height:calc(100vh - 150px);align-self:start;position:sticky;top:80px}
+.pane[data-pane="clock"]>section.dial>#wheel{grid-column:1;grid-row:1 / span 30;width:100%;max-height:calc(100vh - 150px);align-self:start;position:sticky;top:24px}
 .pane[data-pane="clock"]>section.dial>*:not(#wheel):not(#owlCorner):not(#badge){grid-column:2;min-width:0}
 .pane[data-pane="clock"]>section.dial>.readouts{margin-top:56px}
 .pane[data-pane="clock"]>section.dial>.readouts>div{min-width:0}
@@ -37,6 +36,6 @@ header h1{font-size:40px}
 
 /* Pop-up sheets: centred dialogs instead of bottom sheets */
 .sheetCard{max-width:620px}
-.tourCard{bottom:auto;top:84px}
+.tourCard{bottom:auto;top:28px}
 .owlTop .owlBubble{left:0;top:100%;margin:8px 0 0;z-index:60}
 #pxBoard{grid-template-columns:repeat(9,minmax(0,1fr));grid-column:1 / -1}
