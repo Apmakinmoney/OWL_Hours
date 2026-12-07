@@ -1,0 +1,39 @@
+name: Intel robots (news, earnings, COT)
+
+on:
+  schedule:
+    - cron: "*/30 12-21 * * 1-5"   # news every 30 min, 6:30 AM-3:30 PM CT (winter)
+    - cron: "5 13 * * 1-5"         # earnings 7:05 AM CT
+    - cron: "35 22 * * 1-5"        # earnings 4:35 PM CT
+    - cron: "50 20 * * 5"          # COT Friday 2:50 PM CT (CFTC posts 2:30 PM CT)
+    - cron: "0 15 * * 6"           # COT Saturday backup
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "news · earnings · cot"
+        default: "news"
+
+permissions:
+  contents: write
+
+concurrency: { group: intel-robots, cancel-in-progress: false }
+
+jobs:
+  intel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Run
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          case "${{ github.event.schedule }}" in
+            "*/30 12-21 * * 1-5") MODE=news ;;
+            "5 13 * * 1-5"|"35 22 * * 1-5") MODE=earnings ;;
+            "50 20 * * 5"|"0 15 * * 6") MODE=cot ;;
+          esac
+          python intel_job.py "$MODE"
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
