@@ -3,8 +3,8 @@ name: Intel robots (news, earnings, COT)
 on:
   schedule:
     - cron: "*/30 12-21 * * 1-5"   # news every 30 min, 6:30 AM-3:30 PM CT (winter)
-    - cron: "5 13 * * 1-5"         # earnings 7:05 AM CT
-    - cron: "35 22 * * 1-5"        # earnings 4:35 PM CT
+    # earnings: SEC blocks GitHub's servers; the CEO's PC (pc/owl_pc.py) fetches them at ~7:10 AM / 4:40 PM CT.
+    # Manual "earnings" still works here if a SEC_UA secret ("Name email@domain") is ever added.
     - cron: "50 20 * * 5"          # COT Friday 2:50 PM CT (CFTC posts 2:30 PM CT)
     - cron: "0 15 * * 6"           # COT Saturday backup
   workflow_dispatch:
@@ -31,9 +31,9 @@ jobs:
           MODE="${{ github.event.inputs.mode }}"
           case "${{ github.event.schedule }}" in
             "*/30 12-21 * * 1-5") MODE=news ;;
-            "5 13 * * 1-5"|"35 22 * * 1-5") MODE=earnings ;;
             "50 20 * * 5"|"0 15 * * 6") MODE=cot ;;
           esac
           python intel_job.py "$MODE"
         env:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          SEC_UA: ${{ secrets.SEC_UA }}

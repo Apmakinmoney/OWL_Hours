@@ -28,6 +28,9 @@ VOICES = {
     "watchlist": "You are Nathan, Head PM of ARCOS, adding 'The take' under the night watchlist.",
     "exec": "You chair the Friday executive meeting notes: give one line each for Grant (CIO), Adam (ARCOS), Nia (CFO), Hana (risk), then 'Decisions for the CEO' (max 3).",
     "cio": "You are Grant (CIO) and Nia (CFO) adding 'The take' under the Sunday report.",
+    "cot": ("You are Wes (commodities/trend) and Boone (futures) reading this week's COT positioning for the CEO: which markets "
+            "are crowded, which group is adding or cutting, what it could mean for gold/silver (his favourite hard assets), the "
+            "dollar and the index futures this week. Note it's positioning as of Tuesday, not a timing signal."),
     "robotday": ("You are Adam, President of ARCOS, writing 'Why we did or didn't trade today' in plain English for the CEO: "
                  "which rules blocked the most setups and what that says about today's market, what passed, and one thing to "
                  "watch tomorrow. Never suggest loosening a rule; if a rule looks too strict, say 'worth a paper test by the Quant lab'."),
@@ -70,15 +73,22 @@ def push(msg, *paths):
         return
     git("-c", "user.name=Owl PC", "-c", "user.email=owl-pc@users.noreply.github.com", "commit", "-q", "-m", msg, check=True)
     for _ in range(3):
-        if git("pull", "-q", "--rebase").returncode == 0 and git("push", "-q").returncode == 0:
+        if git("pull", "-q", "--rebase").returncode != 0:
+            # someone (a robot) changed the same file: drop our copy and redo it next loop from fresh data
+            git("rebase", "--abort"); git("fetch", "-q", "origin"); git("reset", "-q", "--hard", "origin/main")
+            log("conflict with a robot update; will redo:", msg); return
+        if git("push", "-q").returncode == 0:
             log("pushed:", msg); return
         time.sleep(10)
     log("PUSH FAILED (check Git sign-in):", msg)
 
 
-def ollama(prompt):
-    body = json.dumps({"model": MODEL, "prompt": prompt, "stream": False, "think": False,
-                       "options": {"temperature": 0.3, "num_ctx": 4096}}).encode()
+def ollama(prompt, fmt=None):
+    body = {"model": MODEL, "prompt": prompt, "stream": False, "think": False,
+            "options": {"temperature": 0.3, "num_ctx": 8192}}
+    if fmt:
+        body["format"] = fmt
+    body = json.dumps(body).encode()
     req = urllib.request.Request(OLLAMA + "/api/generate", data=body, headers={"Content-Type": "application/json"})
     out = json.loads(urllib.request.urlopen(req, timeout=300).read()).get("response", "")
     return re.sub(r"<think>.*?</think>", "", out, flags=re.S).strip()
@@ -116,6 +126,131 @@ def ai_takes():
         if os.environ.get("DISCORD_BOT_TOKEN"):
             subprocess.run([PY, "discord_hq.py", "outbox"], cwd=REPO)
         push(f"PC AI take: {r['mode']} {r['date']}", "hq")
+
+
+def jl(p, d=None):
+    try:
+        return json.load(open(os.path.join(REPO, p), encoding="utf-8"))
+    except Exception:
+        return d
+
+
+def jw(p, d):
+    os.makedirs(os.path.dirname(os.path.join(REPO, p)), exist_ok=True)
+    json.dump(d, open(os.path.join(REPO, p), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
+
+
+def news_ai():
+    """One-line paraphrase + refined cause for robot-tagged headlines. Writes ONLY arcos/news/ai/<date>.json;
+    the GitHub news robot merges it into arcos/news/<date>.json (the file ARCOS reads) on its next run."""
+    today = datetime.now(CT).date().isoformat()
+    raw = jl(f"arcos/news/raw/{today}.json")
+    if not raw:
+        return
+    aip = f"arcos/news/ai/{today}.json"
+    ai = jl(aip, {})
+    todo = [i for i in raw["items"] if i["url"] not in ai and (i.get("tickers") or i.get("cause") == "macro")][:15]
+    if not todo:
+        return
+    log(f"News AI: {len(todo)} headlines")
+    lst = "\n".join(f"{n}. [{','.join(i['tickers']) or 'market'}] {i['title']}" for n, i in enumerate(todo))
+    try:
+        out = json.loads(ollama("For each headline give the cause (one of: earnings, guidance, deal, analyst, legal, macro, product, "
+                                "other) and a short neutral paraphrase in your own words (max 14 words, no quotes). Return JSON "
+                                '{"items":[{"n":0,"cause":"...","line":"..."}]}.\n\n' + lst, fmt="json")).get("items", [])
+    except Exception as e:
+        log("news AI failed:", e); return
+    by = {int(o.get("n", -1)): o for o in out if isinstance(o, dict) and str(o.get("n", "")).lstrip("-").isdigit()}
+    for n, i in enumerate(todo):
+        o = by.get(n) or {}
+        ai[i["url"]] = {"cause": o.get("cause") or i["cause"], "line": (o.get("line") or "")[:140]}
+    jw(aip, ai)
+    push("PC AI: news tags", "arcos/news/ai")
+
+
+def earnings_ai():
+    today = datetime.now(CT).date().isoformat()
+    rawp = f"arcos/earnings/raw/{today}.json"
+    raw = jl(rawp)
+    if not raw:
+        return
+    outp = f"arcos/earnings/{today}.json"
+    done = jl(outp, [])
+    have = {d.get("accession") for d in done}
+    todo = [i for i in raw["items"] if i["accession"] not in have][:4]
+    if not todo:
+        return
+    lines = []
+    for i in todo:
+        log("Earnings AI:", i["sym"])
+        try:
+            a = ollama(f"From this {i['sym']} earnings press release, write 2 lines: (1) revenue and EPS with year-over-year change, "
+                       "(2) guidance or outlook. Use only numbers in the text. If the release says nothing on a point, write 'not stated'. "
+                       "Do not say beat or miss (no estimates here).\n\n" + i["text"][:6000])
+        except Exception as e:
+            log("earnings AI failed:", e); return
+        a = "\n".join(a.splitlines()[:3])[:400]
+        done.append({"sym": i["sym"], "filed": i["filed"], "accession": i["accession"], "summary": a, "url": i["url"], "model": MODEL})
+        lines.append(f"**{i['sym']}** (8-K {i['filed']}): {a}")
+    jw(outp, done)
+    stamp = datetime.now(CT).strftime("%Y%m%d-%H%M")
+    with open(os.path.join(REPO, "hq", "outbox", f"arcos-trading__{stamp}-earnings-ai.md"), "w", encoding="utf-8") as fh:
+        fh.write("📊 Earnings releases (local AI summary of the SEC filing; no consensus data, so no beat/miss call)\n" + "\n".join(lines) + "\n")
+    push("PC AI: earnings summaries", "arcos/earnings", "hq")
+
+
+def journal_coach():
+    """After 4:20 PM CT, once a day: one lesson per trade closed today (CEO, robot, strict, explore) into arcos/memory.json."""
+    n = datetime.now(CT)
+    today = n.date().isoformat()
+    if n.strftime("%H:%M") < "16:20" or n.weekday() >= 5:
+        return
+    mem = jl("arcos/memory.json", {"lessons": []})
+    if any(l.get("date") == today and l.get("source") == "local AI coach" for l in mem.get("lessons", [])) or mem.get("coach_ran") == today:
+        return
+    trades = [dict(t, _src="CEO") for t in jl("arcos/ceo_trades.json", {}).get("trades", []) if t.get("date") == today and t.get("exit") is not None]
+    for src, p in (("robot", "arcos/virtual_robot.json"), ("strict", "arcos/virtual.json"), ("explore", "arcos/virtual_explore.json")):
+        trades += [dict(t, _src=src) for t in jl(p, {}).get("closed", []) if str(t.get("closed", "")).startswith(today)]
+    mem["coach_ran"] = today
+    setups = [s.get("name", "") for s in jl("arcos/creator_playbook.json", {}).get("setups", []) if isinstance(s, dict)]
+    out = []
+    for t in trades[:8]:
+        brief = {k: t.get(k) for k in ("id", "security", "contract", "setup", "entry", "exit", "pnl_pct", "exit_reason", "why",
+                                       "level", "vol", "context") if t.get(k) is not None}
+        try:
+            les = ollama("You are Owen, the ARCOS journal coach. In ONE sentence, the lesson from this trade for a disciplined "
+                         "options-flow trader (what to repeat or avoid next time). Use only the facts given.\n\n" + json.dumps(brief)[:1500])
+        except Exception as e:
+            log("coach failed:", e); return
+        les = les.strip().splitlines()[0][:220] if les.strip() else ""
+        match = next((s for s in setups if s and t.get("setup") and s.lower()[:12] in str(t.get("setup")).lower()), None)
+        mem.setdefault("lessons", []).append({"date": today, "trade_id": t.get("id"), "source": "local AI coach", "book": t["_src"],
+                                              "setup": t.get("setup"), "result": t.get("pnl_pct"), "lesson": les,
+                                              **({"creator_match": match} if match else {})})
+        out.append(f"{t['_src']} {t.get('security') or t.get('contract')}: {les}")
+    jw("arcos/memory.json", mem)
+    if out:
+        stamp = n.strftime("%Y%m%d-%H%M")
+        with open(os.path.join(REPO, "hq", "outbox", f"arcos-trading__{stamp}-coach-ai.md"), "w", encoding="utf-8") as fh:
+            fh.write("📒 Journal coach (local AI) · " + today + "\n" + "\n".join(out) + "\n")
+    push("PC AI: journal coach", "arcos/memory.json", "hq")
+
+
+_EARN = set()
+
+
+def earnings_fetch():
+    """SEC blocks GitHub's servers, so the PC (home internet) pulls the 8-K earnings filings at ~7:10 AM and ~4:40 PM CT."""
+    n = datetime.now(CT)
+    if n.weekday() >= 5:
+        return
+    for slot, a, b in (("am", "07:10", "08:00"), ("pm", "16:40", "18:00")):
+        key = (n.date(), slot)
+        if a <= n.strftime("%H:%M") < b and key not in _EARN:
+            _EARN.add(key)
+            log("Fetching SEC earnings filings")
+            pull()
+            subprocess.run([PY, "intel_job.py", "earnings", "--push"], cwd=REPO)
 
 
 def context_pack():
@@ -221,6 +356,10 @@ if __name__ == "__main__":
         try:
             ai_takes()
             answer_questions()
+            news_ai()
+            earnings_fetch()
+            earnings_ai()
+            journal_coach()
         except Exception as e:
             log("error:", e)
         time.sleep(180)

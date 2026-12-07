@@ -24,6 +24,10 @@ You'll see lines like `AI take for brief-2026-12-08.json` and a 🧠 *The take* 
 - 🦉 a daily-review draft with A/B/C picks after the 4:45 report, in #ceo-desk
 - 🏛️ the Architect memo (Sun 7 PM, Wed 6 AM), in #vision-room
 - answers to questions you type in Discord (within ~15 min)
+- 📰 news: rewrites the robot's headlines (CNBC, Yahoo) into one-line causes the ARCOS executor reads
+- 📊 earnings: pulls SEC earnings filings for the 46 names (~7:10 AM, ~4:40 PM) and summarizes them in #arcos-trading
+- 📒 journal coach: after 4:20 PM, one lesson per closed trade into ARCOS memory
+- 📦 COT: adds a read under the weekly COT report (Fridays ~2:50 PM, #ceo-desk). History: arcos/cot.csv (Excel/Sheets)
 
 ## Start by itself (one time)
 Double-click `pc\install_autostart.bat`. From then on the helper starts minimized ~1 minute after you log in.

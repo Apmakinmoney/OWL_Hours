@@ -120,6 +120,11 @@ def news():
     np_ = P("arcos", "news", f"{TODAY}.json")
     cur = load(np_, [])
     cur = cur if isinstance(cur, list) else cur.get("items", [])
+    ai = load(P("arcos", "news", "ai", f"{TODAY}.json"), {}) or {}
+    for x in cur:   # apply the PC's local-AI paraphrases to earlier robot lines
+        a = ai.get(x.get("url"))
+        if a and x.get("source", "").startswith("robot") and "AI" not in x["source"]:
+            x.update(headline=a.get("line") or x["headline"], cause=a.get("cause") or x["cause"], source=x["source"] + " + local AI")
     have = {x.get("url") for x in cur}
     for it in found:
         if (it["tickers"] or it["cause"] == "macro") and it["url"] not in have:
