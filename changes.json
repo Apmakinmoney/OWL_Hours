@@ -2,6 +2,26 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.17",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Never stuck on an old version",
+   "what": [
+    "Cause: the CEO's phone was still showing v5.1.0 because the app opened its saved copy first.",
+    "The app page and its code files now always load fresh from the site when online; the saved copy is only used offline.",
+    "Combined with 5.1.12's self-reload, new releases show on the first open."
+   ],
+   "why": "CEO: 'I don't see it' (phone on v5.1.0).",
+   "files": [
+    "sw.js",
+    "src/index.src.html",
+    "index.html"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.16",
    "date": "2026-12-07",
    "status": "shipped",
