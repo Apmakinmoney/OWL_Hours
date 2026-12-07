@@ -2,6 +2,31 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.18",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Gold Compass, round 1 of the CEO grill: 3 horizons, top stocks, 'ETF up' win rule",
+   "what": [
+    "Three horizons, shown separately: Today (money, speed, volume), Swing 1-5 days (the original blend), Wave 2-4 weeks (5- and 20-day trends, clock fit, breadth).",
+    "Each horizon names its leader with score and conviction, the runners-up, and the 5 strongest stocks inside that sector (the CEO trades the stocks).",
+    "Win rule changed to the CEO's: right = the sector ETF goes up. Today graded at the next close, Swing at 5 trading days, Wave at 20. The gap vs SPY is kept as extra info.",
+    "Live all day: the robot reruns every 30 min in market hours and the app refreshes every 5 min while open.",
+    "The gold arrow on the wheel follows the Swing leader. Internal only."
+   ],
+   "why": "CEO grill round 1: horizon = all three, trades the top stocks, right = ETF up, wants it live all day.",
+   "files": [
+    "rotation_job.py",
+    "rotation.json",
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "robots",
+    "app"
+   ]
+  },
+  {
    "id": "5.1.17",
    "date": "2026-12-07",
    "status": "shipped",

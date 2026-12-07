@@ -75,25 +75,33 @@ def live_needle(quotes, latest, cfg):
     return {"angle": round(a, 1), "clarity": round(c, 3), "phase": ph[0], "hour": ph[1], "word": cm.clarity_word(c)}
 
 
-# ---------- 5.1.16 Gold Compass (CEO, Dec 7 2026): one ranked prediction from everything the robot collects ----------
+# ---------- 5.1.16 / 5.1.18 Gold Compass (CEO, Dec 7 2026): one ranked prediction from everything the robot collects ----------
 # Internal only (owner/engineering/creator). Always names a leader, unlike the strict "next" arrow.
-# Each sector gets 0-100 from seven signals, each ranked across sectors (rank, not raw size, so one wild number can't
-# dominate): money today (rs1 x volume), acceleration (today vs 5-day pace), 5-day trend, breadth, relative volume,
-# options flow agreeing (when the evening flow is fresh), and clock fit (the sector sits just ahead of the live needle,
-# where the cycle is heading). Weights below; scored vs SPY at +1 and +5 days like the arrow.
-COMPASS_W = {"money": 0.22, "accel": 0.22, "trend": 0.14, "breadth": 0.12, "rvol": 0.10, "flow": 0.10, "clock": 0.10}
+# 5.1.18 (CEO grill, round 1): three horizons shown separately (same day, swing 1-5 days, wave 2-4 weeks); the top stocks
+# inside each leader (he trades the stocks); a pick is RIGHT when the sector ETF goes up (absolute, not vs SPY); runs live
+# all day (every 30-min robot run). Each signal is ranked across sectors (rank, not raw size, so one wild number can't
+# dominate). Weights are a first guess, to be re-checked once there is a track record.
+COMPASS_H = {
+    "day":   {"label": "Today", "w": {"money": 0.30, "accel": 0.30, "rvol": 0.20, "breadth": 0.10, "flow": 0.10}},
+    "swing": {"label": "Swing (1-5 days)", "w": {"money": 0.22, "accel": 0.22, "trend": 0.14, "breadth": 0.12, "rvol": 0.10, "flow": 0.10, "clock": 0.10}},
+    "wave":  {"label": "Wave (2-4 weeks)", "w": {"trend": 0.25, "trend20": 0.25, "clock": 0.20, "breadth": 0.15, "flow": 0.10, "money": 0.05}},
+}
+COMPASS_W = COMPASS_H["swing"]["w"]
+WORDS = {"money": "money flowing in", "accel": "speeding up", "trend": "5-day trend", "trend20": "20-day trend", "breadth": "broad buying",
+         "rvol": "more volume than other sectors", "flow": "options flow agrees", "clock": "next on the clock"}
 
 
-def compass(sectors, big, live):
+def compass(sectors, big, live, rel20=None, stocks=None):
     ks = [k for k in big if k in sectors]
     if len(ks) < 3: return None
     def rank(vals):
         order = sorted(ks, key=lambda k: vals[k]); n = len(order) - 1 or 1
         return {k: i / n for i, k in enumerate(order)}
-    S = sectors
+    S, rel20 = sectors, rel20 or {}
     feats = {"money": rank({k: S[k]["money"] for k in ks}), "accel": rank({k: S[k]["accel"] for k in ks}),
              "trend": rank({k: S[k]["rs5"] for k in ks}), "breadth": rank({k: S[k]["breadth"] for k in ks}),
-             "rvol": rank({k: S[k]["rvol"] for k in ks})}
+             "rvol": rank({k: S[k]["rvol"] for k in ks}),
+             "trend20": rank({k: rel20.get(k) if rel20.get(k) is not None else 0 for k in ks})}
     feats["flow"] = {k: 1.0 if S[k]["proof"] and S[k]["money"] > 0 else 0.0 if S[k]["proof"] and S[k]["money"] < 0 else 0.5 for k in ks}
     na = (live or {}).get("angle")
     def ahead(k):
@@ -101,20 +109,26 @@ def compass(sectors, big, live):
         d = (cm.ANG[k] - na) % 360
         return 1.0 if 0 < d <= 60 else 0.7 if 60 < d <= 100 else 0.4 if d <= 0 or d > 330 else 0.2
     feats["clock"] = {k: ahead(k) for k in ks}
-    rows = []
-    for k in ks:
-        sc = sum(COMPASS_W[f] * feats[f][k] for f in COMPASS_W)
-        top = sorted(COMPASS_W, key=lambda f: COMPASS_W[f] * feats[f][k], reverse=True)[:3]
-        rows.append({"sector": k, "name": S[k]["name"], "score": round(100 * sc), "top": top})
-    words = {"money": "money flowing in", "accel": "speeding up", "trend": "5-day trend", "breadth": "broad buying",
-             "rvol": "heavy volume", "flow": "options flow agrees", "clock": "next on the clock"}
-    for r in rows: r["why"] = ", ".join(words[f] for f in r["top"])
-    rows.sort(key=lambda r: r["score"], reverse=True)
-    lead = rows[0]; gap = lead["score"] - rows[1]["score"]
-    return {"lead": lead["sector"], "name": lead["name"], "score": lead["score"], "gap": gap,
-            "conviction": "high" if lead["score"] >= 75 and gap >= 8 else "medium" if lead["score"] >= 62 else "low",
-            "why": lead["why"], "top3": rows[:3], "weights": COMPASS_W, "needle": na}
-
+    def picks_in(k, hz):
+        xs = [r for r in (stocks or []) if r[1] == k]
+        key = (lambda r: (r[2] or 0) * min(max(r[4] or 1, 0.5), 2)) if hz == "day" else (lambda r: r[3] or 0)
+        return [{"sym": r[0], "p1": r[2], "rs5": r[3], "rvol": r[4]} for r in sorted(xs, key=key, reverse=True)[:5]]
+    out = {}
+    for hz, cfg in COMPASS_H.items():
+        W, rows = cfg["w"], []
+        for k in ks:
+            sc = sum(W[f] * feats[f][k] for f in W)
+            top = sorted(W, key=lambda f: W[f] * feats[f][k], reverse=True)[:3]
+            rows.append({"sector": k, "name": S[k]["name"], "score": round(100 * sc), "why": ", ".join(WORDS[f] for f in top)})
+        rows.sort(key=lambda r: r["score"], reverse=True)
+        lead, gap = rows[0], rows[0]["score"] - rows[1]["score"]
+        out[hz] = {"label": cfg["label"], "lead": lead["sector"], "name": lead["name"], "score": lead["score"], "gap": gap,
+                   "conviction": "high" if lead["score"] >= 75 and gap >= 8 else "medium" if lead["score"] >= 62 else "low",
+                   "why": lead["why"], "top3": rows[:3], "stocks": picks_in(lead["sector"], hz), "weights": W}
+    sw = out["swing"]
+    return {"lead": sw["lead"], "name": sw["name"], "score": sw["score"], "gap": sw["gap"], "conviction": sw["conviction"],
+            "why": sw["why"], "top3": sw["top3"], "stocks": sw["stocks"], "horizons": out, "needle": na,
+            "winRule": "sector ETF closes higher than at the pick (day: next close, swing: 5 trading days, wave: 20 trading days)"}
 
 # ---------- 4.6 arrow scoring (CEO, Nov 30 2026) ----------
 # Official pick = the after-close run's pick (one per trading day). Intraday picks are saved for the Quant lab.
@@ -142,7 +156,7 @@ def ang_gap(a, b):
 
 
 def score_picks(log, etfmap, hist):
-    need = {e for p in log["official"] for k in [p["next"], p.get("compass")] + p["in"] + p["out"] if k for e in [etfmap.get(k)] if e}
+    need = {e for p in log["official"] for k in [p["next"], p.get("compass"), p.get("compassDay"), p.get("compassWave")] + p["in"] + p["out"] if k for e in [etfmap.get(k)] if e}
     if not log["official"]: return
     closes = {e: etf_closes(e) for e in need | {"SPY"}}
     days = sorted(closes["SPY"])
@@ -151,7 +165,7 @@ def score_picks(log, etfmap, hist):
     for p in log["official"]:
         if p["date"] not in days: continue
         i = days.index(p["date"])
-        for h in (1, 5):
+        for h in (1, 5, 20):
             key = f"d{h}"
             if p.get(key) is not None or i + h >= len(days): continue
             d1 = days[i + h]; spy = ret("SPY", p["date"], d1)
@@ -159,9 +173,13 @@ def score_picks(log, etfmap, hist):
             if p["next"]:
                 rn = ret(etfmap.get(p["next"]), p["date"], d1)
                 if rn is not None and spy is not None: r["next"] = round(rn - spy, 2); r["win"] = rn > spy
-            if p.get("compass"):
-                rc = ret(etfmap.get(p["compass"]), p["date"], d1)
-                if rc is not None and spy is not None: r["compass"] = round(rc - spy, 2); r["compassWin"] = rc > spy
+            # 5.1.18 compass win rule (CEO): the sector ETF went UP. Day pick graded at +1, swing at +5, wave at +20; vs-SPY kept as info.
+            hz = {1: "compassDay", 5: "compass", 20: "compassWave"}[h]
+            if p.get(hz):
+                rc = ret(etfmap.get(p[hz]), p["date"], d1)
+                if rc is not None:
+                    r["cmpRet"] = round(rc, 2); r["cmpWin"] = rc > 0
+                    if spy is not None: r["cmpVsSpy"] = round(rc - spy, 2)
             ins = [ret(etfmap.get(k), p["date"], d1) for k in p["in"]]; outs = [ret(etfmap.get(k), p["date"], d1) for k in p["out"]]
             ins = [x for x in ins if x is not None]; outs = [x for x in outs if x is not None]
             if ins and outs:
@@ -243,15 +261,15 @@ def rotation_summary(events):
 
 def summary(log):
     out = {}
-    for h in ("d1", "d5"):
+    for h in ("d1", "d5", "d20"):
         xs = [p[h] for p in log["official"] if isinstance(p.get(h), dict)]
         w = [x["win"] for x in xs if "win" in x]; io = [x["inWin"] for x in xs if "inWin" in x]
         out[h] = {"n": len(w), "wins": sum(w), "rate": round(sum(w) / len(w), 3) if w else None,
                   "avgEdge": round(sum(x["next"] for x in xs if "next" in x) / len(w), 2) if w else None,
                   "inOutN": len(io), "inOutWins": sum(io)}
-        cw = [x["compassWin"] for x in xs if "compassWin" in x]
+        cw = [x["cmpWin"] for x in xs if "cmpWin" in x]
         out[h]["compassN"] = len(cw); out[h]["compassWins"] = sum(cw)
-        out[h]["compassEdge"] = round(sum(x["compass"] for x in xs if "compass" in x) / len(cw), 2) if cw else None
+        out[h]["compassAvg"] = round(sum(x["cmpRet"] for x in xs if "cmpRet" in x) / len(cw), 2) if cw else None
         if h == "d5":
             nt = [x["needleToward"] for x in xs if "needleToward" in x]
             out[h]["needleN"] = len(nt); out[h]["needleWins"] = sum(nt)
@@ -263,7 +281,9 @@ def summary(log):
 def record(doc, now, frac):
     log = load("rotation_log.json", None) or {"note": "Arrow track record (owner only). official = after-close pick, scored vs SPY at +1 and +5 trading days; intraday = every 30-min pick, saved for the Quant lab.", "official": [], "intraday": []}
     pick = {"date": now.strftime("%Y-%m-%d"), "time": now.strftime("%H:%M"), "next": doc["next"]["sector"], "in": doc["in"], "out": doc["out"],
-            "compass": (doc.get("compass") or {}).get("lead")}
+            "compass": (doc.get("compass") or {}).get("lead"),
+            "compassDay": (((doc.get("compass") or {}).get("horizons") or {}).get("day") or {}).get("lead"),
+            "compassWave": (((doc.get("compass") or {}).get("horizons") or {}).get("wave") or {}).get("lead")}
     if now.weekday() < 5:
         if frac >= 1 and now.hour >= 15:
             log["official"] = [p for p in log["official"] if p["date"] != pick["date"]] + [dict(pick, live=(doc.get("live") or {}).get("angle"))]
@@ -481,7 +501,7 @@ def main():
     doc = {"asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"), "session": "close" if frac >= 1 else f"{int(frac * 100)}% of the day",
            "source": "Yahoo daily bars, S&P 500 (GICS mapped to the 14 clock sectors); options flow from Unusual Whales via the Claude evening report",
            "spy": {"p1": round(spy[0], 2), "p5": round(spy[1], 2)}, "count": len(stocks), "live": live,
-           "next": nxt_doc, "compass": compass(sectors, big, live), "in": m_in, "out": m_out, "flowAsOf": flow.get("asOf") if fresh else None,
+           "next": nxt_doc, "compass": compass(sectors, big, live, {k: ((load("latest.json", {}) or {}).get("sectors", {}).get(k) or {}).get("rel20") for k in sectors}, stocks), "in": m_in, "out": m_out, "flowAsOf": flow.get("asOf") if fresh else None,
            "sectors": sectors, "stocks": stocks, "alerts": alerts, "alertsDate": now.strftime("%Y-%m-%d")}
     if frac >= 1:
         try:
