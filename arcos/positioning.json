@@ -233,6 +233,114 @@
    "mark": 267.31,
    "ret": -1.35,
    "vsSPY": -1.35
+  },
+  {
+   "date": "2026-12-07",
+   "horizon": "short",
+   "sym": "QQQ",
+   "side": "short",
+   "entry": "failed retest of 652-653 after 8:45 CT, under VWAP",
+   "stop": 657.5,
+   "target": 640.0,
+   "level": {
+    "kind": "OI gamma flip + former put wall (resistance)",
+    "price": 653.02,
+    "size": "put wall 653, OI basis 12/4",
+    "distancePct": 0.8
+   },
+   "flow": "Fri tide NCP -$447M / NPP +$143M; ask-side puts Feb 700P $5.88M, Dec-18 635P $4.47M, Dec-31 605P $3.29M; Dec-31 715C $10.8M sold at bid",
+   "news": "NVDA missed 10-Q deadline + Huang testimony Thu; TSLA-SpaceX merger off",
+   "why": "QQQ -1.0% pre below PDL 652.06 and gamma flip; below 50/200d; bearish 6b close; CEO bearish tilt. Flat before Fed Wed 1:00 CT"
+  },
+  {
+   "date": "2026-12-07",
+   "horizon": "short",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "holds 470 on retest after 8:45 CT",
+   "stop": 462.0,
+   "target": 490.0,
+   "level": {
+    "kind": "OI gamma magnet/call wall 470 over flip 465.02",
+    "price": 470,
+    "size": "OI basis 12/4",
+    "distancePct": 1.2
+   },
+   "flow": "12/11+12/18 calls ask $14.4M vs puts ask $7.4M; Jan-15 calls ask $10.5M vs puts $3.7M",
+   "news": "no headline (cyber rotation flow)",
+   "why": "Cyber leads rotation (CIBR rel20 +23); +2.0% pre; RSI 75 extended, half size. Earnings 2027-02-16"
+  },
+  {
+   "date": "2026-12-07",
+   "horizon": "mid",
+   "sym": "LLY",
+   "side": "long",
+   "entry": "1403-1425 zone",
+   "stop": 1368.0,
+   "target": 1475.0,
+   "level": {
+    "kind": "OI gamma flip / put wall / magnet",
+    "price": 1420,
+    "size": "flip 1402.9, put wall 1420, magnet 1425 (OI 12/4)",
+    "distancePct": 1.5
+   },
+   "flow": "30-90d (Jan-8..Mar-19) calls ask $14.0M vs puts ask $6.6M; Mar-19 calls $6.76M ask",
+   "news": "no headline",
+   "why": "Healthcare on money-in list; above 20/50/200d (1399/1310/1134). Exit before 2027-02-03 earnings"
+  },
+  {
+   "date": "2026-12-07",
+   "horizon": "mid",
+   "sym": "SMH",
+   "side": "short",
+   "entry": "428-433 retest from below",
+   "stop": 442.0,
+   "target": 400.0,
+   "level": {
+    "kind": "lost OI put wall/gamma flip (resistance)",
+    "price": 432.5,
+    "size": "flip 432.82; magnet 400 (OI 12/4)",
+    "distancePct": 1.6
+   },
+   "flow": "Jan-15 400P $8.9M ask sweep->floor; SOXX Jun-27 145C $9.75M sold at bid",
+   "news": "NVDA filing/testimony; semis -3.4% pre",
+   "why": "SEMI on money-out list; AVGO earnings Wed after close is constituent event risk"
+  },
+  {
+   "date": "2026-12-07",
+   "horizon": "long",
+   "sym": "XLV",
+   "side": "long",
+   "entry": "near 184-187",
+   "stop": 179.0,
+   "target": null,
+   "level": {
+    "kind": "OI gamma flip / put wall",
+    "price": 184.02,
+    "size": "put wall 185; 50d 179.1",
+    "distancePct": 1.5
+   },
+   "flow": "XLV not checked; LLY Mar-19 calls $6.8M ask",
+   "news": "no headline",
+   "why": "Defensive growth while clock unclear, 10y 5.08%, hike expected; above 20/50/200d. Review on weekly close <179"
+  },
+  {
+   "date": "2026-12-07",
+   "horizon": "long",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "near 260-270",
+   "stop": 244.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall",
+    "price": 260,
+    "size": "flip 232.31 (OI 12/4)",
+    "distancePct": 3.3
+   },
+   "flow": "Jan-28 237.5C $1.80M + 300C $1.32M ask; Jun-27 400C $1.90M ask (12/3)",
+   "news": "no headline",
+   "why": "Cyber leader, above 20/50/200d (230/244/182); also on watchlist (W261202-6). Earnings 2027-03-02; review on close <244"
   }
  ],
  "summary": {
