@@ -1,0 +1,871 @@
+{
+ "asOf": "2026-12-07T13:03:48+00:00",
+ "markets": {
+  "GC": {
+   "name": "Gold",
+   "code": "088691",
+   "family": "Disaggregated",
+   "dataset_id": "72hh-3qpy",
+   "verification": {
+    "market": "GC",
+    "code": "088691",
+    "official_names": [
+     "GOLD - COMMODITY EXCHANGE INC."
+    ],
+    "expected_words": [
+     [
+      "GOLD"
+     ],
+     [
+      "COMMODITY EXCHANGE"
+     ]
+    ],
+    "status": "VERIFIED"
+   },
+   "weeks_stored": 1069,
+   "latest": {
+    "Nonreportable": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Nonreportable",
+     "long": 40457.0,
+     "short": 20105.0,
+     "spread": null,
+     "open_interest": 349733.0,
+     "net": 20352.0,
+     "weekly_change": -3099.0,
+     "net_pct_oi": 5.82,
+     "cot_index": 25.5,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Swap Dealer": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Swap Dealer",
+     "long": 25156.0,
+     "short": 196201.0,
+     "spread": 12797.0,
+     "open_interest": 349733.0,
+     "net": -171045.0,
+     "weekly_change": 2634.0,
+     "net_pct_oi": -48.91,
+     "cot_index": 64.1,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Producer/Merchant": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Producer/Merchant",
+     "long": 12686.0,
+     "short": 13231.0,
+     "spread": null,
+     "open_interest": 349733.0,
+     "net": -545.0,
+     "weekly_change": 6576.0,
+     "net_pct_oi": -0.16,
+     "cot_index": 100.0,
+     "window_weeks": 156,
+     "extreme": "HIGH"
+    },
+    "Other Reportables": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Other Reportables",
+     "long": 84178.0,
+     "short": 25234.0,
+     "spread": 20069.0,
+     "open_interest": 349733.0,
+     "net": 58944.0,
+     "weekly_change": 3006.0,
+     "net_pct_oi": 16.85,
+     "cot_index": 7.2,
+     "window_weeks": 156,
+     "extreme": "LOW"
+    },
+    "Managed Money": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Managed Money",
+     "long": 120824.0,
+     "short": 28530.0,
+     "spread": 33566.0,
+     "open_interest": 349733.0,
+     "net": 92294.0,
+     "weekly_change": -9117.0,
+     "net_pct_oi": 26.39,
+     "cot_index": 31.4,
+     "window_weeks": 156,
+     "extreme": "MID"
+    }
+   },
+   "signal": {
+    "market": "GC",
+    "direction": "neutral",
+    "classification": "Extreme positioning",
+    "evidence_score": 50,
+    "cot_report_date": "2026-12-01",
+    "cot_published_at": "2026-12-04T20:30+00:00",
+    "market_timestamp": "2026-12-07",
+    "price_source": "weekly close (delayed/historical)",
+    "positioning_evidence": "Producer/Merchant net -545 (index 100.0); Managed Money net 92,294 (index 31.4, wk chg -9,117)",
+    "technical_evidence": "trend down, weekly price chg +0.00",
+    "volume_evidence": "open interest 349,733",
+    "components": [
+     "+15 Producer/Merchant COT index 100.0 (historically high)",
+     "-5 Managed Money net -9,117 this week",
+     "-10 price below its 10-week average"
+    ],
+    "conflicting_evidence": [
+     "none"
+    ],
+    "invalidation": "n/a"
+   }
+  },
+  "SI": {
+   "name": "Silver",
+   "code": "084691",
+   "family": "Disaggregated",
+   "dataset_id": "72hh-3qpy",
+   "verification": {
+    "market": "SI",
+    "code": "084691",
+    "official_names": [
+     "SILVER - COMMODITY EXCHANGE INC."
+    ],
+    "expected_words": [
+     [
+      "SILVER"
+     ],
+     [
+      "COMMODITY EXCHANGE"
+     ]
+    ],
+    "status": "VERIFIED"
+   },
+   "weeks_stored": 1069,
+   "latest": {
+    "Nonreportable": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Nonreportable",
+     "long": 22806.0,
+     "short": 11132.0,
+     "spread": null,
+     "open_interest": 107794.0,
+     "net": 11674.0,
+     "weekly_change": 87.0,
+     "net_pct_oi": 10.83,
+     "cot_index": 0.6,
+     "window_weeks": 156,
+     "extreme": "LOW"
+    },
+    "Swap Dealer": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Swap Dealer",
+     "long": 24191.0,
+     "short": 39178.0,
+     "spread": 3971.0,
+     "open_interest": 107794.0,
+     "net": -14987.0,
+     "weekly_change": 1768.0,
+     "net_pct_oi": -13.9,
+     "cot_index": 70.1,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Producer/Merchant": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Producer/Merchant",
+     "long": 3543.0,
+     "short": 14757.0,
+     "spread": null,
+     "open_interest": 107794.0,
+     "net": -11214.0,
+     "weekly_change": -543.0,
+     "net_pct_oi": -10.4,
+     "cot_index": 98.4,
+     "window_weeks": 156,
+     "extreme": "HIGH"
+    },
+    "Other Reportables": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Other Reportables",
+     "long": 18707.0,
+     "short": 3043.0,
+     "spread": 5485.0,
+     "open_interest": 107794.0,
+     "net": 15664.0,
+     "weekly_change": -1090.0,
+     "net_pct_oi": 14.53,
+     "cot_index": 34.1,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Managed Money": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Managed Money",
+     "long": 16514.0,
+     "short": 17651.0,
+     "spread": 12577.0,
+     "open_interest": 107794.0,
+     "net": -1137.0,
+     "weekly_change": -222.0,
+     "net_pct_oi": -1.05,
+     "cot_index": 13.4,
+     "window_weeks": 156,
+     "extreme": "MID"
+    }
+   },
+   "signal": {
+    "market": "SI",
+    "direction": "neutral",
+    "classification": "Extreme positioning",
+    "evidence_score": 50,
+    "cot_report_date": "2026-12-01",
+    "cot_published_at": "2026-12-04T20:30+00:00",
+    "market_timestamp": "2026-12-07",
+    "price_source": "weekly close (delayed/historical)",
+    "positioning_evidence": "Producer/Merchant net -11,214 (index 98.4); Managed Money net -1,137 (index 13.4, wk chg -222)",
+    "technical_evidence": "trend down, weekly price chg -0.49",
+    "volume_evidence": "open interest 107,794",
+    "components": [
+     "+15 Producer/Merchant COT index 98.4 (historically high)",
+     "-5 Managed Money net -222 this week",
+     "-10 price below its 10-week average"
+    ],
+    "conflicting_evidence": [
+     "none"
+    ],
+    "invalidation": "n/a"
+   }
+  },
+  "CL": {
+   "name": "Crude Oil (WTI)",
+   "code": "067651",
+   "family": "Disaggregated",
+   "dataset_id": "72hh-3qpy",
+   "verification": {
+    "market": "CL",
+    "code": "067651",
+    "official_names": [
+     "WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE"
+    ],
+    "expected_words": [
+     [
+      "CRUDE",
+      "WTI"
+     ],
+     [
+      "NEW YORK MERCANTILE"
+     ]
+    ],
+    "status": "VERIFIED"
+   },
+   "weeks_stored": 1069,
+   "latest": {
+    "Nonreportable": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Nonreportable",
+     "long": 67675.0,
+     "short": 53350.0,
+     "spread": null,
+     "open_interest": 1850112.0,
+     "net": 14325.0,
+     "weekly_change": -9488.0,
+     "net_pct_oi": 0.77,
+     "cot_index": 29.2,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Swap Dealer": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Swap Dealer",
+     "long": 137577.0,
+     "short": 582178.0,
+     "spread": 139449.0,
+     "open_interest": 1850112.0,
+     "net": -444601.0,
+     "weekly_change": 12334.0,
+     "net_pct_oi": -24.03,
+     "cot_index": 45.9,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Producer/Merchant": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Producer/Merchant",
+     "long": 664125.0,
+     "short": 275439.0,
+     "spread": null,
+     "open_interest": 1850112.0,
+     "net": 388686.0,
+     "weekly_change": 7999.0,
+     "net_pct_oi": 21.01,
+     "cot_index": 96.9,
+     "window_weeks": 156,
+     "extreme": "HIGH"
+    },
+    "Other Reportables": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Other Reportables",
+     "long": 143832.0,
+     "short": 114204.0,
+     "spread": 264376.0,
+     "open_interest": 1850112.0,
+     "net": 29628.0,
+     "weekly_change": -10893.0,
+     "net_pct_oi": 1.6,
+     "cot_index": 21.4,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Managed Money": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Managed Money",
+     "long": 143915.0,
+     "short": 131953.0,
+     "spread": 289163.0,
+     "open_interest": 1850112.0,
+     "net": 11962.0,
+     "weekly_change": 48.0,
+     "net_pct_oi": 0.65,
+     "cot_index": 17.2,
+     "window_weeks": 156,
+     "extreme": "MID"
+    }
+   },
+   "signal": {
+    "market": "CL",
+    "direction": "bullish",
+    "classification": "Bullish positioning divergence",
+    "evidence_score": 65,
+    "cot_report_date": "2026-12-01",
+    "cot_published_at": "2026-12-04T20:30+00:00",
+    "market_timestamp": "2026-12-07",
+    "price_source": "weekly close (delayed/historical)",
+    "positioning_evidence": "Producer/Merchant net 388,686 (index 96.9); Managed Money net 11,962 (index 17.2, wk chg 48)",
+    "technical_evidence": "trend down, weekly price chg -0.09",
+    "volume_evidence": "open interest 1,850,112",
+    "components": [
+     "+15 Producer/Merchant COT index 96.9 (historically high)",
+     "+5 Managed Money net +48 this week",
+     "-10 price below its 10-week average",
+     "+5 bullish divergence (positioning up, price down) (Managed Money)"
+    ],
+    "conflicting_evidence": [
+     "-10 price below its 10-week average"
+    ],
+    "invalidation": "weekly close back below the 10-week average, or Managed Money net turns down two weeks running"
+   }
+  },
+  "ES": {
+   "name": "S&P 500 (E-mini)",
+   "code": "13874A",
+   "family": "Traders in Financial Futures",
+   "dataset_id": "gpe5-46if",
+   "verification": {
+    "market": "ES",
+    "code": "13874A",
+    "official_names": [
+     "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE"
+    ],
+    "expected_words": [
+     [
+      "S&P 500"
+     ],
+     [
+      "CHICAGO MERCANTILE"
+     ]
+    ],
+    "status": "VERIFIED"
+   },
+   "weeks_stored": 1069,
+   "latest": {
+    "Nonreportable": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Nonreportable",
+     "long": 267401.0,
+     "short": 142307.0,
+     "spread": null,
+     "open_interest": 2093279.0,
+     "net": 125094.0,
+     "weekly_change": 310.0,
+     "net_pct_oi": 5.98,
+     "cot_index": 74.3,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Leveraged Funds": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Leveraged Funds",
+     "long": 181845.0,
+     "short": 430205.0,
+     "spread": 54705.0,
+     "open_interest": 2093279.0,
+     "net": -248360.0,
+     "weekly_change": -15923.0,
+     "net_pct_oi": -11.86,
+     "cot_index": 81.7,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Asset Manager": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Asset Manager",
+     "long": 1151873.0,
+     "short": 220517.0,
+     "spread": 137871.0,
+     "open_interest": 2093279.0,
+     "net": 931356.0,
+     "weekly_change": 14806.0,
+     "net_pct_oi": 44.49,
+     "cot_index": 41.2,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Other Reportables": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Other Reportables",
+     "long": 66190.0,
+     "short": 58181.0,
+     "spread": 301.0,
+     "open_interest": 2093279.0,
+     "net": 8009.0,
+     "weekly_change": -25724.0,
+     "net_pct_oi": 0.38,
+     "cot_index": 33.9,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Dealer": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Dealer",
+     "long": 162399.0,
+     "short": 978498.0,
+     "spread": 70694.0,
+     "open_interest": 2093279.0,
+     "net": -816099.0,
+     "weekly_change": 26531.0,
+     "net_pct_oi": -38.99,
+     "cot_index": 29.4,
+     "window_weeks": 156,
+     "extreme": "MID"
+    }
+   },
+   "signal": {
+    "market": "ES",
+    "direction": "bearish",
+    "classification": "Momentum confirmation",
+    "evidence_score": 35,
+    "cot_report_date": "2026-12-01",
+    "cot_published_at": "2026-12-04T20:30+00:00",
+    "market_timestamp": "2026-12-07",
+    "price_source": "weekly close (delayed/historical)",
+    "positioning_evidence": "Asset Manager net 931,356 (index 41.2); Leveraged Funds net -248,360 (index 81.7, wk chg -15,923)",
+    "technical_evidence": "trend down, weekly price chg -24.75",
+    "volume_evidence": "open interest 2,093,279",
+    "components": [
+     "-5 Leveraged Funds net -15,923 this week",
+     "-10 price below its 10-week average"
+    ],
+    "conflicting_evidence": [
+     "none"
+    ],
+    "invalidation": "weekly close back above the 10-week average, or Leveraged Funds net turns up two weeks running"
+   }
+  },
+  "NQ": {
+   "name": "Nasdaq-100 (E-mini)",
+   "code": "209742",
+   "family": "Traders in Financial Futures",
+   "dataset_id": "gpe5-46if",
+   "verification": {
+    "market": "NQ",
+    "code": "209742",
+    "official_names": [
+     "NASDAQ MINI - CHICAGO MERCANTILE EXCHANGE"
+    ],
+    "expected_words": [
+     [
+      "NASDAQ"
+     ],
+     [
+      "CHICAGO MERCANTILE"
+     ]
+    ],
+    "status": "VERIFIED"
+   },
+   "weeks_stored": 1069,
+   "latest": {
+    "Nonreportable": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Nonreportable",
+     "long": 52256.0,
+     "short": 27776.0,
+     "spread": null,
+     "open_interest": 311327.0,
+     "net": 24480.0,
+     "weekly_change": -2445.0,
+     "net_pct_oi": 7.86,
+     "cot_index": 93.1,
+     "window_weeks": 156,
+     "extreme": "HIGH"
+    },
+    "Leveraged Funds": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Leveraged Funds",
+     "long": 52709.0,
+     "short": 70770.0,
+     "spread": 8441.0,
+     "open_interest": 311327.0,
+     "net": -18061.0,
+     "weekly_change": -9124.0,
+     "net_pct_oi": -5.8,
+     "cot_index": 66.6,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Asset Manager": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Asset Manager",
+     "long": 119316.0,
+     "short": 36902.0,
+     "spread": 4449.0,
+     "open_interest": 311327.0,
+     "net": 82414.0,
+     "weekly_change": -4056.0,
+     "net_pct_oi": 26.47,
+     "cot_index": 73.7,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Other Reportables": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Other Reportables",
+     "long": 11621.0,
+     "short": 17823.0,
+     "spread": 0.0,
+     "open_interest": 311327.0,
+     "net": -6202.0,
+     "weekly_change": -8245.0,
+     "net_pct_oi": -1.99,
+     "cot_index": 17.9,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Dealer": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Dealer",
+     "long": 51950.0,
+     "short": 134581.0,
+     "spread": 10585.0,
+     "open_interest": 311327.0,
+     "net": -82631.0,
+     "weekly_change": 23870.0,
+     "net_pct_oi": -26.54,
+     "cot_index": 23.6,
+     "window_weeks": 156,
+     "extreme": "MID"
+    }
+   },
+   "signal": {
+    "market": "NQ",
+    "direction": "bearish",
+    "classification": "Momentum confirmation",
+    "evidence_score": 35,
+    "cot_report_date": "2026-12-01",
+    "cot_published_at": "2026-12-04T20:30+00:00",
+    "market_timestamp": "2026-12-07",
+    "price_source": "weekly close (delayed/historical)",
+    "positioning_evidence": "Asset Manager net 82,414 (index 73.7); Leveraged Funds net -18,061 (index 66.6, wk chg -9,124)",
+    "technical_evidence": "trend down, weekly price chg -269.00",
+    "volume_evidence": "open interest 311,327",
+    "components": [
+     "-5 Leveraged Funds net -9,124 this week",
+     "-10 price below its 10-week average"
+    ],
+    "conflicting_evidence": [
+     "none"
+    ],
+    "invalidation": "weekly close back above the 10-week average, or Leveraged Funds net turns up two weeks running"
+   }
+  },
+  "DX": {
+   "name": "U.S. Dollar Index",
+   "code": "098662",
+   "family": "Traders in Financial Futures",
+   "dataset_id": "gpe5-46if",
+   "verification": {
+    "market": "DX",
+    "code": "098662",
+    "official_names": [
+     "USD INDEX - ICE FUTURES U.S."
+    ],
+    "expected_words": [
+     [
+      "USD INDEX",
+      "DOLLAR INDEX"
+     ],
+     [
+      "ICE"
+     ]
+    ],
+    "status": "VERIFIED"
+   },
+   "weeks_stored": 1069,
+   "latest": {
+    "Nonreportable": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Nonreportable",
+     "long": 3838.0,
+     "short": 1725.0,
+     "spread": null,
+     "open_interest": 52686.0,
+     "net": 2113.0,
+     "weekly_change": -46.0,
+     "net_pct_oi": 4.01,
+     "cot_index": 78.3,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Leveraged Funds": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Leveraged Funds",
+     "long": 18752.0,
+     "short": 20298.0,
+     "spread": 878.0,
+     "open_interest": 52686.0,
+     "net": -1546.0,
+     "weekly_change": -981.0,
+     "net_pct_oi": -2.93,
+     "cot_index": 45.1,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Asset Manager": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Asset Manager",
+     "long": 21793.0,
+     "short": 2239.0,
+     "spread": 959.0,
+     "open_interest": 52686.0,
+     "net": 19554.0,
+     "weekly_change": 1173.0,
+     "net_pct_oi": 37.11,
+     "cot_index": 91.9,
+     "window_weeks": 156,
+     "extreme": "HIGH"
+    },
+    "Other Reportables": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Other Reportables",
+     "long": 2184.0,
+     "short": 1477.0,
+     "spread": 0.0,
+     "open_interest": 52686.0,
+     "net": 707.0,
+     "weekly_change": 651.0,
+     "net_pct_oi": 1.34,
+     "cot_index": 70.2,
+     "window_weeks": 156,
+     "extreme": "MID"
+    },
+    "Dealer": {
+     "report_date": "2026-12-01",
+     "published_at": "2026-12-04T20:30+00:00",
+     "category": "Dealer",
+     "long": 4282.0,
+     "short": 25110.0,
+     "spread": 0.0,
+     "open_interest": 52686.0,
+     "net": -20828.0,
+     "weekly_change": -797.0,
+     "net_pct_oi": -39.53,
+     "cot_index": 14.0,
+     "window_weeks": 156,
+     "extreme": "MID"
+    }
+   },
+   "signal": {
+    "market": "DX",
+    "direction": "bullish",
+    "classification": "Extreme positioning",
+    "evidence_score": 70,
+    "cot_report_date": "2026-12-01",
+    "cot_published_at": "2026-12-04T20:30+00:00",
+    "market_timestamp": "2026-12-07",
+    "price_source": "weekly close (delayed/historical)",
+    "positioning_evidence": "Asset Manager net 19,554 (index 91.9); Leveraged Funds net -1,546 (index 45.1, wk chg -981)",
+    "technical_evidence": "trend up, weekly price chg -0.21",
+    "volume_evidence": "open interest 52,686",
+    "components": [
+     "+15 Asset Manager COT index 91.9 (historically high)",
+     "-5 Leveraged Funds net -981 this week",
+     "+10 price above its 10-week average"
+    ],
+    "conflicting_evidence": [
+     "-5 Leveraged Funds net -981 this week"
+    ],
+    "invalidation": "weekly close back below the 10-week average, or Leveraged Funds net turns down two weeks running"
+   }
+  }
+ },
+ "signals": [
+  {
+   "market": "GC",
+   "direction": "neutral",
+   "classification": "Extreme positioning",
+   "evidence_score": 50,
+   "cot_report_date": "2026-12-01",
+   "cot_published_at": "2026-12-04T20:30+00:00",
+   "market_timestamp": "2026-12-07",
+   "price_source": "weekly close (delayed/historical)",
+   "positioning_evidence": "Producer/Merchant net -545 (index 100.0); Managed Money net 92,294 (index 31.4, wk chg -9,117)",
+   "technical_evidence": "trend down, weekly price chg +0.00",
+   "volume_evidence": "open interest 349,733",
+   "components": [
+    "+15 Producer/Merchant COT index 100.0 (historically high)",
+    "-5 Managed Money net -9,117 this week",
+    "-10 price below its 10-week average"
+   ],
+   "conflicting_evidence": [
+    "none"
+   ],
+   "invalidation": "n/a"
+  },
+  {
+   "market": "SI",
+   "direction": "neutral",
+   "classification": "Extreme positioning",
+   "evidence_score": 50,
+   "cot_report_date": "2026-12-01",
+   "cot_published_at": "2026-12-04T20:30+00:00",
+   "market_timestamp": "2026-12-07",
+   "price_source": "weekly close (delayed/historical)",
+   "positioning_evidence": "Producer/Merchant net -11,214 (index 98.4); Managed Money net -1,137 (index 13.4, wk chg -222)",
+   "technical_evidence": "trend down, weekly price chg -0.49",
+   "volume_evidence": "open interest 107,794",
+   "components": [
+    "+15 Producer/Merchant COT index 98.4 (historically high)",
+    "-5 Managed Money net -222 this week",
+    "-10 price below its 10-week average"
+   ],
+   "conflicting_evidence": [
+    "none"
+   ],
+   "invalidation": "n/a"
+  },
+  {
+   "market": "CL",
+   "direction": "bullish",
+   "classification": "Bullish positioning divergence",
+   "evidence_score": 65,
+   "cot_report_date": "2026-12-01",
+   "cot_published_at": "2026-12-04T20:30+00:00",
+   "market_timestamp": "2026-12-07",
+   "price_source": "weekly close (delayed/historical)",
+   "positioning_evidence": "Producer/Merchant net 388,686 (index 96.9); Managed Money net 11,962 (index 17.2, wk chg 48)",
+   "technical_evidence": "trend down, weekly price chg -0.09",
+   "volume_evidence": "open interest 1,850,112",
+   "components": [
+    "+15 Producer/Merchant COT index 96.9 (historically high)",
+    "+5 Managed Money net +48 this week",
+    "-10 price below its 10-week average",
+    "+5 bullish divergence (positioning up, price down) (Managed Money)"
+   ],
+   "conflicting_evidence": [
+    "-10 price below its 10-week average"
+   ],
+   "invalidation": "weekly close back below the 10-week average, or Managed Money net turns down two weeks running"
+  },
+  {
+   "market": "ES",
+   "direction": "bearish",
+   "classification": "Momentum confirmation",
+   "evidence_score": 35,
+   "cot_report_date": "2026-12-01",
+   "cot_published_at": "2026-12-04T20:30+00:00",
+   "market_timestamp": "2026-12-07",
+   "price_source": "weekly close (delayed/historical)",
+   "positioning_evidence": "Asset Manager net 931,356 (index 41.2); Leveraged Funds net -248,360 (index 81.7, wk chg -15,923)",
+   "technical_evidence": "trend down, weekly price chg -24.75",
+   "volume_evidence": "open interest 2,093,279",
+   "components": [
+    "-5 Leveraged Funds net -15,923 this week",
+    "-10 price below its 10-week average"
+   ],
+   "conflicting_evidence": [
+    "none"
+   ],
+   "invalidation": "weekly close back above the 10-week average, or Leveraged Funds net turns up two weeks running"
+  },
+  {
+   "market": "NQ",
+   "direction": "bearish",
+   "classification": "Momentum confirmation",
+   "evidence_score": 35,
+   "cot_report_date": "2026-12-01",
+   "cot_published_at": "2026-12-04T20:30+00:00",
+   "market_timestamp": "2026-12-07",
+   "price_source": "weekly close (delayed/historical)",
+   "positioning_evidence": "Asset Manager net 82,414 (index 73.7); Leveraged Funds net -18,061 (index 66.6, wk chg -9,124)",
+   "technical_evidence": "trend down, weekly price chg -269.00",
+   "volume_evidence": "open interest 311,327",
+   "components": [
+    "-5 Leveraged Funds net -9,124 this week",
+    "-10 price below its 10-week average"
+   ],
+   "conflicting_evidence": [
+    "none"
+   ],
+   "invalidation": "weekly close back above the 10-week average, or Leveraged Funds net turns up two weeks running"
+  },
+  {
+   "market": "DX",
+   "direction": "bullish",
+   "classification": "Extreme positioning",
+   "evidence_score": 70,
+   "cot_report_date": "2026-12-01",
+   "cot_published_at": "2026-12-04T20:30+00:00",
+   "market_timestamp": "2026-12-07",
+   "price_source": "weekly close (delayed/historical)",
+   "positioning_evidence": "Asset Manager net 19,554 (index 91.9); Leveraged Funds net -1,546 (index 45.1, wk chg -981)",
+   "technical_evidence": "trend up, weekly price chg -0.21",
+   "volume_evidence": "open interest 52,686",
+   "components": [
+    "+15 Asset Manager COT index 91.9 (historically high)",
+    "-5 Leveraged Funds net -981 this week",
+    "+10 price above its 10-week average"
+   ],
+   "conflicting_evidence": [
+    "-5 Leveraged Funds net -981 this week"
+   ],
+   "invalidation": "weekly close back below the 10-week average, or Leveraged Funds net turns down two weeks running"
+  }
+ ]
+}
