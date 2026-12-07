@@ -8,10 +8,12 @@ on:
     - cron: "0 2 * * 1,4"     # 8:00 PM CT Sun + Wed watchlist -> #arcos-trading
     - cron: "10 23 * * 5"     # 5:10 CT Fri exec    -> #exec-meeting
     - cron: "37 0 * * 1"      # 6:37 PM CT Sun cio  -> #cio-cfo-sunday
+    - cron: "0 1 * * 1"       # 7:00 PM CT Sun architect -> #vision-room (Ollama writes the memo)
+    - cron: "0 12 * * 3"      # 6:00 AM CT Wed architect -> #vision-room
   workflow_dispatch:
     inputs:
       mode:
-        description: "brief · evening · watchlist · exec · cio"
+        description: "brief · evening · watchlist · exec · cio · architect"
         default: "brief"
 
 permissions:
@@ -37,6 +39,7 @@ jobs:
             "0 2 * * 1,4") MODE=watchlist ;;
             "10 23 * * 5") MODE=exec ;;
             "37 0 * * 1") MODE=cio ;;
+            "0 1 * * 1"|"0 12 * * 3") MODE=architect ;;
           esac
           python reports_job.py "$MODE"
         env:

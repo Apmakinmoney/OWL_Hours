@@ -402,7 +402,27 @@ def cio():
     return "cio-cfo-sunday", lines
 
 
-MODES = {"brief": brief, "evening": evening, "watchlist": watchlist, "exec": exec_meeting, "cio": cio}
+def architect():
+    """Numbers bundle for the Architect memo; the PC's Ollama writes the memo itself (Sun 7 PM + Wed 6 AM)."""
+    cl, _ = clock_line()
+    vl, _, _ = vol_line()
+    road = ""
+    try:
+        road = open(P("hq", "vision", "roadmap.md"), encoding="utf-8").read()[:900]
+    except Exception:
+        pass
+    dec = (load(P("hq", "vision", "decisions.json"), []) or [])
+    dec = dec if isinstance(dec, list) else dec.get("decisions", [])
+    waiting = [d.get("decision", "")[:90] for d in dec if d.get("status") == "awaiting CEO"][:5]
+    kind = "Sunday plan" if TODAY.weekday() == 6 else "Midweek check"
+    lines = [f"🏛️ The Architect · {kind} · {TODAY:%b %-d} (numbers)", cl, vl,
+             f"Week: SPY {f(chg('SPY', 5), 2, True)}% · QQQ {f(chg('QQQ', 5), 2, True)}% · GLD {f(chg('GLD', 5), 2, True)}% · TLT {f(chg('TLT', 5), 2, True)}% · UUP {f(chg('UUP', 5), 2, True)}%",
+             *buckets(), f"Days to the 2027-05-27 proof date: {(date(2027, 5, 27) - TODAY).days}",
+             "Decisions still waiting on you: " + (" | ".join(waiting) or "none"), "Roadmap (excerpt): " + road.replace("\n", " ")[:700], FOOT]
+    return "vision-room", lines
+
+
+MODES = {"brief": brief, "architect": architect, "evening": evening, "watchlist": watchlist, "exec": exec_meeting, "cio": cio}
 
 
 def is_trading_day(d):
@@ -436,5 +456,5 @@ def main(mode, dry=False):
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     if not a or a[0] not in MODES:
-        sys.exit("usage: python reports_job.py brief|evening|watchlist|exec|cio [--dry]")
+        sys.exit("usage: python reports_job.py brief|evening|watchlist|exec|cio|architect [--dry]")
     main(a[0], dry="--dry" in sys.argv)

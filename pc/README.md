@@ -18,6 +18,16 @@ If the PC is off, nothing breaks: the plain-number report still posts from GitHu
 
 You'll see lines like `AI take for brief-2026-12-08.json` and a 🧠 *The take* message in Discord after each report.
 
+## What it does (when the window is open)
+- 🧠 a short AI take under every robot report (brief, evening, watchlist, exec, CIO)
+- 🤖 "why we did / didn't trade" after the ARCOS robot stops (~12:50 CT), in #arcos-trading
+- 🦉 a daily-review draft with A/B/C picks after the 4:45 report, in #ceo-desk
+- 🏛️ the Architect memo (Sun 7 PM, Wed 6 AM), in #vision-room
+- answers to questions you type in Discord (within ~15 min)
+
+## Start by itself (one time)
+Double-click `pc\install_autostart.bat`. From then on the helper starts minimized ~1 minute after you log in.
+
 ## Later: when the repo goes private (`--robots` mode)
 
 Private repos get 2,000 free GitHub Actions minutes a month; the robots use more than that. Then the PC runs them:

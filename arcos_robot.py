@@ -890,6 +890,17 @@ class Robot:
             out.append("\n".join(self.msgs))
         if summary:
             out.append(summary)
+            top = {}
+            for x in log["signals"]:
+                for w in x.get("why_not", []):
+                    k = w.split(" (")[0]; top[k] = top.get(k, 0) + 1
+            passed = [f"{x['t']} {x['sym']} {x['side']} {x['setup']}" for x in log["signals"] if x.get("pass")]
+            detail = "\n".join([summary, "Blockers (count): " + "; ".join(f"{k} {v}" for k, v in sorted(top.items(), key=lambda i: -i[1])[:8]),
+                                 "Passed every robot rule: " + (", ".join(passed[:10]) or "none"),
+                                 "Paper exits today: " + "; ".join(f"{r['security']} {r['pnl_pct']:+.0f}% {r['exit_reason']}" for r in self.book["closed"] if r["closed"].startswith(self.today)) or "none"])
+            save(P("hq", "reports", f"robotday-{self.today}.json"), {"mode": "robotday", "date": self.today, "channel": "arcos-trading",
+                                                                   "asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                                                                   "text": detail, "ai_take": None})
         if out:
             os.makedirs(P("hq", "outbox"), exist_ok=True)
             fn = P("hq", "outbox", f"arcos-trading__{self.now():%Y%m%d-%H%M}-robot.md")
