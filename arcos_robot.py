@@ -825,7 +825,9 @@ class Robot:
         spy = bars1_by.get("SPY")
         stale = not spy or (now - spy[-1]["ts"]).total_seconds() > 180 or not self.vol_at \
             or (now - self.vol_at).total_seconds() > 900
-        if stale:
+        if stale and hm(now) < ENTRY_START:
+            stale = True          # before 8:45 stale data is expected: no notice, no entries anyway
+        elif stale:
             self.day["stale"] += 1
             if not self.last_stale:
                 self.last_stale = hm(now)
@@ -961,7 +963,9 @@ def run(once=False):
         n = ct_now()
         if rb.events or time.time() - last_push > 1800 or once:
             rb.persist(); last_push = time.time()
-        if once or hm(n) >= MANAGE_END:
+        if once:
+            return
+        if hm(n) >= MANAGE_END:
             break
         time.sleep(max(CHECK_MIN * 60 - (time.time() - t0), 5))
     rb.persist(rb.summary())
