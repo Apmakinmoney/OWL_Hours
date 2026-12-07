@@ -1,0 +1,48 @@
+name: ARCOS Robot (3-min rules engine, paper book + real-trade flags)
+
+on:
+  schedule:
+    # Several starts because GitHub drops/delays schedules. Winter CT = UTC-6. arcos_robot.py waits for 8:44:30 CT,
+    # runs to 12:50 CT, and reloads its book from the repo, so a later copy picks up where a dead one stopped.
+    # The concurrency group queues copies; a copy that starts after 12:50 CT exits right away.
+    - cron: "30 13 * * 1-5"
+    - cron: "55 13 * * 1-5"
+    - cron: "20 14 * * 1-5"
+    - cron: "50 14 * * 1-5"
+    - cron: "40 16 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run (normal) · once (one check now) · test-fire (wake the Claude executor with a harmless test)"
+        default: "run"
+
+permissions:
+  contents: write
+
+concurrency: { group: arcos-robot, cancel-in-progress: false }
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
+        with: { python-version: "3.12" }
+      - name: ARCOS robot
+        if: steps.ctl.outputs.off != '1'
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          case "$MODE" in
+            once) python arcos_robot.py --once ;;
+            test-fire) python arcos_robot.py --test-fire ;;
+            *) python arcos_robot.py ;;
+          esac
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          ROUTINE_FIRE_URL: ${{ secrets.ROUTINE_FIRE_URL }}
+          ROUTINE_FIRE_TOKEN: ${{ secrets.ROUTINE_FIRE_TOKEN }}
