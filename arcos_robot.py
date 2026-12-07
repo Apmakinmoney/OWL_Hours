@@ -651,6 +651,8 @@ class Robot:
                 "invalidation": f"{sym} closes two 5-min bars in a row {'below' if side == 'C' else 'above'} {ex['level']['price']:.2f}",
                 "why_now": f"{setup} at {ex['level']['kind']} {ex['level']['price']:.2f} ({ex['level']['distancePct']:.2f}% away), "
                            f"{'above' if side == 'C' else 'below'} VWAP {info['vwap']:.2f}, volume {info['volx']:.1f}x",
+                "news": next((f"{x.get('cause')}: {x.get('headline')}" for x in reversed(load(P("arcos", "news", f"{self.today}.json"), []) or [])
+                              if isinstance(x, dict) and sym in (x.get("tickers") or [])), "no headline (flow only)"),
                 "thesis_fit": ("supports" if (self.ctx["thesis"] == "bear") == (side == "P") else "against") if self.ctx["thesis"] else "none"}
         # ---- the robot's own paper book
         opened = None
@@ -697,7 +699,7 @@ class Robot:
                "entry": cand["est_ask"], "cost": round(cand["est_ask"] * 100 * qty, 2), "peak": cand["est_ask"],
                "floor": None, "tp": round(cand["est_ask"] * 1.5, 2), "stop": cand["stop"], "scaled": False,
                "level": cand["level"], "eyes": cand["eyes"], "vol": cand["vol"], "news": "not checked (robot)",
-               "flow": "unconfirmed (robot)", "thesis": {"why_now": cand["why_now"], "invalidation": cand["invalidation"],
+               "flow": "unconfirmed (robot)", "news_line": cand["news"], "thesis": {"why_now": cand["why_now"], "invalidation": cand["invalidation"],
                                                          "ceo_thesis": cand["thesis_fit"]}, "est": True}
         pos["opened_slot"] = hm(now)
         b["cash"] = round(b["cash"] - pos["cost"], 2)
@@ -734,7 +736,7 @@ class Robot:
              "expires": (now + timedelta(minutes=FLAG_TTL_MIN)).isoformat(timespec="seconds"), "type": "entry",
              "status": status, "note": note, **{k: cand[k] for k in ("sym", "side", "setup", "security", "strike",
              "expiration", "est_ask", "est_delta", "price", "level", "vwap", "volx", "eyes", "vol", "stop",
-             "invalidation", "why_now", "thesis_fit")},
+             "invalidation", "why_now", "thesis_fit", "news")},
              "claude_must_check": ["UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
                                    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
                                    "dealer gamma: no wall within 0.2% in the trade's direction",
