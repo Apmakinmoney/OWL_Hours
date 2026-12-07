@@ -2,6 +2,27 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.8",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Learn is the main ad",
+   "what": [
+    "Bright gold banner on the Clock (simple and full view): 'Learn to read the market', lesson count, progress bar, and a Start / Continue button that jumps straight into the next lesson.",
+    "Side menu: Learn carries a gold 'Start here' (or 'Continue') pill.",
+    "Bottom tab: a glowing dot on Learn until every lesson is done.",
+    "Fix (from 5.1.6): the simple view's 'What to watch' showed 'Calendar is updating' because of a missing helper; it lists the week's reports again."
+   ],
+   "why": "CEO: make Learn pop as the main advertisement.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.7",
    "date": "2026-12-07",
    "status": "shipped",

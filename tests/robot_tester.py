@@ -44,6 +44,8 @@ def run(page, url, mode, fails, notes):
             fails.append("customer: simple opening screen not showing")
         elif "Reading" in (page.locator("#sNow").text_content() or ""):
             fails.append("customer: 'Right now' sentence never filled in")
+        if "updating" in (page.locator("#sWatch").text_content() or ""):
+            fails.append("customer: 'What to watch' failed to load the calendar")
     tabs = page.locator("#tabbar button[data-tab]")
     n = tabs.count()
     if n < 5:
