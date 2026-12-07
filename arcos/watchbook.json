@@ -181,7 +181,7 @@
    "id": "W261201-7",
    "made": "2026-12-01",
    "forDate": "2026-12-02",
-   "status": "open",
+   "status": "closed",
    "sym": "AMD",
    "sector": "SEMI",
    "side": "long",
@@ -202,7 +202,10 @@
    "earnings": "2027-02-02",
    "fill": 453.92498779296875,
    "mark": 451.14,
-   "ret": -0.61
+   "ret": -6.37,
+   "exit": 425.0,
+   "exit_reason": "stop",
+   "win": false
   },
   {
    "id": "W261201-8",
@@ -228,8 +231,8 @@
    "option": null,
    "earnings": "2027-02-04",
    "fill": 89.0,
-   "mark": 102.46,
-   "ret": 15.12
+   "mark": 90.83,
+   "ret": 2.06
   },
   {
    "id": "W261202-1",
@@ -286,8 +289,8 @@
    "option": "UNH 12/11 362.5C (~0.45 delta), reference only",
    "earnings": "2027-01-26",
    "fill": 360.2650146484375,
-   "mark": 362.16,
-   "ret": 0.53
+   "mark": 358.6,
+   "ret": -0.46
   },
   {
    "id": "W261202-3",
@@ -323,7 +326,7 @@
    "id": "W261202-4",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "open",
+   "status": "closed",
    "sym": "PWR",
    "sector": "IND",
    "side": "long",
@@ -344,7 +347,10 @@
    "earnings": "2027-02-18",
    "fill": 687.469970703125,
    "mark": 654.85,
-   "ret": -4.74
+   "ret": -7.78,
+   "exit": 634.0,
+   "exit_reason": "stop",
+   "win": false
   },
   {
    "id": "W261202-5",
@@ -370,8 +376,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 270.61,
-   "ret": 2.12
+   "mark": 268.08,
+   "ret": 1.16
   },
   {
    "id": "W261202-6",
@@ -397,8 +403,8 @@
    "option": null,
    "earnings": "2027-03-02",
    "fill": 260.75,
-   "mark": 267.31,
-   "ret": 2.52
+   "mark": 245.47,
+   "ret": -5.86
   }
  ],
  "summary": {
@@ -417,12 +423,12 @@
    "expired": 0
   },
   "long": {
-   "closed": 1,
+   "closed": 3,
    "wins": 0,
-   "avgRet": -5.93,
-   "open": 5,
+   "avgRet": -6.69,
+   "open": 3,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-04T22:38:37+00:00"
+ "scoredAt": "2026-12-07T22:42:35+00:00"
 }

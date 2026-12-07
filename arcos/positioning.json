@@ -70,9 +70,9 @@
    "why": "Communication leadership; above 20d/200d, target 50d 668.8 then 680/700. Exit before earnings 2027-01-27. Also on 8 PM list",
    "fill": 636.52,
    "status": "open",
-   "mark": 625.7,
-   "ret": -1.7,
-   "vsSPY": -0.2
+   "mark": 650.6,
+   "ret": 2.21,
+   "vsSPY": 4.65
   },
   {
    "date": "2026-12-02",
@@ -92,9 +92,9 @@
    "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04",
    "fill": 258.15,
    "status": "open",
-   "mark": 254.52,
-   "ret": -1.41,
-   "vsSPY": 0.09
+   "mark": 255.26,
+   "ret": -1.12,
+   "vsSPY": 1.32
   },
   {
    "date": "2026-12-03",
@@ -164,9 +164,9 @@
    "why": "Utilities breadth 100%, money in; clock Night favors defensives. ETF, no earnings",
    "fill": 44.84,
    "status": "open",
-   "mark": 44.41,
-   "ret": -0.96,
-   "vsSPY": -0.96
+   "mark": 44.16,
+   "ret": -1.52,
+   "vsSPY": -0.57
   },
   {
    "date": "2026-12-03",
@@ -186,9 +186,9 @@
    "why": "Healthcare money in, accel 1.9x; above 50/200-day. ETF, no earnings",
    "fill": 184.87,
    "status": "open",
-   "mark": 185.38,
-   "ret": 0.28,
-   "vsSPY": 0.28
+   "mark": 185.34,
+   "ret": 0.25,
+   "vsSPY": 1.2
   },
   {
    "date": "2026-12-03",
@@ -208,9 +208,9 @@
    "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)",
    "fill": 1416.07,
    "status": "open",
-   "mark": 1424.07,
-   "ret": 0.56,
-   "vsSPY": 0.56
+   "mark": 1428.54,
+   "ret": 0.88,
+   "vsSPY": 1.83
   },
   {
    "date": "2026-12-03",
@@ -230,9 +230,9 @@
    "why": "Security spend tailwind from encryption warning; CYB 5d RS +6.2. Review on weekly close <235. Also on 8 PM list. Earnings 2027-03-02 (tentative)",
    "fill": 270.98,
    "status": "open",
-   "mark": 267.31,
-   "ret": -1.35,
-   "vsSPY": -1.35
+   "mark": 245.47,
+   "ret": -9.41,
+   "vsSPY": -8.46
   },
   {
    "date": "2026-12-07",
@@ -366,5 +366,5 @@
    "open": 3
   }
  },
- "scoredAt": "2026-12-04T22:38:38+00:00"
+ "scoredAt": "2026-12-07T22:42:36+00:00"
 }
