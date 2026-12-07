@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07T18:20:01+00:00",
+ "asOf": "2026-12-07T19:51:48+00:00",
  "detailDate": "2026-12-07",
  "featured": [
   "NVDA",
@@ -673,22 +673,22 @@
    ],
    "news": [
     {
-     "title": "Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks",
+     "title": "Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=dd8ed4dc895cf64b0c91b819a0afa6cf1ddcf9bbc60d54991a9b28b8e69a3091",
-     "t": "2026-12-07T15:40+00:00"
+     "url": "https://finnhub.io/api/news?id=f9d9d0438371ca2fc2be865d45c712f9b6fe699c7fc14e052fb1a71a6e9fd1c6",
+     "t": "2026-12-07T17:44+00:00"
     },
     {
-     "title": "Cathie Wood Sold $3.4 Million of Tesla and Bought SpaceX Days Before the Merger Fell Apart. Here\u2019s How That Trade Looks Now",
+     "title": "Tesla ends SpaceX merger talks",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=5cb945f2edd939c5e5bae4276c8d8de87bb4e20ecc6d50b60da1c0ed05e01542",
-     "t": "2026-12-07T15:40+00:00"
+     "url": "https://finnhub.io/api/news?id=08cb4e690470aad22a60372141b89cc056dc7a263d164ae8fd5994de88a35f57",
+     "t": "2026-12-07T17:09+00:00"
     },
     {
-     "title": "Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation",
+     "title": "Elon Musk\u2019s Tesla and SpaceX End Merger Talks as the Two Companies Fail to Agree on Key Terms",
      "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=89d65e0f194edc585b09647feac6525dd3d13beac06dbbd5cd1a85891e86ff0a",
-     "t": "2026-12-07T15:40+00:00"
+     "url": "https://finnhub.io/api/news?id=cf8d7fe389a3e5bdb07eac71905c2db608f8364b81fa5c3abf393bd24d67884b",
+     "t": "2026-12-07T17:06+00:00"
     }
    ]
   },
@@ -1355,6 +1355,12 @@
    ],
    "news": [
     {
+     "title": "Eli Lilly and Company declared a quarterly cash dividend and authorized a new share repurchase program",
+     "source": "Fintel",
+     "url": "https://finnhub.io/api/news?id=c1fbdd1e5d617e21f4d9c4bc99f502fb9f35867a2998b1a57129cdb01065713d",
+     "t": "2026-12-07T17:48+00:00"
+    },
+    {
      "title": "Lilly\u2019s retatrutide beats Zepbound in head-to-head trial",
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=56cffadda7eb85201e27678ae933353f3b2d803649ffae926021a9dd2617ec14",
@@ -1365,12 +1371,6 @@
      "source": "Yahoo",
      "url": "https://finnhub.io/api/news?id=f81340e6a987e723d517252ef40ddf28c667559c40748978cad2bcfa065a741f",
      "t": "2026-12-07T17:11+00:00"
-    },
-    {
-     "title": "Lilly\u2019s \u2018triple-G\u2019 obesity drug beats Zepbound in head-to-head trial",
-     "source": "Yahoo",
-     "url": "https://finnhub.io/api/news?id=f2bacffc740fb675d249bcf1c6a7cb4c28a11ab14ad5c5910c7eddae21ed2fe6",
-     "t": "2026-12-07T16:36+00:00"
     }
    ]
   },
@@ -11576,16 +11576,28 @@
  ],
  "mergers": [
   {
+   "title": "AnchorPoint Industries Completes Acquisition of Legacy Asbestos Liabilities from CIRCOR",
+   "source": "BusinessWire",
+   "url": "http://www.businesswire.com/news/home/20261207194854/en/AnchorPoint-Industries-Completes-Acquisition-of-Legacy-Asbestos-Liabilities-from-CIRCOR/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
+   "t": "2026-12-07T19:33+00:00"
+  },
+  {
+   "title": "Mattel gains on report Authentic Brands weighs partnering with Zuru in a deal",
+   "source": "SeekingAlpha",
+   "url": "https://seekingalpha.com/news/4680085-mattel-gains-on-report-authentic-brands-weighs-partnering-with-zuru-in-a-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+   "t": "2026-12-07T18:38+00:00"
+  },
+  {
+   "title": "Carlyle-backed Avenrock to buy Artis Exploration in deal reportedly valued at C$800M",
+   "source": "SeekingAlpha",
+   "url": "https://seekingalpha.com/news/4680077-carlyle-backed-avenrock-to-buy-artis-exploration-in-deal-reportedly-valued-at-c-800m?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
+   "t": "2026-12-07T18:10+00:00"
+  },
+  {
    "title": "Array extends spectrum monetization drive with $1.5B Verizon deal",
    "source": "SeekingAlpha",
    "url": "https://seekingalpha.com/news/4679960-array-extends-spectrum-monetization-drive-with-15b-verizon-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
    "t": "2026-12-07T14:32+00:00"
-  },
-  {
-   "title": "RWT Capital Acquires Canadian Sustainability Consultancy Delphi, Expanding Its Service Offerings and National Footprint",
-   "source": "BusinessWire",
-   "url": "http://www.businesswire.com/news/home/20261207939664/en/RWT-Capital-Acquires-Canadian-Sustainability-Consultancy-Delphi-Expanding-Its-Service-Offerings-and-National-Footprint/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-   "t": "2026-12-07T14:00+00:00"
   },
   {
    "title": "Boundless Bio to merge with Serapha, effect 1-for-30 reverse split",
@@ -11622,18 +11634,6 @@
    "source": "SeekingAlpha",
    "url": "https://seekingalpha.com/news/4679831-brighthouse-financial-scraps-41b-aquarian-deal?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
    "t": "2026-12-07T07:30+00:00"
-  },
-  {
-   "title": "Key deals this week: HSY, TRGP, SSNLF and more",
-   "source": "SeekingAlpha",
-   "url": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
-   "t": "2026-12-05T20:15+00:00"
-  },
-  {
-   "title": "Modexus jumps on report Samsung near $15B takeover",
-   "source": "SeekingAlpha",
-   "url": "https://seekingalpha.com/news/4679723-modexus-jumps-on-report-samsung-near-15b-takeover?utm_source=feed_news_m_a&utm_medium=referral&feed_item_type=news",
-   "t": "2026-12-04T21:17+00:00"
   }
  ],
  "warnings": []
