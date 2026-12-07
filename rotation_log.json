@@ -379,6 +379,22 @@
     "SEMI",
     "IND"
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "14:04",
+   "next": null,
+   "in": [
+    "COMM",
+    "DISC",
+    "FIN"
+   ],
+   "out": [
+    "CYB",
+    "SEMI",
+    "TECH"
+   ],
+   "compass": "COMM"
   }
  ],
  "summary": {
@@ -388,7 +404,10 @@
    "rate": 0.5,
    "avgEdge": 0.72,
    "inOutN": 4,
-   "inOutWins": 2
+   "inOutWins": 2,
+   "compassN": 0,
+   "compassWins": 0,
+   "compassEdge": null
   },
   "d5": {
    "n": 0,
@@ -397,6 +416,9 @@
    "avgEdge": null,
    "inOutN": 0,
    "inOutWins": 0,
+   "compassN": 0,
+   "compassWins": 0,
+   "compassEdge": null,
    "needleN": 0,
    "needleWins": 0
   },
