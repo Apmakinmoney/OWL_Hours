@@ -2,6 +2,25 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.12",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "App updates itself on the first open",
+   "what": [
+    "When a new version is published, the app checks on open and whenever you switch back to it, then reloads itself once so the new version shows right away.",
+    "No more closing and reopening twice. Your unlock for the session is kept through the reload."
+   ],
+   "why": "CEO: phone was stuck on an old version.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.11",
    "date": "2026-12-07",
    "status": "shipped",
