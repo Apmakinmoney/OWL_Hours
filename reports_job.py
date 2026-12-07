@@ -76,7 +76,8 @@ def last_price(sym):
         r = chart(sym, "1d", "1m", prepost=True)
         m = r["meta"]; closes = [c for c in r["indicators"]["quote"][0]["close"] if c is not None]
         px = closes[-1] if closes else m.get("regularMarketPrice")
-        return px, m.get("chartPreviousClose") or m.get("previousClose")
+        b = done_bars(sym)       # prior REGULAR close (chartPreviousClose with pre/post data can be two sessions back)
+        return px, (b[-1]["c"] if b else m.get("previousClose"))
     except Exception as e:
         print(f"quote {sym}: {e}", file=sys.stderr)
         return None, None
