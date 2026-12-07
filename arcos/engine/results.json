@@ -1,66 +1,66 @@
 {
- "asOf": "2026-12-03T13:27:47+00:00",
+ "asOf": "2026-12-07T21:27:29+00:00",
  "sample": {
   "from": "2026-02-24",
-  "to": "2026-12-02",
-  "days": 196
+  "to": "2026-12-07",
+  "days": 199
  },
  "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)",
- "live": "v1.4",
+ "live": "v1.7",
  "results": {
-  "v1.3": {
+  "v1.8": {
    "metrics": {
     "live": {
-     "trades": 337,
-     "win_rate": 43.3,
-     "avg_win_pct": 32.7,
-     "avg_loss_pct": -31.5,
-     "expectancy_pct": -3.73,
-     "expectancy_usd_per_100": -3.73,
-     "profit_factor": 0.79,
-     "sharpe_daily_ann": -2.26,
-     "max_dd_pct": -155.1,
-     "total_usd_per_100": -1256.6
+     "trades": 295,
+     "win_rate": 40.3,
+     "avg_win_pct": 40.5,
+     "avg_loss_pct": -37.5,
+     "expectancy_pct": -6.0,
+     "expectancy_usd_per_100": -6.0,
+     "profit_factor": 0.73,
+     "sharpe_daily_ann": -2.78,
+     "max_dd_pct": -189.0,
+     "total_usd_per_100": -1770.5
     },
     "candidate": {
-     "trades": 326,
-     "win_rate": 45.4,
-     "avg_win_pct": 31.7,
-     "avg_loss_pct": -31.6,
-     "expectancy_pct": -2.82,
-     "expectancy_usd_per_100": -2.82,
-     "profit_factor": 0.84,
-     "sharpe_daily_ann": -1.71,
-     "max_dd_pct": -122.8,
-     "total_usd_per_100": -919.6
+     "trades": 275,
+     "win_rate": 43.3,
+     "avg_win_pct": 41.3,
+     "avg_loss_pct": -36.6,
+     "expectancy_pct": -2.84,
+     "expectancy_usd_per_100": -2.84,
+     "profit_factor": 0.86,
+     "sharpe_daily_ann": -1.24,
+     "max_dd_pct": -119.0,
+     "total_usd_per_100": -781.8
     }
    },
    "validation": {
     "oos": {
-     "split": "2026-09-10",
+     "split": "2026-09-14",
      "live": {
-      "trades": 100,
-      "win_rate": 39.0,
-      "avg_win_pct": 30.9,
-      "avg_loss_pct": -31.5,
-      "expectancy_pct": -7.17,
-      "expectancy_usd_per_100": -7.17,
-      "profit_factor": 0.63,
-      "sharpe_daily_ann": -4.29,
-      "max_dd_pct": -76.7,
-      "total_usd_per_100": -716.8
+      "trades": 87,
+      "win_rate": 34.5,
+      "avg_win_pct": 40.2,
+      "avg_loss_pct": -32.5,
+      "expectancy_pct": -7.44,
+      "expectancy_usd_per_100": -7.44,
+      "profit_factor": 0.65,
+      "sharpe_daily_ann": -3.49,
+      "max_dd_pct": -69.6,
+      "total_usd_per_100": -647.5
      },
      "candidate": {
-      "trades": 95,
-      "win_rate": 46.3,
-      "avg_win_pct": 29.3,
-      "avg_loss_pct": -31.5,
-      "expectancy_pct": -3.38,
-      "expectancy_usd_per_100": -3.38,
-      "profit_factor": 0.8,
-      "sharpe_daily_ann": -1.98,
-      "max_dd_pct": -44.8,
-      "total_usd_per_100": -321.4
+      "trades": 78,
+      "win_rate": 35.9,
+      "avg_win_pct": 40.7,
+      "avg_loss_pct": -32.0,
+      "expectancy_pct": -5.89,
+      "expectancy_usd_per_100": -5.89,
+      "profit_factor": 0.71,
+      "sharpe_daily_ann": -2.61,
+      "max_dd_pct": -60.6,
+      "total_usd_per_100": -459.1
      },
      "pass": true
     },
@@ -69,46 +69,46 @@
       {
        "from": "2026-02-24",
        "to": "2026-04-20",
-       "live_exp": 3.59,
-       "cand_exp": 2.77,
-       "beat": false
+       "live_exp": 0.76,
+       "cand_exp": 1.05,
+       "beat": true
       },
       {
        "from": "2026-04-21",
        "to": "2026-06-15",
-       "live_exp": -8.1,
-       "cand_exp": -6.19,
+       "live_exp": -9.51,
+       "cand_exp": -0.71,
        "beat": true
       },
       {
        "from": "2026-06-16",
        "to": "2026-08-11",
-       "live_exp": -1.1,
-       "cand_exp": -3.24,
-       "beat": false
+       "live_exp": -3.42,
+       "cand_exp": -0.64,
+       "beat": true
       },
       {
        "from": "2026-08-12",
        "to": "2026-10-06",
-       "live_exp": -6.15,
-       "cand_exp": -4.48,
-       "beat": true
+       "live_exp": -11.34,
+       "cand_exp": -13.27,
+       "beat": false
       },
       {
        "from": "2026-10-07",
-       "to": "2026-12-02",
-       "live_exp": -6.6,
-       "cand_exp": -2.92,
+       "to": "2026-12-07",
+       "live_exp": -6.38,
+       "cand_exp": -0.86,
        "beat": true
       }
      ],
-     "candidate_wins": 3,
+     "candidate_wins": 4,
      "pass": true
     },
     "monte_carlo": {
      "shuffles": 1000,
-     "live_dd_p5": -180.3,
-     "cand_dd_p5": -153.9,
+     "live_dd_p5": -229.7,
+     "cand_dd_p5": -157.3,
      "pass": true
     }
    },
@@ -124,7 +124,7 @@
    "passes_all": true,
    "verdict": "PASS",
    "change": {
-    "orb_mode": "retest"
+    "pd_mode": "retest"
    }
   }
  },
@@ -132,78 +132,39 @@
   {
    "sym": "QQQ",
    "kind": "P",
-   "K": 632,
-   "entry_hm": "09:30",
-   "exit_hm": "09:35",
-   "cost": 1.515,
-   "exit": 1.05,
-   "ret_pct": -30.68,
-   "reason": "stop",
-   "date": "2026-11-24",
-   "trigger": "orb"
-  },
-  {
-   "sym": "QQQ",
-   "kind": "P",
-   "K": 630,
-   "entry_hm": "09:45",
-   "exit_hm": "09:50",
-   "cost": 1.535,
-   "exit": 1.064,
-   "ret_pct": -30.67,
-   "reason": "stop",
-   "date": "2026-11-24",
-   "trigger": "orb"
-  },
-  {
-   "sym": "QQQ",
-   "kind": "P",
    "K": 608,
    "entry_hm": "08:50",
    "exit_hm": "08:55",
    "cost": 1.827,
-   "exit": 1.268,
-   "ret_pct": -30.56,
+   "exit": 0.796,
+   "ret_pct": -56.44,
    "reason": "stop",
    "date": "2026-11-25",
    "trigger": "pdl"
-  },
-  {
-   "sym": "SPY",
-   "kind": "C",
-   "K": 706,
-   "entry_hm": "09:05",
-   "exit_hm": "09:10",
-   "cost": 1.524,
-   "exit": 1.056,
-   "ret_pct": -30.68,
-   "reason": "stop",
-   "date": "2026-11-25",
-   "trigger": "orb"
   },
   {
    "sym": "QQQ",
    "kind": "C",
    "K": 659,
    "entry_hm": "09:40",
-   "exit_hm": "10:00",
+   "exit_hm": "10:05",
    "cost": 1.755,
-   "exit": 1.921,
-   "ret_pct": 9.41,
-   "reason": "trail",
+   "exit": 1.745,
+   "ret_pct": -0.59,
+   "reason": "floor",
    "date": "2026-11-30",
    "trigger": "vwap_reclaim"
   },
   {
-   "sym": "SPY",
+   "sym": "QQQ",
    "kind": "P",
-   "K": 729,
-   "entry_hm": "10:05",
-   "exit_hm": "10:15",
-   "cost": 1.342,
-   "exit": 0.929,
-   "ret_pct": -30.77,
-   "reason": "stop",
+   "K": 654,
+   "entry_hm": "10:30",
+   "exit_hm": "10:50",
+   "cost": 1.643,
+   "exit": 1.633,
+   "ret_pct": -0.63,
+   "reason": "floor",
    "date": "2026-11-30",
    "trigger": "vwap_reject"
   },
@@ -214,11 +175,11 @@
    "entry_hm": "08:50",
    "exit_hm": "09:05",
    "cost": 1.763,
-   "exit": 1.929,
-   "ret_pct": 9.42,
-   "reason": "trail",
+   "exit": 2.017,
+   "ret_pct": 14.42,
+   "reason": "floor",
    "date": "2026-12-01",
-   "trigger": "orb"
+   "trigger": "pdh"
   },
   {
    "sym": "SPY",
@@ -227,9 +188,9 @@
    "entry_hm": "09:10",
    "exit_hm": "09:20",
    "cost": 1.439,
-   "exit": 1.573,
-   "ret_pct": 9.28,
-   "reason": "trail",
+   "exit": 1.645,
+   "ret_pct": 14.28,
+   "reason": "floor",
    "date": "2026-12-01",
    "trigger": "vwap_reject"
   },
@@ -238,26 +199,65 @@
    "kind": "C",
    "K": 671,
    "entry_hm": "08:50",
-   "exit_hm": "09:00",
+   "exit_hm": "09:05",
    "cost": 1.376,
-   "exit": 0.953,
-   "ret_pct": -30.75,
-   "reason": "stop",
+   "exit": 1.366,
+   "ret_pct": -0.75,
+   "reason": "floor",
    "date": "2026-12-02",
-   "trigger": "orb"
+   "trigger": "vwap_reclaim"
   },
   {
    "sym": "QQQ",
    "kind": "P",
-   "K": 660,
-   "entry_hm": "09:25",
-   "exit_hm": "09:35",
-   "cost": 1.39,
-   "exit": 0.963,
-   "ret_pct": -30.74,
+   "K": 661,
+   "entry_hm": "09:30",
+   "exit_hm": "09:40",
+   "cost": 1.505,
+   "exit": 0.893,
+   "ret_pct": -40.68,
    "reason": "stop",
    "date": "2026-12-02",
-   "trigger": "orb"
+   "trigger": "orb_retest"
+  },
+  {
+   "sym": "SPY",
+   "kind": "C",
+   "K": 737,
+   "entry_hm": "09:05",
+   "exit_hm": "09:25",
+   "cost": 1.17,
+   "exit": 1.16,
+   "ret_pct": -0.88,
+   "reason": "floor",
+   "date": "2026-12-03",
+   "trigger": "orb_retest"
+  },
+  {
+   "sym": "QQQ",
+   "kind": "C",
+   "K": 672,
+   "entry_hm": "09:35",
+   "exit_hm": "09:40",
+   "cost": 1.227,
+   "exit": 0.525,
+   "ret_pct": -57.27,
+   "reason": "stop",
+   "date": "2026-12-03",
+   "trigger": "pdh"
+  },
+  {
+   "sym": "QQQ",
+   "kind": "P",
+   "K": 655,
+   "entry_hm": "08:50",
+   "exit_hm": "08:55",
+   "cost": 1.092,
+   "exit": 0.241,
+   "ret_pct": -77.89,
+   "reason": "stop",
+   "date": "2026-12-04",
+   "trigger": "pdl"
   }
  ]
 }

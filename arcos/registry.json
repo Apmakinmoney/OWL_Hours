@@ -352,7 +352,7 @@
     "take_profit_order": "limit sell at +50% placed right after the fill",
     "entry_orders": "limit only (never market to get in): limit at the mid, at most ONE reprice, never more than 5% above the first limit, then cancel",
     "contracts_spy_qqq": "0DTE and 1DTE both allowed; faster, more frequent trades within the rules",
-    "real_small_account": "If 25% of \u2022\u20227123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
+    "real_small_account": "If 25% of ••7123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
     "event_mornings": {
      "applies": "jobs report and CPI days",
      "trade_from_ct": "08:45",
@@ -466,7 +466,7 @@
     "take_profit_order": "limit sell at +50% placed right after the fill",
     "entry_orders": "limit only (never market to get in): limit at the mid, at most ONE reprice, never more than 5% above the first limit, then cancel",
     "contracts_spy_qqq": "0DTE and 1DTE both allowed; faster, more frequent trades within the rules",
-    "real_small_account": "If 25% of \u2022\u20227123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
+    "real_small_account": "If 25% of ••7123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
     "event_mornings": {
      "applies": "jobs report and CPI days",
      "trade_from_ct": "08:45",
@@ -586,7 +586,7 @@
     "take_profit_order": "limit sell at +50% placed right after the fill",
     "entry_orders": "limit only (never market to get in): limit at the mid, at most ONE reprice, never more than 5% above the first limit, then cancel",
     "contracts_spy_qqq": "0DTE and 1DTE both allowed; faster, more frequent trades within the rules",
-    "real_small_account": "If 25% of \u2022\u20227123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
+    "real_small_account": "If 25% of ••7123 can't buy one qualifying contract, ARCOS may buy ONE contract that costs no more than the account's settled cash (CEO Dec 3 2026: 'it's at 100 now so you can trade')",
     "event_mornings": {
      "applies": "jobs report and CPI days",
      "trade_from_ct": "08:45",
@@ -701,7 +701,7 @@
     },
     "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)"
    },
-   "notes": "Shadow-traded by every ARCOS run and the 12:50 close-out: same entries as live, exit at +35% instead of +30%. Compare live vs v1.2 on the same trades after gates.paper_days; Adam brings the result to the CEO to approve or deny. | Engine 2026-12-02: backtest (197 days, BS-priced proxy) passes all gates vs live: exp -5.12% vs -5.69%/trade, PF 0.75 vs 0.72, OOS \u2705 WF 4/5 \u2705 MC \u2705. Edge is small (+0.6 pt/trade) and both are negative in absolute terms on the price-only proxy. Real tell from today: paper P002 peaked 1.805 (+43%), so +35% (1.70) would have filled: +$44 vs +$38. Superseded Dec 2 2026: CEO moved live TP to +50% in v1.4, so the +35% test no longer applies."
+   "notes": "Shadow-traded by every ARCOS run and the 12:50 close-out: same entries as live, exit at +35% instead of +30%. Compare live vs v1.2 on the same trades after gates.paper_days; Adam brings the result to the CEO to approve or deny. | Engine 2026-12-02: backtest (197 days, BS-priced proxy) passes all gates vs live: exp -5.12% vs -5.69%/trade, PF 0.75 vs 0.72, OOS ✅ WF 4/5 ✅ MC ✅. Edge is small (+0.6 pt/trade) and both are negative in absolute terms on the price-only proxy. Real tell from today: paper P002 peaked 1.805 (+43%), so +35% (1.70) would have filled: +$44 vs +$38. Superseded Dec 2 2026: CEO moved live TP to +50% in v1.4, so the +35% test no longer applies."
   },
   {
    "id": "v1.3",
@@ -742,6 +742,130 @@
    "notes": "CEO picked A (review 12/02 #1). Re-run vs v1.4 on Dec 3 2026: PASS on every gate (expectancy -3.73% -> -2.82%, PF 0.79 -> 0.84, max DD -155% -> -123%). Shadow-traded on paper from Dec 3; needs 30 paper trades.",
    "paper_trades_done": 0,
    "promoted": "2026-12-03 to v1.6 (CEO)"
+  },
+  {
+   "id": "v1.8",
+   "parent": "v1.7",
+   "change": "Prior-day high/low entries only on a retest (break first, then a 5-min bar within 30 min tags the PDH/PDL and closes back beyond it); never on the first break",
+   "hypothesis": "PDH/PDL first-break entries are the worst trigger in the v1.7 proxy (72 trades, win ~31%, exp -16%/trade; weak in both halves: in-sample -20%, hold-out -10.5%) and match the Dec 3 QQQ PDH call / Dec 4 QQQ PDL put sim stop-outs. Applying the same retest rule that fixed ORB (v1.3) should cut failed-break stop-outs.",
+   "status": "paper",
+   "source": "Quant lab (Felix/Noor), Dec 7 2026",
+   "metrics": {
+    "live": {
+     "trades": 295,
+     "win_rate": 40.3,
+     "avg_win_pct": 40.5,
+     "avg_loss_pct": -37.5,
+     "expectancy_pct": -6.0,
+     "expectancy_usd_per_100": -6.0,
+     "profit_factor": 0.73,
+     "sharpe_daily_ann": -2.78,
+     "max_dd_pct": -189.0,
+     "total_usd_per_100": -1770.5
+    },
+    "candidate": {
+     "trades": 275,
+     "win_rate": 43.3,
+     "avg_win_pct": 41.3,
+     "avg_loss_pct": -36.6,
+     "expectancy_pct": -2.84,
+     "expectancy_usd_per_100": -2.84,
+     "profit_factor": 0.86,
+     "sharpe_daily_ann": -1.24,
+     "max_dd_pct": -119.0,
+     "total_usd_per_100": -781.8
+    }
+   },
+   "validation": {
+    "oos": {
+     "split": "2026-09-14",
+     "live": {
+      "trades": 87,
+      "win_rate": 34.5,
+      "avg_win_pct": 40.2,
+      "avg_loss_pct": -32.5,
+      "expectancy_pct": -7.44,
+      "expectancy_usd_per_100": -7.44,
+      "profit_factor": 0.65,
+      "sharpe_daily_ann": -3.49,
+      "max_dd_pct": -69.6,
+      "total_usd_per_100": -647.5
+     },
+     "candidate": {
+      "trades": 78,
+      "win_rate": 35.9,
+      "avg_win_pct": 40.7,
+      "avg_loss_pct": -32.0,
+      "expectancy_pct": -5.89,
+      "expectancy_usd_per_100": -5.89,
+      "profit_factor": 0.71,
+      "sharpe_daily_ann": -2.61,
+      "max_dd_pct": -60.6,
+      "total_usd_per_100": -459.1
+     },
+     "pass": true
+    },
+    "walk_forward": {
+     "windows": 5,
+     "candidate_wins": 4,
+     "rows": [
+      {
+       "from": "2026-02-24",
+       "to": "2026-04-20",
+       "live_exp": 0.76,
+       "cand_exp": 1.05,
+       "beat": true
+      },
+      {
+       "from": "2026-04-21",
+       "to": "2026-06-15",
+       "live_exp": -9.51,
+       "cand_exp": -0.71,
+       "beat": true
+      },
+      {
+       "from": "2026-06-16",
+       "to": "2026-08-11",
+       "live_exp": -3.42,
+       "cand_exp": -0.64,
+       "beat": true
+      },
+      {
+       "from": "2026-08-12",
+       "to": "2026-10-06",
+       "live_exp": -11.34,
+       "cand_exp": -13.27,
+       "beat": false
+      },
+      {
+       "from": "2026-10-07",
+       "to": "2026-12-07",
+       "live_exp": -6.38,
+       "cand_exp": -0.86,
+       "beat": true
+      }
+     ],
+     "pass": true
+    },
+    "monte_carlo": {
+     "shuffles": 1000,
+     "live_dd_p5": -229.7,
+     "cand_dd_p5": -157.3,
+     "pass": true
+    },
+    "gates_all_pass": true,
+    "run": "2026-12-07",
+    "sample": {
+     "from": "2026-02-24",
+     "to": "2026-12-07",
+     "days": 199
+    },
+    "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)"
+   },
+   "paper_start": "2026-12-08",
+   "paper_days_done": 0,
+   "paper_trades_done": 0,
+   "notes": "PASS on every backtest gate vs live v1.7 (exp -6.0% -> -2.8%, PF 0.73 -> 0.86, max DD -189 -> -119 pts, OOS exp -7.4 -> -5.9, WF 4/5, MC p5 DD -230 -> -157). Both versions are still NEGATIVE expectancy in the price-only proxy (no flow/Owl/thesis filters modelled). Tara: hypothesis was picked after seeing the full-sample trigger table (selection risk); mitigated because the weakness holds in both the first 70% and the hold-out. PDH/PDL retest trades are few (21), so paper must confirm. Shadow-traded from Dec 8; needs 10 trading days AND 30 paper trades."
   }
  ],
  "gates": {
@@ -761,9 +885,26 @@
   "paper_rule": "A candidate needs at least 30 paper trades (and gates.paper_days trading days) before it can be ready-for-CEO (CEO Dec 2 2026). No rule freeze."
  },
  "engine": {
-  "last_run": "2026-12-02",
+  "last_run": "2026-12-07",
   "code": "arcos/engine/backtest.py",
   "results": "arcos/engine/results.json",
-  "data": "arcos/data/ (SPY/QQQ 5-min since 2026-02-23 + daily)"
+  "data": "arcos/data/ (SPY/QQQ 5-min since 2026-02-23 + daily, through 2026-12-07)",
+  "live_baseline": {
+   "version": "v1.7",
+   "run": "2026-12-07",
+   "metrics": {
+    "trades": 295,
+    "win_rate": 40.3,
+    "avg_win_pct": 40.5,
+    "avg_loss_pct": -37.5,
+    "expectancy_pct": -6.0,
+    "expectancy_usd_per_100": -6.0,
+    "profit_factor": 0.73,
+    "sharpe_daily_ann": -2.78,
+    "max_dd_pct": -189.0,
+    "total_usd_per_100": -1770.5
+   },
+   "note": "backtest LIVE now models v1.7: TP +50, stop -40 (gap through -50 = market), floors +20->BE / +35->+15, green 0DTE out at 12:00, retest-only ORB, -20% stop after a +50% winner"
+  }
  }
 }

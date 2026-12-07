@@ -4,5 +4,7 @@ One file per trading day: `YYYY-MM-DD.json` with the candidate in "paper" (see r
 each live entry ARCOS took and what the candidate would have done on the same trade.
 No orders are ever placed from here.
 
-Current paper candidate: **v1.2** (take profit +35% vs live +30%), paper_start 2026-12-03, 10 trading days.
-Queued: **v1.3** (retest-only ORB entries) passed backtest gates on 2026-12-02; waits for the paper slot.
+Current paper candidate: **v1.8** (prior-day high/low entries on a retest only; parent live v1.7), paper_start 2026-12-08.
+Needs 10 trading days AND 30 paper trades before it can be ready-for-CEO.
+Shadow rule: whenever a live book takes a PDH/PDL first-break entry, log what v1.8 would do (wait for a 5-min bar within 30 min that tags the level and closes back beyond it, else no trade).
+History: v1.2 (TP +35%) superseded; v1.3 (retest-only ORB) promoted to live in v1.6 by the CEO on Dec 3.

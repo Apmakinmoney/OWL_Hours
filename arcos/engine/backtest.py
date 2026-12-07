@@ -32,10 +32,15 @@ TICK = 0.01
 FOMC_2026 = {"2026-01-28", "2026-03-18", "2026-04-29", "2026-06-17",
              "2026-07-29", "2026-09-16", "2026-10-28", "2026-12-09"}
 
-LIVE = {  # v1.4 (registry params that are price-testable; CEO Dec 2 2026: +50/-30, entries from 8:45)
-    "id": "v1.4", "tp": 50, "stop": -30, "trail_trigger": 20, "trail_floor": 10,
+LIVE = {  # v1.7 (live since 2026-12-03, CEO). Price-testable params from registry.versions["v1.7"].
+    # TP +50 (limit); stop ladder: -35 arms a -40 stop order, gap through -50 = market out;
+    # floor ladder +20 -> breakeven, +35 -> +15; green 0DTE sold at 12:00; 12:50 close-out;
+    # ORB = retest only (v1.3 promoted); after a +50% winner later trades that day use a -20% stop.
+    "id": "v1.7", "tp": 50, "stop": -40, "emergency": -50,
+    "floors": [(20, 0), (35, 15)], "noon_green": "12:00",
+    "after_big_win_stop": -20,
     "entry_start": "08:45", "entry_end": "12:00", "force_close": "12:50",
-    "max_trades": 2, "day_stop": -50, "or_minutes": 15, "orb_mode": "break",
+    "max_trades": 2, "day_stop": -50, "or_minutes": 15, "orb_mode": "retest",
     "delta": 0.35,
 }
 
@@ -44,8 +49,8 @@ def variant(**kw):
     v = dict(LIVE); v.update(kw); return v
 
 
-CANDIDATES = {
-    "v1.3": variant(id="v1.3", orb_mode="retest"),
+CANDIDATES = {   # one change per candidate vs LIVE
+    "v1.8": variant(id="v1.8", pd_mode="retest"),   # Dec 7 2026: prior-day high/low entries on a retest only
 }
 
 
@@ -162,8 +167,21 @@ def day_signals(bars, prev, cfg):
                 if i > i0 and i - i0 <= 6 and b["h"] >= orl * (1 - band) and c < orl:
                     cands.append(("P", "orb_retest")); pending["orl"] = ("done", 10**9)
         # prior-day high/low break
-        if crossed_up(pdh): cands.append(("C", "pdh"))
-        if crossed_dn(pdl): cands.append(("P", "pdl"))
+        if cfg.get("pd_mode", "break") == "break":
+            if crossed_up(pdh): cands.append(("C", "pdh"))
+            if crossed_dn(pdl): cands.append(("P", "pdl"))
+        else:  # retest (v1.8 candidate): break first, then a bar within 30 min tags the level and closes back beyond it
+            if crossed_up(pdh) and "pdh" not in pending: pending["pdh"] = ("C", i)
+            if crossed_dn(pdl) and "pdl" not in pending: pending["pdl"] = ("P", i)
+            band = 0.0005
+            if "pdh" in pending:
+                k, i0 = pending["pdh"]
+                if i > i0 and i - i0 <= 6 and b["l"] <= pdh * (1 + band) and c > pdh:
+                    cands.append(("C", "pdh_retest")); pending["pdh"] = ("done", 10**9)
+            if "pdl" in pending:
+                k, i0 = pending["pdl"]
+                if i > i0 and i - i0 <= 6 and b["h"] >= pdl * (1 - band) and c < pdl:
+                    cands.append(("P", "pdl_retest")); pending["pdl"] = ("done", 10**9)
         # VWAP reclaim / reject
         if c > vw and pc <= pvw: cands.append(("C", "vwap_reclaim"))
         if c < vw and pc >= pvw: cands.append(("P", "vwap_reject"))
@@ -176,18 +194,19 @@ def day_signals(bars, prev, cfg):
 
 
 # ---------------------------------------------------------------- simulation
-def sim_trade(bars, i_sig, kind, sym, iv, cfg):
+def sim_trade(bars, i_sig, kind, sym, iv, cfg, stop_pct=None):
     e = bars[i_sig + 1]
     hm0 = e["hm"]; S0 = e["o"]; T0 = t_years(hm0)
     K = pick_strike(S0, T0, iv, kind, cfg["delta"])
     mark0, _ = bs(S0, K, T0, iv, kind)
     half = SPREAD[sym] / 2
     cost = mark0 + half + FEE
+    stop_pct = cfg["stop"] if stop_pct is None else stop_pct
     tp_px = cost * (1 + cfg["tp"] / 100)
-    st_px = cost * (1 + cfg["stop"] / 100)
-    trail_arm = cost * (1 + cfg["trail_trigger"] / 100)
-    floor_px = cost * (1 + cfg["trail_floor"] / 100)
-    armed = False
+    st_px = cost * (1 + stop_pct / 100)
+    emerg_px = cost * (1 + cfg.get("emergency", stop_pct) / 100)
+    floors = cfg.get("floors") or [(cfg.get("trail_trigger", 20), cfg.get("trail_floor", 10))]
+    floor_px = None
     exit_px = None; reason = None; exit_hm = None
     for j in range(i_sig + 1, len(bars)):
         b = bars[j]
@@ -199,24 +218,30 @@ def sim_trade(bars, i_sig, kind, sym, iv, cfg):
         if j == i_sig + 1:  # entry bar: only path after the open; be conservative
             fav = max(min(fav, bs(b["c"], K, T, iv, kind)[0]), 0)
         bid_fav = fav - half; bid_adv = adv - half
-        stop_now = floor_px if armed else st_px
+        stop_now = floor_px if floor_px is not None else st_px
         if bid_adv <= stop_now:   # adverse first (conservative)
-            exit_px = stop_now - TICK; reason = "trail" if armed else "stop"; exit_hm = end_hm; break
+            px = stop_now - TICK
+            if floor_px is None and bid_adv < emerg_px:   # traded through -50: market out at the bar's worst bid
+                px = max(bid_adv, 0.0)
+            exit_px = px; reason = "floor" if floor_px is not None else "stop"; exit_hm = end_hm; break
         if bid_fav >= tp_px:
             exit_px = tp_px; reason = "tp"; exit_hm = end_hm; break
-        if bid_fav >= trail_arm:
-            armed = True
+        for trig, fl in floors:   # floor ladder (checked on the bar's best bid)
+            if bid_fav >= cost * (1 + trig / 100):
+                fp = cost * (1 + fl / 100)
+                floor_px = fp if floor_px is None else max(floor_px, fp)
+        bid_c = bs(b["c"], K, T, iv, kind)[0] - half
+        if cfg.get("noon_green") and end_hm >= cfg["noon_green"] and bid_c > cost:
+            exit_px = bid_c; reason = "noon_green"; exit_hm = end_hm; break
         if end_hm >= cfg["force_close"]:
-            m, _ = bs(b["c"], K, T, iv, kind)
-            exit_px = max(m - half, 0.0); reason = "time"; exit_hm = end_hm; break
+            exit_px = max(bid_c, 0.0); reason = "time"; exit_hm = end_hm; break
     if exit_px is None:
         b = bars[-1]; m, _ = bs(b["c"], K, t_years("15:00"), iv, kind)
         exit_px = max(m - half, 0.0); reason = "eod"; exit_hm = "15:00"
     proceeds = max(exit_px - FEE, 0.0)
     return {"sym": sym, "kind": kind, "K": K, "entry_hm": hm0, "exit_hm": exit_hm,
             "cost": round(cost, 3), "exit": round(proceeds, 3),
-            "ret_pct": round((proceeds / cost - 1) * 100, 2), "reason": reason,
-            "exit_index": j if exit_px is not None else len(bars) - 1}
+            "ret_pct": round((proceeds / cost - 1) * 100, 2), "reason": reason}
 
 
 IV_CAL = 0.58  # calibrated: implied vol of real Dec 2 fills (SPY 735P 0.81, QQQ 663P 1.26) / 5-day intraday RV
@@ -256,7 +281,7 @@ def run(cfg, intraday, daily, dates):
             for (i, kind, trig) in day_signals(bars, prev, cfg):
                 day_cands.append((bars[i]["hm"], sym, i, kind, trig))
         day_cands.sort()
-        n = 0; day_ret = 0.0; busy_until = "00:00"
+        n = 0; day_ret = 0.0; busy_until = "00:00"; big_win = False
         for hm, sym, i, kind, trig in day_cands:
             if n >= cfg["max_trades"] or day_ret <= cfg["day_stop"]:
                 break
@@ -264,10 +289,11 @@ def run(cfg, intraday, daily, dates):
                 continue
             bars = intraday[sym][d]
             iv = realized_iv(intraday[sym], d)
-            t = sim_trade(bars, i, kind, sym, iv, cfg)
+            sp = cfg["after_big_win_stop"] if (cfg.get("after_big_win_stop") and big_win) else None
+            t = sim_trade(bars, i, kind, sym, iv, cfg, sp)
             t.update({"date": d, "trigger": trig})
-            t.pop("exit_index", None)
             trades.append(t); n += 1; day_ret += t["ret_pct"]
+            big_win = big_win or t["ret_pct"] >= 50
             busy_until = t["exit_hm"]
     return trades
 
