@@ -258,6 +258,15 @@ def context(today):
         stance = th.get("stance", "").upper()
         thesis = "bear" if "BEAR" in stance else "bull" if "BULL" in stance else None
     rot = load(P("rotation.json"), {})
+    clarity, lean = (rot.get("live") or {}).get("clarity"), (rot.get("live") or {}).get("word")
+    try:   # the rule names the OWL CLOCK clarity (clockmath on latest.json); the rotation map is only a fallback
+        sys.path.insert(0, ROOT)
+        import clockmath as cm
+        _, m = cm.from_latest(load(P("latest.json"), {}))
+        ang, clarity = cm.needle(m)
+        lean = cm.phase(ang)[0] if ang is not None else lean
+    except Exception:
+        pass
     uni = load(P("arcos", "universe.json"), {})
     acct = load(P("arcos", "account.json"), {})
     return {
@@ -266,8 +275,8 @@ def context(today):
         "releases": [r for r in releases if r],
         "earnings": earnings,
         "thesis": thesis,
-        "clarity": (rot.get("live") or {}).get("clarity"),
-        "lean": (rot.get("live") or {}).get("word"),
+        "clarity": clarity,
+        "lean": lean,
         "core": [s for s in uni.get("core", []) if s not in NEVER],
         "real_cash": acct.get("cash"),
         "control": load(P("control.json"), {}),
