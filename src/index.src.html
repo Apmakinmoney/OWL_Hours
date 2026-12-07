@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.15";
+window.OWL_VERSION="5.1.16";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -107,6 +107,13 @@ body[data-mode="customer"] .drift,body[data-mode="customer"] #readCard{display:n
 .wpHd{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}.wpHd b{font:650 16px var(--serif)}.wpHd span{font-size:12.5px;color:var(--brass);font-weight:600}
 .wpRow{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.wpC{background:rgba(127,140,180,.1);border-radius:10px;padding:7px 4px;text-align:center}
 .wpC b{display:block;font:800 12px ui-monospace,SFMono-Regular,Menlo,monospace}.wpC span{font-size:12px;font-weight:600}.wpC .up{color:var(--up)}.wpC .dn{color:var(--down)}
+/* 5.1.16 Gold Compass card */
+.rotCompass{border:1px solid #ffd27a66;background:linear-gradient(135deg,rgba(255,210,122,.14),rgba(255,210,122,.03));border-radius:14px;padding:12px;margin:0 0 10px}
+.rcH{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.rcH b{color:#ffd27a;font-size:15px}
+.rcConv{font:700 11px var(--sans);text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:999px;background:rgba(127,140,180,.2)}.rcConv.high{background:#ffd27a;color:#1b1406}.rcConv.medium{background:rgba(255,210,122,.35)}
+.rcRow{display:grid;grid-template-columns:1fr 90px 30px;align-items:center;gap:4px 8px;padding:5px 0}.rcRow.lead .rcN{font-weight:700;color:#ffd27a}.rcRow b{text-align:right}
+.rcRow small{grid-column:1 / -1;color:var(--muted);font-size:12px}.rcBar{height:6px;border-radius:3px;background:rgba(127,140,180,.2);overflow:hidden}.rcBar i{display:block;height:100%;background:#ffd27a}
+.rcRec{display:block;margin-top:6px;color:var(--muted);font-size:12px}
 html,body{height:auto;margin:0}
 body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--sans)}
 .wrap{max-width:1200px;margin:0 auto;padding:22px 18px 40px}
@@ -2590,6 +2597,11 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
         " \u00b7 "+f(d1,"n","wins")+" next day \u00b7 money-in beat money-out "+f(d5,"inOutN","inOutWins")+" (5d) \u00b7 needle swung toward the arrow "+f(d5,"needleN","needleWins")+
         (sc.pending?" \u00b7 "+sc.pending+" pick"+(sc.pending>1?"s":"")+" still scoring":"")}}
     var S=d.sectors,nm=function(k){return S[k]?S[k].name:k},sg=function(v){return (v>0?"+":"")+v.toFixed(2)+"%"};
+    var cc=$("rotCompass");if(!cc){cc=mkEl("div","rotCompass");cc.id="rotCompass";var rn=$("rotNext");rn.parentNode.insertBefore(cc,rn)}cc.textContent="";
+    if(d.compass){var C=d.compass,h=mkEl("div","rcH");h.appendChild(mkEl("b",null,"\ud83e\udded Gold Compass"));h.appendChild(mkEl("span","rcConv "+C.conviction,C.conviction+" conviction"));cc.appendChild(h);
+      (C.top3||[]).forEach(function(r,i){var row=mkEl("div","rcRow"+(i?"":" lead"));row.appendChild(mkEl("span","rcN",(i+1)+". "+r.name));var br=mkEl("div","rcBar"),bi=mkEl("i");bi.style.width=r.score+"%";br.appendChild(bi);row.appendChild(br);row.appendChild(mkEl("b",null,String(r.score)));
+        if(r.why)row.appendChild(mkEl("small",null,r.why));cc.appendChild(row)});
+      var cs5=(sc&&sc.d5)||{},cs1=(sc&&sc.d1)||{};cc.appendChild(mkEl("small","rcRec","Compass record: "+(cs1.compassN?cs1.compassWins+"/"+cs1.compassN+" beat SPY next day":"scoring starts with tonight\u2019s close")+(cs5.compassN?" \u00b7 "+cs5.compassWins+"/"+cs5.compassN+" over 5 days":"")+". Internal only \u00b7 not advice."))}
     var nx=$("rotNext");nx.className="rotNext"+(d.next&&d.next.sector?"":" none");
     nx.innerHTML=d.next&&d.next.sector?"<b>Next: "+nm(d.next.sector)+" \u2192</b> "+d.next.why.replace(/^[^:]+: /,""):"<b>Next:</b> "+(d.next?d.next.why:"no clear leader");
     function list(id,ks,em){var ol=$(id);ol.innerHTML="";if(!ks||!ks.length){ol.innerHTML="<li><span>"+em+"</span></li>";return}
@@ -2617,7 +2629,13 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
         if(ns){var p0=pt(ns.a,40),p1=pt(ns.a,212),h1=pt(ns.a-4,198),h2=pt(ns.a+4,198);
           el("line",{x1:p0[0],y1:p0[1],x2:p1[0],y2:p1[1],stroke:"#3dffb0","stroke-width":"3","stroke-dasharray":"6 5","stroke-linecap":"round","stroke-opacity":"0.9"},rotG);
           el("path",{d:"M"+p1[0]+","+p1[1]+" L"+h1[0]+","+h1[1]+" L"+h2[0]+","+h2[1]+" Z",fill:"#3dffb0"},rotG)}}
-      else{var nt=el("text",{x:CX,y:CY+118,"text-anchor":"middle","font-size":"13","font-weight":"600",fill:"#3dffb0","fill-opacity":"0.75","font-family":"DM Sans, system-ui, sans-serif"},rotG);nt.textContent="No next sector yet"}}
+      /* 5.1.16 Gold Compass (internal only): gold arrow to the compass leader, every run */
+      var C=d.compass,cs=C&&SECTORS.filter(function(s0){return s0.id===C.lead})[0];
+      if(cs){var q0=pt(cs.a,52),q1=pt(cs.a,186),g1=pt(cs.a-5,170),g2=pt(cs.a+5,170),cw=C.conviction==="high"?5:C.conviction==="medium"?4:3;
+        el("line",{x1:q0[0],y1:q0[1],x2:q1[0],y2:q1[1],stroke:"#ffd27a","stroke-width":String(cw),"stroke-linecap":"round","stroke-opacity":C.conviction==="low"?"0.55":"0.95",filter:"url(#glow)"},rotG);
+        el("path",{d:"M"+q1[0]+","+q1[1]+" L"+g1[0]+","+g1[1]+" L"+g2[0]+","+g2[1]+" Z",fill:"#ffd27a"},rotG)}
+      var nt=el("text",{x:CX,y:CY+118,"text-anchor":"middle","font-size":"13","font-weight":"700",fill:"#ffd27a","font-family":"DM Sans, system-ui, sans-serif"},rotG);
+      nt.textContent=C?"\ud83e\udded "+C.name+" "+C.score+(d.next&&d.next.sector?"":" \u00b7 no strict arrow"):(d.next&&d.next.sector?"":"No next sector yet")}
     var age=d.asOf?Math.round((Date.now()-new Date(d.asOf).getTime())/60000):null;
     $("rotNote").textContent=(d.count||0)+" stocks \u00b7 "+(d.session||"")+" \u00b7 updated "+(age==null?"?":age<1?"just now":age<90?age+" min ago":new Date(d.asOf).toLocaleString())+
       (d.flowAsOf?" \u00b7 options flow (ring on the clock) from "+new Date(d.flowAsOf).toLocaleDateString():" \u00b7 options flow ring fills in after the evening report")+". Green dashed arrow on the clock = next sector.";

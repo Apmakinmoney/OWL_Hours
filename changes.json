@@ -2,6 +2,31 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.16",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Gold Compass: next-sector prediction from all our data (internal only)",
+   "what": [
+    "The rotation robot now ranks every sector 0-100 from seven signals it already collects: money today, acceleration, 5-day trend, breadth, relative volume, options flow (when fresh), and clock fit (just ahead of the live needle).",
+    "Wheel (owner, engineering, creator only): a gold arrow points at the compass leader every run, thicker for higher conviction. The strict green 'next' arrow still fires on its own rules.",
+    "Rotation card: Gold Compass top 3 with scores, the reasons, conviction, and its own track record.",
+    "Every after-close compass pick is logged and scored vs SPY at +1 and +5 trading days, like the arrow.",
+    "Not customer-facing. Research, not advice."
+   ],
+   "why": "CEO: use all the data we collect to predict the next sector; a gold compass for internal modes.",
+   "files": [
+    "rotation_job.py",
+    "rotation.json",
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "robots",
+    "app"
+   ]
+  },
+  {
    "id": "5.1.15",
    "date": "2026-12-07",
    "status": "shipped",
