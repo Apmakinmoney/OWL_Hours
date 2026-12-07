@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.6";
+window.OWL_VERSION="5.1.7";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -480,7 +480,13 @@ button:active,.mcCard:active,.barRow:active,.wlMain:active{transform:scale(.97);
 .callGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
 .cgCell{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 6px;border-radius:12px;background:#0e1736;border:1px solid #1e2d5c}
 .cgCell.up{border-color:#2c8c73;box-shadow:0 0 10px -4px #3dffb0}.cgCell.dn{border-color:#a14b47;box-shadow:0 0 10px -4px #ff5e7a}
-.cgN{font:800 11px ui-monospace,SFMono-Regular,Menlo,monospace;color:#c9d3f0}.cgCell input{width:100%;accent-color:#e0b25b}.cgCell b{font:700 12px var(--sans)}
+.cgN{font:800 11px ui-monospace,SFMono-Regular,Menlo,monospace;color:#c9d3f0}.cgCell b{font:600 11.5px var(--sans);color:#c9d3f0}
+.cgDots{display:flex;align-items:center;gap:5px;padding:4px 0}.cgMid{width:2px;height:12px;border-radius:1px;background:#3a4772;margin:0 2px}
+.cgDot{width:16px;height:16px;min-height:0;padding:0;border-radius:50%;border:2px solid;background:transparent;transition:transform .15s,background .15s,box-shadow .15s}
+.cgDot.big{width:20px;height:20px}.cgDot.r{border-color:#a14b47}.cgDot.g{border-color:#2c8c73}
+.cgDot.r.on{background:#ff7b66;border-color:#ffc2b6;box-shadow:0 0 10px #ff7b66}.cgDot.g.on{background:#4fd1a5;border-color:#a8f0d6;box-shadow:0 0 10px #4fd1a5}
+.cgDot:active{transform:scale(1.25)}.cgDot.on{animation:cgPop .25s ease}@keyframes cgPop{50%{transform:scale(1.3)}}
+@media (prefers-reduced-motion:reduce){.cgDot.on{animation:none}}
 .office{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;padding:12px;border-radius:18px;background:repeating-linear-gradient(90deg,#0c1430 0 38px,#0e1736 38px 76px);border:1px solid #1e2d5c}
 .desk{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:8px;border-radius:14px;background:rgba(10,16,34,.75);border:1px solid #1e2d5c;color:#e8ecf8;text-align:left;font:400 12px var(--sans)}
 .desk .bot{width:100%;height:auto}
@@ -4061,12 +4067,18 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     return wrap;
   };
   /* compact slider grid for game calls */
+  /* 5.1.7 (CEO): each sector is a 4-dot meter: two red (falling, falling hard) and two green (rising, rising hard).
+     Tap a dot to set the call; tap the lit end dot again to go back to flat. */
+  var DOTV=[-2,-1,1,2],DOTW={"2":"Rising hard","1":"Rising","0":"Flat","-1":"Falling","-2":"Falling hard"};
   function paintCallGrid(){
     var b=$("callGrid");if(!b)return;b.textContent="";
-    SECTORS.forEach(function(s){var v=live[s.id]||0,c=mkEl("label","cgCell "+(v>0?"up":v<0?"dn":""));c.appendChild(mkEl("span","cgN",s.s));
-      var r=document.createElement("input");r.type="range";r.min="-2";r.max="2";r.step="1";r.value=String(v);r.setAttribute("aria-label",s.n+" call");
-      r.addEventListener("input",function(){live[s.id]=+r.value;if(view!=="mine")setView("mine",true);buzz(5);refresh();paintCallGrid()});c.appendChild(r);
-      c.appendChild(mkEl("b",null,SYMV[String(v)]));b.appendChild(c)});
+    SECTORS.forEach(function(s){var v=live[s.id]||0,c=mkEl("div","cgCell "+(v>0?"up":v<0?"dn":""));c.appendChild(mkEl("span","cgN",s.s));
+      var row=mkEl("div","cgDots");row.setAttribute("role","radiogroup");row.setAttribute("aria-label",s.n+" call");
+      DOTV.forEach(function(dv){var on=dv<0?(v<0&&v<=dv):(v>0&&v>=dv),d=mkEl("button","cgDot "+(dv<0?"r":"g")+(on?" on":"")+(Math.abs(dv)===2?" big":""));d.type="button";
+        d.setAttribute("aria-label",s.n+": "+DOTW[String(dv)]);d.setAttribute("aria-pressed",String(v===dv));
+        d.addEventListener("click",function(){live[s.id]=v===dv?0:dv;if(view!=="mine")setView("mine",true);buzz(8);refresh();paintCallGrid()});
+        row.appendChild(d);if(dv===-1)row.appendChild(mkEl("span","cgMid"))});
+      c.appendChild(row);c.appendChild(mkEl("b",null,DOTW[String(v)]));b.appendChild(c)});
   }
   /* bot office */
   var BOTS=[

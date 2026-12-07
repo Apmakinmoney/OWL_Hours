@@ -2,6 +2,26 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.7",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Sector calls: 4 glowing dots instead of a slider",
+   "what": [
+    "When playing (your own calls), each sector shows 4 dots: two red (falling, falling hard) and two green (rising, rising hard).",
+    "Tap a dot to set the call; it lights up with a glow and a little pop. Tap the lit end dot again to go back to flat.",
+    "The word under the dots says it plainly: Rising hard, Rising, Flat, Falling, Falling hard."
+   ],
+   "why": "CEO: make sector momentum fun and easy on the eyes.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.6",
    "date": "2026-12-07",
    "status": "shipped",
