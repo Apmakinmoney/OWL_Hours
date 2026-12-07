@@ -1,7 +1,7 @@
 /* Owl Hours 4.0 offline support.
    App files (page, icons): open instantly from this phone's saved copy, then quietly refresh it in the background.
    Data files (.json): always try the network first so numbers are fresh; fall back to the saved copy offline. */
-var CACHE="owl-hours-v5.1.13";
+var CACHE="owl-hours-v5.1.14";
 var SHELL=["./","index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(CACHE).then(function(c){return c.addAll(SHELL)}).then(function(){return self.skipWaiting()}))});
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n!==CACHE}).map(function(n){return caches.delete(n)}))}).then(function(){return self.clients.claim()}))});

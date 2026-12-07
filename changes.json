@@ -2,6 +2,30 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.14",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Macro page with pop",
+   "what": [
+    "Hero tiles up top: Inflation (CPI), Jobs last month, 10-year yield, Fear gauge (VIX), each a bold color with a plain-English note.",
+    "Section tabs (sticky): All, Calendar, Deals, Metals, Rates, and COT for owner, so it's not one long scroll.",
+    "Calendar events are colored cards by type (Fed gold, inflation coral, jobs green, growth blue, earnings purple) with 'tomorrow' / 'in 3 days' badges.",
+    "Every section header gets an icon and a gradient underline.",
+    "Sector-call hint updated to the dots: red = falling, green = rising.",
+    "All of it lives in macro.js and loads only when Macro opens."
+   ],
+   "why": "CEO: macro page more pop.",
+   "files": [
+    "macro.js",
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.13",
    "date": "2026-12-07",
    "status": "shipped",
