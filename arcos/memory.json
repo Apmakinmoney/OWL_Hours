@@ -118,5 +118,6 @@
    "result": "Live-rule sim: no SPY/QQQ 0DTE signal passed on Dec 7; Dec 4 sim had a QQQ 655P PDL first-break at 08:50 stopped -78%",
    "lesson": "Real account can't buy a contract at $0.54; ARCOS learns only from paper books until it is funded. PDH/PDL first-break entries are the weakest trigger -> v1.8 retest test."
   }
- ]
+ ],
+ "coach_ran": "2026-12-07"
 }
