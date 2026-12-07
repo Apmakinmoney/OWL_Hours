@@ -1,0 +1,60 @@
+{
+ "asOf": "2026-12-07T17:48:09+00:00",
+ "source": "CFTC Commitments of Traders (public reporting API), weekly, positions as of Tuesday",
+ "markets": {
+  "Gold": {
+   "date": "2026-12-01",
+   "who": "managed money",
+   "net": 92294,
+   "week_change": -9117,
+   "cot_index_3y": 31,
+   "open_interest": 349733,
+   "extreme": ""
+  },
+  "Silver": {
+   "date": "2026-12-01",
+   "who": "managed money",
+   "net": -1137,
+   "week_change": -222,
+   "cot_index_3y": 13,
+   "open_interest": 107794,
+   "extreme": ""
+  },
+  "Crude oil (WTI)": {
+   "date": "2026-12-01",
+   "who": "managed money",
+   "net": 11962,
+   "week_change": 48,
+   "cot_index_3y": 17,
+   "open_interest": 1850112,
+   "extreme": ""
+  },
+  "S&P 500 (E-mini)": {
+   "date": "2026-12-01",
+   "who": "leveraged funds",
+   "net": -248360,
+   "week_change": -15923,
+   "cot_index_3y": 82,
+   "open_interest": 2093279,
+   "extreme": ""
+  },
+  "Nasdaq 100 (E-mini)": {
+   "date": "2026-12-01",
+   "who": "leveraged funds",
+   "net": -18061,
+   "week_change": -9124,
+   "cot_index_3y": 67,
+   "open_interest": 311327,
+   "extreme": ""
+  },
+  "US dollar index": {
+   "date": "2026-12-01",
+   "who": "leveraged funds",
+   "net": -1546,
+   "week_change": -981,
+   "cot_index_3y": 45,
+   "open_interest": 52686,
+   "extreme": ""
+  }
+ }
+}
