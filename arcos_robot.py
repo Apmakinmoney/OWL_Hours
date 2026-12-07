@@ -900,9 +900,9 @@ class Robot:
             return
         if os.environ.get("DISCORD_BOT_TOKEN"):
             subprocess.run([sys.executable, "discord_hq.py", "outbox"], cwd=ROOT, check=False)
-        subprocess.run(["bash", ".github/push.sh", "ARCOS robot: " + (", ".join(sorted(set(self.events))) or "check"),
-                        "arcos/virtual_robot.json", "arcos/flags.json", "arcos/real_open.json", "arcos/robot", "hq"],
-                       cwd=ROOT, check=False)
+        import owlgit
+        owlgit.push("ARCOS robot: " + (", ".join(sorted(set(self.events))) or "check"),
+                    "arcos/virtual_robot.json", "arcos/flags.json", "arcos/real_open.json", "arcos/robot", "hq")
         self.events = []
 
     def summary(self):

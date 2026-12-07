@@ -428,8 +428,8 @@ def main(mode, dry=False):
     if os.environ.get("DISCORD_BOT_TOKEN"):
         subprocess.run([sys.executable, "discord_hq.py", "outbox"], cwd=ROOT, check=False)
     if os.environ.get("GITHUB_ACTIONS") or "--push" in sys.argv:
-        subprocess.run(["bash", ".github/push.sh", f"Report robot: {mode}", "hq", "arcos/levels", "arcos/pnl_history.json",
-                        "arcos/watchbook_robot.json"], cwd=ROOT, check=False)
+        import owlgit
+        owlgit.push(f"Report robot: {mode}", "hq", "arcos/levels", "arcos/pnl_history.json", "arcos/watchbook_robot.json")
 
 
 if __name__ == "__main__":
