@@ -26,6 +26,8 @@ NOW = datetime.now(CT)
 TODAY = NOW.date().isoformat()
 P = lambda *a: os.path.join(ROOT, *a)
 UA = {"User-Agent": "OwlHours research bot (github.com/Apmakinmoney/OWL_Hours) owl-bot@users.noreply.github.com"}
+SEC_UA = {"User-Agent": os.environ.get("SEC_UA") or "OwlHours Research owl-bot@users.noreply.github.com",
+          "Accept-Encoding": "identity", "Host": None}
 
 
 def load(p, d=None):
@@ -43,7 +45,10 @@ def save(p, d):
 
 
 def get(url, timeout=20):
-    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
+    h = UA
+    if "sec.gov" in url:
+        h = {k: v for k, v in SEC_UA.items() if v}
+    return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=timeout).read()
 
 
 def universe():
