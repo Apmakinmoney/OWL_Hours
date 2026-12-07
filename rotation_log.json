@@ -319,6 +319,21 @@
     "SEMI",
     "TECH"
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "time": "09:10",
+   "next": "COMM",
+   "in": [
+    "COMM",
+    "CYB",
+    "STPL"
+   ],
+   "out": [
+    "SEMI",
+    "MAT",
+    "IND"
+   ]
   }
  ],
  "summary": {
