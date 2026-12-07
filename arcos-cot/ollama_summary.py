@@ -1,7 +1,7 @@
 """Weekly COT summary written by a LOCAL model through Ollama (runs on your computer, no Claude usage).
 
-Usage:  python ollama_summary.py            (uses model "llama3.1:8b"; change with --model)
-Needs:  Ollama installed and running (https://ollama.com), and the model pulled once:  ollama pull llama3.1:8b
+Usage:  python ollama_summary.py            (uses model "qwen3.5:4b"; change with --model)
+Needs:  Ollama installed and running (https://ollama.com), and the model pulled once:  ollama pull qwen3.5:4b
 
 The model only WRITES words about numbers this engine already calculated from official CFTC data. It is told not to add
 numbers of its own; every figure in its input comes from data/cot_latest.json. Output: data/summary_<date>.md
@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", default="llama3.1:8b")
+    ap.add_argument("--model", default="qwen3.5:4b")
     ap.add_argument("--host", default="http://localhost:11434")
     a = ap.parse_args()
     latest = json.load(open(os.path.join(HERE, "data", "cot_latest.json")))
