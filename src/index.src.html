@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.8";
+window.OWL_VERSION="5.1.9";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -83,6 +83,16 @@ body[data-mode="customer"] .drift,body[data-mode="customer"] #readCard{display:n
 .snPill{margin-left:auto;padding:1px 8px;border-radius:999px;background:var(--brass);color:#1b1406;font:700 10.5px var(--sans)}
 .tabbar button[data-tab="letter"]{position:relative}.tabbar button[data-tab="letter"].laNew:after{content:"";position:absolute;top:6px;right:calc(50% - 16px);width:8px;height:8px;border-radius:50%;background:#ffd27a;box-shadow:0 0 8px #ffd27a}
 @media (prefers-reduced-motion:reduce){.learnAd:after{animation:none;display:none}}
+/* 5.1.9 Profile polish */
+.profHead{background:linear-gradient(135deg,rgba(224,178,91,.18),rgba(79,209,165,.10));border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 14px}
+.phTop{display:flex;align-items:center;gap:12px}.phAv{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;background:var(--panel);border:2px solid var(--brass);flex:none}
+.phTop b{display:block;font:650 20px/1.2 var(--serif)}.phLv{display:inline-block;margin-top:4px;padding:1px 10px;border-radius:999px;background:var(--brass);color:#1b1406;font:700 11.5px var(--sans)}
+.phStats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}.phStats div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px;text-align:center}
+.phStats b{display:block;font:700 18px var(--sans)}.phStats small{color:var(--muted);font-size:11.5px}
+.pane[data-pane="record"] .setSec,.pane[data-pane="record"] .gradeCard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:4px 14px 10px;margin:0 0 14px}
+.pane[data-pane="record"] .setSec h3{font:700 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:14px 0 2px}
+.pane[data-pane="record"] .setSec h3+.setRow{border-top:0}.pane[data-pane="record"] .setRow{padding:7px 0}
+.pane[data-pane="record"] .gradeCard h3{margin-top:12px}
 html,body{height:auto;margin:0}
 body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--sans)}
 .wrap{max-width:1200px;margin:0 auto;padding:22px 18px 40px}
@@ -3868,7 +3878,13 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   /* 4.9.2 Profile = settings: look, alerts, access, then my stats */
   function paintSettings(){
     var rp=document.querySelector('.pane[data-pane="record"]');if(!rp)return;var b=$("setSec");
-    if(!b){b=mkEl("section","calSec setSec");b.id="setSec"}if(rp.firstChild!==b)rp.insertBefore(b,rp.firstChild);var gc=$("gradeCard"),pc=$("playCard2");if(gc&&b.nextSibling!==gc)rp.insertBefore(gc,b.nextSibling);if(pc)rp.insertBefore(pc,(gc||b).nextSibling);
+    if(!b){b=mkEl("section","calSec setSec");b.id="setSec"}
+    /* 5.1.9 (CEO): tighter Profile: header card with level + stats first, then grades, the game, then settings in one card */
+    var ph0=$("profHead");if(!ph0){ph0=mkEl("section","profHead");ph0.id="profHead"}rp.insertBefore(ph0,rp.firstChild);
+    var lv0=isCreator()?"Creator":isOwner()?(tier()==="inner"?"Inner Circle":"Owner"):"Client",MM=(typeof MODS!=="undefined"&&MODS)||[],nM=MM.length,dn=MM.length?learnDone():0,bd=MM.filter(function(m){var x=learnScore(m.id);return x!=null&&x>=0.8*quizN(m)}).length;
+    ph0.textContent="";var pa=mkEl("div","phTop");pa.appendChild(mkEl("span","phAv","\ud83e\udd89"));var pn=mkEl("div");pn.appendChild(mkEl("b",null,"Your profile"));pn.appendChild(mkEl("span","phLv",lv0));pa.appendChild(pn);ph0.appendChild(pa);
+    var st=mkEl("div","phStats");[[dn+"/"+nM,"Lessons"],[String(bd),"Badges"],[playing()?"On":"Off","Own calls"]].forEach(function(x){var t=mkEl("div");t.appendChild(mkEl("b",null,x[0]));t.appendChild(mkEl("small",null,x[1]));st.appendChild(t)});ph0.appendChild(st);
+    var gc=$("gradeCard"),pc=$("playCard2"),at=ph0;if(gc){rp.insertBefore(gc,at.nextSibling);at=gc}if(pc){rp.insertBefore(pc,at.nextSibling);at=pc}rp.insertBefore(b,at.nextSibling);
     var op=$("owlPick"),vb=$("voiceBtn");b.textContent="";var D=document.documentElement;
     function row(lbl,opts){var r=mkEl("div","setRow");r.appendChild(mkEl("b",null,lbl));var g=mkEl("div","owlPick");opts.forEach(function(o){var x=mkEl("button","small",o[0]);x.type="button";x.setAttribute("aria-pressed",o[1]?"true":"false");x.addEventListener("click",function(){o[2]();paintSettings()});g.appendChild(x)});r.appendChild(g);b.appendChild(r)}
     function th(t){D.dataset.theme=t;lsSet("oh_theme",t);var tb=$("themeBtn");if(tb)tb.textContent=t==="dark"?"\u2600":"\u263e"}
