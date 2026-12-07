@@ -2,6 +2,27 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.15",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Client layout: Learn up front, watchlist on the Clock, next-sector note",
+   "what": [
+    "Bottom tabs and side menu now go Clock, Learn, Sectors, Macro, Profile.",
+    "Clock reads top to bottom: the clock, Right now, the Learn banner, then a watchlist preview (4 names with today's move). Tap it to open the full list on Sectors.",
+    "Sectors already runs Market map, Watchlist, then My game.",
+    "Owner: when the rotation robot finds no next sector, the wheel says 'No next sector yet' instead of showing nothing."
+   ],
+   "why": "CEO: make the app's layout more appealing to clients; asked where the green next-sector line went.",
+   "files": [
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "app"
+   ]
+  },
+  {
    "id": "5.1.14",
    "date": "2026-12-07",
    "status": "shipped",
