@@ -2228,35 +2228,422 @@
     "eye rule 4 trap (Sal objection)",
     "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
    ]
+  },
+  {
+   "t": "10:56",
+   "sym": "SPY",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 722.03,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 721.29
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "QQQ",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 647.11,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 646.08
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "GOOGL",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 285.64,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 285.48
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "META",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 663.66,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 662.14
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "PLTR",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 184.63,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 183.87
+   },
+   "pass": false,
+   "why_not": [
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "QCOM",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 156.7,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 156.58
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "JPM",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 309.56,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 309.38
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "10:59",
+   "sym": "AMD",
+   "side": "P",
+   "setup": "Prior-day low break",
+   "price": 417.03,
+   "level": {
+    "kind": "prior-day low",
+    "price": 417.72
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:59",
+   "sym": "ADBE",
+   "side": "P",
+   "setup": "VWAP rejection",
+   "price": 219.13,
+   "level": {
+    "kind": "VWAP (lost)",
+    "price": 219.32
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.2x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED)",
+    "earnings 2026-12-09 before expiry"
+   ]
+  },
+  {
+   "t": "10:59",
+   "sym": "INTC",
+   "side": "P",
+   "setup": "Prior-day low break",
+   "price": 54.28,
+   "level": {
+    "kind": "prior-day low",
+    "price": 54.36
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:59",
+   "sym": "HD",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 350.14,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 350.06
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt)"
+   ]
+  },
+  {
+   "t": "11:05",
+   "sym": "BA",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 163.36,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 163.14
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:05",
+   "sym": "SPCX",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 131.43,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 131.18
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "PLTR",
+   "side": "P",
+   "setup": "VWAP rejection",
+   "price": 183.83,
+   "level": {
+    "kind": "VWAP (lost)",
+    "price": 183.88
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "LLY",
+   "side": "P",
+   "setup": "VWAP rejection",
+   "price": 1434.06,
+   "level": {
+    "kind": "VWAP (lost)",
+    "price": 1435.14
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:14",
+   "sym": "SMCI",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 21.99,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 21.94
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.3x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:14",
+   "sym": "HD",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 350.17,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 350.05
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:14",
+   "sym": "V",
+   "side": "C",
+   "setup": "VWAP reclaim",
+   "price": 435.19,
+   "level": {
+    "kind": "VWAP (reclaimed)",
+    "price": 435.1
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, CEO bear tilt, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:20",
+   "sym": "INTC",
+   "side": "P",
+   "setup": "Prior-day low break",
+   "price": 54.31,
+   "level": {
+    "kind": "prior-day low",
+    "price": 54.36
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.2x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:20",
+   "sym": "JPM",
+   "side": "P",
+   "setup": "VWAP rejection",
+   "price": 309.4,
+   "level": {
+    "kind": "VWAP (lost)",
+    "price": 309.45
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:20",
+   "sym": "CVX",
+   "side": "P",
+   "setup": "VWAP rejection",
+   "price": 212.15,
+   "level": {
+    "kind": "VWAP (lost)",
+    "price": 212.16
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 15.53,
+   "price": 16.01,
    "prev": 17.94,
-   "pct": -13.43
+   "pct": -10.76
   },
   "VIX9D": {
-   "price": 25.15,
+   "price": 24.5,
    "prev": 25.38,
-   "pct": -0.91
+   "pct": -3.47
   },
   "VIX": {
-   "price": 22.94,
+   "price": 22.46,
    "prev": 23.26,
-   "pct": -1.38
+   "pct": -3.44
   },
   "VIX3M": {
-   "price": 23.6,
+   "price": 23.28,
    "prev": 23.8,
-   "pct": -0.84
+   "pct": -2.18
   },
   "VIX6M": {
-   "price": 24.26,
+   "price": 24.03,
    "prev": 24.42,
-   "pct": -0.66
+   "pct": -1.6
   }
  },
  "day": {
@@ -2266,7 +2653,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 44,
+  "checks": 54,
   "stale": 0
  }
 }
