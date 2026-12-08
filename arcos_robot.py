@@ -48,7 +48,9 @@ MANAGE_END, ZERO_DTE_OUT, NOON = "12:50", "12:50", "12:00"
 CHECK_MIN = 3
 
 # ---- rules v1.7
-TP, STOP, STOP_EVENT, LADDER_AT, KILL_LINE = 50.0, -40.0, -20.0, -35.0, -50.0
+# CEO Dec 8 2026: level-based stops. The exit is two 5-min closes back through the level; the option % stop is only the
+# -50% kill line (jobs/CPI mornings keep the -20% stop). The -35% ladder is gone.
+TP, STOP, STOP_EVENT, LADDER_AT, KILL_LINE = 50.0, -50.0, -20.0, -999.0, -50.0
 FLOOR_STEPS = [(35.0, 15.0), (20.0, 0.0)]
 RUNNER_FLOOR, RUNNER_CAP, EXIT_GIVE = 35.0, 100.0, 0.05
 MAX_PCT, MAX_OPEN, MAX_ENTRIES = 25.0, 2, 2
@@ -251,11 +253,12 @@ def context(today):
     for e in cal.get("events", []):
         if e.get("kind") == "earnings" and e.get("symbol"):
             earnings.setdefault(e["symbol"], []).append(e["date"])
-    watch = load(P("arcos", "ceo_watch.json"), {})
-    th = watch.get("ceo_thesis") or {}
+    # CEO Dec 8 2026: ARCOS forms its OWN daily thesis from the news + data (morning brief writes arcos/thesis.json).
+    # The CEO's views (ceo_watch.json) are an input to that brief, not a trading rule. No thesis for today = neutral.
+    tj = load(P("arcos", "thesis.json"), {})
     thesis = None
-    if th and (th.get("expires", "")[:10] or "9999") >= today and "lifted" not in th:
-        stance = th.get("stance", "").upper()
+    if tj.get("date") == today:
+        stance = str(tj.get("stance", "")).upper()
         thesis = "bear" if "BEAR" in stance else "bull" if "BULL" in stance else None
     rot = load(P("rotation.json"), {})
     clarity, lean = (rot.get("live") or {}).get("clarity"), (rot.get("live") or {}).get("word")
@@ -308,6 +311,7 @@ class Robot:
         self.daily, self.rv, self.vol, self.vol_at = {}, {}, None, None
         self.msgs, self.events, self.signals = [], [], []
         self.breaks = {}          # sym -> {"side": C/P, "t": slot time} first OR break
+        self.rbreaks = {}         # "sym|setup" -> first close through a VWAP / prior-day level (retest-only, CEO Dec 8)
         self.day = self.book["days"].setdefault(self.today, {"entries": 0, "trades": 0, "wins": 0, "pnl": 0.0,
                                                              "big_win": 0.0, "fires": 0, "checks": 0, "stale": 0})
         self.seq = len(self.book["closed"]) + len(self.book["open"])
@@ -488,22 +492,39 @@ class Robot:
             if br["side"] == "P" and last["h"] >= orl * 0.9995 and last["c"] < orl:
                 out.append(("P", "ORB retest", {"kind": "opening-range low (retest)", "price": round(orl, 2)}))
                 br["used"] = True
+        # CEO Dec 8 2026: RETEST ENTRIES ONLY. A first close through a level is recorded, never traded; the entry is a
+        # later 5-min bar (within 30 min) that tags the level and closes back on the break side.
         if len(done) >= 3 and vw:
-            below2 = prev["c"] < vw and done[-3]["c"] < vw
-            above2 = prev["c"] > vw and done[-3]["c"] > vw
-            if below2 and last["c"] > vw:
-                out.append(("C", "VWAP reclaim", {"kind": "VWAP (reclaimed)", "price": round(vw, 2)}))
-            if above2 and last["c"] < vw:
-                out.append(("P", "VWAP rejection", {"kind": "VWAP (lost)", "price": round(vw, 2)}))
+            if self.retest(sym, "vwapC", "C", vw, prev, last):
+                out.append(("C", "VWAP reclaim retest", {"kind": "VWAP (reclaimed, retested)", "price": round(vw, 2)}))
+            if self.retest(sym, "vwapP", "P", vw, prev, last):
+                out.append(("P", "VWAP rejection retest", {"kind": "VWAP (lost, retested)", "price": round(vw, 2)}))
         pd = self.prior(sym)
         if pd:
-            if prev["c"] <= pd["h"] < last["c"]:
-                out.append(("C", "Prior-day high break", {"kind": "prior-day high", "price": round(pd["h"], 2)}))
-            if prev["c"] >= pd["l"] > last["c"]:
-                out.append(("P", "Prior-day low break", {"kind": "prior-day low", "price": round(pd["l"], 2)}))
+            if self.retest(sym, "pdh", "C", pd["h"], prev, last):
+                out.append(("C", "Prior-day high retest", {"kind": "prior-day high (retest)", "price": round(pd["h"], 2)}))
+            if self.retest(sym, "pdl", "P", pd["l"], prev, last):
+                out.append(("P", "Prior-day low retest", {"kind": "prior-day low (retest)", "price": round(pd["l"], 2)}))
         info = {"orh": orh, "orl": orl, "vwap": vw, "last": last, "prev": prev, "volx": volx, "avg_r": avg_r,
                 "mom": last["c"] - done[-4]["c"], "pd": pd}
         return out, info
+
+    def retest(self, sym, key, side, lvl, prev, last):
+        """True only on the RETEST: an earlier 5-min close went through lvl, and this bar tags lvl and holds it."""
+        k = f"{sym}|{key}"; br = self.rbreaks.get(k)
+        if br and not br.get("used") and last["slot"] - br["slot"] > 30:
+            del self.rbreaks[k]; br = None          # stale break: wait for a fresh one
+        crossed = (prev["c"] <= lvl < last["c"]) if side == "C" else (prev["c"] >= lvl > last["c"])
+        if not br:
+            if crossed:
+                self.rbreaks[k] = {"slot": last["slot"]}
+            return False
+        if br.get("used") or last["slot"] <= br["slot"]:
+            return False
+        held = (last["l"] <= lvl * 1.0005 and last["c"] > lvl) if side == "C" else (last["h"] >= lvl * 0.9995 and last["c"] < lvl)
+        if held:
+            br["used"] = True
+        return held
 
     def eyes(self, sym, side, info, spy_pct, sym_pct, now):
         passed, failed, notes = [], [], []
@@ -539,8 +560,40 @@ class Robot:
         (failed if mid else passed).append(7)
         return passed, failed, notes
 
+    def auto_thesis(self):
+        """ARCOS's own daily thesis (CEO Dec 8 2026: "that's up to you to come up with"), built once a day from the CEO's
+        5-step process where the robot has the data: VIX (level change + term structure) and SPY trend (20-day average,
+        5-day move). A thesis written by the morning brief (arcos/thesis.json) wins."""
+        if self.ctx.get("thesis_src"):
+            return
+        if self.ctx.get("thesis"):
+            self.ctx["thesis_src"] = "morning brief"; return
+        sp = self.daily.get("SPY") or []
+        if self.prior("SPY") and not sp:
+            sp = self.daily.get("SPY") or []
+        score, why = 0, []
+        if len(sp) >= 20:
+            sma = sum(x["c"] for x in sp[-20:]) / 20
+            up = sp[-1]["c"] > sma; score += 1 if up else -1
+            why.append(f"SPY {'above' if up else 'below'} 20-day avg")
+        if len(sp) >= 6:
+            r5 = sp[-1]["c"] / sp[-6]["c"] - 1; score += 1 if r5 > 0 else -1
+            why.append(f"5-day {r5 * 100:+.1f}%")
+        vpct = (((self.vol or {}).get("readings") or {}).get("VIX") or {}).get("pct")
+        if vpct is not None and abs(vpct) >= 3:
+            score += -1 if vpct > 0 else 1; why.append(f"VIX {vpct:+.0f}%")
+        v9, v = self.vix("VIX9D"), self.vix("VIX")
+        if v9 and v and v9 > v * 1.05:
+            score -= 1; why.append("VIX9D over VIX (near-term stress)")
+        # headlines: the news robot tags cause, not direction, so they don't score here (the morning brief reads them)
+        self.ctx["thesis"] = "bull" if score >= 2 else "bear" if score <= -2 else None
+        self.ctx["thesis_src"] = "robot"
+        self.ctx["thesis_why"] = ", ".join(why)
+        self.say(f"ARCOS thesis today: {(self.ctx['thesis'] or 'neutral').upper()} (score {score:+d}: {', '.join(why) or 'no data'})")
+
     def evaluate(self, sym, side, setup, level, info, all_setups, spy_pct, sym_pct, now):
         """Every robot-checkable rule. Returns (ok, reasons, extras)."""
+        self.auto_thesis()
         why_not, ctx, reg = [], self.ctx, self.regime()
         price = info["last"]["c"]
         if sym in NEVER:
@@ -578,8 +631,8 @@ class Robot:
         if 7 in failed:
             extra_needed = max(extra_needed, 1)
         if len(same_side) < 1 + extra_needed:
-            why_not.append(f"needs {1 + extra_needed} agreeing setups ({reg}{', CEO bear tilt' if ctx['thesis'] == 'bear' and side == 'C' else ''}{', midday' if 7 in failed else ''})")
-        if reg == "STRESS" and side == "C" and setup not in ("VWAP reclaim", "ORB retest"):
+            why_not.append(f"needs {1 + extra_needed} agreeing setups ({reg}{', ARCOS bear thesis' if ctx['thesis'] == 'bear' and side == 'C' else ''}{', midday' if 7 in failed else ''})")
+        if reg == "STRESS" and side == "C" and setup not in ("VWAP reclaim retest", "ORB retest"):
             why_not.append("STRESS: calls only after a reclaim")
         if reg == "ELEVATED" and "11:00" <= hm(now):
             why_not.append("ELEVATED: no midday entries")
@@ -620,8 +673,7 @@ class Robot:
             t = datetime.strptime(r, "%H:%M").replace(year=now.year, month=now.month, day=now.day, tzinfo=CT)
             if timedelta(0) <= now - t < timedelta(minutes=15):
                 return f"15-min wait after the {r} CT release"
-        if c["clarity"] is not None and c["clarity"] < CLARITY_MIN:
-            return f"Owl clarity {c['clarity'] * 100:.0f}% (< 15%): sit out"
+        # CEO Dec 8 2026: the Owl clock is OUT of trading (no clarity gate). It stays in the app only.
         if self.regime() == "UNKNOWN":
             return "Data gate: vol regime missing"
         if not any(a <= hm(now) < b for a, b in WINDOWS):
@@ -786,6 +838,7 @@ class Robot:
             p["est_peak_pct"] = max(p.get("est_peak_pct", pct), pct)
             asks = p.setdefault("asked", [])
             reason = None
+            # REAL money keeps the v1.7 ladder this test week (CEO Dec 8: new stop rules run on paper first)
             if pct <= -30 and "ladder" not in asks:
                 reason, tag = f"est {pct:.0f}%: check stop ladder (−35% swap TP → −40% stop)", "ladder"
             elif p["est_peak_pct"] >= 20 and "floor20" not in asks:

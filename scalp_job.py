@@ -32,7 +32,9 @@ BOOK = os.path.join(ROOT, "arcos", "virtual_scalp.json")
 CT = ZoneInfo("America/Chicago")
 SYMS = ("SPY", "QQQ")
 OPEN, START, END, CLOSE = "08:30", "08:45", "09:30", "15:00"
-TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -40.0, 20.0, 0.0
+# CEO Dec 8 2026: retest entries only + level-based stops (two 5-min closes back through the level); the option %
+# stop is only the -50% kill line (jobs/CPI mornings keep -20%). Trades against ARCOS's daily thesis go half size.
+TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -50.0, 20.0, 0.0
 # v1.7 profit management (CEO Dec 3 2026): floors +20%->breakeven, +35%->+15%, TP +50%;
 # after the first sale (2+ contracts) runners' floor +35%, runners capped at +100%; exits fill at the level minus $0.05.
 FLOOR_STEPS = [(35.0, 15.0), (20.0, 0.0)]
@@ -147,6 +149,13 @@ class Scalper:
         self.entries = book["days"].get(today, {}).get("entries", 0)
         self.last_exit = {}
         self.seq = len(book["closed"]) + len(book["open"])
+        self.brk = {}             # sym -> {"kind", "lvl", "t"} first break of the OR (recorded, never traded)
+        try:
+            tj = json.load(open(os.path.join(ROOT, "arcos", "thesis.json")))
+            st = str(tj.get("stance", "")).upper() if tj.get("date") == today else ""
+            self.thesis = "P" if "BEAR" in st else "C" if "BULL" in st else None
+        except Exception:
+            self.thesis = None
 
     # --- indicators on completed bars
     @staticmethod
@@ -156,7 +165,9 @@ class Scalper:
             tp = (x["h"] + x["l"] + x["c"]) / 3; pv += tp * x["v"]; v += x["v"]
         return pv / v if v else bars[-1]["c"]
 
-    def signal(self, bars):
+    def signal(self, bars, sym="SPY"):
+        """RETEST ONLY (CEO Dec 8 2026): the first momentum break of the OR is recorded, not traded. The entry is a later
+        bar (within 15 min) that pulls back to the OR level, holds it and closes back on the break side of VWAP."""
         orb = [x for x in bars if OPEN <= x["t"] < START]
         if len(orb) < 10 or len(bars) < len(orb) + 4:
             return None
@@ -164,10 +175,26 @@ class Scalper:
         last, vw = bars[-1], self.vwap(bars)
         prior = bars[-11:-1]; avg_v = sum(x["v"] for x in prior) / max(len(prior), 1)
         vol_ok = last["v"] >= 1.2 * avg_v if avg_v else False
-        if last["c"] > vw and last["c"] > orh and last["c"] > bars[-4]["c"] and vol_ok:
-            return ("C", f"above VWAP {vw:.2f} + OR high {orh:.2f}, 3-bar up, vol {last['v'] / max(avg_v, 1):.1f}x")
-        if last["c"] < vw and last["c"] < orl and last["c"] < bars[-4]["c"] and vol_ok:
-            return ("P", f"below VWAP {vw:.2f} + OR low {orl:.2f}, 3-bar down, vol {last['v'] / max(avg_v, 1):.1f}x")
+        b = self.brk.get(sym)
+        if b and (len(bars) - b["i"] > 15 or b.get("used")):
+            b = None if not b.get("used") else b
+            if b is None:
+                self.brk.pop(sym, None)
+        if not b:
+            if last["c"] > vw and last["c"] > orh and last["c"] > bars[-4]["c"] and vol_ok:
+                self.brk[sym] = {"kind": "C", "lvl": orh, "i": len(bars)}
+            elif last["c"] < vw and last["c"] < orl and last["c"] < bars[-4]["c"] and vol_ok:
+                self.brk[sym] = {"kind": "P", "lvl": orl, "i": len(bars)}
+            return None
+        if b.get("used") or len(bars) <= b["i"]:
+            return None
+        lvl = b["lvl"]
+        if b["kind"] == "C" and last["l"] <= lvl * 1.0003 and last["c"] > lvl and last["c"] > vw:
+            b["used"] = True
+            return ("C", f"retest of OR high {lvl:.2f} held, above VWAP {vw:.2f}", lvl)
+        if b["kind"] == "P" and last["h"] >= lvl * 0.9997 and last["c"] < lvl and last["c"] < vw:
+            b["used"] = True
+            return ("P", f"retest of OR low {lvl:.2f} held, below VWAP {vw:.2f}", lvl)
         return None
 
     def mark(self, pos, S, now, iv):
@@ -226,10 +253,19 @@ class Scalper:
             if fl is not None and lo_px <= e * (1 + fl / 100):
                 px = max(round(e * (1 + fl / 100) - EXIT_GIVE, 2), 0.01)
                 self.close(pos, pos["qty_open"], px, "Breakeven floor" if fl == 0 else f"Floor +{fl:.0f}%", now); continue
-            wrong = bars[-1]["c"] < vw if pos["kind"] == "C" else bars[-1]["c"] > vw
-            pos["through"] = pos.get("through", 0) + 1 if wrong else 0
-            if pos["through"] >= 2:
-                self.close(pos, pos["qty_open"], self.mark(pos, S, now, iv), "Thesis invalidated: 2 closes through VWAP", now)
+            # level-based stop (CEO Dec 8 2026): two completed 5-min closes back through the entry level
+            lvl = pos.get("level")
+            if lvl:
+                c5 = {}
+                for x in bars:
+                    if x["t"] > pos["opened"][-8:-3]:
+                        hh, mm = map(int, x["t"].split(":")); c5[(hh * 60 + mm) // 5] = x["c"]
+                slots = sorted(c5)[:-1]   # drop the 5-min bar still forming
+                if len(slots) >= 2:
+                    a, b2 = c5[slots[-2]], c5[slots[-1]]
+                    if (pos["kind"] == "C" and a < lvl and b2 < lvl) or (pos["kind"] == "P" and a > lvl and b2 > lvl):
+                        self.close(pos, pos["qty_open"], self.mark(pos, S, now, iv),
+                                   f"Level stop: two 5-min closes through {lvl:.2f}", now)
 
     def allowed_kind(self, kind, prices, now, ivs):
         if not self.b["open"]:
@@ -248,14 +284,15 @@ class Scalper:
             return
         if self.b["value"] <= self.b["high"] * (1 + KILL_PCT / 100):
             return
-        sig = self.signal(bars)
+        sig = self.signal(bars, sym)
         if not sig:
             return
-        kind, why = sig
+        kind, why, lvl = sig
         if not self.allowed_kind(kind, prices, now, ivs):
             return
         S, T = bars[-1]["c"], t_years(now)
-        budget = self.b["value"] * MAX_PCT / 100 * (0.5 if self.event else 1)
+        against = self.thesis is not None and kind != self.thesis
+        budget = self.b["value"] * MAX_PCT / 100 * (0.5 if (self.event or against) else 1)
         for target in (0.35, 0.30, 0.25, 0.20):
             K, mid = pick_strike(S, T, iv, kind, target)
             if K is None:
@@ -270,7 +307,7 @@ class Scalper:
         self.b["cash"] = round(self.b["cash"] - px * 100 * qty, 2)
         pos = {"id": f"S{self.seq:04d}", "sym": sym, "kind": kind, "strike": K,
                "security": f"{sym} {now:%m/%d} {K}{kind} (0DTE)", "qty": qty, "qty_open": qty, "entry": px, "peak": px,
-               "delta": target, "opened": f"{self.today} {now:%H:%M} CT", "why": why, "iv": round(iv, 4), "est": True}
+               "delta": target, "opened": f"{self.today} {now:%H:%M} CT", "why": why + (" · half size: against ARCOS thesis" if against else ""), "level": round(lvl, 2), "iv": round(iv, 4), "est": True}
         self.b["open"].append(pos)
         self.log(f"BUY {pos['security']} x{qty} @ {px:.2f} est · {why}")
 
