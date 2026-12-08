@@ -341,6 +341,96 @@
    "flow": "Jan-28 237.5C $1.80M + 300C $1.32M ask; Jun-27 400C $1.90M ask (12/3)",
    "news": "no headline",
    "why": "Cyber leader, above 20/50/200d (230/244/182); also on watchlist (W261202-6). Earnings 2027-03-02; review on close <244"
+  },
+  {
+   "date": "2026-12-08",
+   "horizon": "short",
+   "sym": "META",
+   "side": "long",
+   "entry": "hold above 659.6 (PDH/50d) after 8:45 CT",
+   "stop": 649.0,
+   "target": 680.0,
+   "level": {
+    "kind": "OI put wall / gamma magnet",
+    "price": 650,
+    "size": "flip 627.46 (OI 12/7)",
+    "distancePct": 2.4
+   },
+   "flow": "thru-12/18 ask-side calls $126M vs puts $34M (12/7)",
+   "news": "no headline (flow/rotation)",
+   "why": "COMM leads compass (score 89-90); above 20/200d, reclaiming 50d; earnings 2027-01-27 tentative"
+  },
+  {
+   "date": "2026-12-08",
+   "horizon": "short",
+   "sym": "SMH",
+   "side": "short",
+   "entry": "fails under 432.5 OI gamma flip",
+   "stop": 438.0,
+   "target": 416.0,
+   "level": {
+    "kind": "OI gamma flip (resistance)",
+    "price": 432.48,
+    "size": "20d 457.5 above; magnet 400",
+    "distancePct": 2.2
+   },
+   "flow": "thru-12/18 put ask $20.9M vs call ask $10.7M; Mar-27 400P $13.7M floor ascending (12/7)",
+   "news": "NVDA export/testimony headlines (CNBC 12/7)",
+   "why": "SEMI out on rotation map, below 20/50/200d; CEO bearish-tech tilt. Exit by Wed close (AVGO AMC, Fed)"
+  },
+  {
+   "date": "2026-12-08",
+   "horizon": "mid",
+   "sym": "LLY",
+   "side": "long",
+   "entry": "1405-1430",
+   "stop": 1370.0,
+   "target": 1500.0,
+   "level": {
+    "kind": "OI put wall",
+    "price": 1400,
+    "size": "flip 1416.01; call wall/magnet 1500",
+    "distancePct": 2.0
+   },
+   "flow": "30-90d ask calls $5.5M vs ask puts $3.0M; Jan-27 1300C $1.5M ask (12/7)",
+   "news": "Lilly CEO growth-beyond-obesity (CNBC 12/7)",
+   "why": "HLTH in on rotation; above 20/50/200d; earnings ~2027-02-03, exit before"
+  },
+  {
+   "date": "2026-12-08",
+   "horizon": "mid",
+   "sym": "XLV",
+   "side": "long",
+   "entry": "184-186",
+   "stop": 179.0,
+   "target": 191.0,
+   "level": {
+    "kind": "OI put wall / gamma flip",
+    "price": 185,
+    "size": "flip 184.03; call wall 195",
+    "distancePct": 0.3
+   },
+   "flow": "Dec-11 calls $2.9M ask vs puts $0.02M; 30-90d puts sold $1.7M bid vs $0.3M ask (12/7)",
+   "news": "no headline",
+   "why": "Healthcare in, clock at Night favors defensives; above 20/50/200d"
+  },
+  {
+   "date": "2026-12-08",
+   "horizon": "long",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "dips toward 440",
+   "stop": 427.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall",
+    "price": 440,
+    "size": "flip 427.34; call wall 500",
+    "distancePct": 3.3
+   },
+   "flow": "Jan-28 450C ~$17.5M bought at ask (12/7)",
+   "news": "no headline",
+   "why": "Cyber = risk-off winner in CEO thesis; LEAPS buying; RSI 70 so no chase. Review on close <427; earnings 2027-02-16 est."
   }
  ],
  "summary": {
