@@ -1,108 +1,109 @@
 {
- "asOf": "2026-12-07T22:33:38+00:00",
+ "asOf": "2026-12-08T13:02:19+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
-   "ageH": 1.5,
+   "ageH": 16.0,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 1.5h old"
+   "note": "fresh, 16.0h old"
   },
   {
    "n": "Dana",
    "job": "sector scores",
    "file": "latest.json",
-   "ageH": 71.5,
+   "ageH": 13.8,
    "ok": true,
    "warn": 3,
-   "note": "fresh, 71.5h old, 3 warnings"
+   "note": "fresh, 13.8h old, 3 warnings"
   },
   {
    "n": "Cal",
    "job": "calendar",
    "file": "calendar.json",
-   "ageH": 71.4,
+   "ageH": 13.7,
    "ok": true,
    "warn": 7,
-   "note": "fresh, 71.4h old, 7 warnings"
+   "note": "fresh, 13.7h old, 7 warnings"
   },
   {
    "n": "Penny",
    "job": "paper portfolios",
    "file": "paper.json",
-   "ageH": 71.4,
+   "ageH": 13.7,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 71.4h old"
+   "note": "fresh, 13.7h old"
   },
   {
    "n": "Coco",
    "job": "crypto",
    "file": "crypto.json",
-   "ageH": 0.6,
+   "ageH": 1.0,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.6h old"
+   "note": "fresh, 1.0h old"
   },
   {
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 0.2,
+   "ageH": 13.6,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.2h old"
+   "note": "fresh, 13.6h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": 8.7,
+   "ageH": 23.2,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 8.7h old"
+   "note": "fresh, 23.2h old"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 241.3,
+   "ageH": 255.8,
    "ok": false,
    "warn": 0,
-   "note": "241h old (limit 192h)"
+   "note": "256h old (limit 192h)"
   },
   {
    "n": "Rotation",
    "job": "S&P 500 money flow",
    "file": "rotation.json",
-   "ageH": 1.6,
+   "ageH": 14.3,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 1.6h old"
+   "note": "fresh, 14.3h old"
   }
  ],
  "clock": {
-  "angle": 131.2,
-  "phase": "Expansion",
-  "hour": "Midday",
-  "clarity": 0.16,
+  "angle": 282.1,
+  "phase": "Contraction",
+  "hour": "Night",
+  "clarity": 0.11,
   "word": "mixed",
   "strong": [
    "Cybersecurity",
-   "Industrials",
-   "Communication"
+   "Communication",
+   "Staples"
   ],
   "weak": [
    "Semiconductors",
+   "Gold miners",
    "Tech"
   ],
-  "moved": 0.0,
-  "movedTxt": "back 0\u00b0"
+  "moved": 150.9,
+  "movedTxt": "forward 151\u00b0, now Night"
  },
  "watch": {
-  "asOf": "2026-12-07T22:33:38+00:00",
+  "asOf": "2026-12-08T13:02:19+00:00",
   "line": "5 of 13 names up last session. Biggest move: TSLA -10.4%.",
   "rows": [
    {
@@ -196,109 +197,109 @@
   "near": []
  },
  "metals": {
-  "asOf": "2026-12-07T22:33:38+00:00",
-  "line": "Gold $3,790, -2.3% over 20 days, below both its 50- and 200-day averages.",
+  "asOf": "2026-12-08T13:02:19+00:00",
+  "line": "Gold $3,791, +1.8% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
     "name": "Gold",
     "src": "XAU/USD",
-    "price": 3790.47,
-    "chg1": 0.16,
-    "chg20": -2.32,
+    "price": 3791.48,
+    "chg1": 0.62,
+    "chg20": 1.82,
     "trend": "below both"
    },
    {
     "name": "Silver",
     "src": "SI=F",
-    "price": 46.5,
-    "chg1": 1.25,
-    "chg20": -10.98,
+    "price": 45.58,
+    "chg1": -0.23,
+    "chg20": -12.01,
     "trend": "below both"
    },
    {
     "name": "Platinum",
     "src": "PL=F",
-    "price": 1362.5,
-    "chg1": 0.57,
-    "chg20": -10.62,
+    "price": 1358.3,
+    "chg1": 0.53,
+    "chg20": -11.7,
     "trend": "below both"
    },
    {
     "name": "Palladium",
     "src": "PA=F",
-    "price": 966.5,
-    "chg1": 2.54,
-    "chg20": -7.16,
+    "price": 960.0,
+    "chg1": 0.39,
+    "chg20": -5.33,
     "trend": "below both"
    }
   ]
  },
  "risk": {
-  "asOf": "2026-12-07T22:33:38+00:00",
-  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.10%, Owl B +0.53%, Conservative +0.79%, Moderate +1.74%, Aggressive +2.63%",
+  "asOf": "2026-12-08T13:02:19+00:00",
+  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.98%, Owl B -1.08%, Conservative +0.42%, Moderate +0.98%, Aggressive +1.35%",
   "rows": [
    {
     "id": "spy",
     "name": "SPY buy and hold (benchmark)",
-    "nav": 99900,
-    "ret": -0.1,
-    "dd": -1.56,
+    "nav": 99021,
+    "ret": -0.98,
+    "dd": -2.43,
     "guard": false
    },
    {
     "id": "B",
     "name": "Owl B: default client plan",
-    "nav": 100531,
-    "ret": 0.53,
-    "dd": -0.75,
+    "nav": 98919,
+    "ret": -1.08,
+    "dd": -2.34,
     "guard": false
    },
    {
     "id": "t6",
     "name": "Conservative",
-    "nav": 100786,
-    "ret": 0.79,
-    "dd": 0.0,
+    "nav": 100418,
+    "ret": 0.42,
+    "dd": -0.37,
     "guard": false
    },
    {
     "id": "t4",
     "name": "Moderate",
-    "nav": 101736,
-    "ret": 1.74,
-    "dd": 0.0,
+    "nav": 100981,
+    "ret": 0.98,
+    "dd": -0.74,
     "guard": false
    },
    {
     "id": "t2",
     "name": "Aggressive",
-    "nav": 102626,
-    "ret": 2.63,
-    "dd": -0.34,
+    "nav": 101353,
+    "ret": 1.35,
+    "dd": -1.57,
     "guard": false
    }
   ],
   "warn": []
  },
  "site": {
-  "asOf": "2026-12-07T22:33:38+00:00",
+  "asOf": "2026-12-08T13:02:19+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 221,
+    "ms": 325,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 147,
+    "ms": 71,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 130,
+    "ms": 73,
     "note": "loads"
    }
   ],
@@ -306,7 +307,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-12-07T22:33:38+00:00",
+  "asOf": "2026-12-08T13:02:19+00:00",
   "ok": false,
   "checks": [
    {
@@ -338,30 +339,30 @@
   "line": "Data issues: robot warnings."
  },
  "eng": {
-  "asOf": "2026-12-07T22:33:38+00:00",
+  "asOf": "2026-12-08T13:02:19+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
-   "id": "5.1.18",
-   "title": "Gold Compass, round 1 of the CEO grill: 3 horizons, top stocks, 'ETF up' win rule",
+   "id": "5.1.19",
+   "title": "Gold Compass v2: built from all 20 CEO grill answers",
    "date": "2026-12-07"
   },
-  "line": "No requests waiting. Last shipped: 5.1.18 Gold Compass, round 1 of the CEO grill: 3 horizons, top stocks, 'ETF up' win rule."
+  "line": "No requests waiting. Last shipped: 5.1.19 Gold Compass v2: built from all 20 CEO grill answers."
  },
  "cos": {
-  "asOf": "2026-12-07T22:33:38+00:00",
-  "slot": "pm",
-  "headline": "After the close, CEO. 2 thing(s) need your eyes.",
+  "asOf": "2026-12-08T13:02:19+00:00",
+  "slot": "am",
+  "headline": "Good morning, CEO. 2 thing(s) need your eyes.",
   "lines": [
-   "Clock: Midday (expansion), mixed signals, moved back 0\u00b0 since last report.",
-   "Strongest: Cybersecurity, Industrials, Communication. Weakest: Semiconductors, Tech.",
-   "Robots: 8 of 9 on schedule. Late: Sage (241h old (limit 192h))",
+   "Clock: Night (contraction), mixed signals, moved forward 151\u00b0, now Night since last report.",
+   "Strongest: Cybersecurity, Communication, Staples. Weakest: Semiconductors, Gold miners, Tech.",
+   "Robots: 8 of 9 on schedule. Late: Sage (256h old (limit 192h))",
    "5 of 13 names up last session. Biggest move: TSLA -10.4%.",
-   "Gold $3,790, -2.3% over 20 days, below both its 50- and 200-day averages.",
-   "Since 2026-11-27: SPY buy and hold (benchmark) -0.10%, Owl B +0.53%, Conservative +0.79%, Moderate +1.74%, Aggressive +2.63%",
+   "Gold $3,791, +1.8% over 20 days, below both its 50- and 200-day averages.",
+   "Since 2026-11-27: SPY buy and hold (benchmark) -0.98%, Owl B -1.08%, Conservative +0.42%, Moderate +0.98%, Aggressive +1.35%",
    "Website is up, data files load.",
    "Data issues: robot warnings.",
-   "No requests waiting. Last shipped: 5.1.18 Gold Compass, round 1 of the CEO grill: 3 horizons, top stocks, 'ETF up' win rule."
+   "No requests waiting. Last shipped: 5.1.19 Gold Compass v2: built from all 20 CEO grill answers."
   ],
   "needs": [
    "Sage (backtest) is late",
