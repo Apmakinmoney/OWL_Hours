@@ -718,5 +718,65 @@
  "https://finance.yahoo.com/markets/stocks/articles/key-earnings-reports-watch-week-212238792.html?.tsrc=rss": {
   "cause": "earnings",
   "line": "Key upcoming earnings reports include Broadcom, Adobe, and more."
+ },
+ "https://finance.yahoo.com/technology/ai/articles/amazon-amzn-ai-business-could-211400191.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Amazon's AI division may outperform Wall Street expectations."
+ },
+ "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/?.tsrc=rss": {
+  "cause": "legal",
+  "line": "Nvidia reports material weaknesses and delays its 10-Q filing."
+ },
+ "https://finance.yahoo.com/m/d6d45821-12f8-3df4-99be-4bd62dcda3db/bloom-energy%2C-quanta%2C-vertiv%3A.html?.tsrc=rss": {
+  "cause": "other",
+  "line": "Analysis of how Bloom Energy, Quanta, and Vertiv fit the AI stack."
+ },
+ "https://www.fool.com/investing/2026/12/07/crowdstrike-vs-palantir-which-stock-is-the-better-buy-for-2027/?.tsrc=rss": {
+  "cause": "analyst",
+  "line": "Comparison of CrowdStrike and Palantir as investment options for 2027."
+ },
+ "https://finance.yahoo.com/media-advertising/articles/netflix-apos-sarandos-says-ad-205620465.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Netflix confirms its advertising program will continue to grow successfully."
+ },
+ "https://www.fool.com/investing/2026/12/07/intel-stock-is-up-48-this-year-is-it-too-late-to-buy/?.tsrc=rss": {
+  "cause": "other",
+  "line": "Question on whether it is too late to buy Intel stock after gains."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-reports-rapid-sales-202736795.html?.tsrc=rss": {
+  "cause": "deal",
+  "line": "Marvell agrees to acquire Lumentum, which reports rapid sales growth."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/uber-vs-doordash-pairs-trade-213228288.html?.tsrc=rss": {
+  "cause": "analyst",
+  "line": "Valuation favors Uber while momentum favors DoorDash in a pair trade."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-elects-paul-ryan-board-212300622.html?.tsrc=rss": {
+  "cause": "other",
+  "line": "JPMorgan Chase elects Paul Ryan to its Board of Directors."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-holdings-crwd-drawing-fresh-211006185.html?.tsrc=rss": {
+  "cause": "other",
+  "line": "Investigates what is currently drawing fresh attention to CrowdStrike Holdings."
+ },
+ "https://finance.yahoo.com/m/af5d7449-e674-321c-8278-4587337ac9ae/nvidia-stock-falls.-jensen.html?.tsrc=rss": {
+  "cause": "analyst",
+  "line": "Nvidia stock falls as Jensen Huang's return is deemed costly."
+ },
+ "https://www.pharmavoice.com/news/lilly-725m-early-huntingtons-drug-loqus23/876620/?.tsrc=rss": {
+  "cause": "product",
+  "line": "Lilly highlights its $725M investment in an early Huntington's drug."
+ },
+ "https://www.fool.com/investing/2026/12/07/your-child-could-get-free-spacex-stock-this-month-here-s-how-to-make-sure-their-trump-account-qualifies/?.tsrc=rss": {
+  "cause": "other",
+  "line": "Instructions on ensuring children qualify for free SpaceX stock via Trump accounts."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-iren-compared-balance-212522839.html?.tsrc=rss": {
+  "cause": "other",
+  "line": "Comparison of Nebius, CoreWeave, and IREN regarding balance sheets, growth, and risk."
+ },
+ "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/?.tsrc=rss": {
+  "cause": "product",
+  "line": "TSMC announces a $265B investment plan and breaks ground on its fifth Arizona fab."
  }
 }
