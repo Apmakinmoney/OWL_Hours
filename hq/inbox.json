@@ -155,6 +155,21 @@
    "date": "2026-12-03",
    "text": "CEO thesis: BEARISH TILT on the market and tech (see arcos/ceo_watch.json ceo_thesis). Look at puts first; calls need one extra confirmation except cyber; every rule still applies; report supported/challenged each run until the CEO lifts it or Dec 10.",
    "answer": "Dec 3 midday: CHALLENGED - QQQ +1.1%, SPY flat at 739.5; no trades. Reported every run until the CEO lifts it or Dec 10."
+  },
+  {
+   "id": "1579656311166206053",
+   "at": "2026-12-08T01:54:50+00:00",
+   "channel": "ceo-desk",
+   "text": "1A\n2A\n3A\n4A",
+   "type": "review-picks",
+   "route": "ARCOS Prime",
+   "picks": {
+    "1": "A",
+    "2": "A",
+    "3": "A",
+    "4": "A"
+   },
+   "status": "new"
   }
  ]
 }
