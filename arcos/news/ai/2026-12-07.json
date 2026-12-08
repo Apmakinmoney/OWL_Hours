@@ -478,5 +478,65 @@
  "https://finance.yahoo.com/video/lillys-next-obesity-shot-outperformed-175150012.html?.tsrc=rss": {
   "cause": "product",
   "line": "Lilly's new obesity medication outperforms its predecessor Zepbound in sales."
+ },
+ "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss": {
+  "cause": "other",
+  "line": "Market falls and Trump makes a call regarding retail stocks"
+ },
+ "https://finance.yahoo.com/video/is-the-spacex-tesla-merger-dead-forever-181201722.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Question raised about the permanence of the SpaceX-Tesla merger"
+ },
+ "https://www.cbsnews.com/news/spacex-shares-trump-accounts-musk-claim/?.tsrc=rss": {
+  "cause": "product",
+  "line": "Musk says SpaceX accounts may receive shares within a week"
+ },
+ "https://247wallst.com/investing/2026/12/07/jim-cramer-agrees-spacex-can-get-back-to-210-but-still-warns-the-calls-could-be-a-sucker-bet/?.tsrc=rss": {
+  "cause": "product",
+  "line": "Cramer agrees on price target but warns calls could be risky"
+ },
+ "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin?.tsrc=rss": {
+  "cause": "product",
+  "line": "Tesla stock crashes as merger talks end and Bitcoin holdings questioned"
+ },
+ "https://www.benzinga.com/markets/prediction-markets/26/12/63928036/coreweave-nebius-iren-ai-spending?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss": {
+  "cause": "macro",
+  "line": "Cloud spending forecast slashed causing CoreWeave, Nebius, and IREN to slide"
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-call-off-merger-180000595.html?.tsrc=rss": {
+  "cause": "deal",
+  "line": "Tesla and SpaceX call off merger due to valuation disagreements"
+ },
+ "https://247wallst.com/investing/2026/12/07/elon-musks-tesla-and-spacex-just-called-off-their-merger-talks-lucid-is-tumbling-12-as-the-fallout-hits-ev-stocks-leaving-it-down-77-this-year/?.tsrc=rss": {
+  "cause": "product",
+  "line": "Musk's Tesla and SpaceX end merger talks; Lucid falls 12% in fallout"
+ },
+ "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html": {
+  "cause": "macro",
+  "line": "Eli Lilly argues for growth beyond obesity as AI cyclical fears hit stocks"
+ },
+ "https://www.ibtimes.com/nvidia-seeks-chief-compliance-officer-amid-controversies-3810614?.tsrc=rss": {
+  "cause": "legal",
+  "line": "Nvidia shares plunge on Huang scandals; company seeks first compliance officer"
+ },
+ "https://www.fool.com/investing/2026/12/07/why-arm-stock-was-falling-today/?.tsrc=rss": {
+  "cause": "other",
+  "line": "Investigates reasons behind Arm stock decline today"
+ },
+ "https://finance.yahoo.com/technology/article/jpmorgan-the-ai-supercycle-remains-intact-despite-the-sell-off-in-ai-stocks-202516943.html?.tsrc=rss": {
+  "cause": "macro",
+  "line": "JPMorgan states AI supercycle remains intact despite current sell-off"
+ },
+ "https://www.tikr.com/blog/musk-admits-spacex-is-short-of-compute-we-ourselves-desperately-want-to-rent-good-news-for-coreweave?ref=yahoofinance&tlnk=yf-261207-6gxx9rxm&.tsrc=rss": {
+  "cause": "product",
+  "line": "Musk admits SpaceX lacks compute and wants to rent; good for CoreWeave"
+ },
+ "https://finance.yahoo.com/video/nvidias-huang-back-washington-crisis-200207263.html?.tsrc=rss": {
+  "cause": "legal",
+  "line": "Nvidia's Huang returns to Washington as company crisis worsens"
+ },
+ "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-turn-202247878.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Question if AMD can turn Helios rollout into sustained sales"
  }
 }
