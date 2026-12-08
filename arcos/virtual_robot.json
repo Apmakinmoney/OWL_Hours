@@ -6,7 +6,7 @@
  "cash": 10000.0,
  "value": 10000.0,
  "high": 10000.0,
- "asOf": "2026-12-07T18:50:32+00:00",
+ "asOf": "2026-12-08T15:14:37+00:00",
  "open": [],
  "closed": [],
  "days": {
@@ -19,6 +19,16 @@
    "fires": 0,
    "checks": 84,
    "stale": 1
+  },
+  "2026-12-08": {
+   "entries": 0,
+   "trades": 0,
+   "wins": 0,
+   "pnl": 0.0,
+   "big_win": 0.0,
+   "fires": 0,
+   "checks": 11,
+   "stale": 0
   }
  },
  "stats": {
@@ -31,5 +41,5 @@
   "avg_win_pct": 0.0,
   "avg_loss_pct": 0.0
  },
- "gate": "outside the entry windows"
+ "gate": "Owl clarity 11% (< 15%): sit out"
 }
