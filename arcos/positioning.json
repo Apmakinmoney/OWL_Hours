@@ -69,10 +69,14 @@
    "flow": "Jan-Mar 2027 ask-side calls $43.8M vs puts $16.4M; Mar puts sold to bid $17.8M",
    "why": "Communication leadership; above 20d/200d, target 50d 668.8 then 680/700. Exit before earnings 2027-01-27. Also on 8 PM list",
    "fill": 636.52,
-   "status": "open",
+   "status": "closed",
    "mark": 650.6,
-   "ret": 2.21,
-   "vsSPY": 4.65
+   "ret": 5.07,
+   "vsSPY": 7.07,
+   "exit": 668.8,
+   "exit_reason": "target",
+   "win": true,
+   "closed": "2026-12-08"
   },
   {
    "date": "2026-12-02",
@@ -92,9 +96,9 @@
    "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04",
    "fill": 258.15,
    "status": "open",
-   "mark": 255.26,
-   "ret": -1.12,
-   "vsSPY": 1.32
+   "mark": 259.43,
+   "ret": 0.5,
+   "vsSPY": 2.5
   },
   {
    "date": "2026-12-03",
@@ -164,9 +168,9 @@
    "why": "Utilities breadth 100%, money in; clock Night favors defensives. ETF, no earnings",
    "fill": 44.84,
    "status": "open",
-   "mark": 44.16,
-   "ret": -1.52,
-   "vsSPY": -0.57
+   "mark": 43.72,
+   "ret": -2.5,
+   "vsSPY": -1.99
   },
   {
    "date": "2026-12-03",
@@ -186,9 +190,9 @@
    "why": "Healthcare money in, accel 1.9x; above 50/200-day. ETF, no earnings",
    "fill": 184.87,
    "status": "open",
-   "mark": 185.34,
-   "ret": 0.25,
-   "vsSPY": 1.2
+   "mark": 185.1,
+   "ret": 0.12,
+   "vsSPY": 0.63
   },
   {
    "date": "2026-12-03",
@@ -208,9 +212,9 @@
    "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)",
    "fill": 1416.07,
    "status": "open",
-   "mark": 1428.54,
-   "ret": 0.88,
-   "vsSPY": 1.83
+   "mark": 1424.1,
+   "ret": 0.57,
+   "vsSPY": 1.08
   },
   {
    "date": "2026-12-03",
@@ -230,9 +234,9 @@
    "why": "Security spend tailwind from encryption warning; CYB 5d RS +6.2. Review on weekly close <235. Also on 8 PM list. Earnings 2027-03-02 (tentative)",
    "fill": 270.98,
    "status": "open",
-   "mark": 245.47,
-   "ret": -9.41,
-   "vsSPY": -8.46
+   "mark": 257.23,
+   "ret": -5.07,
+   "vsSPY": -4.56
   },
   {
    "date": "2026-12-07",
@@ -250,7 +254,12 @@
    },
    "flow": "Fri tide NCP -$447M / NPP +$143M; ask-side puts Feb 700P $5.88M, Dec-18 635P $4.47M, Dec-31 605P $3.29M; Dec-31 715C $10.8M sold at bid",
    "news": "NVDA missed 10-Q deadline + Huang testimony Thu; TSLA-SpaceX merger off",
-   "why": "QQQ -1.0% pre below PDL 652.06 and gamma flip; below 50/200d; bearish 6b close; CEO bearish tilt. Flat before Fed Wed 1:00 CT"
+   "why": "QQQ -1.0% pre below PDL 652.06 and gamma flip; below 50/200d; bearish 6b close; CEO bearish tilt. Flat before Fed Wed 1:00 CT",
+   "fill": 646.23,
+   "status": "open",
+   "mark": 649.73,
+   "ret": -0.54,
+   "vsSPY": -0.54
   },
   {
    "date": "2026-12-07",
@@ -268,7 +277,15 @@
    },
    "flow": "12/11+12/18 calls ask $14.4M vs puts ask $7.4M; Jan-15 calls ask $10.5M vs puts $3.7M",
    "news": "no headline (cyber rotation flow)",
-   "why": "Cyber leads rotation (CIBR rel20 +23); +2.0% pre; RSI 75 extended, half size. Earnings 2027-02-16"
+   "why": "Cyber leads rotation (CIBR rel20 +23); +2.0% pre; RSI 75 extended, half size. Earnings 2027-02-16",
+   "fill": 459.41,
+   "status": "closed",
+   "exit": 462.0,
+   "exit_reason": "stop",
+   "ret": 0.56,
+   "vsSPY": 0.56,
+   "win": true,
+   "closed": "2026-12-08"
   },
   {
    "date": "2026-12-07",
@@ -286,7 +303,12 @@
    },
    "flow": "30-90d (Jan-8..Mar-19) calls ask $14.0M vs puts ask $6.6M; Mar-19 calls $6.76M ask",
    "news": "no headline",
-   "why": "Healthcare on money-in list; above 20/50/200d (1399/1310/1134). Exit before 2027-02-03 earnings"
+   "why": "Healthcare on money-in list; above 20/50/200d (1399/1310/1134). Exit before 2027-02-03 earnings",
+   "fill": 1429.95,
+   "status": "open",
+   "mark": 1424.1,
+   "ret": -0.41,
+   "vsSPY": -0.41
   },
   {
    "date": "2026-12-07",
@@ -304,7 +326,12 @@
    },
    "flow": "Jan-15 400P $8.9M ask sweep->floor; SOXX Jun-27 145C $9.75M sold at bid",
    "news": "NVDA filing/testimony; semis -3.4% pre",
-   "why": "SEMI on money-out list; AVGO earnings Wed after close is constituent event risk"
+   "why": "SEMI on money-out list; AVGO earnings Wed after close is constituent event risk",
+   "fill": 427.0,
+   "status": "open",
+   "mark": 422.91,
+   "ret": 0.96,
+   "vsSPY": 0.96
   },
   {
    "date": "2026-12-07",
@@ -322,7 +349,12 @@
    },
    "flow": "XLV not checked; LLY Mar-19 calls $6.8M ask",
    "news": "no headline",
-   "why": "Defensive growth while clock unclear, 10y 5.08%, hike expected; above 20/50/200d. Review on weekly close <179"
+   "why": "Defensive growth while clock unclear, 10y 5.08%, hike expected; above 20/50/200d. Review on weekly close <179",
+   "fill": 185.13,
+   "status": "open",
+   "mark": 185.1,
+   "ret": -0.02,
+   "vsSPY": -0.02
   },
   {
    "date": "2026-12-07",
@@ -340,7 +372,12 @@
    },
    "flow": "Jan-28 237.5C $1.80M + 300C $1.32M ask; Jun-27 400C $1.90M ask (12/3)",
    "news": "no headline",
-   "why": "Cyber leader, above 20/50/200d (230/244/182); also on watchlist (W261202-6). Earnings 2027-03-02; review on close <244"
+   "why": "Cyber leader, above 20/50/200d (230/244/182); also on watchlist (W261202-6). Earnings 2027-03-02; review on close <244",
+   "fill": 247.69,
+   "status": "open",
+   "mark": 257.23,
+   "ret": 3.85,
+   "vsSPY": 3.85
   },
   {
    "date": "2026-12-08",
@@ -435,26 +472,26 @@
  ],
  "summary": {
   "short": {
-   "closed": 3,
-   "wins": 1,
-   "avgRet": -0.55,
-   "avgVsSPY": -0.55,
-   "open": 0
+   "closed": 4,
+   "wins": 2,
+   "avgRet": -0.28,
+   "avgVsSPY": -0.28,
+   "open": 1
   },
   "mid": {
-   "closed": 1,
-   "wins": 0,
-   "avgRet": -0.65,
-   "avgVsSPY": 0.85,
-   "open": 3
+   "closed": 2,
+   "wins": 1,
+   "avgRet": 2.21,
+   "avgVsSPY": 3.96,
+   "open": 4
   },
   "long": {
    "closed": 0,
    "wins": 0,
    "avgRet": null,
    "avgVsSPY": null,
-   "open": 3
+   "open": 5
   }
  },
- "scoredAt": "2026-12-07T22:42:36+00:00"
+ "scoredAt": "2026-12-08T22:40:13+00:00"
 }

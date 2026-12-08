@@ -1,0 +1,72 @@
+{
+ "weights": {
+  "day": {
+   "flow": 0.28,
+   "money": 0.22,
+   "accel": 0.22,
+   "rvol": 0.12,
+   "breadth": 0.08,
+   "catalyst": 0.08
+  },
+  "swing": {
+   "flow": 0.24,
+   "money": 0.17,
+   "accel": 0.17,
+   "trend": 0.11,
+   "breadth": 0.08,
+   "rvol": 0.07,
+   "clock": 0.08,
+   "catalyst": 0.08
+  },
+  "wave": {
+   "flow": 0.18,
+   "trend": 0.22,
+   "trend20": 0.22,
+   "clock": 0.16,
+   "breadth": 0.12,
+   "catalyst": 0.05,
+   "money": 0.05
+  }
+ },
+ "stats": {
+  "day": {
+   "flow": {
+    "n": 1,
+    "wins": 1
+   },
+   "money": {
+    "n": 1,
+    "wins": 1
+   },
+   "accel": {
+    "n": 1,
+    "wins": 1
+   }
+  },
+  "swing": {},
+  "wave": {}
+ },
+ "trust": {
+  "day": {
+   "n": 1,
+   "wins": 1,
+   "rate": 1.0,
+   "ready": false
+  },
+  "swing": {
+   "n": 0,
+   "wins": 0,
+   "rate": null,
+   "ready": false
+  },
+  "wave": {
+   "n": 0,
+   "wins": 0,
+   "rate": null,
+   "ready": false
+  }
+ },
+ "learnedAt": "2026-12-08T22:40:15+00:00",
+ "rule": "auto-nudge only after 20 graded picks; max 0.01 per signal per day",
+ "history": []
+}
