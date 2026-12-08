@@ -566,6 +566,41 @@
    ],
    "compassOut": "IND",
    "defensive": true
+  },
+  {
+   "date": "2026-12-08",
+   "time": "12:27",
+   "next": "CYB",
+   "in": [
+    "CYB",
+    "TECH",
+    "COMM"
+   ],
+   "out": [
+    "MAT",
+    "UTIL",
+    "SEMI"
+   ],
+   "compass": "CYB",
+   "compassDay": "CYB",
+   "compassWave": "CYB",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "trend20",
+    "clock"
+   ],
+   "compassOut": "IND",
+   "defensive": true
   }
  ],
  "summary": {
