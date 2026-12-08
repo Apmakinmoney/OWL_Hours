@@ -1,0 +1,451 @@
+{
+ "asOf": "2026-12-08T00:02:38+00:00",
+ "days": 474,
+ "from": "2025-01-16",
+ "to": "2026-12-04",
+ "horizons": {
+  "day": {
+   "liveWeights": {
+    "weights": {
+     "money": 0.22,
+     "accel": 0.22,
+     "rvol": 0.12
+    },
+    "test": {
+     "n": 237,
+     "rate": 0.544,
+     "avg": 0.153
+    },
+    "train": {
+     "n": 237,
+     "rate": 0.54,
+     "avg": -0.073
+    }
+   },
+   "bestOnTrain": [
+    {
+     "weights": {
+      "money": 1,
+      "accel": 2,
+      "trend": 0,
+      "trend20": 0,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.578,
+      "avg": 0.163
+     },
+     "test": {
+      "n": 237,
+      "rate": 0.591,
+      "avg": 0.248
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 1,
+      "trend": 0,
+      "trend20": 0,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.565,
+      "avg": 0.133
+     },
+     "test": {
+      "n": 237,
+      "rate": 0.565,
+      "avg": 0.138
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 2,
+      "trend": 0,
+      "trend20": 0,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.565,
+      "avg": 0.133
+     },
+     "test": {
+      "n": 237,
+      "rate": 0.565,
+      "avg": 0.138
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 0,
+      "trend": 0,
+      "trend20": 2,
+      "rvol": 1
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.549,
+      "avg": 0.13
+     },
+     "test": {
+      "n": 237,
+      "rate": 0.532,
+      "avg": 0.117
+     }
+    },
+    {
+     "weights": {
+      "money": 1,
+      "accel": 1,
+      "trend": 0,
+      "trend20": 0,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.549,
+      "avg": 0.052
+     },
+     "test": {
+      "n": 237,
+      "rate": 0.586,
+      "avg": 0.257
+     }
+    }
+   ],
+   "singleSignalTest": {
+    "money": {
+     "n": 237,
+     "rate": 0.582,
+     "avg": 0.187
+    },
+    "accel": {
+     "n": 237,
+     "rate": 0.565,
+     "avg": 0.138
+    },
+    "trend": {
+     "n": 237,
+     "rate": 0.553,
+     "avg": 0.092
+    },
+    "trend20": {
+     "n": 237,
+     "rate": 0.519,
+     "avg": 0.02
+    },
+    "rvol": {
+     "n": 237,
+     "rate": 0.502,
+     "avg": -0.04
+    }
+   },
+   "baseTest": {
+    "spyUp": 0.489,
+    "randomSectorUp": 0.518
+   }
+  },
+  "swing": {
+   "liveWeights": {
+    "weights": {
+     "money": 0.17,
+     "accel": 0.17,
+     "trend": 0.11,
+     "rvol": 0.07
+    },
+    "test": {
+     "n": 233,
+     "rate": 0.541,
+     "avg": 0.205
+    },
+    "train": {
+     "n": 237,
+     "rate": 0.57,
+     "avg": 0.362
+    }
+   },
+   "bestOnTrain": [
+    {
+     "weights": {
+      "money": 0,
+      "accel": 1,
+      "trend": 0,
+      "trend20": 0,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.603,
+      "avg": 0.546
+     },
+     "test": {
+      "n": 233,
+      "rate": 0.571,
+      "avg": 0.765
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 1,
+      "trend": 2,
+      "trend20": 2,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.603,
+      "avg": 0.719
+     },
+     "test": {
+      "n": 233,
+      "rate": 0.567,
+      "avg": 0.405
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 2,
+      "trend": 0,
+      "trend20": 0,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.603,
+      "avg": 0.546
+     },
+     "test": {
+      "n": 233,
+      "rate": 0.571,
+      "avg": 0.765
+     }
+    },
+    {
+     "weights": {
+      "money": 1,
+      "accel": 2,
+      "trend": 0,
+      "trend20": 0,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.599,
+      "avg": 0.484
+     },
+     "test": {
+      "n": 233,
+      "rate": 0.554,
+      "avg": 0.804
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 1,
+      "trend": 1,
+      "trend20": 2,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.595,
+      "avg": 0.722
+     },
+     "test": {
+      "n": 233,
+      "rate": 0.562,
+      "avg": 0.632
+     }
+    }
+   ],
+   "singleSignalTest": {
+    "money": {
+     "n": 233,
+     "rate": 0.554,
+     "avg": 0.391
+    },
+    "accel": {
+     "n": 233,
+     "rate": 0.571,
+     "avg": 0.765
+    },
+    "trend": {
+     "n": 233,
+     "rate": 0.588,
+     "avg": 0.028
+    },
+    "trend20": {
+     "n": 233,
+     "rate": 0.575,
+     "avg": 0.592
+    },
+    "rvol": {
+     "n": 233,
+     "rate": 0.571,
+     "avg": 0.335
+    }
+   },
+   "baseTest": {
+    "spyUp": 0.506,
+    "randomSectorUp": 0.533
+   }
+  },
+  "wave": {
+   "liveWeights": {
+    "weights": {
+     "trend": 0.22,
+     "trend20": 0.22,
+     "money": 0.05
+    },
+    "test": {
+     "n": 218,
+     "rate": 0.61,
+     "avg": 2.648
+    },
+    "train": {
+     "n": 237,
+     "rate": 0.667,
+     "avg": 3.296
+    }
+   },
+   "bestOnTrain": [
+    {
+     "weights": {
+      "money": 0,
+      "accel": 0,
+      "trend": 0,
+      "trend20": 1,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.726,
+      "avg": 5.598
+     },
+     "test": {
+      "n": 218,
+      "rate": 0.578,
+      "avg": 2.076
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 0,
+      "trend": 0,
+      "trend20": 2,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.726,
+      "avg": 5.598
+     },
+     "test": {
+      "n": 218,
+      "rate": 0.578,
+      "avg": 2.076
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 0,
+      "trend": 1,
+      "trend20": 1,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.688,
+      "avg": 3.425
+     },
+     "test": {
+      "n": 218,
+      "rate": 0.596,
+      "avg": 2.527
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 0,
+      "trend": 2,
+      "trend20": 2,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.688,
+      "avg": 3.425
+     },
+     "test": {
+      "n": 218,
+      "rate": 0.596,
+      "avg": 2.527
+     }
+    },
+    {
+     "weights": {
+      "money": 0,
+      "accel": 0,
+      "trend": 1,
+      "trend20": 2,
+      "rvol": 0
+     },
+     "train": {
+      "n": 237,
+      "rate": 0.684,
+      "avg": 3.893
+     },
+     "test": {
+      "n": 218,
+      "rate": 0.606,
+      "avg": 2.656
+     }
+    }
+   ],
+   "singleSignalTest": {
+    "money": {
+     "n": 218,
+     "rate": 0.546,
+     "avg": 1.352
+    },
+    "accel": {
+     "n": 218,
+     "rate": 0.518,
+     "avg": 1.344
+    },
+    "trend": {
+     "n": 218,
+     "rate": 0.528,
+     "avg": 1.219
+    },
+    "trend20": {
+     "n": 218,
+     "rate": 0.578,
+     "avg": 2.076
+    },
+    "rvol": {
+     "n": 218,
+     "rate": 0.583,
+     "avg": 2.139
+    }
+   },
+   "baseTest": {
+    "spyUp": 0.514,
+    "randomSectorUp": 0.533
+   }
+  }
+ },
+ "note": "Price/volume signals only; big call buying, breadth, catalysts and clock fit have no history here. Walk-forward: tuned on the first half, judged on the second."
+}
