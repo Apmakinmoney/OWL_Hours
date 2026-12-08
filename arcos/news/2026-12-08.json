@@ -957,5 +957,631 @@
   "cause": "no headline (flow/rotation)",
   "url": "",
   "source": "ARCOS Prime CEO brief (CNBC)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "deal",
+  "url": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+  "tickers": [
+   "SPY",
+   "NVDA",
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Tesla China Retail Sales Rebound 519% In November; Shares Continue To Tumble",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/m/d975364f-d71b-377d-8ffa-f29a4fa27ef4/tesla-china-retail-sales.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Tesla's Megapacks Are Nearly Sold Out for 2027 — and AI Data Center Battery Demand Is Set to More Than Double",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "product",
+  "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63950636/tesla-megapack-ai-battery-demand?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Amazon and Microsoft face a major new challenge to their lucrative cloud businesses",
+  "tickers": [
+   "MSFT",
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/amazon-microsoft-face-major-challenge-143057572.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here’s Why",
+  "tickers": [
+   "QQQ",
+   "META"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/meta-stock-jumped-4-on-a-day-the-nasdaq-sank-heres-why/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Meta and 3 More Internet Stocks Set to Win the NextWave of AI",
+  "tickers": [
+   "META"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/m/c1762c6f-6a86-36ae-93dc-186a1b461500/meta-and-3-more-internet.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "AI in Corporate Training Market Forecast to Grow from $4.5 Billion (2026) to $8.01 Billion by 2030, Profiling Google, Microsoft, Amazon Web Services, IBM & 23 Other Key Players",
+  "tickers": [
+   "MSFT",
+   "AMZN",
+   "GOOGL"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ai-corporate-training-market-forecast-142700071.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "AI-Driven Network Operations Market Forecast to Grow from $19.37 Billion (2026) to $42.08 Billion by 2030, Profiling Cisco, Broadcom, IBM, Huawei & 16 Other Key Players",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ai-driven-network-operations-market-142600985.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "AI Voice Interaction Service Market Forecast to Grow from $9.77 Billion (2026) to $13.47 Billion by 2030, Profiling Amazon, Apple, Google, Microsoft & 19 Other Key Players",
+  "tickers": [
+   "AAPL",
+   "MSFT",
+   "AMZN",
+   "GOOGL"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ai-voice-interaction-market-forecast-142400241.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Visual Merchandising AI Market Forecast to Grow from $2.1 Billion (2026) to $4.77 Billion by 2030, Profiling Google, Microsoft, Amazon Web Services, IBM, Oracle & 15 Other Key Players",
+  "tickers": [
+   "MSFT",
+   "AMZN",
+   "GOOGL",
+   "ORCL"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/visual-merchandising-ai-market-forecast-142300229.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Visual-Inertial Odometry AI Market Forecast to Grow from $1.93 Billion (2026) to $4.12 Billion by 2030, Profiling Apple, Google, Microsoft, NVIDIA, Qualcomm & 19 Other Key Players",
+  "tickers": [
+   "AAPL",
+   "MSFT",
+   "NVDA",
+   "GOOGL",
+   "QCOM"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/visual-inertial-odometry-ai-market-142200925.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "AI Infrastructure Market Forecast to Grow from $72.33 Billion (2025) to $691.07 Billion by 2035, Profiling NVIDIA, Amazon, Microsoft, Google, Oracle & Other Key Players",
+  "tickers": [
+   "MSFT",
+   "NVDA",
+   "AMZN",
+   "GOOGL",
+   "ORCL"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ai-infrastructure-market-forecast-grow-141800642.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Nvidia, SpaceX, Tesla, AT&T, Toll Brothers, and More Stocks That Explain Today’s Market",
+  "tickers": [
+   "NVDA",
+   "TSLA",
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/m/2b9f979b-2bbc-3ec9-944e-cd154def57f5/nvidia%2C-spacex%2C-tesla%2C-at%26t%2C.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Agentic AI Tools Market Forecast to Grow from $15.27 Billion (2026) to $65.92 Billion by 2030, Profiling Amazon Web Services, Microsoft, Salesforce, NVIDIA & 22 Other Key Players",
+  "tickers": [
+   "MSFT",
+   "NVDA",
+   "AMZN",
+   "CRM"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/agentic-ai-tools-market-forecast-141700987.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-3/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "The AI Trade Just Cracked. Here's the Price at Which I'd Start Buying Micron.",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/investing/2026/12/08/the-ai-trade-just-cracked-heres-the-price-at-which-id-start-buying-micron/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Amazon Shipping to raise rates, surcharges in 2027",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Cathie Wood Scooped Up More Than $7 Million of AMD on Monday’s 5% Drop. Here’s What It Means for a 65-Year-Old With $250,000 in a Stock That Has Doubled This Year",
+  "tickers": [
+   "AMD"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/cathie-wood-scooped-up-more-than-7-million-of-amd-on-mondays-5-drop-heres-what-it-means-for-a-65-year-old-with-250000-in-a-stock-that-has-doubled-this-year/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Why Stifel, Bernstein both slashed their Micron price targets",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/video/why-stifel-bernstein-both-slashed-their-micron-price-targets-140632104.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Where Could Micron Stock Be A Year From Now?",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/mu/articles/632127/where-could-micron-stock-be-a-year-from-now/2026-12-08?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "AI-Powered Clinical Documentation Market Forecast to Grow from $2.07 Billion (2026) to $6.64 Billion by 2030, Profiling Oracle, Epic Systems, Commure, Abridge & 16 Other Key Players",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/healthcare/articles/ai-powered-clinical-documentation-market-141900549.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Cathie Wood Makes Surprising Move on SpaceX, AMD Stocks",
+  "tickers": [
+   "AMD",
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-surprising-move-141047696.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "What Will Decide Qualcomm Stock Over The Next Six Months?",
+  "tickers": [
+   "QCOM"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/qcom/articles/632112/what-will-decide-qualcomm-stock-over-the-next-six-months/2026-12-08?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Electronics and Photonics Market Forecast to Grow from $839.38 Billion (2026) to $1.18 Trillion by 2030, Profiling Samsung Electronics, Sony, Panasonic, Intel & 25 Other Key Players",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/articles/electronics-photonics-market-forecast-grow-140400419.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Marvell Introduces Industry-leading Active Electrical Cable Product Line to Extend Copper Reach for AI Infrastructure",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/marvell-introduces-industry-leading-active-140000580.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "SmallBusinessLoans Launches Alto, an AI Agent Powered by Salesforce, to Modernize Small Business Marketplace Experiences",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/small-business/articles/smallbusinessloans-launches-alto-ai-agent-140000278.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "‘The Market Is Pretty Extreme Today,’ Says Michael Burry. His Model Values NVIDIA Near $52 After a 29% One-Month Plunge. Here’s What It Means for a 65-Year-Old With $100,000 in NVIDIA",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/08/the-market-is-pretty-extreme-today-says-michael-burry-his-model-values-nvidia-near-52-after-a-29-one-month-plunge-heres-what-it-means-for-a-65-year-old-with-100000-in-nvidia/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Forget NVIDIA. 3 Reasons This Storage Giant Could Surprise Wall Street",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/forget-nvidia-3-reasons-this-storage-giant-could-surprise-wall-street/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Goldman Sachs (GS) Stock Looks Undervalued After Its 143% Run",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-gs-stock-looks-141150066.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Jim Cramer’s Club Just Took Profits on CrowdStrike Stock for a 186% Gain",
+  "tickers": [
+   "CRWD"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/jim-cramers-club-just-took-profits-on-crowdstrike-stock-for-a-186-gain/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "JPMorgan’s Stock Needs Its Returns “to Last for Good.” Here’s What Happens if They Slip Back to 2022’s Level",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/jpmorgans-stock-needs-its-returns-to-last-for-good-heres-what-happens-if-they-slip-back-to-2022s-level?ref=yahoofinance&tlnk=yf-261208-36h45ggc&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Uber (UBER) Is Considered a Good Investment by Brokers: Is That True?",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-considered-good-investment-133004095.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Palo Alto Networks Stock And 2 Cybersecurity Picks For Rising AI Security Spending",
+  "tickers": [
+   "PANW"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-stock-2-131102535.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Coinbase Global (COIN) Could Be 21% Undervalued After AI Security Warnings Shook Crypto",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-could-21-130905791.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "CrowdStrike (CRWD) is Attracting Investor Attention: Here is What You Should Know",
+  "tickers": [
+   "CRWD"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-crwd-attracting-investor-attention-130004447.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "ExxonMobil Holdings Corporation (XOM) Is a Trending Stock: Facts to Know Before Betting on It",
+  "tickers": [
+   "XOM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-trending-130003823.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Could Palo Alto Networks Actually Climb 15%? Or Is Wedbush Totally Wrong?",
+  "tickers": [
+   "PANW"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/could-palo-alto-networks-actually-climb-15-or-is-wedbush-totally-wrong?ref=yahoofinance&tlnk=yf-261208-8g78p9wm&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Can SMCI's Modular AI Racks Fuel Growth in 2027 and Beyond?",
+  "tickers": [
+   "SMCI"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/articles/smcis-modular-ai-racks-fuel-122500053.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Archer Aviation's Big Boeing Bet Starts Paying Off",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/archer-aviations-big-boeing-bet-142306195.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Costco Wholesale (COST) Lands Unlabel LAB Rollout As Valuation Looks Pricey",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-lands-unlabel-140954526.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Would You Love To Own Caterpillar Stock At A Discount?",
+  "tickers": [
+   "CAT"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/cat/articles/632107/would-you-love-to-own-caterpillar-stock-at-a-discount/2026-12-08?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Eli Lilly Stock: The $100 Billion Question Every Investor Should Be Asking",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/eli-lilly-stock-the-100-billion-question-every-investor-should-be-asking/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Chevron CEO Wirth on Blue Texas, Permitting Reform, Oil Market",
+  "tickers": [
+   "CVX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/video/chevron-ceo-wirth-blue-texas-134137644.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Fiserv Launches Real-Time Pay by Bank for Walmart Customers",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/articles/fiserv-launches-real-time-pay-133000946.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "The Walt Disney Company (DIS) Hit a 52 Week High, Can the Run Continue?",
+  "tickers": [
+   "DIS"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/walt-disney-company-dis-hit-131503501.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-store-sales-fell-again-130013466.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Investors Heavily Search Visa Inc. (V): Here is What You Need to Know",
+  "tickers": [
+   "V"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-visa-inc-130005283.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Is Trending Stock Eli Lilly and Company (LLY) a Buy Now?",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-eli-lilly-company-130005073.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Latin America and the Caribbean Concentrate Six of the 15 Fastest-Growing \"AI Builders\" Markets in the World, According to a Visa Study",
+  "tickers": [
+   "V"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/small-business/articles/latin-america-caribbean-concentrate-six-130000803.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "CPI Selected as Exclusive Card Production and Fulfillment Partner for PrePaidUSA",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/small-business/articles/cpi-selected-exclusive-card-production-130000871.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "From the Italian Alps to Walmart Aisles: Loacker Debuts New Award-Winning Strawberry Quadratini with Chef Giada De Laurentiis",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/media-advertising/articles/italian-alps-walmart-aisles-loacker-131000575.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Market Chatter: SpaceX Plans LNG Supply Pipelines as Rocket Launches Drive Fuel Demand",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/energy/articles/market-chatter-spacex-plans-lng-142129852.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Prediction: This Is How SpaceX Stock Will Do in 2027",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/08/prediction-this-is-how-spacex-stock-will-do-in-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Wall Street Makes Stunning U-Turn on Tesla Stock",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-makes-stunning-u-140211654.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Not Good: Some Banks Behind Oracle’s $18 Billion New Mexico Data Center Loans Are Exploring Sales",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "earnings",
+  "url": "https://www.tikr.com/blog/not-good-some-banks-behind-oracles-18-billion-new-mexico-data-center-loans-are-exploring-sales?ref=yahoofinance&tlnk=yf-261208-846c42f7&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Anthropic’s Planned Nasdaq-100, FTSE Russell Index Entries Face Delay Requests From Officials In Five US States",
+  "tickers": [
+   "QQQ"
+  ],
+  "cause": "other",
+  "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-s-planned-nasdaq-100-ftse-russell-index-entries-face-delay-requests-from-officials-in-five-us-states/cN50YSHR9Ha?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-6/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $356 Five Years Ago Watched the SpaceX Merger Collapse Sink It 10% Monday. Here’s What’s Left of His $54,000 Gain",
+  "tickers": [
+   "TSLA",
+   "SPCX"
+  ],
+  "cause": "deal",
+  "url": "https://247wallst.com/investing/2026/12/08/a-65-year-old-who-bought-1000-tesla-shares-at-356-five-years-ago-watched-the-spacex-merger-collapse-sink-it-10-monday-heres-whats-left-of-his-54000-gain/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:40",
+  "headline": "D.A. Davidson’s Gil Luria Cut His Nebius Target in Half. Down 33% in a Month, Can Nebius Get Back to $150?",
+  "tickers": [
+   "NBIS"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/08/d-a-davidsons-gil-luria-cut-his-nebius-target-in-half-down-33-in-a-month-can-nebius-get-back-to-150/?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
