@@ -418,5 +418,65 @@
  "https://finance.yahoo.com/markets/stocks/articles/micron-stocks-fall-9-11-174421568.html?.tsrc=rss": {
   "cause": "product",
   "line": "Micron stocks drop 9.11% as Bernstein calls the DRAM price peak."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-fall-6-01-174247440.html?.tsrc=rss": {
+  "cause": "analyst",
+  "line": "AMD shares drop due to overbought warnings and AI spending concerns."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/oracle-stocks-fall-3-69-173920565.html?.tsrc=rss": {
+  "cause": "earnings",
+  "line": "Oracle stock falls amid record credit default swap spreads ahead of results."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-fall-5-32-173901164.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Intel shares decline as AI sell-off outweighs data center growth gains."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/micron-stock-gets-hit-mizuho-173826881.html?.tsrc=rss": {
+  "cause": "analyst",
+  "line": "Micron stock drops after Mizuho significantly lowers its price target."
+ },
+ "https://247wallst.com/investing/2026/12/07/1000-in-nvidia-stock-vs-1000-in-amd-which-could-be-worth-more-by-2030/?.tsrc=rss": {
+  "cause": "other",
+  "line": "Comparison of potential future value between $1,000 invested in Nvidia and AMD."
+ },
+ "https://247wallst.com/investing/2026/12/07/the-doj-just-blew-up-the-bear-case-on-nvidia-why-i-cant-stop-buying-a-103-growth-monopoly-at-139/?.tsrc=rss": {
+  "cause": "legal",
+  "line": "DOJ bear case on Nvidia faces challenges despite regulatory scrutiny."
+ },
+ "https://www.trefis.com/stock/cbrs/articles/631838/why-is-cerebras-stock-falling/2026-12-07?.tsrc=rss": {
+  "cause": "product",
+  "line": "Investors seek reasons for Cerebras stock decline amid market volatility."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/bank-america-makes-stunning-u-184530453.html?.tsrc=rss": {
+  "cause": "deal",
+  "line": "Bank of America changes stance on Roblox following new investment news."
+ },
+ "https://www.marketbeat.com/instant-alerts/event-super-micro-computer-sees-multiyear-ai-demand-but-supply-and-data-center-delays-pose-risks-2026-12-07/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss": {
+  "cause": "product",
+  "line": "Super Micro faces supply chain risks despite strong multiyear AI demand."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-could-24-181117757.html?.tsrc=rss": {
+  "cause": "other",
+  "line": "Bank of America stock viewed as undervalued after recent bond issuance."
+ },
+ "https://247wallst.com/investing/2026/12/07/airbnb-is-up-33-this-year-but-barely-moved-in-five-is-it-finally-a-buy/?.tsrc=rss": {
+  "cause": "earnings",
+  "line": "Airbnb stock rises 33% annually yet shows minimal movement over five years."
+ },
+ "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan?.tsrc=rss": {
+  "cause": "other",
+  "line": "Major firms support Bitcoin quantum defense strategy with significant backing."
+ },
+ "https://finance.yahoo.com/technology/ai/articles/market-chatter-jpmorgan-talks-ai-174023934.html?.tsrc=rss": {
+  "cause": "deal",
+  "line": "JPMorgan discusses direct card payment integrations with various AI companies."
+ },
+ "https://finance.yahoo.com/healthcare/articles/eli-lilly-stock-keeps-obesity-181046541.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Eli Lilly stock remains focused on competition within the obesity drug market."
+ },
+ "https://finance.yahoo.com/video/lillys-next-obesity-shot-outperformed-175150012.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Lilly's new obesity medication outperforms its predecessor Zepbound in sales."
  }
 }
