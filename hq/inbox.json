@@ -72,7 +72,7 @@
    "type": "task",
    "route": "Quant lab",
    "assignee": "Iris",
-   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet \u2014 equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days \u2014 where did he win and ARCOS sit out or lose, and why \u2014 and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
+   "text": "CEO: 'We're learning from my trades because I'm profitable and you're not yet — equate that.' Build arcos/creator_playbook.json from arcos/ceo_trades.json: each of the CEO's setups as a rule (entry trigger, flow pattern, heavy level, exit habit, hold time, sizing), with his win rate and avg P&L per setup. Every engine run: compare ARCOS (strict, explore, watchlist) vs the CEO's trades on the same days — where did he win and ARCOS sit out or lose, and why — and propose the closest one-change candidate to copy his edge. Keep CREATOR, PAPER and REAL P&L separate."
   },
   {
    "id": "vision-V-20261202-1",
@@ -169,6 +169,47 @@
     "3": "A",
     "4": "A"
    },
+   "status": "done",
+   "answer": "Morgan, Dec 8 evening: picks 1A-4A recorded in hq/reviews/2026-12-07.json; 4 build tasks added for ARCOS Prime (review-20261207-1..4)."
+  },
+  {
+   "id": "review-20261207-1",
+   "at": "2026-12-08T22:50:13+00:00",
+   "channel": "ceo-desk",
+   "type": "task",
+   "route": "ARCOS Prime",
+   "assignee": "ARCOS Prime",
+   "text": "Build (CEO picked A, review 2026-12-07): Merge Sunday CIO/CFO + Architect into one run and move the watchlist to 8:30",
+   "status": "new"
+  },
+  {
+   "id": "review-20261207-2",
+   "at": "2026-12-08T22:50:13+00:00",
+   "channel": "ceo-desk",
+   "type": "task",
+   "route": "ARCOS Prime",
+   "assignee": "ARCOS Prime",
+   "text": "Build (CEO picked A, review 2026-12-07): Real ••7123 paper-only mode until refunded (executor skips, reports say unfunded)",
+   "status": "new"
+  },
+  {
+   "id": "review-20261207-3",
+   "at": "2026-12-08T22:50:13+00:00",
+   "channel": "ceo-desk",
+   "type": "task",
+   "route": "ARCOS Prime",
+   "assignee": "ARCOS Prime",
+   "text": "Build (CEO picked A, review 2026-12-07): Office robot flags a robot late when it misses its schedule and auto-starts daily.yml at 4:30 if not fired",
+   "status": "new"
+  },
+  {
+   "id": "review-20261207-4",
+   "at": "2026-12-08T22:50:13+00:00",
+   "channel": "ceo-desk",
+   "type": "task",
+   "route": "ARCOS Prime",
+   "assignee": "ARCOS Prime",
+   "text": "Build (CEO picked A, review 2026-12-07): Scalp book follows the CEO bear tilt (calls need 1 extra confirmation) and delta 0.30-0.40",
    "status": "new"
   }
  ]

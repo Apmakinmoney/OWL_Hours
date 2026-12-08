@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-08",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Robot sat out a pre-Fed ELEVATED day: 83 checks, 0 forced entries; no real open risk",
+    "CEO's Dec 8 paper rules (retest-only, level stops, own thesis) shipped 10:51 CT"
+   ],
+   "weak": [
+    "Strict/explore Claude books idle since Dec 3 (virtual.json asOf 2026-12-03): 0 trades in 4 sessions",
+    "Real 7123 at $0.54, no trade possible (still open)",
+    "virtual_robot.json gate still 'Owl clarity 11% sit-out' at 12:50 CT after the gate was removed"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "Scalp S0002 (first-break, -41% in 6 min) is the pattern the new retest rule removes: clean before/after test from Dec 9",
+    "v1.8 retest candidate now matches the robot's retest logic"
+   ],
+   "weak": [
+    "v1.8 paper: 0 shadow decisions logged (arcos/paper last file Dec 3)",
+    "Scalp 0/2, book $415 (-17%), both 0DTE calls stopped in 4-6 min in ELEVATED",
+    "creator_playbook still 2 trades, no why (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Starter + backup runs kept quotes/live/scalp/robot alive all session (cancelled runs = handoffs)",
+    "Sector ETF tide back for 11 of 14 clock sectors"
+   ],
+   "weak": [
+    "CIBR/SMH/GDX tide still empty (still open)",
+    "daily.yml last ran 12/7 23:16Z; latest.json 23h old labelled fresh; Sage backtest 265h old (still open)",
+    "make_pdf plan table looks for 't3' (doesn't exist): Conservative/Moderate/Aggressive missing from the PDF"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Arrow named Cyber: CYB +4.93% vs SPY, CRWD +4.8%",
+    "Tide bullish (NCP +$81.9M vs NPP -$58.2M); Tech +$80M and Comm +$41M flow agree with money-in"
+   ],
+   "weak": [
+    "Needle 309->114->131->282 deg over 4 sessions at clarity 11-28%",
+    "CASY and AZO earnings (S&P 500, in universe) missing from calendar.json"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All 6 weekday Claude runs succeeded, no usage-limit failures",
+    "Dec 7 picks 1A-4A routed to ARCOS Prime tonight"
+   ],
+   "weak": [
+    "Executor ran 4h11m (8:40-12:51 CT) on a $0.54 account",
+    "Fri/Sun usage-limit failures last weekend; Wed has Architect 6 AM + watchlist 8 PM on Fed day (usage risk)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "ARCOS desk",
+   "change": "Robot book becomes the one official paper record; retire the idle strict/explore Claude books (keep history)",
+   "why": "0 trades in 4 sessions; two records muddy PAPER P&L",
+   "cost": "none; saves usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Engineering",
+   "change": "Robot writes its code version into virtual_robot.json each check and clears old gate text",
+   "why": "old clarity sit-out shown 2h after removal",
+   "cost": "tiny, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Quant lab",
+   "change": "Robot logs v1.8 shadow decisions to arcos/paper/ every check",
+   "why": "0 since Dec 3; 30-trade gate needs them",
+   "cost": "tiny",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Quant lab",
+   "change": "Scalp book follows the vol regime: no 0DTE in ELEVATED unless very strong, 1-2 DTE instead",
+   "why": "0/2, both 0DTE stopped in 4-6 min",
+   "cost": "fewer scalps; default B",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Market & clock",
+   "change": "Clock shows a 3-day average needle and labels clarity <15% 'low info'",
+   "why": "needle whipsaw",
+   "cost": "tiny",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Engineering",
+   "change": "Calendar pulls all S&P 500 earnings nightly from Robinhood",
+   "why": "508-name universe; CASY/AZO missing",
+   "cost": "1 robot call, no Claude usage",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

@@ -7,7 +7,7 @@
     "12:50 close-out correctly skipped (nothing open)"
    ],
    "weak": [
-    "Real \u2022\u20227123 at $0.54 (was $78.82 Dec 3, no trades): no real trade possible Dec 4-7",
+    "Real ••7123 at $0.54 (was $78.82 Dec 3, no trades): no real trade possible Dec 4-7",
     "Scalp S0001 QQQ 652C 0DTE at 09:07 on a gap-down day against the CEO bear tilt, about 0.6% out of the money, stopped -40% in 4 min (-$48)",
     "Explore book idle since Dec 3, no relaxed trades (still open)"
    ]
@@ -64,15 +64,15 @@
    "change": "Merge Sunday CIO/CFO + Architect into one run and move the watchlist to 8:30",
    "why": "4 usage-limit failures Fri-Sun; no Monday watchlist",
    "cost": "saves ~1 Claude run a week",
-   "status": "awaiting CEO"
+   "status": "picked A (sent to ARCOS Prime)"
   },
   {
    "n": 2,
    "dept": "ARCOS desk",
-   "change": "Real \u2022\u20227123 paper-only mode until refunded (executor skips, reports say unfunded)",
+   "change": "Real ••7123 paper-only mode until refunded (executor skips, reports say unfunded)",
    "why": "$0.54 can't buy 1 contract",
    "cost": "none; refund is the CEO's call",
-   "status": "awaiting CEO"
+   "status": "picked A (sent to ARCOS Prime)"
   },
   {
    "n": 3,
@@ -80,7 +80,7 @@
    "change": "Office robot flags a robot late when it misses its schedule and auto-starts daily.yml at 4:30 if not fired",
    "why": "clock 71h stale but labelled fresh",
    "cost": "tiny, no Claude usage",
-   "status": "awaiting CEO"
+   "status": "picked A (sent to ARCOS Prime)"
   },
   {
    "n": 4,
@@ -88,7 +88,7 @@
    "change": "Scalp book follows the CEO bear tilt (calls need 1 extra confirmation) and delta 0.30-0.40",
    "why": "S0001 call on gap-down day, about 0.6% out of the money, -40% in 4 min",
    "cost": "fewer scalps",
-   "status": "awaiting CEO"
+   "status": "picked A (sent to ARCOS Prime)"
   },
   {
    "n": 5,
@@ -107,5 +107,15 @@
    "status": "awaiting CEO"
   }
  ],
- "picks": null
+ "picks": {
+  "picks": {
+   "1": "A",
+   "2": "A",
+   "3": "A",
+   "4": "A"
+  },
+  "at": "2026-12-08T01:54:50+00:00",
+  "via": "discord #ceo-desk",
+  "note": "#5 and #6 not picked (still awaiting)."
+ }
 }

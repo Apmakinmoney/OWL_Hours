@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 725.82,
+  "priorLow": 719.36,
+  "priorClose": 724.37,
+  "heavySupport": 723,
+  "heavyResistance": 726,
+  "gammaFlip": 724.63,
+  "callWall": 726,
+  "putWall": 723,
+  "notes": "Volume basis (12/8 flow): put wall + magnet 723, flip 724.63 (next 725.81), call wall 726. OI basis: flip 724.29, put wall 723, magnet 715, call wall 750. Closed 724.37 just under the flip in a 723-726 box; below 719.4 (today's low) opens 715."
+ },
+ "QQQ": {
+  "priorHigh": 652.18,
+  "priorLow": 643.97,
+  "priorClose": 649.66,
+  "heavySupport": 649,
+  "heavyResistance": 653,
+  "gammaFlip": 649.43,
+  "callWall": 653,
+  "putWall": 649,
+  "notes": "Volume basis (12/8 flow): put wall 649, magnet 650, flip 649.43 (next 651.34), call wall 653. OI basis: put wall 648, magnet 650, flip 649.2, call wall 651. Tight 648-651 pin; under 644 (today's low) dealers short gamma."
+ },
+ "asOf": "2026-12-08T16:50:00-06:00",
+ "source": "Unusual Whales GEX levels (vol + OI basis, 12/8 21:15 UTC) + Robinhood 12/8 session high/low/close. Vol regime ELEVATED (VIX 21.6, VIX9D 23.3). Fed decision 12/9 1:00 pm CT: no entries before then. After hours SPY ~723.5, QQQ ~649.1."
+}

@@ -1,5 +1,5 @@
 {
- "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
  "days": [
   {
    "date": "2026-12-01",
@@ -41,6 +41,17 @@
    "scalp_value": 452.0,
    "creator_day": 0.0,
    "note": "No real trades Dec 4-7; real value fell from $78.82 (Dec 3) to $0.54 with no fills (looks like a transfer out, not counted in real_day). No Dec 4 snapshot on file (evening report missing). Strict/explore idle (ELEVATED regime, 0 entries)."
+  },
+  {
+   "date": "2026-12-08",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "scalp_day": -37.0,
+   "scalp_value": 415.0,
+   "creator_day": 0.0,
+   "note": "No real, strict/explore or CREATOR trades. Scalp S0002 SPY 0DTE call stopped -41%. Robot book ($10,000, est. fills) 0 trades, tracked separately."
   }
  ]
 }
