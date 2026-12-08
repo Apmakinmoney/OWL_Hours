@@ -15,7 +15,7 @@ Writes rotation.json (and the alert). Standard library only.
 """
 import json, os, statistics as st, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 import clockmath as cm
 
@@ -75,60 +75,184 @@ def live_needle(quotes, latest, cfg):
     return {"angle": round(a, 1), "clarity": round(c, 3), "phase": ph[0], "hour": ph[1], "word": cm.clarity_word(c)}
 
 
-# ---------- 5.1.16 / 5.1.18 Gold Compass (CEO, Dec 7 2026): one ranked prediction from everything the robot collects ----------
-# Internal only (owner/engineering/creator). Always names a leader, unlike the strict "next" arrow.
-# 5.1.18 (CEO grill, round 1): three horizons shown separately (same day, swing 1-5 days, wave 2-4 weeks); the top stocks
-# inside each leader (he trades the stocks); a pick is RIGHT when the sector ETF goes up (absolute, not vs SPY); runs live
-# all day (every 30-min robot run). Each signal is ranked across sectors (rank, not raw size, so one wild number can't
-# dominate). Weights are a first guess, to be re-checked once there is a track record.
-COMPASS_H = {
-    "day":   {"label": "Today", "w": {"money": 0.30, "accel": 0.30, "rvol": 0.20, "breadth": 0.10, "flow": 0.10}},
-    "swing": {"label": "Swing (1-5 days)", "w": {"money": 0.22, "accel": 0.22, "trend": 0.14, "breadth": 0.12, "rvol": 0.10, "flow": 0.10, "clock": 0.10}},
-    "wave":  {"label": "Wave (2-4 weeks)", "w": {"trend": 0.25, "trend20": 0.25, "clock": 0.20, "breadth": 0.15, "flow": 0.10, "money": 0.05}},
+# ---------- Gold Compass (5.1.16, 5.1.18, 5.1.19). CEO grill, Dec 7 2026, all 20 answers ----------
+# Internal only (owner/engineering/creator); never client-facing (Q20). Always names a leader, never "stand aside" (Q9).
+# Horizons shown separately: Today, Swing 1-5 days, Wave 2-4 weeks (Q1). Right = the sector ETF goes UP (Q3).
+# Signals (each ranked across sectors so one wild number can't dominate):
+#   flow     big call buying (Unusual Whales sector tide, net call premium). The CEO's most-trusted signal (Q5): heaviest weight.
+#   money    today's move vs SPY x volume      accel   today vs 5-day pace     trend / trend20  5- and 20-day trend
+#   breadth  share of stocks up                rvol    volume vs normal         clock   just ahead of the live needle
+#   catalyst big earnings in the sector this week (Q6)
+# Extended sectors are NOT penalised: strength stays strong (Q8). Market selloff (SPY <= -1% today, or Kronos SPY leaning down)
+# switches on defensive mode: Staples, Utilities and Gold get a boost (Q10). Names next IN and next OUT (Q11). No stop line (Q12).
+# Stocks: 3 per pick, a blend of strength vs SPY, today's move and volume (Q13/14). Dark pool (Q7) is not in our data yet.
+# Weights live in compass_weights.json so the daily learner can tune them (Q17).
+WORDS = {"flow": "big call buying", "money": "money flowing in", "accel": "speeding up", "trend": "5-day trend", "trend20": "20-day trend",
+         "breadth": "broad buying", "rvol": "more volume than other sectors", "clock": "next on the clock", "catalyst": "earnings catalyst this week"}
+DEFAULT_W = {
+    "day":   {"flow": 0.28, "money": 0.22, "accel": 0.22, "rvol": 0.12, "breadth": 0.08, "catalyst": 0.08},
+    "swing": {"flow": 0.24, "money": 0.17, "accel": 0.17, "trend": 0.11, "breadth": 0.08, "rvol": 0.07, "clock": 0.08, "catalyst": 0.08},
+    "wave":  {"flow": 0.18, "trend": 0.22, "trend20": 0.22, "clock": 0.16, "breadth": 0.12, "catalyst": 0.05, "money": 0.05},
 }
-COMPASS_W = COMPASS_H["swing"]["w"]
-WORDS = {"money": "money flowing in", "accel": "speeding up", "trend": "5-day trend", "trend20": "20-day trend", "breadth": "broad buying",
-         "rvol": "more volume than other sectors", "flow": "options flow agrees", "clock": "next on the clock"}
+LABELS = {"day": "Today", "swing": "Swing (1-5 days)", "wave": "Wave (2-4 weeks)"}
+WEIGHTS_PATH = "compass_weights.json"
 
 
-def compass(sectors, big, live, rel20=None, stocks=None):
+def iso(): return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+def save(name, d): json.dump(d, open(os.path.join(HERE, name), "w"), indent=1)
+DEFENSIVE = ("STPL", "UTIL", "GOLD")
+
+
+def compass_weights():
+    w = load(WEIGHTS_PATH, {}) or {}
+    return {h: (w.get("weights", {}).get(h) or DEFAULT_W[h]) for h in DEFAULT_W}
+
+
+def market_state():
+    q = ((load("quotes.json", {}) or {}).get("quotes") or {}).get("SPY") or {}
+    k = ((load("prime/forecast.json", {}) or {}).get("symbols") or {}).get("SPY") or {}
+    spy = q.get("pct"); up, dn = k.get("up_paths") or 0, k.get("down_paths") or 0
+    kron = "down" if dn >= up + 6 else "up" if up >= dn + 6 else "flat"
+    sell = (spy is not None and spy <= -1.0) or kron == "down"
+    return {"spy": spy, "kronos": kron, "kronosRegime": k.get("regime"), "defensive": bool(sell)}
+
+
+def catalysts(stocks, today, days=5):
+    ev = (load("calendar.json", {}) or {}).get("events") or []
+    sec = {r[0]: r[1] for r in (stocks or [])}
+    lim = (today + timedelta(days=days)).isoformat(); t = today.isoformat()
+    out = {}
+    for e in ev:
+        if e.get("kind") == "earnings" and t <= e.get("date", "") <= lim and e.get("symbol") in sec:
+            out.setdefault(sec[e["symbol"]], []).append(e["symbol"])
+    return out
+
+
+def compass(sectors, big, live, rel20=None, stocks=None, flow=None, today=None):
     ks = [k for k in big if k in sectors]
     if len(ks) < 3: return None
+    mk = market_state()
+    if mk["defensive"]:
+        ks += [k for k in DEFENSIVE if k in sectors and k not in ks]
     def rank(vals):
         order = sorted(ks, key=lambda k: vals[k]); n = len(order) - 1 or 1
         return {k: i / n for i, k in enumerate(order)}
     S, rel20 = sectors, rel20 or {}
+    fs = (flow or {}).get("sectors") or {}
+    ncp = {k: (fs.get(k) or {}).get("ncp") for k in ks}
+    cats = catalysts(stocks, today or datetime.now(timezone.utc).date())
     feats = {"money": rank({k: S[k]["money"] for k in ks}), "accel": rank({k: S[k]["accel"] for k in ks}),
              "trend": rank({k: S[k]["rs5"] for k in ks}), "breadth": rank({k: S[k]["breadth"] for k in ks}),
              "rvol": rank({k: S[k]["rvol"] for k in ks}),
-             "trend20": rank({k: rel20.get(k) if rel20.get(k) is not None else 0 for k in ks})}
-    feats["flow"] = {k: 1.0 if S[k]["proof"] and S[k]["money"] > 0 else 0.0 if S[k]["proof"] and S[k]["money"] < 0 else 0.5 for k in ks}
+             "trend20": rank({k: rel20.get(k) if rel20.get(k) is not None else 0 for k in ks}),
+             "flow": rank({k: ncp[k] if ncp[k] is not None else 0 for k in ks}) if any(v is not None for v in ncp.values()) else {k: 0.5 for k in ks},
+             "catalyst": {k: 1.0 if cats.get(k) else 0.0 for k in ks}}
     na = (live or {}).get("angle")
     def ahead(k):
         if na is None: return 0.5
         d = (cm.ANG[k] - na) % 360
         return 1.0 if 0 < d <= 60 else 0.7 if 60 < d <= 100 else 0.4 if d <= 0 or d > 330 else 0.2
     feats["clock"] = {k: ahead(k) for k in ks}
-    def picks_in(k, hz):
+    def picks_in(k):
         xs = [r for r in (stocks or []) if r[1] == k]
-        key = (lambda r: (r[2] or 0) * min(max(r[4] or 1, 0.5), 2)) if hz == "day" else (lambda r: r[3] or 0)
-        return [{"sym": r[0], "p1": r[2], "rs5": r[3], "rvol": r[4]} for r in sorted(xs, key=key, reverse=True)[:5]]
-    out = {}
-    for hz, cfg in COMPASS_H.items():
-        W, rows = cfg["w"], []
+        if not xs: return []
+        def rk(i):
+            o = sorted(xs, key=lambda r: r[i] or 0); n = len(o) - 1 or 1
+            return {r[0]: j / n for j, r in enumerate(o)}
+        a, b, c = rk(3), rk(2), rk(4)
+        best = sorted(xs, key=lambda r: a[r[0]] + b[r[0]] + 0.5 * c[r[0]], reverse=True)[:3]
+        return [{"sym": r[0], "p1": r[2], "rs5": r[3], "rvol": r[4], "earnings": r[0] in cats.get(k, [])} for r in best]
+    W_all, out = compass_weights(), {}
+    for hz, W in W_all.items():
+        rows = []
         for k in ks:
-            sc = sum(W[f] * feats[f][k] for f in W)
+            sc = sum(W.get(f, 0) * feats[f][k] for f in W)
+            if mk["defensive"] and k in DEFENSIVE: sc = min(1.0, sc + 0.25)
             top = sorted(W, key=lambda f: W[f] * feats[f][k], reverse=True)[:3]
-            rows.append({"sector": k, "name": S[k]["name"], "score": round(100 * sc), "why": ", ".join(WORDS[f] for f in top)})
+            why = ", ".join(WORDS[f] for f in top) + (", defensive mode" if mk["defensive"] and k in DEFENSIVE else "")
+            rows.append({"sector": k, "name": S[k]["name"], "score": round(100 * sc), "why": why, "top": top})
         rows.sort(key=lambda r: r["score"], reverse=True)
-        lead, gap = rows[0], rows[0]["score"] - rows[1]["score"]
-        out[hz] = {"label": cfg["label"], "lead": lead["sector"], "name": lead["name"], "score": lead["score"], "gap": gap,
+        lead, gap, last = rows[0], rows[0]["score"] - rows[1]["score"], rows[-1]
+        out[hz] = {"label": LABELS[hz], "lead": lead["sector"], "name": lead["name"], "score": lead["score"], "gap": gap,
                    "conviction": "high" if lead["score"] >= 75 and gap >= 8 else "medium" if lead["score"] >= 62 else "low",
-                   "why": lead["why"], "top3": rows[:3], "stocks": picks_in(lead["sector"], hz), "weights": W}
+                   "why": lead["why"], "top": lead["top"], "top3": rows[:3], "stocks": picks_in(lead["sector"]),
+                   "out": {"sector": last["sector"], "name": last["name"], "score": last["score"]}, "weights": W}
     sw = out["swing"]
     return {"lead": sw["lead"], "name": sw["name"], "score": sw["score"], "gap": sw["gap"], "conviction": sw["conviction"],
-            "why": sw["why"], "top3": sw["top3"], "stocks": sw["stocks"], "horizons": out, "needle": na,
-            "winRule": "sector ETF closes higher than at the pick (day: next close, swing: 5 trading days, wave: 20 trading days)"}
+            "why": sw["why"], "top3": sw["top3"], "stocks": sw["stocks"], "horizons": out, "needle": na, "market": mk,
+            "catalysts": cats, "flowAsOf": (flow or {}).get("asOf"),
+            "winRule": "sector ETF closes higher than at the pick (Today: next close, Swing: 5 trading days, Wave: 20 trading days)"}
+
+
+# ---------- Compass learner (5.1.19, CEO Q17/Q18): learns daily, proposes weekly ----------
+# Daily: for every graded pick, credit or debit the signals that drove it. Once a horizon has 20+ graded picks, nudge its
+# weights toward the signals that were right (at most 0.01 per signal per day; weights renormalised to 1). Fewer than 20
+# picks: learn only, change nothing (too small a sample). Weekly (Friday after the close): a proposal to the CEO in Discord.
+# Trust bar (Q18): 20+ picks and 60%+ right.
+def learn(log):
+    W = compass_weights(); st = load(WEIGHTS_PATH, {}) or {}
+    stats = {h: {} for h in W}
+    for p in log.get("official", []):
+        for h, key, d in (("day", "compassDayTop", "d1"), ("swing", "compassTop", "d5"), ("wave", "compassWaveTop", "d20")):
+            r = p.get(d) if isinstance(p.get(d), dict) else None
+            if not r or "cmpWin" not in r or not p.get(key): continue
+            for f in p[key]:
+                x = stats[h].setdefault(f, {"n": 0, "wins": 0}); x["n"] += 1; x["wins"] += 1 if r["cmpWin"] else 0
+    trust, changed = {}, []
+    for h in W:
+        n = sum(1 for p in log.get("official", []) if isinstance(p.get({"day": "d1", "swing": "d5", "wave": "d20"}[h]), dict)
+                and "cmpWin" in p[{"day": "d1", "swing": "d5", "wave": "d20"}[h]])
+        w = sum(1 for p in log.get("official", []) if (p.get({"day": "d1", "swing": "d5", "wave": "d20"}[h]) or {}).get("cmpWin") is True)
+        trust[h] = {"n": n, "wins": w, "rate": round(w / n, 3) if n else None, "ready": n >= 20 and n and w / n >= 0.6}
+        if n >= 20:
+            base = trust[h]["rate"] or 0.5; new = dict(W[h])
+            for f, x in stats[h].items():
+                if f in new and x["n"] >= 5:
+                    new[f] = max(0.02, new[f] + max(-0.01, min(0.01, (x["wins"] / x["n"] - base) * 0.05)))
+            tot = sum(new.values()); new = {f: round(v / tot, 3) for f, v in new.items()}
+            if new != W[h]: changed.append(h); W[h] = new
+    st.update({"weights": W, "stats": stats, "trust": trust, "learnedAt": iso(), "rule": "auto-nudge only after 20 graded picks; max 0.01 per signal per day"})
+    if changed: st.setdefault("history", []).append({"at": iso(), "changed": changed, "weights": {h: W[h] for h in changed}})
+    st["history"] = st.get("history", [])[-60:]
+    save(WEIGHTS_PATH, st)
+    return st
+
+# ---------- Compass alerts to Discord #arcos-trading (5.1.19, CEO Q15/Q16): conviction jumps to HIGH + daily summary ----------
+def compass_discord(prev, doc, now, frac):
+    C = doc.get("compass") or {}; H = C.get("horizons") or {}
+    if not H: return
+    P = ((prev.get("compass") or {}).get("horizons") or {})
+    ob = os.path.join(HERE, "hq", "outbox"); os.makedirs(ob, exist_ok=True)
+    stk = lambda h: ", ".join(x["sym"] for x in (h.get("stocks") or []))
+    jumps = [k for k in ("day", "swing", "wave") if (H.get(k) or {}).get("conviction") == "high"
+             and ((P.get(k) or {}).get("conviction") != "high" or (P.get(k) or {}).get("lead") != H[k]["lead"])]
+    if jumps and frac < 1:
+        lines = [f"🧭 Gold Compass · HIGH conviction · {now:%a %b %-d, %-I:%M %p} CT"]
+        for k in jumps:
+            h = H[k]; lines.append(f"**{h['label']}: {h['name']} {h['score']}** ({h['why']}). Stocks: {stk(h)}. Out: {h['out']['name']}.")
+        lines.append("Internal only. Research, not advice.")
+        open(os.path.join(ob, f"arcos-trading__{now:%Y%m%d-%H%M}-compass.md"), "w").write("\n".join(lines))
+    if frac >= 1:
+        mk = C.get("market") or {}
+        lines = [f"🧭 Gold Compass daily summary · {now:%a %b %-d}" + (" · DEFENSIVE MODE" if mk.get("defensive") else "")]
+        for k in ("day", "swing", "wave"):
+            h = H.get(k)
+            if h: lines.append(f"**{h['label']}:** IN {h['name']} {h['score']} ({h['conviction']}) · stocks {stk(h)} · OUT {h['out']['name']}")
+        tr = (load(WEIGHTS_PATH, {}) or {}).get("trust") or {}
+        if tr: lines.append("Trust bar (20+ picks, 60%+ ETF up): " + " · ".join(f"{k} {v['wins']}/{v['n']}" for k, v in tr.items()))
+        lines.append(f"SPY {mk.get('spy')}% today · Kronos lean {mk.get('kronos')}. Internal only. Research, not advice.")
+        open(os.path.join(ob, f"arcos-trading__{now:%Y%m%d}-compass-daily.md"), "w").write("\n".join(lines))
+        if now.weekday() == 4:
+            st_ = load(WEIGHTS_PATH, {}) or {}
+            lines = [f"🧭 Gold Compass weekly proposal · week of {now:%b %-d}",
+                     "What the learner saw (signals behind right vs wrong picks):"]
+            for k, sig in (st_.get("stats") or {}).items():
+                if sig: lines.append(f"{k}: " + ", ".join(f"{f} {x['wins']}/{x['n']}" for f, x in sorted(sig.items(), key=lambda z: -z[1]["n"])))
+            lines.append("Current weights: " + json.dumps(st_.get("weights") or DEFAULT_W))
+            lines.append("Open Claude and say 'weekly compass grill' for the 25-question review: what to add, what to cut, where to lower exposure.")
+            open(os.path.join(ob, f"ceo-desk__{now:%Y%m%d}-compass-weekly.md"), "w").write("\n".join(lines))
 
 # ---------- 4.6 arrow scoring (CEO, Nov 30 2026) ----------
 # Official pick = the after-close run's pick (one per trading day). Intraday picks are saved for the Quant lab.
@@ -284,6 +408,10 @@ def record(doc, now, frac):
             "compass": (doc.get("compass") or {}).get("lead"),
             "compassDay": (((doc.get("compass") or {}).get("horizons") or {}).get("day") or {}).get("lead"),
             "compassWave": (((doc.get("compass") or {}).get("horizons") or {}).get("wave") or {}).get("lead")}
+    H = ((doc.get("compass") or {}).get("horizons") or {})
+    pick.update({"compassTop": (H.get("swing") or {}).get("top"), "compassDayTop": (H.get("day") or {}).get("top"),
+                 "compassWaveTop": (H.get("wave") or {}).get("top"), "compassOut": (H.get("swing") or {}).get("out", {}).get("sector"),
+                 "defensive": ((doc.get("compass") or {}).get("market") or {}).get("defensive")})
     if now.weekday() < 5:
         if frac >= 1 and now.hour >= 15:
             log["official"] = [p for p in log["official"] if p["date"] != pick["date"]] + [dict(pick, live=(doc.get("live") or {}).get("angle"))]
@@ -299,6 +427,11 @@ def record(doc, now, frac):
         except Exception as e:
             print(f"warning: rotation score: {e}", file=sys.stderr)
     log["summary"] = summary(log)
+    if frac >= 1:
+        try:
+            lr = learn(log); log["summary"]["trust"] = lr.get("trust")
+        except Exception as e:
+            print(f"warning: compass learner: {e}", file=sys.stderr)
     if log.get("rotations") is not None:
         log["summary"]["rotation"] = rotation_summary(log["rotations"])
     json.dump(log, open(LOG, "w"), indent=1)
@@ -501,7 +634,7 @@ def main():
     doc = {"asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"), "session": "close" if frac >= 1 else f"{int(frac * 100)}% of the day",
            "source": "Yahoo daily bars, S&P 500 (GICS mapped to the 14 clock sectors); options flow from Unusual Whales via the Claude evening report",
            "spy": {"p1": round(spy[0], 2), "p5": round(spy[1], 2)}, "count": len(stocks), "live": live,
-           "next": nxt_doc, "compass": compass(sectors, big, live, {k: ((load("latest.json", {}) or {}).get("sectors", {}).get(k) or {}).get("rel20") for k in sectors}, stocks), "in": m_in, "out": m_out, "flowAsOf": flow.get("asOf") if fresh else None,
+           "next": nxt_doc, "compass": compass(sectors, big, live, {k: ((load("latest.json", {}) or {}).get("sectors", {}).get(k) or {}).get("rel20") for k in sectors}, stocks, flow if fresh else None, now.date()), "in": m_in, "out": m_out, "flowAsOf": flow.get("asOf") if fresh else None,
            "sectors": sectors, "stocks": stocks, "alerts": alerts, "alertsDate": now.strftime("%Y-%m-%d")}
     if frac >= 1:
         try:
@@ -512,6 +645,10 @@ def main():
             doc["positioning"] = score_positioning()
         except Exception as e:
             print(f"warning: positioning scoring failed: {e}", file=sys.stderr)
+    try:
+        compass_discord(prev, doc, now, frac)
+    except Exception as e:
+        print(f"warning: compass discord: {e}", file=sys.stderr)
     try:
         doc["score"] = record(doc, now, frac)
     except Exception as e:

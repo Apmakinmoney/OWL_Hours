@@ -132,7 +132,24 @@
    "compass": "COMM",
    "compassDay": "COMM",
    "compassWave": "COMM",
-   "live": 93.4
+   "live": 93.4,
+   "compassTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassDayTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "flow"
+   ],
+   "compassOut": "TECH",
+   "defensive": false
   }
  ],
  "intraday": [

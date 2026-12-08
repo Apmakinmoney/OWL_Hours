@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.18";
+window.OWL_VERSION="5.1.19";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -118,6 +118,9 @@ body[data-mode="customer"] .drift,body[data-mode="customer"] #readCard{display:n
 .rcHzL{font:700 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .rcStk{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0}.rcStk span{font:700 11.5px ui-monospace,SFMono-Regular,Menlo,monospace;padding:3px 7px;border-radius:8px;background:rgba(127,140,180,.14)}
 .rcStk .up{color:var(--up)}.rcStk .dn{color:var(--down)}.rcRun{display:block;color:var(--muted);font-size:12px}
+.rcDef{margin:6px 0;padding:8px 10px;border-radius:10px;background:rgba(127,214,255,.12);border:1px solid rgba(127,214,255,.35);font-size:12.5px}
+.rcOut{display:block;color:#ff9f8f;font-size:12px}.rcTrust{margin-top:4px;font-size:11.5px;color:var(--muted)}.rcTrust .rcBar{margin-top:3px;height:4px}.rcTrust.ok{color:#4fd1a5}.rcTrust.ok .rcBar i{background:#4fd1a5}
+
 
 html,body{height:auto;margin:0}
 body{background:var(--bg);color:var(--fg);font:15px/1.5 var(--sans)}
@@ -2604,17 +2607,22 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var S=d.sectors,nm=function(k){return S[k]?S[k].name:k},sg=function(v){return (v>0?"+":"")+v.toFixed(2)+"%"};
     var cc=$("rotCompass");if(!cc){cc=mkEl("div","rotCompass");cc.id="rotCompass";var rn=$("rotNext");rn.parentNode.insertBefore(cc,rn)}cc.textContent="";
     if(d.compass){var C=d.compass,h=mkEl("div","rcH");h.appendChild(mkEl("b",null,"\ud83e\udded Gold Compass"));h.appendChild(mkEl("small",null,"live \u00b7 every 30 min"));cc.appendChild(h);
+      var MK=C.market||{};if(MK.defensive)cc.appendChild(mkEl("div","rcDef","\ud83d\udee1\ufe0f Defensive mode: market selling off (SPY "+(MK.spy!=null?MK.spy+"%":"\u2014")+", Kronos "+(MK.kronos||"\u2014")+"). Staples, Utilities, Gold boosted."));
+      var TR=(sc&&sc.trust)||{};
       /* 5.1.18 (CEO grill): three horizons side by side, with the top stocks inside each leader */
       var HZ=C.horizons||{swing:C},REC={day:"d1",swing:"d5",wave:"d20"},HL={day:"the next close",swing:"5 trading days",wave:"20 trading days"};
       ["day","swing","wave"].forEach(function(k){var H=HZ[k];if(!H)return;var bx=mkEl("div","rcHz"+(k==="swing"?" main":""));
         var t=mkEl("div","rcHzT");t.appendChild(mkEl("span","rcHzL",H.label||k));t.appendChild(mkEl("span","rcConv "+H.conviction,H.conviction));bx.appendChild(t);
         var r=mkEl("div","rcRow lead");r.appendChild(mkEl("span","rcN",H.name));var br=mkEl("div","rcBar"),bi=mkEl("i");bi.style.width=H.score+"%";br.appendChild(bi);r.appendChild(br);r.appendChild(mkEl("b",null,String(H.score)));
         if(H.why)r.appendChild(mkEl("small",null,H.why));bx.appendChild(r);
-        if((H.stocks||[]).length){var sr=mkEl("div","rcStk");H.stocks.forEach(function(x){var v=k==="day"?x.p1:x.rs5,ch=mkEl("span",v>0?"up":v<0?"dn":"",x.sym+" "+(v==null?"":(v>0?"+":"")+(+v).toFixed(1)+"%"));ch.title=k==="day"?"today":"vs SPY, 5 days";sr.appendChild(ch)});bx.appendChild(sr)}
-        var ru=(H.top3||[]).slice(1).map(function(x){return x.name+" "+x.score}).join(" \u00b7 ");if(ru)bx.appendChild(mkEl("small","rcRun","Next: "+ru));
+        if((H.stocks||[]).length){var sr=mkEl("div","rcStk");H.stocks.forEach(function(x){var v=k==="day"?x.p1:x.rs5,ch=mkEl("span",v>0?"up":v<0?"dn":"",x.sym+" "+(v==null?"":(v>0?"+":"")+(+v).toFixed(1)+"%")+(x.earnings?" \ud83d\udcc5":""));ch.title=k==="day"?"today":"vs SPY, 5 days";sr.appendChild(ch)});bx.appendChild(sr)}
+        var ru=(H.top3||[]).slice(1).map(function(x){return x.name+" "+x.score}).join(" \u00b7 ");if(ru)bx.appendChild(mkEl("small","rcRun","Runners-up: "+ru));
+        if(H.out)bx.appendChild(mkEl("small","rcOut","Next OUT: "+H.out.name+" "+H.out.score));
+        var tq=TR[k];if(tq){var tm=mkEl("div","rcTrust"+(tq.ready?" ok":"")),tb=mkEl("div","rcBar"),ti=mkEl("i");ti.style.width=Math.min(100,100*tq.n/20)+"%";tb.appendChild(ti);
+          tm.appendChild(mkEl("span",null,"Trust bar: "+tq.n+"/20 picks \u00b7 "+(tq.rate!=null?Math.round(100*tq.rate)+"%":"\u2014")+" right (need 60%)"));tm.appendChild(tb);bx.appendChild(tm)}
         var rs=(sc&&sc[REC[k]])||{};bx.appendChild(mkEl("small","rcRec",rs.compassN?"Record: "+rs.compassWins+"/"+rs.compassN+" ETF up after "+HL[k]+(rs.compassAvg!=null?" (avg "+(rs.compassAvg>0?"+":"")+rs.compassAvg+"%)":""):"Record: graded after "+HL[k]+" \u00b7 starts with tonight\u2019s close"));
         cc.appendChild(bx)});
-      cc.appendChild(mkEl("small","rcRec","Right = the sector ETF goes up. Stocks: today\u2019s move for Today, 5-day lead vs SPY for Swing and Wave. Internal only \u00b7 not advice."))}
+      cc.appendChild(mkEl("small","rcRec","Right = the sector ETF goes up. Top 3 stocks blend strength vs SPY, today\u2019s move and volume; \ud83d\udcc5 = earnings this week. Flow = big call buying (last session). Weights learn daily once 20 picks are graded; weekly proposal goes to Discord. Internal only \u00b7 not advice."))}
     var nx=$("rotNext");nx.className="rotNext"+(d.next&&d.next.sector?"":" none");
     nx.innerHTML=d.next&&d.next.sector?"<b>Next: "+nm(d.next.sector)+" \u2192</b> "+d.next.why.replace(/^[^:]+: /,""):"<b>Next:</b> "+(d.next?d.next.why:"no clear leader");
     function list(id,ks,em){var ol=$(id);ol.innerHTML="";if(!ks||!ks.length){ol.innerHTML="<li><span>"+em+"</span></li>";return}

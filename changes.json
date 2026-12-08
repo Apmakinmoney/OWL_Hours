@@ -2,6 +2,34 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.19",
+   "date": "2026-12-07",
+   "status": "shipped",
+   "title": "Gold Compass v2: built from all 20 CEO grill answers",
+   "what": [
+    "Big call buying (Unusual Whales sector tide) is now the heaviest signal: the CEO's most-trusted. Earnings this week boost a sector. Extended sectors are not penalised.",
+    "Always names a leader. Market selloff (SPY down 1%+ or Kronos leaning down) switches on defensive mode: Staples, Utilities, Gold boosted.",
+    "Each horizon shows next IN and next OUT, and the top 3 stocks (blend of strength vs SPY, today's move, volume; earnings flagged).",
+    "Discord #arcos-trading: alert when any horizon jumps to HIGH conviction, plus a daily summary after the close. Friday: weekly proposal to #ceo-desk, then a 25-question grill in Claude.",
+    "Daily learner (compass_weights.json): tracks which signals were behind right and wrong picks; once a horizon has 20 graded picks it nudges weights itself (max 0.01 per signal per day).",
+    "Trust bar on each horizon: 20+ picks and 60%+ right before real money.",
+    "Not yet: dark pool data and per-stock options flow (not in our data); trading-bot (ARCOS) feedback loop. Internal only, never client-facing."
+   ],
+   "why": "CEO grill, 20 answers, Dec 7.",
+   "files": [
+    "rotation_job.py",
+    "rotation.json",
+    ".github/workflows/rotation.yml",
+    "src/index.src.html",
+    "index.html",
+    "sw.js"
+   ],
+   "areas": [
+    "robots",
+    "app"
+   ]
+  },
+  {
    "id": "5.1.18",
    "date": "2026-12-07",
    "status": "shipped",

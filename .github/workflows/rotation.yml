@@ -30,4 +30,4 @@ jobs:
         run: python rotation_job.py
       - name: Save rotation.json (+ any phase alert)
         if: steps.ctl.outputs.off != '1'
-        run: bash .github/push.sh "Update rotation" rotation.json rotation_log.json arcos/watchbook.json arcos/positioning.json hq/outbox
+        run: bash .github/push.sh "Update rotation" rotation.json rotation_log.json compass_weights.json arcos/watchbook.json arcos/positioning.json hq/outbox
