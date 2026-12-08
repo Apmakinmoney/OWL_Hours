@@ -778,5 +778,25 @@
  "https://www.constructiondive.com/news/tsmc-265b-investment-fifth-arizona-fab-plant/876609/?.tsrc=rss": {
   "cause": "product",
   "line": "TSMC announces a $265B investment plan and breaks ground on its fifth Arizona fab."
+ },
+ "https://www.ibtimes.com/stocks-fall-tesla-spacex-merger-nvidia-controversy-3810616?.tsrc=rss": {
+  "cause": "product",
+  "line": "Stocks fell due to Tesla's failed SpaceX merger and Nvidia issues."
+ },
+ "https://finance.yahoo.com/technology/ai/articles/tsmc-tsm-keep-ai-growth-202425468.html?.tsrc=rss": {
+  "cause": "macro",
+  "line": "TSMC must maintain AI growth despite increasing investment costs."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/asml-asml-faces-capacity-test-202315586.html?.tsrc=rss": {
+  "cause": "product",
+  "line": "Chip demand exceeds supply, testing ASML production capacity."
+ },
+ "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-204745635.html?.tsrc=rss": {
+  "cause": "other",
+  "line": "Technology stocks declined in the late afternoon market session."
+ },
+ "https://finance.yahoo.com/m/3ea2421f-bf51-35ea-b61f-bdde9faecca3/nvidia-ignites-broad-market.html?.tsrc=rss": {
+  "cause": "macro",
+  "line": "Nvidia's challenges triggered a wider market sell-off."
  }
 }
