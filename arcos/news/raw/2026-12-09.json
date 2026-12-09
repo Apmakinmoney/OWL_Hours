@@ -2801,7 +2801,982 @@
    ],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "CNBC",
+   "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+   "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+   "pub": "Wed, 09 Dec 2026 16:52:43 GMT",
+   "tickers": [
+    "SPY",
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "CNBC",
+   "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
+   "url": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
+   "pub": "Wed, 09 Dec 2026 16:11:40 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "CNBC",
+   "title": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
+   "url": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
+   "pub": "Wed, 09 Dec 2026 16:53:48 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Apple's iPhone $250M settlement claim deadline is coming up",
+   "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/12/09/apple-iphone-siri-settlement-claim-deadline/93158946007/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 17:01:04 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Meta draws UK antitrust scrutiny after curbing rival AI tools on WhatsApp",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-draws-uk-antitrust-scrutiny-165043002.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:50:43 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Is Nvidia a Millionaire-Maker Stock After Its 43% Pullback?",
+   "url": "https://www.fool.com/investing/2026/12/09/is-nvidia-a-millionaire-maker-stock-after-its-43-pullback/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:35:02 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Tesla Stock Slides Again. The SpaceX Merger Dream Is Dead",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:34:25 +0000",
+   "tickers": [
+    "SPY",
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "This Stock Could Be a Much Bigger Business by 2030",
+   "url": "https://247wallst.com/investing/2026/12/09/this-stock-could-be-a-much-bigger-business-by-2030/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:33:50 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "“80 Percent of It Is Tech”: The S&P 500’s 2027 Earnings Hinge on Nvidia and Micron",
+   "url": "https://www.tikr.com/blog/80-percent-of-it-is-tech-the-sp-500s-2027-earnings-hinge-on-nvidia-and-micron?ref=yahoofinance&tlnk=yf-261209-rx8xvqp4&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:31:57 +0000",
+   "tickers": [
+    "SPY",
+    "NVDA",
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "President Trump Made a Big Demand of the Federal Reserve. Wall Street Expects the Exact Opposite.",
+   "url": "https://www.fool.com/investing/2026/12/09/president-trump-demand-federal-reserve-wall-street-expects-opposite/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:30:02 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "FINTECH.TV Expands Global Financial News Distribution with Launch on Amazon Fire TV",
+   "url": "https://finance.yahoo.com/media-advertising/articles/fintech-tv-expands-global-financial-161500612.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:15:00 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "How Can ETFs Cushion Amazon Risk After New EU Cloud Rules?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/etfs-cushion-amazon-risk-eu-161114076.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:11:14 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "‘Very Glad to See’ New AI Safety Bills, Says Anthropic CEO Dario Amodei. Anthropic Is Up 3%. Here’s What It Means for a 65-Year-Old With $150,000 in the Stock",
+   "url": "https://247wallst.com/investing/2026/12/09/very-glad-to-see-new-ai-safety-bills-says-anthropic-ceo-dario-amodei-anthropic-is-up-3-heres-what-it-means-for-a-65-year-old-with-150000-in-the-stock/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:53:58 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Astera Labs Rises 4% as Canaccord Starts It at Buy, Says “Fear Is a Poor Appraiser”",
+   "url": "https://www.tikr.com/blog/astera-labs-rises-4-as-canaccord-starts-it-at-buy-says-fear-is-a-poor-appraiser?ref=yahoofinance&tlnk=yf-261209-2jqq9mvf&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:21:07 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Wall Street Veteran Says Best Days of AI Trade Are Over",
+   "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-veteran-says-best-165547261.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:55:47 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Google Quantum Computing Push Advances With MIT Deal. Why It Matters.",
+   "url": "https://finance.yahoo.com/m/79c852c7-05ce-3f77-948b-56db08fce258/google-quantum-computing-push.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:38:06 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Stock Market Today: Nasdaq Rises Ahead Of Fed Decision; Micron Bounces As Software Leaders Lag (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:35:09 +0000",
+   "tickers": [
+    "QQQ",
+    "MU"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Trump Tells the Fed “There Is No Inflation” Before Expected Rate Hike",
+   "url": "https://247wallst.com/investing/2026/12/09/trump-tells-the-fed-there-is-no-inflation-before-expected-rate-hike/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:27:01 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Google’s 21-second Bitcoin hack warning comes with a catch",
+   "url": "https://www.thestreet.com/crypto/markets/googles-21-second-bitcoin-hack-warning-comes-with-a-catch?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 17:01:31 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
+   "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:59:04 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "New setback for Google as Belgium data centre permit rejected",
+   "url": "https://finance.yahoo.com/technology/articles/setback-google-belgium-data-centre-121928149.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:32:01 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Exclusive: dLocal CEO on payment economics, sustaining growth and what’s next",
+   "url": "https://finance.yahoo.com/small-business/articles/exclusive-dlocal-ceo-payment-economics-161653208.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:16:53 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Micron stock surges as lockup for stock repurchases expires",
+   "url": "https://finance.yahoo.com/markets/article/micron-stock-surges-8-as-lockup-for-stock-repurchases-expires-160651211.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:06:51 +0000",
+   "tickers": [
+    "SPY",
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
+   "url": "https://www.tikr.com/blog/jim-cramer-micron-is-much-higher-quality-than-sk-hynix-nope-i-dont-buy-it?ref=yahoofinance&tlnk=yf-261209-34c7fjcw&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:56:15 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost",
+   "url": "https://www.tikr.com/blog/amd-forecasts-a-decline-across-every-sku-in-crucial-market-in-other-words-microns-pricing-has-a-real-cost?ref=yahoofinance&tlnk=yf-261209-9g6fcrcr&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:43:04 +0000",
+   "tickers": [
+    "AMD",
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Micron shares jump 10% as CHIPS Act ban on share buybacks expires",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103258/micron-shares-jump-10-as-chips-act-ban-on-share-buybacks-expires-1103258.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:40:00 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Micron's Memory-Chip Upcycle May Continue Through 2027, RBC Says",
+   "url": "https://finance.yahoo.com/technology/articles/micron-apos-memory-chip-upcycle-163246712.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:32:46 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Oracle Stock Seen Facing 'Max Negative' Sentiment As Earnings Test Awaits",
+   "url": "https://finance.yahoo.com/m/9de42d4b-4389-37ca-8df4-23d20537870f/oracle-stock-seen-facing-%27max.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:15:58 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "A 60-Year-Old Who Bought 1,000 Marvell Shares at $92 Just Watched It Rise 3% After CEO Matt Murphy Defended the Lumentum Deal to Jim Cramer. Here’s How Much His Gain Has Grown",
+   "url": "https://247wallst.com/investing/2026/12/09/a-60-year-old-who-bought-1000-marvell-shares-at-92-just-watched-it-rise-3-after-ceo-matt-murphy-defended-the-lumentum-deal-to-jim-cramer-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:56:56 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Credo Sinks 22% in a Week as AI Chips Slide and Marvell Claims “Industry’s Longest Copper Reach.” Time to Buy?",
+   "url": "https://www.tikr.com/blog/credo-sinks-22-in-a-week-as-ai-chips-slide-and-marvell-claims-industrys-longest-copper-reach-time-to-buy?ref=yahoofinance&tlnk=yf-261209-2576ffwh&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:52:05 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Netflix’s 37% 2026 Downturn Creates an Opportunity for 70% Returns Predicts One Wall Street Pro",
+   "url": "https://247wallst.com/investing/2026/12/09/netflixs-37-2026-downturn-creates-an-opportunity-for-70-returns-predicts-one-wall-street-pro/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:45:26 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "A Retired Couple Can Take Up to $111,400 of Micron Gains in 2026 and Owe $0 Federal Tax",
+   "url": "https://www.tikr.com/blog/a-retired-couple-can-take-up-to-111400-of-micron-gains-in-2026-and-owe-0-federal-tax?ref=yahoofinancedividend&tlnk=yf-261209-wxmh885m&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:44:34 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "67% Upside for Netflix? UBS Thinks So, and Here’s How",
+   "url": "https://www.tikr.com/blog/67-upside-for-netflix-ubs-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261209-hfrwj7h9&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:44:14 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Why Micron Stock Suddenly Popped Today",
+   "url": "https://www.fool.com/investing/2026/12/09/why-micron-stock-suddenly-popped-today/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:40:15 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Prediction: Bloom Energy Stock Could Have Another Big Year After 3 Guidance Raises",
+   "url": "https://247wallst.com/investing/2026/12/09/prediction-bloom-energy-stock-could-have-another-big-year-after-3-guidance-raises/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:04:00 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Sandisk Up 3% as RBC Says Memory Oversupply Risk Is “Limited”",
+   "url": "https://www.tikr.com/blog/sandisk-up-3-as-rbc-says-memory-oversupply-risk-is-limited?ref=yahoofinance&tlnk=yf-261209-vjgf2mxm&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:40:51 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Dan Ives: Nvidia Is “Two to Three Years Ahead of Any Other Chip.” The Stock Says Otherwise",
+   "url": "https://www.tikr.com/blog/dan-ives-nvidia-is-two-to-three-years-ahead-of-any-other-chip-the-stock-says-otherwise?ref=yahoofinance&tlnk=yf-261209-hpc7g489&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:51:54 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Big Tech Can’t Quit Broadcom—It’s Paying $100 Billion to Stay Locked In",
+   "url": "https://247wallst.com/investing/2026/12/09/big-tech-cant-quit-broadcom-its-paying-100-billion-to-stay-locked-in/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:45:11 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Rivian takes aim at Tesla FSD with new 'Point-to-Point' self-driving",
+   "url": "https://finance.yahoo.com/markets/stocks/article/rivian-takes-aim-at-tesla-fsd-with-new-point-to-point-self-driving-153919339.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:39:19 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
+   "url": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:28:42 +0000",
+   "tickers": [
+    "NVDA",
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Michael Burry Takes Aim at 2 of Wall Street's Hottest Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-takes-aim-2-164024989.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:40:24 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Goldman Sachs Keeps Sliding: Why Wells Fargo Still Sees 23% Upside",
+   "url": "https://www.tikr.com/blog/goldman-sachs-keeps-sliding-why-wells-fargo-still-sees-23-upside?ref=yahoofinance&tlnk=yf-261209-36cg9hgm&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:21:45 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Bank of America flips on Roblox stock after GTA 6 test",
+   "url": "https://www.thestreet.com/investing/stocks/bank-of-america-flips-on-roblox-stock-after-gta-6-test?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:17:00 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Advance Auto Parts vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/09/advance-auto-parts-vs-uber-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:08:18 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Uber Stock Is Near Its Cheapest Ever on Free Cash Flow. One Analyst Still Says Wait",
+   "url": "https://247wallst.com/investing/2026/12/09/uber-stock-is-near-its-cheapest-ever-on-free-cash-flow-one-analyst-still-says-wait/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:07:09 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Rivian To Reportedly Roll Out Driver-Assistance Technology — Unveils D2 Robotaxi Prototype For Uber’s Network",
+   "url": "https://stocktwits.com/news-articles/markets/equity/rivian-to-reportedly-roll-out-driver-assistance-technology-unveils-d2-robotaxi-prototype-for-uber-s-network/cN5j6YVR9wq?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:51:56 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "GS Eyes $150B Alternatives Fundraising for 2026: Will Fee Income Rise?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gs-eyes-150b-alternatives-fundraising-152900926.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:29:00 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Could Coinbase Actually Climb 29%? Or Is Needham Totally Wrong?",
+   "url": "https://www.tikr.com/blog/could-coinbase-actually-climb-29-or-is-needham-totally-wrong?ref=yahoofinance&tlnk=yf-261209-36jq5wr4&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:28:20 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Bitcoin Reclaims $50,000 Ahead of Fed Decision",
+   "url": "https://www.cryptoprowl.com/releases/bitcoin-reclaims-50000-ahead-of-fed-decision-8305?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:35:00 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Bitcoin Retakes $50,000 as Glassnode Flags a Rare Cycle-Bottom Signal",
+   "url": "https://unchainedcrypto.com/bitcoin-retakes-50000-as-glassnode-flags-a-rare-cycle-bottom-signal/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:00:31 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Nvidia Rallies As Investors Brace For 10-Q Report",
+   "url": "https://finance.yahoo.com/m/3d48863e-8202-35cb-af5f-c64ad1af4073/nvidia-rallies-as-investors.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:48:44 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Burry Says “Charlie Munger Was Right. In The End, Bitcoin Is Rat Poison,” After Crypto Stocks Crashed On AI And Quantum Fears. If You Think The Answer Is Betting On Cybersecurity Stocks Instead, Burry",
+   "url": "https://247wallst.com/investing/2026/12/09/burry-says-charlie-munger-was-right-in-the-end-bitcoin-is-rat-poison-after-crypto-stocks-crashed-on-ai-and-quantum-fears-if-you-think-the-answer-is-betting-on-cybersecurity-stocks-instead-bur/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:30:50 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Uber Technologies’ (UBER) Market Leadership and Free Cash Flow Support Value",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-market-leadership-162603293.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:26:03 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Citigroup Flags Weak Q4 IB Revenues: Will Fee Income Take a Hit?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citigroup-flags-weak-q4-ib-155400203.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:54:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "DoorDash Went Public 6 Years Ago Today. $10,000 in the Stock Is Now Worth $9,184, While the S&P 500 Turned It Into About $21,500",
+   "url": "https://247wallst.com/investing/2026/12/09/doordash-went-public-6-years-ago-today-10000-in-the-stock-is-now-worth-9184-while-the-sp-500-turned-it-into-about-21500/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:40:39 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Visa (V) Powers New AI Agent Payments Layer",
+   "url": "https://finance.yahoo.com/technology/ai/articles/visa-v-powers-ai-agent-161007466.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:10:07 +0000",
+   "tickers": [
+    "V"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "JSAIY or WMT: Which Is the Better Value Stock Right Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jsaiy-wmt-better-value-stock-154004346.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:40:04 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "How Investors Should Play Costco Stock Ahead of Q1 Earnings Report?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-ahead-151900308.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:19:00 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Missed Eli Lilly's Run? Here's What Holders Had To Believe",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/missed-eli-lillys-run-heres-151120441.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:11:20 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Boeing Layoffs Are Symptomatic of Its Issues. What Could Push the Stock Higher in 2027.",
+   "url": "https://finance.yahoo.com/m/0b6b7602-08b7-3afe-9218-df41190331bd/boeing-layoffs-are.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:11:00 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "EOG's Solid Balance Sheet Shields It From Oil Market Uncertainty",
+   "url": "https://finance.yahoo.com/energy/articles/eogs-solid-balance-sheet-shields-145100510.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 14:51:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Visa CEO rips card rate cap idea",
+   "url": "https://www.paymentsdive.com/news/visa-ceo-rips-card-rate-cap-idea/876814/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 14:36:00 +0000",
+   "tickers": [
+    "V"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Will the Strong Momentum in CAH's Specialty Sales Continue in 2027?",
+   "url": "https://finance.yahoo.com/healthcare/articles/strong-momentum-cahs-specialty-sales-143500672.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 14:35:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "4 “Sleep-Well-at-Night” Healthcare Dividend Stocks for Worry-Free Income",
+   "url": "https://247wallst.com/investing/2026/12/09/4-sleep-well-at-night-healthcare-dividend-stocks-for-worry-free-income/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:51:55 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "3 Stocks That Can Double in 2027 After Being Cut in Half in 2026",
+   "url": "https://www.fool.com/investing/2026/12/09/3-stocks-that-can-double-in-2027-after-being-cut-in-half-in-2026/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:50:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Humana Rallies 64.4% YTD: Is It Too Late to Buy the Stock Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/humana-rallies-64-4-ytd-150000768.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Energy ETFs to Watch as Qatar Loses $20B in Hormuz War",
+   "url": "https://finance.yahoo.com/energy/articles/energy-etfs-watch-qatar-loses-143400949.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 14:34:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "ABBV vs. JNJ: Which Drugmaker Has the Edge Heading Into 2027?",
+   "url": "https://finance.yahoo.com/healthcare/articles/abbv-vs-jnj-drugmaker-edge-142400678.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 14:24:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Meet the 50 richest families in America, ranked",
+   "url": "https://www.businessinsider.com/richest-families-in-america-ranked?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:21:36 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "ASML Says US Chip Curbs Could Backfire by Helping China",
+   "url": "https://finance.yahoo.com/technology/articles/asml-says-us-chip-curbs-163555065.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:35:55 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Elon Musk Says Every Child in America Will Get 2 Free SpaceX Shares. Here's How to Claim Them -- and What They Could Be Worth in 18 Years.",
+   "url": "https://www.fool.com/investing/2026/12/09/elon-musk-says-every-child-in-america-will-get-2-free-spacex-shares-heres-how-to-claim-them-and-what-they-could-be-worth-in-18-years/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:10:13 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next.",
+   "url": "https://www.fool.com/investing/2026/12/09/spacex-and-anthropic-opened-the-ipo-floodgates-here-are-3-tech-ipos-to-watch-next/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:51:02 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "SpaceX and Anthropic Both Went Public in 2026. Here's What History Says Big IPOs Do in the Year After Debut.",
+   "url": "https://www.fool.com/investing/2026/12/09/spacex-and-anthropic-both-went-public-in-2026-heres-what-history-says-big-ipos-do-in-the-year-after-debut/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:31:13 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "SpaceX Just Named This Industrial Stock in Plans for a $24 Billion AI Data Center",
+   "url": "https://www.fool.com/investing/2026/12/09/spacex-just-named-this-industrial-stock-in-plans-for-a-usd24-billion-ai-data-center/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:20:02 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Learn Why The Bull Case For Cloudflare Stock Could Change Following Nebius AI Partnership",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-cloudflare-151252398.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:12:52 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Anthropic Will Join the Nasdaq-100 on Dec. 21. History Says This Is What Happens to Stocks Before Index Inclusion.",
+   "url": "https://www.fool.com/investing/2026/12/09/anthropic-will-join-the-nasdaq-100-on-dec-21-history-says-this-is-what-happens-to-stocks-before-index-inclusion/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 16:20:02 +0000",
+   "tickers": [
+    "QQQ"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Opinion: Nvidia “May Not Grow 75% Next Year,” per Gil Luria. 50% Would Still Be a Monster Year",
+   "url": "https://www.tikr.com/blog/opinion-nvidia-may-not-grow-75-next-year-per-gil-luria-50-would-still-be-a-monster-year?ref=yahoofinance&tlnk=yf-261209-hrqv7648&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:46:34 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters”",
+   "url": "https://www.tikr.com/blog/micron-soars-9-as-rbc-sees-dram-upcycle-running-another-4-5-quarters?ref=yahoofinance&tlnk=yf-261209-3jwcr5mp&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:31:44 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Synopsys Soars 6% on Record $14 Billion Backlog: CEO Hails “Emergence of a New Synopsys”",
+   "url": "https://www.tikr.com/blog/synopsys-soars-6-on-record-14-billion-backlog-ceo-hails-emergence-of-a-new-synopsys?ref=yahoofinance&tlnk=yf-261209-cf4jx9w4&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:13:54 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Does Rocket Push Change The Bull Case For AST SpaceMobile (ASTS)?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-rocket-push-change-bull-151021783.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:10:21 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "AST SpaceMobile vs Rocket Lab: Which Space Stock Is Ready to Soar?",
+   "url": "https://247wallst.com/investing/2026/12/09/ast-spacemobile-vs-rocket-lab-which-space-stock-is-ready-to-soar/?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:48:40 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Lululemon Ditches Shoes and Cuts Outlook—and Wall Street Still Isn’t Buying It",
+   "url": "https://finance.yahoo.com/m/a7c34d28-52fc-3aee-a130-3dd6100abb36/lululemon-ditches-shoes-and.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:36:00 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Opinion: “Tesla FSD Is Now Superhuman,” and People Don’t Appreciate It Yet, per a Sequoia Partner",
+   "url": "https://www.tikr.com/blog/opinion-tesla-fsd-is-now-superhuman-and-people-dont-appreciate-it-yet-per-a-sequoia-partner?ref=yahoofinance&tlnk=yf-261209-vc5fm5m7&.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:26:46 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "Investors brace for market whipsaw and breaking down comparisons of Nvidia and Enron",
+   "url": "https://finance.yahoo.com/video/investors-brace-for-market-whipsaw-and-breaking-down-comparisons-of-nvidia-and-enron-150828100.html?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:08:28 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:07",
+   "source": "Yahoo",
+   "title": "What Can Make Bloom Energy Stock A Buy?",
+   "url": "https://www.trefis.com/stock/be/articles/632513/what-can-make-bloom-energy-stock-a-buy/2026-12-09?.tsrc=rss",
+   "pub": "Wed, 09 Dec 2026 15:10:28 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "other",
+   "ai": null
   }
  ],
- "asOf": "2026-12-09T15:16:04+00:00"
+ "asOf": "2026-12-09T17:07:34+00:00"
 }
