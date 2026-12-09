@@ -790,6 +790,41 @@
    ],
    "compassOut": "CYB",
    "defensive": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "12:41",
+   "next": null,
+   "in": [
+    "SEMI",
+    "DISC",
+    "IND"
+   ],
+   "out": [
+    "CYB",
+    "STPL",
+    "REIT"
+   ],
+   "compass": "DISC",
+   "compassDay": "DISC",
+   "compassWave": "COMM",
+   "compassTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassDayTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "trend20",
+    "flow"
+   ],
+   "compassOut": "REIT",
+   "defensive": false
   }
  ],
  "summary": {
