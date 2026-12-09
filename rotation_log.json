@@ -755,6 +755,41 @@
    ],
    "compassOut": "CYB",
    "defensive": false
+  },
+  {
+   "date": "2026-12-09",
+   "time": "11:34",
+   "next": null,
+   "in": [
+    "SEMI",
+    "DISC",
+    "MAT"
+   ],
+   "out": [
+    "CYB",
+    "STPL",
+    "COMM"
+   ],
+   "compass": "GOLD",
+   "compassDay": "DISC",
+   "compassWave": "STPL",
+   "compassTop": [
+    "money",
+    "flow",
+    "trend"
+   ],
+   "compassDayTop": [
+    "flow",
+    "accel",
+    "money"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "flow",
+    "trend"
+   ],
+   "compassOut": "CYB",
+   "defensive": true
   }
  ],
  "summary": {
