@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-09",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow",
+ "decisions": [],
+ "day": {
+  "live_sim_pct": 0.0,
+  "candidate_sim_pct": 0.0
+ },
+ "note": "FOMC day: both v1.7 and v1.8 sit out (fed_day_before_1pm; 0DTE entry window ends 12:00). Counts as a paper day, 0 paper trades. Scalp book S0003 traded anyway (-51%), outside the rules both versions share."
+}

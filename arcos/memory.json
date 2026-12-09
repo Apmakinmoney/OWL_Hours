@@ -117,6 +117,33 @@
    "setup": "No REAL ARCOS orders Dec 4-7; ••7123 value $0.54 (was $78.82 Dec 3 close)",
    "result": "Live-rule sim: no SPY/QQQ 0DTE signal passed on Dec 7; Dec 4 sim had a QQQ 655P PDL first-break at 08:50 stopped -78%",
    "lesson": "Real account can't buy a contract at $0.54; ARCOS learns only from paper books until it is funded. PDH/PDL first-break entries are the weakest trigger -> v1.8 retest test."
+  },
+  {
+   "date": "2026-12-08",
+   "trade_id": "S0002",
+   "version": "v1.7 (Scalp paper)",
+   "source": "ARCOS Scalp book",
+   "setup": "SPY 12/08 729C 0DTE at 08:51 CT: above VWAP 723.44 + first push through OR high 724.51, vol 1.3x",
+   "result": "0.90 -> 0.53 at 08:57 (-41%, -$37) in 6 minutes",
+   "lesson": "Second straight Scalp loss on a call bought in the 08:45-09:00 window on the first OR push. The engine sim of live v1.7 also lost the same morning (QQQ 653C PDH first break 08:50 -> stop 09:00, -82% est.); v1.8 retest-only skipped it and caught SPY 720P ORB retest 09:40 for +50% est."
+  },
+  {
+   "date": "2026-12-09",
+   "trade_id": "S0003",
+   "version": "v1.7 (Scalp paper)",
+   "source": "ARCOS Scalp book",
+   "setup": "SPY 12/09 734C 0DTE at 08:55 CT on FOMC day: retest of OR high 726.48, above VWAP 724.78",
+   "result": "0.84 -> 0.41 at 09:26 (-51%, -$43). SPY topped 727.62 at 09:10 CT, then 714.55 at 14:20 after the Fed, closed 724.63",
+   "lesson": "Fed day: v1.7 sit_out fed_day_before_1pm means NO 0DTE entries all day (entry window ends 12:00), yet the Scalp book traded at 08:55. Scalp should inherit the Fed sit-out. Scalp is now 0/3 (-$128), all calls in the first 15 minutes after the OR."
+  },
+  {
+   "date": "2026-12-09",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "FOMC day; no REAL orders on ••7123 Dec 8-9 (unfunded, paper-only); Robot book 0 fires Dec 7-9",
+   "result": "Live rules sit out (Fed before 1pm). Ignoring the sit-out, the v1.7 sim would have had SPY 728C PDH first break 08:50 (-2%) then SPY 725P VWAP reject 09:20 (+50%); v1.8 would skip the PDH break.",
+   "lesson": "Five of the last six losing ARCOS/sim entries (T003, S0002, S0003, Dec 4 + Dec 8 PDH/PDL sims) were taken 08:50-08:58 CT. Lab tests 'no entries before 09:00' as v1.9."
   }
  ],
  "coach_ran": "2026-12-07"

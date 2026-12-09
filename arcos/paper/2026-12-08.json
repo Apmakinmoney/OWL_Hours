@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-08",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (no live PDH/PDL entry by any ARCOS book today; decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "08:50 CT",
+   "live_decision": "QQQ 653C PDH first break @ ~0.87 est.",
+   "live_exit": "09:00 stop, ~-82% est. (gap through the ladder)",
+   "candidate_decision": "skip: no retest of PDH within 30 min",
+   "candidate_trade": null
+  },
+  {
+   "time": "09:00 CT",
+   "live_decision": "(one position busy)",
+   "candidate_decision": "enter QQQ 646P VWAP reject @ ~1.04 est.",
+   "candidate_exit": "09:20 floor, -1% est.",
+   "counts_as_paper_trade": 1
+  },
+  {
+   "time": "09:40 CT",
+   "live_decision": "(live sim made 1 trade; 2nd would also be allowed but none signalled before its exit window)",
+   "candidate_decision": "enter SPY 720P ORB retest @ ~0.57 est.",
+   "candidate_exit": "09:45 TP +50% est.",
+   "counts_as_paper_trade": 2
+  }
+ ],
+ "day": {
+  "live_sim_pct": -81.7,
+  "candidate_sim_pct": 49.0
+ },
+ "note": "Estimates only; no orders."
+}

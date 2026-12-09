@@ -51,6 +51,7 @@ def variant(**kw):
 
 CANDIDATES = {   # one change per candidate vs LIVE
     "v1.8": variant(id="v1.8", pd_mode="retest"),   # Dec 7 2026: prior-day high/low entries on a retest only
+    "v1.9": variant(id="v1.9", entry_start="09:00"),  # Dec 9 2026: no entries before 09:00 CT (first decision on the 08:55-09:00 bar close)
 }
 
 
