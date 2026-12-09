@@ -1,5 +1,5 @@
 {
- "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
  "days": [
   {
    "date": "2026-12-01",
@@ -52,6 +52,17 @@
    "scalp_value": 415.0,
    "creator_day": 0.0,
    "note": "No real, strict/explore or CREATOR trades. Scalp S0002 SPY 0DTE call stopped -41%. Robot book ($10,000, est. fills) 0 trades, tracked separately."
+  },
+  {
+   "date": "2026-12-09",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "scalp_day": -43.0,
+   "scalp_value": 372.0,
+   "creator_day": 0.0,
+   "note": "Fed day: strict/explore and robot book 0 entries (Fed gate). Scalp S0003 SPY 734C 0DTE -51% (est. fills). Real 7123 unfunded ($0.54), no trades. No CEO trades."
   }
  ]
 }

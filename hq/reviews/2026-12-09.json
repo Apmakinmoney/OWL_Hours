@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-09",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Fed gate held: robot + strict/explore 0 entries through SPY 727.6->714.6->724.6 whipsaw",
+    "No real risk: 7123 flat, flags.json empty, no resting orders"
+   ],
+   "weak": [
+    "Scalp S0003 SPY 734C 0DTE bought 8:55 CT on Fed morning in ELEVATED vol; closed -51% past the -40% stop",
+    "Strict/explore idle since Dec 3 (still open)",
+    "Real 7123 at $0.54 (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.9 (no entries before 9:00) passed all gates, queued behind v1.8; scalp losses all 8:51-9:26",
+    "v1.8 paper day 3 logged in arcos/paper/2026-12-09.json"
+   ],
+   "weak": [
+    "Scalp 0/3, book $372 (-25.6%)",
+    "Kronos direction hit 39.5% (n=86), QQQ 34.9%",
+    "creator_playbook still 2 trades without a why (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "All GitHub robots green; 9 cancels are backup hand-offs",
+    "Live prices one continuous 8:20-12:55 window shipped (commit 12:06 CT)"
+   ],
+   "weak": [
+    "Live 1-min prices end 12:54 CT, Fed decision 1:00 CT",
+    "daily.yml not run today: latest.json 23.5h, Sage backtest 289h (still open)",
+    "CIBR/SMH/GDX ETF tide empty (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Bullish tide into Fed: sector-sum NCP +$281M vs NPP -$90M; Tech +$361M net",
+    "AVGO beat (3.91 vs 3.75), +4.1% AH"
+   ],
+   "weak": [
+    "Arrow: DISC money-in vs -$86M options flow (TSLA -4.3%)",
+    "Clock clarity 1%, needle not refreshed today"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "9/9 Claude runs succeeded, no usage-limit failures",
+    "Architect midweek memo delivered 6:13 CT"
+   ],
+   "weak": [
+    "Executor ran 8:40-12:50 on a $0.54 account; 12/07 pick 2A not built (still open)",
+    "Wed 8 PM watchlist at usage risk; last Sun run failed on usage limit"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "ARCOS desk",
+   "change": "Scalp book follows the live Fed/CPI gates (no entries before a Fed decision; CPI mornings half size, -20% stop)",
+   "why": "S0003 -51% on Fed morning; CPI tomorrow",
+   "cost": "small scalp_job.py edit, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Quant lab",
+   "change": "Backtest Fed-afternoon 1DTE entries 1:15-2:30 CT after the decision",
+   "why": "Fed days are zero-trade days; SPY 714.6->724.6 in 30 min today",
+   "cost": "one backtest, paper only",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Market & clock",
+   "change": "Rotation arrow requires options flow agreement before calling money-in",
+   "why": "DISC money-in vs -$86M flow; 1-day arrow 1/3",
+   "cost": "small rotation_job.py edit, free",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Quant lab",
+   "change": "Hide Kronos from reports until direction hit rate >50% (keep logging)",
+   "why": "39.5% hit rate over 86 forecasts",
+   "cost": "none",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Engineering",
+   "change": "Restore daily arcos/patterns file and Sage backtest run",
+   "why": "patterns last Dec 3, backtest 289h old",
+   "cost": "free GitHub minutes",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}
