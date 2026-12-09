@@ -54,6 +54,33 @@
    "status": "approved",
    "ceoPick": "A",
    "decidedAt": "2026-12-02"
+  },
+  {
+   "id": "V-20261209-1",
+   "date": "2026-12-09",
+   "memo": "midweek",
+   "change": "Long watchlist picks only if above 50-day MA and sector is money-in",
+   "why": "Long picks 0/3, -6.7% avg",
+   "risk": "Fewer picks",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261209-2",
+   "date": "2026-12-09",
+   "memo": "midweek",
+   "change": "Risk-off light: halve paper size when BTC -10% WoW AND HY +15bp in 2 weeks",
+   "why": "Liquidity leads equities; both firing now (BTC -19% WoW, HY +15bp)",
+   "risk": "False alarms",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261209-3",
+   "date": "2026-12-09",
+   "memo": "midweek",
+   "change": "Fund Record v1: daily NAV of the official paper book vs SPY from 12/7, one line, never edited",
+   "why": "Allocators buy one audited track record, not 5 books",
+   "risk": "None material",
+   "status": "awaiting CEO"
   }
  ]
 }
