@@ -1,8 +1,7 @@
 """Quinn Live: 1-minute prices for ARCOS during its trading windows. Free (GitHub Actions + Finnhub free plan).
 
-Runs inside one GitHub Actions job per window and loops once a minute:
-  morning window  8:20-10:50 CT (ARCOS momentum window + 10:30 re-check)
-  midday window  11:10-12:55 CT (ARCOS 11:15 manage run + 12:50 close-out)
+Runs inside one GitHub Actions job and loops once a minute, straight through one window:
+  8:20-12:55 CT (ARCOS momentum window, 10:30 re-check, 11:15 manage run and 12:50 close-out; no 10:50-11:10 gap)
 Each minute it fetches Finnhub quotes for SPY, QQQ, the CEO's pattern-watch names and the top 3 names in the
 rotation robot's NEXT sector; every 5th minute it also sweeps all S&P 500 stocks (Yahoo, batched) and flags the
 movers (top up/down, fastest 15-min moves, new highs/lows of the day, beating their sector) for ARCOS; keeps a 1-minute price
@@ -19,9 +18,9 @@ from zoneinfo import ZoneInfo
 CT = ZoneInfo("America/Chicago")
 HERE = os.path.dirname(os.path.abspath(__file__))
 KEY = os.environ.get("FINNHUB_API_KEY", "")
-WINDOWS = [((8, 20), (10, 50)), ((11, 10), (12, 55))]   # 4.9.9: midday from 11:10 (ARCOS midday run is 11:15)
+WINDOWS = [((8, 20), (12, 55))]   # Dec 9 2026 (CEO): one continuous window, no 10:50-11:10 gap
 MAX_LEAD_MIN = 45          # a run that fires up to 30 min early waits for its window; earlier than that it exits
-PATH_MAX = 160             # minutes of path kept per symbol
+PATH_MAX = 280             # minutes of path kept per symbol (the whole 8:20-12:55 window)
 
 
 def symbols():
