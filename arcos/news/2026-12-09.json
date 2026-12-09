@@ -1,5 +1,100 @@
 [
  {
+  "time": "07:30",
+  "headline": "Fed's Warsh expected to defy Trump again with a rate hike today (Liesman)",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "Trump demands the world's lowest rates ahead of the Fed decision; aide emailed Fed governors",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "Options price a historic earnings move for an Nvidia-linked giant; AVGO and ADBE report after the close",
+  "tickers": [
+   "AVGO",
+   "SMH"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "FBI warns AI-assisted hackers can strike in under three hours",
+  "tickers": [
+   "CRWD",
+   "PANW",
+   "FTNT"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "Houthi strike hits Riyadh tower as US tightens Iran oil sanctions",
+  "tickers": [
+   "XLE"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "Tesla downgraded again; SpaceX merger talks stalled (TSLA -1.3% pre)",
+  "tickers": [
+   "TSLA",
+   "SPCX"
+  ],
+  "cause": "analyst",
+  "url": "https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "BNP Paribas starts SpaceX at Underperform (SPCX -1.7% pre)",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-starts-spacex-underperform-125556338.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "Microsoft -2.7% pre-market with no clear headline (tech rotation/flow)",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "none",
+  "url": null,
+  "source": "ARCOS Prime brief"
+ },
+ {
+  "time": "07:30",
+  "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+  "source": "ARCOS Prime brief"
+ },
+ {
   "time": "07:23",
   "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
   "tickers": [],
@@ -29,7 +124,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+  "headline": "Why we're raising our J&J price target \u2014 plus, Boeing's latest deliveries",
   "tickers": [
    "BA"
   ],
@@ -77,7 +172,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+  "headline": "Liesman: Fed's Warsh is set to defy Trump on rates\u2026again",
   "tickers": [],
   "cause": "macro",
   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
@@ -85,7 +180,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+  "headline": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
   "tickers": [],
   "cause": "macro",
   "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
@@ -109,7 +204,7 @@
  },
  {
   "time": "07:23",
-  "headline": "AI is changing the labor market — even if it’s not killing jobs",
+  "headline": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
   "tickers": [],
   "cause": "macro",
   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
@@ -125,7 +220,7 @@
  },
  {
   "time": "07:23",
-  "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+  "headline": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
   "tickers": [],
   "cause": "macro",
   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
@@ -149,7 +244,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+  "headline": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
   "tickers": [],
   "cause": "macro",
   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
@@ -165,7 +260,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+  "headline": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
   "tickers": [],
   "cause": "macro",
   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -173,7 +268,7 @@
  },
  {
   "time": "07:23",
-  "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+  "headline": "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
   "tickers": [],
   "cause": "macro",
   "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
@@ -235,7 +330,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+  "headline": "Liesman: Nvidia whiplash tests Kevin Warsh\u2019s push to read market signals",
   "tickers": [
    "NVDA"
   ],
@@ -291,7 +386,7 @@
  },
  {
   "time": "07:23",
-  "headline": "NVIDIA Could Be the Deal of the Decade. Here’s Why",
+  "headline": "NVIDIA Could Be the Deal of the Decade. Here\u2019s Why",
   "tickers": [
    "NVDA"
   ],
@@ -311,7 +406,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Analyst sees semiconductor ’juggling act’ as Broadcom earnings approach",
+  "headline": "Analyst sees semiconductor \u2019juggling act\u2019 as Broadcom earnings approach",
   "tickers": [
    "AVGO"
   ],
@@ -351,7 +446,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Jensen Huang Is Nvidia’s Biggest Weakness and Greatest Strength, Deepwater Analysts Say",
+  "headline": "Jensen Huang Is Nvidia\u2019s Biggest Weakness and Greatest Strength, Deepwater Analysts Say",
   "tickers": [
    "NVDA"
   ],
@@ -371,7 +466,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Marvell Is Going After Credo’s Biggest Business",
+  "headline": "Marvell Is Going After Credo\u2019s Biggest Business",
   "tickers": [
    "MRVL"
   ],
@@ -412,7 +507,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Oracle’s Credit Swaps Imply “Roughly a 30% Probability of Default” in Five Years. Shareholders Stand Behind the Bondholders",
+  "headline": "Oracle\u2019s Credit Swaps Imply \u201cRoughly a 30% Probability of Default\u201d in Five Years. Shareholders Stand Behind the Bondholders",
   "tickers": [
    "ORCL"
   ],
@@ -432,7 +527,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Marvell Pushes Scale-Up Optics While Intel Chases a $7.3B Rebound—Wiring Beats Foundry Turnarounds",
+  "headline": "Marvell Pushes Scale-Up Optics While Intel Chases a $7.3B Rebound\u2014Wiring Beats Foundry Turnarounds",
   "tickers": [
    "MRVL",
    "INTC"
@@ -454,7 +549,7 @@
  },
  {
   "time": "07:23",
-  "headline": "CrowdStrike Named a Market Shaper in the Inaugural Gartner® Emerging Market Quadrant™ for AI Trust, Risk, and Security Management (TRiSM) Services",
+  "headline": "CrowdStrike Named a Market Shaper in the Inaugural Gartner\u00ae Emerging Market Quadrant\u2122 for AI Trust, Risk, and Security Management (TRiSM) Services",
   "tickers": [
    "CRWD"
   ],
@@ -544,7 +639,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Arete Downgrades Uber, Lyft To ‘Sell,’ Warns Of Autonomous Vehicle Disruption —What Investors Need To Know",
+  "headline": "Arete Downgrades Uber, Lyft To \u2018Sell,\u2019 Warns Of Autonomous Vehicle Disruption \u2014What Investors Need To Know",
   "tickers": [
    "UBER"
   ],
@@ -564,7 +659,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Could JPMorgan Actually Climb 24%? Or Is Wells Fargo’s Mike Mayo Asking Too Much?",
+  "headline": "Could JPMorgan Actually Climb 24%? Or Is Wells Fargo\u2019s Mike Mayo Asking Too Much?",
   "tickers": [
    "JPM"
   ],
@@ -735,7 +830,7 @@
  },
  {
   "time": "07:23",
-  "headline": "BNP Paribas Says Wall Street Is Too Optimistic About SpaceX’s Launch Capacity From 2029 — Firm Sees Around 25% Downside In SPCX Stock",
+  "headline": "BNP Paribas Says Wall Street Is Too Optimistic About SpaceX\u2019s Launch Capacity From 2029 \u2014 Firm Sees Around 25% Downside In SPCX Stock",
   "tickers": [
    "SPCX"
   ],
@@ -796,7 +891,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe",
+  "headline": "Harsh: Nvidia \u201cIs Dead Money for Probably the Next Few Quarters,\u201d per Jason Snipe",
   "tickers": [
    "NVDA"
   ],
@@ -806,7 +901,7 @@
  },
  {
   "time": "07:23",
-  "headline": "Anthony Pompliano Says Elon Musk's Absence From Negotiating Table May Have Doomed Tesla-SpaceX Merger—ARK Invest Executive Shares ‘Fairly Simple’ Reason Behind Deal Failure",
+  "headline": "Anthony Pompliano Says Elon Musk's Absence From Negotiating Table May Have Doomed Tesla-SpaceX Merger\u2014ARK Invest Executive Shares \u2018Fairly Simple\u2019 Reason Behind Deal Failure",
   "tickers": [
    "TSLA",
    "SPCX"

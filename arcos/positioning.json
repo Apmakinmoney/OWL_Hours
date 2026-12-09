@@ -468,6 +468,96 @@
    "flow": "Jan-28 450C ~$17.5M bought at ask (12/7)",
    "news": "no headline",
    "why": "Cyber = risk-off winner in CEO thesis; LEAPS buying; RSI 70 so no chase. Review on close <427; earnings 2027-02-16 est."
+  },
+  {
+   "date": "2026-12-09",
+   "horizon": "short",
+   "sym": "SMH",
+   "side": "short",
+   "entry": "fails to reclaim 422.5 after 8:45 CT",
+   "stop": 432.7,
+   "target": 404.0,
+   "level": {
+    "kind": "OI gamma flip (resistance above); 422.5 put wall/flip breaking",
+    "price": 432.46,
+    "size": "magnet 400; call wall 445",
+    "distancePct": 2.2
+   },
+   "flow": "<=Dec-18 ask puts $13.7M vs ask calls $7.0M (12/8)",
+   "news": "semis led futures lower, rotation out of tech (Yahoo live 12/9)",
+   "why": "Weakest clock sector (SEMI -2), below 20/50/200d, RSI 39.7. Exit by 2:45 CT before AVGO earnings."
+  },
+  {
+   "date": "2026-12-09",
+   "horizon": "short",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "holds 250 on retest after 8:45 CT + reclaims VWAP",
+   "stop": 244.5,
+   "target": 264.0,
+   "level": {
+    "kind": "OI put wall",
+    "price": 250,
+    "size": "flip 234.23; call wall/magnet 300",
+    "distancePct": 0.6
+   },
+   "flow": "<=Dec-18 ask calls $14.2M vs ask puts $5.8M (12/8)",
+   "news": "no headline (pullback with tech)",
+   "why": "Cyber leads rotation (CYB score 81-88); CEO-thesis exception. Also on the watchlist. Earnings 2027-03-02."
+  },
+  {
+   "date": "2026-12-09",
+   "horizon": "mid",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "450-458",
+   "stop": 444.0,
+   "target": 490.0,
+   "level": {
+    "kind": "OI put wall / gamma flip",
+    "price": 450,
+    "size": "flip 447.52; call wall 500",
+    "distancePct": 2.8
+   },
+   "flow": "30-90d ask calls $21.0M vs ask puts $6.4M (Jan-15 calls $11.3M, Mar-19 $6.2M) (12/8)",
+   "news": "no headline",
+   "why": "Cyber is the rotation leader; above 20/50/200d. Earnings ~mid-Feb (est), exit before."
+  },
+  {
+   "date": "2026-12-09",
+   "horizon": "long",
+   "sym": "MSFT",
+   "side": "long",
+   "entry": "accumulate 448-458",
+   "stop": 440.0,
+   "target": null,
+   "level": {
+    "kind": "200-day SMA + 5-day low",
+    "price": 447.9,
+    "size": "5d low 446.13",
+    "distancePct": 3.4
+   },
+   "flow": "Dec-27 LEAPS ask calls $14.2M vs ask puts $0.5M (12/8)",
+   "news": "no headline (-2.7% pre, tech rotation)",
+   "why": "Quality growth at 200d support; against CEO bear tilt so needs extra confirmation. Review on close <440; earnings late Jan (est)."
+  },
+  {
+   "date": "2026-12-09",
+   "horizon": "long",
+   "sym": "XLV",
+   "side": "long",
+   "entry": "near 184-186",
+   "stop": 179.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall / gamma flip",
+    "price": 185,
+    "size": "flip 184.04; call wall 190",
+    "distancePct": 0.6
+   },
+   "flow": "Mar-19 calls $1.27M (mostly OTM) vs puts $0.37M; puts sold on bid (12/8)",
+   "news": "no headline",
+   "why": "Defensive into a hiking Fed; above 20/50/200d. Review on close <179."
   }
  ],
  "summary": {
