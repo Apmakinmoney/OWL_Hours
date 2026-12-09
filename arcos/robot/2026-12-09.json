@@ -1473,6 +1473,182 @@
     "eye rule 2: not beating SPY",
     "needs 2 agreeing setups (ELEVATED, ARCOS bear thesis)"
    ]
+  },
+  {
+   "t": "10:26",
+   "sym": "QCOM",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 158.4,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 158.5
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:26",
+   "sym": "DIS",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 132.4,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 132.5
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "CVX",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 213.62,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 213.51
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.2x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, ARCOS bear thesis)"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "BE",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 193.7,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 194.4
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:35",
+   "sym": "UBER",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 61.63,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 61.69
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.2x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:35",
+   "sym": "ABNB",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 188.4,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 188.45
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:35",
+   "sym": "COIN",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 108.29,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 108.53
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:35",
+   "sym": "UNH",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 357.45,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 358.0
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.2x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:44",
+   "sym": "NVDA",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 132.96,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 133.01
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "10:44",
+   "sym": "ABNB",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 188.55,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 188.45
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.2x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, ARCOS bear thesis)"
+   ]
   }
  ],
  "messages": [
@@ -1481,29 +1657,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 18.28,
+   "price": 19.31,
    "prev": 20.45,
-   "pct": -10.61
+   "pct": -5.57
   },
   "VIX9D": {
-   "price": 22.74,
+   "price": 23.15,
    "prev": 23.37,
-   "pct": -2.7
+   "pct": -0.94
   },
   "VIX": {
-   "price": 21.1,
+   "price": 21.36,
    "prev": 21.83,
-   "pct": -3.34
+   "pct": -2.15
   },
   "VIX3M": {
-   "price": 22.42,
+   "price": 22.54,
    "prev": 22.82,
-   "pct": -1.75
+   "pct": -1.23
   },
   "VIX6M": {
-   "price": 23.45,
+   "price": 23.52,
    "prev": 23.69,
-   "pct": -1.01
+   "pct": -0.72
   }
  },
  "day": {
@@ -1513,7 +1689,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 33,
+  "checks": 44,
   "stale": 0
  }
 }
