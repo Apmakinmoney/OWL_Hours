@@ -720,6 +720,41 @@
    ],
    "compassOut": "MAT",
    "defensive": true
+  },
+  {
+   "date": "2026-12-09",
+   "time": "09:44",
+   "next": null,
+   "in": [
+    "SEMI",
+    "TECH",
+    "IND"
+   ],
+   "out": [
+    "CYB",
+    "STPL",
+    "COMM"
+   ],
+   "compass": "TECH",
+   "compassDay": "TECH",
+   "compassWave": "COMM",
+   "compassTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassDayTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "trend20",
+    "flow"
+   ],
+   "compassOut": "CYB",
+   "defensive": false
   }
  ],
  "summary": {
@@ -760,26 +795,6 @@
   },
   "since": "2026-11-30",
   "pending": 5,
-  "trust": {
-   "day": {
-    "n": 1,
-    "wins": 1,
-    "rate": 1.0,
-    "ready": false
-   },
-   "swing": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "ready": false
-   },
-   "wave": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "ready": false
-   }
-  },
   "rotation": {
    "closed": 8,
    "wins": 3,
