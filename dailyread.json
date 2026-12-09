@@ -1,21 +1,23 @@
 {
- "date": "2026-12-08",
- "asOf": "2026-12-08T13:46:43+00:00",
- "title": "Night (contraction), early \u00b7 mixed signals",
- "angle": 282.1,
- "clarity": 0.11,
+ "date": "2026-12-09",
+ "asOf": "2026-12-09T14:16:58+00:00",
+ "title": "Midday (expansion), middle \u00b7 mixed signals",
+ "angle": 121.3,
+ "clarity": 0.01,
  "lines": [
-  "Strongest vs the S&P: Cybersecurity (Dawn); Communication (Midday); Staples (Dusk); Utilities (Night).",
-  "Weakest: Semiconductors.",
-  "Night means fear is high: money is crowding into the safest sectors. Watch for the turn. In our 2017\u20132026 test, the month after a Night reading was often a good one for the S&P, so Night has been more of an early warning of a bounce than a signal to hide. Past patterns can break.",
-  "The sectors are pulling in different directions, so the needle is a low-conviction read. Wait for agreement before trusting one strong day.",
-  "Flipped since the prior close: Discretionary flat, Materials flat."
+  "Strongest vs the S&P: Cybersecurity (Dawn); Communication (Midday); Energy (Dusk).",
+  "Weakest: Semiconductors, Gold miners.",
+  "The sectors are pulling in different directions, so the needle is a low-conviction read. Wait for agreement before trusting one strong day."
  ],
  "watch": [
-  "Next on the clock is Dawn (recovery). Its leaders are Financials, Real estate, Discretionary, Tech, Cybersecurity. If they keep strengthening while today's leaders fade, the needle moves on.",
-  "VIX 21.7: nervous options market."
+  "Next on the clock is Dusk (late cycle). Its leaders are Energy, Gold miners, Staples. If they keep strengthening while today's leaders fade, the needle moves on.",
+  "VIX 23.3: nervous options market."
  ],
- "events": [],
- "crypto": "BTC +1.8%, ETH -1.0%, XRP +1.4%",
- "basedOn": "2026-12-07T23:16:45+00:00"
+ "events": [
+  "Fed rate decision (2:00 pm ET)",
+  "ADBE earnings (after close)",
+  "AVGO earnings (after close)"
+ ],
+ "crypto": "BTC +4.8%, ETH +2.3%, XRP +1.6%",
+ "basedOn": "2026-12-08T23:10:21+00:00"
 }
