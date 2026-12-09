@@ -2023,6 +2023,63 @@
     "needs 2 agreeing setups (ELEVATED, midday)",
     "ELEVATED: no midday entries"
    ]
+  },
+  {
+   "t": "12:11",
+   "sym": "NFLX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 59.94,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 59.92
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, ARCOS bear thesis, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "12:11",
+   "sym": "CVX",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 212.75,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 213.19
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "12:26",
+   "sym": "QCOM",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 158.33,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 158.31
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, ARCOS bear thesis, midday)",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -2031,29 +2088,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 21.46,
+   "price": 22.2,
    "prev": 20.45,
-   "pct": 4.94
+   "pct": 8.56
   },
   "VIX9D": {
-   "price": 23.59,
+   "price": 23.6,
    "prev": 23.37,
-   "pct": 0.94
+   "pct": 0.98
   },
   "VIX": {
-   "price": 21.5,
+   "price": 21.57,
    "prev": 21.83,
-   "pct": -1.51
+   "pct": -1.19
   },
   "VIX3M": {
-   "price": 22.56,
+   "price": 22.53,
    "prev": 22.82,
-   "pct": -1.14
+   "pct": -1.27
   },
   "VIX6M": {
-   "price": 23.53,
+   "price": 23.48,
    "prev": 23.69,
-   "pct": -0.68
+   "pct": -0.89
   }
  },
  "day": {
@@ -2063,7 +2120,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 66,
+  "checks": 77,
   "stale": 0
  }
 }
