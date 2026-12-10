@@ -6,7 +6,7 @@
  "cash": 10000.0,
  "value": 10000.0,
  "high": 10000.0,
- "asOf": "2026-12-09T18:50:35+00:00",
+ "asOf": "2026-12-10T15:14:35+00:00",
  "open": [],
  "closed": [],
  "days": {
@@ -39,6 +39,16 @@
    "fires": 0,
    "checks": 83,
    "stale": 0
+  },
+  "2026-12-10": {
+   "entries": 0,
+   "trades": 0,
+   "wins": 0,
+   "pnl": 0.0,
+   "big_win": 0.0,
+   "fires": 0,
+   "checks": 11,
+   "stale": 0
   }
  },
  "stats": {
@@ -51,5 +61,5 @@
   "avg_win_pct": 0.0,
   "avg_loss_pct": 0.0
  },
- "gate": "Fed day: no entries before 1:00 pm CT"
+ "gate": null
 }
