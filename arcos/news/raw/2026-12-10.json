@@ -1808,7 +1808,1063 @@
    "tickers": [],
    "cause": "earnings",
    "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "CNBC",
+   "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+   "pub": "Thu, 10 Dec 2026 15:14:18 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "CNBC",
+   "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+   "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
+   "pub": "Thu, 10 Dec 2026 15:09:37 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "CNBC",
+   "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+   "url": "https://www.cnbc.com/2026/12/10/amazon-relativity-space-leo-launches.html",
+   "pub": "Thu, 10 Dec 2026 15:00:01 GMT",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "CNBC",
+   "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+   "url": "https://www.cnbc.com/2026/12/10/gen-z-screen-free-gifts-holiday.html",
+   "pub": "Thu, 10 Dec 2026 14:31:54 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "CNBC",
+   "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+   "url": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
+   "pub": "Thu, 10 Dec 2026 14:47:26 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "CNBC",
+   "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+   "pub": "Thu, 10 Dec 2026 14:16:14 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Analyst: Tesla now a bet on 'humanoid robots and autonomy'",
+   "url": "https://finance.yahoo.com/video/analyst-tesla-now-a-bet-on-humanoid-robots-and-autonomy-152120274.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:21:20 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Amazon plans to launch portable AI gadgets in 2027",
+   "url": "https://finance.yahoo.com/technology/article/amazon-plans-to-launch-portable-ai-gadgets-in-2027-150941565.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:09:41 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Q4 earnings roundup: Broadcom and Adobe both beat estimates",
+   "url": "https://finance.yahoo.com/video/q4-earnings-roundup-broadcom-and-adobe-both-beat-estimates-150502605.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:05:02 +0000",
+   "tickers": [
+    "AVGO",
+    "ADBE"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Waymo Starts To Fail And Runs Low On Time",
+   "url": "https://247wallst.com/investing/2026/12/10/waymo-starts-to-fail-and-runs-low-on-time/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:27:56 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes",
+   "url": "https://www.ibtimes.com/nvidia-jensen-huang-one-dollar-salary-2028-3810735?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:24:52 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Broadcom Rises 5% on 100% Growth Guide as Citi Says “Google Demand Is Increasing”",
+   "url": "https://www.tikr.com/blog/broadcom-rises-5-on-100-growth-guide-as-citi-says-google-demand-is-increasing?ref=yahoofinance&tlnk=yf-261210-79757p7w&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:22:37 +0000",
+   "tickers": [
+    "GOOGL",
+    "AVGO"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Cognitive Analytics - Global Strategic Business Report 2026-2032: AWS, Google, IBM, Microsoft, and Oracle Reshape Enterprise Decisions",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cognitive-analytics-global-strategic-business-151800002.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:18:00 +0000",
+   "tickers": [
+    "MSFT",
+    "GOOGL",
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "“77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades?",
+   "url": "https://www.tikr.com/blog/77-of-the-street-still-say-to-buy-nvidia-cue-the-downgrades?ref=yahoofinance&tlnk=yf-261210-jgh3jv3r&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:06:01 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Nvidia AI Chips Are Selling for $2.7 Million on China Black Market",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-ai-chips-selling-2-150510682.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:05:10 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Broadcom Stock Gets a Double Wall Street Warning",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-stock-gets-double-wall-150325439.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:03:25 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Apollo CEO Marc Rowan: SpaceX Asked for $40 Billion and Got $44 Billion",
+   "url": "https://247wallst.com/investing/2026/12/10/apollo-ceo-marc-rowan-spacex-asked-for-40-billion-and-got-44-billion/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:23:37 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "How Much Applied Optoelectronics Stock Should You Own?",
+   "url": "https://www.trefis.com/stock/aaoi/articles/633685/how-much-applied-optoelectronics-stock-should-you-own/2026-12-10?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:13:28 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Virtu Financial And 2 Other Crypto Stocks To Watch",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/virtu-financial-2-other-crypto-151304523.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:13:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "TSG Invest Adds Blue Origin to the Venture 50 Index",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsg-invest-adds-blue-origin-152500342.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:25:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Prediction: These 2 Stocks Will Be Worth More Than SpaceX by the End of 2027",
+   "url": "https://www.fool.com/investing/2026/12/10/prediction-these-2-stocks-will-be-worth-more-than-spacex-by-the-end-of-2027/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:20:02 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
+   "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:17:30 +0000",
+   "tickers": [
+    "AMD",
+    "MRVL",
+    "TSM"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Trump signals extended China trade truce, soybean purchases, and Fed frustration",
+   "url": "https://finance.yahoo.com/economy/policy/articles/trump-signals-extended-china-trade-150757376.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:07:57 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Decoding the Fed rate decision, and Sozzi's bottom lines for Nvidia and Broadcom",
+   "url": "https://finance.yahoo.com/video/decoding-the-fed-rate-decision-and-sozzis-bottom-lines-for-nvidia-and-broadcom-151028190.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:10:28 +0000",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Could Fervo Energy Actually Climb 47%? Or Is UBS Totally Wrong?",
+   "url": "https://www.tikr.com/blog/could-fervo-energy-actually-climb-40-or-is-ubs-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pmp4rw93&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:08:46 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Procurement Software Market Report - Global Forecast (2026-2036) Featuring SAP, Coupa Software, Oracle Corporation, GEP Worldwide, Ivalua & Other Key Players",
+   "url": "https://finance.yahoo.com/technology/articles/procurement-software-market-report-global-152400793.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:24:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Should You Worry About What Netflix Stopped Saying?",
+   "url": "https://www.trefis.com/stock/nflx/articles/633513/should-you-worry-about-what-netflix-stopped-saying/2026-12-10?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:22:46 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Adobe (ADBE) Q4 2026 Earnings Call Transcript",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/adobe-adbe-q4-2026-earnings-call-transcript/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:15:15 +0000",
+   "tickers": [
+    "ADBE"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Adobe Stock Keeps Falling as Its New CEO Admits “AI Is a Headwind”",
+   "url": "https://247wallst.com/investing/2026/12/10/adobe-stock-keeps-falling-as-its-new-ceo-admits-ai-is-a-headwind/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:08:32 +0000",
+   "tickers": [
+    "SPY",
+    "ADBE"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Prediction: These Will Be Micron's and Sandisk's Stock Prices by the End of 2027 (Hint: Only 1 Is a Buy)",
+   "url": "https://www.fool.com/investing/2026/12/10/prediction-these-will-be-microns-and-sandisks-stock-prices-by-the-end-of-2027-hint-only-1-is-a-buy/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:05:02 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "PandaPay Reaches 628% ROI Less Than 3 Months After Deploying Zoho One, Zoho's All-in-One Business Operating System",
+   "url": "https://finance.yahoo.com/small-business/articles/pandapay-reaches-628-roi-less-150000507.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Palantir Stock Rises on AI Platform Upgrade",
+   "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-rises-ai-platform-144848495.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:48:48 +0000",
+   "tickers": [
+    "PLTR"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Adobe Falls 2% on Weak FY27 Outlook as Bernstein Says Stock “Stuck With Few Possible Catalysts”",
+   "url": "https://www.tikr.com/blog/adobe-falls-2-on-weak-fy27-outlook-as-bernstein-says-stock-stuck-with-few-possible-catalysts?ref=yahoofinance&tlnk=yf-261210-3777pphm&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:48:15 +0000",
+   "tickers": [
+    "ADBE"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Prediction: Palantir Stock Could Have Another Breakout Year After 96% Revenue Growth",
+   "url": "https://247wallst.com/investing/2026/12/10/prediction-palantir-stock-could-have-another-breakout-year-after-96-revenue-growth/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:47:35 +0000",
+   "tickers": [
+    "PLTR"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Bernstein cuts Adobe to Market Perform after weak FY27 guidance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bernstein-cuts-adobe-market-perform-144704560.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:47:04 +0000",
+   "tickers": [
+    "ADBE"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "2 Growth Stocks to Buy Before They Soar in 2027 Thanks to This $1.5 Trillion Opportunity",
+   "url": "https://www.fool.com/investing/2026/12/10/2-growth-stocks-to-buy-before-they-soar-in-2027-thanks-to-this-usd1-5-trillion-opportunity/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:35:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Broadcom and Adobe earnings reveal a striking divide in the AI trade",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-earnings-reveal-striking-143408673.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:34:08 +0000",
+   "tickers": [
+    "AVGO",
+    "ADBE"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "15 things to like about Broadcom's Q4",
+   "url": "https://finance.yahoo.com/video/15-things-to-like-about-broadcoms-q4-145616032.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:56:16 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Stock Futures Tumbled Wednesday Night After the Fed’s Rate Hike",
+   "url": "https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:52:20 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Stock Market Today: Dow Slides On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:46:30 +0000",
+   "tickers": [
+    "SPY",
+    "NVDA",
+    "AVGO"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:45:21 +0000",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Target downgraded, Five Below upgraded: Wall Street's top analyst calls",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-downgraded-five-below-upgraded-133947861.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:41:12 +0000",
+   "tickers": [],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Why Goldman Sachs is warning consumers about the Fed's future rate hikes",
+   "url": "https://finance.yahoo.com/video/why-goldman-sachs-is-warning-consumers-about-the-feds-future-rate-hikes-153346271.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:33:46 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Coinbase to Make Bitcoin Holdings Quantum-Resistant by January 2027",
+   "url": "https://www.cryptoprowl.com/releases/coinbase-to-make-bitcoin-holdings-quantum-resistant-by-january-2027-8334?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:29:00 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "What Sent Coinbase Stock Higher?",
+   "url": "https://www.trefis.com/stock/coin/articles/633674/what-sent-coinbase-stock-higher/2026-12-10?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:09:19 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-server-market-forecast-144200510.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:42:00 +0000",
+   "tickers": [
+    "NVDA",
+    "SMCI"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Ex-Tesla Team Raises $20M Seed to Build Europe’s Powered Land Platform",
+   "url": "https://finance.yahoo.com/energy/articles/ex-tesla-team-raises-20m-143100811.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:31:00 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "3 ETFs That Give You Uber In Very Different Doses",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-uber-very-different-141322447.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:13:22 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Chipotle Is Up 21% in a Year. J.P. Morgan Sees More Upside",
+   "url": "https://www.tikr.com/blog/chipotle-is-up-21-in-a-year-j-p-morgan-sees-more-upside?ref=yahoofinance&tlnk=yf-261210-rw2xhqq9&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:12:14 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "ExxonMobil Holdings (XOM) Wins Guyana Approval For New Border Offshore Block",
+   "url": "https://finance.yahoo.com/energy/articles/exxonmobil-holdings-xom-wins-guyana-141142872.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:11:42 +0000",
+   "tickers": [
+    "XOM"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+   "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:02:20 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Avenzo Therapeutics to Participate in the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/avenzo-therapeutics-participate-45th-annual-140000334.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Secretome Therapeutics to Present at the 2027 J.P. Morgan Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/secretome-therapeutics-present-2027-j-140000173.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "JPMorgan Targets 2027 Growth Amid Rising Expenses: What's Ahead?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-targets-2027-growth-amid-134800387.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 13:48:00 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Rivian Rises 3% After AI Day Selloff as Needham Sees a “Durable Competitive Advantage”",
+   "url": "https://www.tikr.com/blog/rivian-rises-3-after-ai-day-selloff-as-needham-sees-a-durable-competitive-advantage?ref=yahoofinance&tlnk=yf-261210-vr34m49v&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:23:12 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Rivian Just Rose 4% After Needham’s Chris Pierce Called Its Vertical Integration a ‘Durable Competitive Advantage.’ Can the Stock Get Back to $14 by 2027?",
+   "url": "https://247wallst.com/investing/2026/12/10/rivian-just-rose-4-after-needhams-chris-pierce-called-its-vertical-integration-a-durable-competitive-advantage-can-the-stock-get-back-to-14-by-2027/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:55:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers",
+   "url": "https://finance.yahoo.com/energy/articles/tesla-supercharging-veterans-raise-20m-140000310.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:00:00 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Robinhood Launches Crypto Perpetual Futures: Can Revenues Rebound?",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/robinhood-launches-crypto-perpetual-futures-140900635.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:09:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Oil Prices Stay High: A Boost for ConocoPhillips' Operations?",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-stay-high-boost-134000789.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 13:40:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Crude Oil Prices Today: What’s Driving WTI and What Investors Should Watch Next",
+   "url": "https://247wallst.com/investing/2026/12/10/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-2/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 13:26:14 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "MBX Rattled Eli Lilly's Weight-Loss Kingdom — And Catapulted 64%. What's Next?",
+   "url": "https://finance.yahoo.com/m/febf8eb8-f1a8-3c25-8a4c-87d88fa7edfc/mbx-rattled-eli-lilly%27s.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:23:23 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Visa Launches New Art Collection to Celebrate Women Creators Ahead of the FIFA Women’s World Cup Brazil 2027™",
+   "url": "https://finance.yahoo.com/media-advertising/articles/visa-launches-art-collection-celebrate-150500296.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:05:00 +0000",
+   "tickers": [
+    "V"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Airborne Intelligence, Surveillance and Reconnaissance (ISR) Market Forecast to Grow from $24.1 Billion (2024) to $33.4 Billion by 2030, Profiling BAE Systems, Collins Aerospace, Boeing & 63 Other Key",
+   "url": "https://finance.yahoo.com/markets/articles/airborne-intelligence-surveillance-reconnaissance-isr-150300287.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:03:00 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Walmart and the Walmart Foundation Commit $500,000 for Weekend Storm Response",
+   "url": "https://finance.yahoo.com/small-business/articles/walmart-walmart-foundation-commit-500-150000685.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:00:00 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Missile Guidance System Market Forecast to Grow from $3.62 Billion (2026) to $4.79 Billion by 2030, Profiling RTX, Lockheed Martin, Boeing, Northrop Grumman & 24 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/articles/missile-guidance-system-market-forecast-143600968.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:36:00 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Boeing Is Down 19% in a Year Despite a Record $745 Billion Backlog. Time to Buy?",
+   "url": "https://www.tikr.com/blog/boeing-is-down-19-in-a-year-despite-a-record-745-billion-backlog-time-to-buy?ref=yahoofinance&tlnk=yf-261210-grrmf363&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:35:51 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Costco, Ciena and Birkenstock face a critical Wall Street test",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-ciena-birkenstock-face-critical-142940500.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:29:40 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "2 Brilliant Stocks to Buy Now and Hold Forever",
+   "url": "https://www.fool.com/investing/2026/12/10/2-brilliant-stocks-to-buy-now-and-hold-forever/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:21:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Is UnitedHealth Stock Cheap For A Reason?",
+   "url": "https://www.trefis.com/stock/unh/articles/633516/is-unitedhealth-stock-cheap-for-a-reason/2026-12-10?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:10:36 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Could Archer Aviation Actually Climb 461%? Or Is H.C. Wainwright Totally Wrong?",
+   "url": "https://www.tikr.com/blog/could-archer-aviation-actually-climb-461-or-is-h-c-wainwright-totally-wrong?ref=yahoofinance&tlnk=yf-261210-7352pphw&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:10:51 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Jim Cramer Is Bullish on CoreWeave Stock and Bearish on Archer Aviation",
+   "url": "https://247wallst.com/investing/2026/12/10/jim-cramer-is-bullish-on-coreweave-stock-and-bearish-on-archer-aviation/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 13:48:44 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Cathie Wood Owns These 2 Space and eVTOL Stocks. Here's the One I'd Buy First.",
+   "url": "https://www.fool.com/investing/2026/12/10/cathie-wood-owns-these-2-space-and-evtol-stocks-here-s-the-one-i-d-buy-first/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:20:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Eli Lilly (LLY) Stock Fair Value Edges Higher After Obesity Data And Analyst Target Lifts",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-stock-fair-151130038.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:11:30 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "BAE Systems awarded $136.8 million U.S. Army contract for M88A2 HERCULES Armored Recovery Vehicle upgrades",
+   "url": "https://finance.yahoo.com/technology/articles/bae-systems-awarded-136-8-150500003.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:05:00 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Pre-Markets Fall Heavily After Key Economic Data",
+   "url": "https://finance.yahoo.com/economy/articles/pre-markets-fall-heavily-key-142900951.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:29:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Best Buy Climbs More Than 30% in Six Months: Should You Book Profits?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/best-buy-climbs-more-30-142700205.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:27:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Is Dollar General Stock a Buy After Its Q3 Earnings Beat?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dollar-general-stock-buy-q3-142400521.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:24:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Which beaten-down healthcare stocks can rebound over the next 6 to 12 months?",
+   "url": "https://finance.yahoo.com/healthcare/articles/beaten-down-healthcare-stocks-rebound-141230836.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:12:30 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "5 Things Investors Need to Know About Thursday’s Markets",
+   "url": "https://www.investopedia.com/5-things-to-know-stock-market-december-10-2026-12360138?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 13:39:25 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "SNIPES to Open its Newest Store in the Borough That Birthed Hip Hop, Kicking Off its Official Partnership with The Hip Hop Museum",
+   "url": "https://finance.yahoo.com/media-advertising/articles/snipes-open-newest-store-borough-151500862.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:15:00 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Nike (NKE) Stock May Be Reasonable As Moodys Cuts Its Rating",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-stock-may-reasonable-151400417.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:14:00 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "SpaceX Clears First Hurdle for $50 Billion Arizona AI Campus",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-clears-first-hurdle-50-150606167.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 15:06:06 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "TSMC Revenue Cools in November, Still Up 64% on Year",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-revenue-cools-november-still-145906051.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:59:06 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Arizona Officials Approve SpaceX Data Center. Will It Consume Tesla's Megapack Output?",
+   "url": "https://finance.yahoo.com/m/09eccf41-6c66-37f1-a200-beb11bbef284/arizona-officials-approve.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:51:26 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "ZaiNar Raises $190 Million at $3.5 Billion Valuation to Build the Missing Infrastructure for Physical AI",
+   "url": "https://finance.yahoo.com/technology/ai/articles/zainar-raises-190-million-3-140000852.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:00:00 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "More Than Half of U.S. Commercial and Industrial Businesses Are Pursuing Onsite Power as Grid Constraints Intensify, Bloom Energy Survey Finds",
+   "url": "https://finance.yahoo.com/energy/articles/more-half-u-commercial-industrial-140000208.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:00:00 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?",
+   "url": "https://www.tikr.com/blog/applied-materials-is-down-56-from-its-june-high-tsmcs-ceo-says-hes-short-of-tools-time-to-buy?ref=yahoofinance&tlnk=yf-261210-7f4xfhm4&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:33:51 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Applied Materials Keeps Sliding: Why Needham Still Sees 41% Upside",
+   "url": "https://www.tikr.com/blog/applied-materials-keeps-sliding-why-needham-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261210-w576697x&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:25:01 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "At Tesla, Three in Four North American Buyers Take FSD at Purchase. Who Needs SpaceX?",
+   "url": "https://www.tikr.com/blog/at-tesla-three-in-four-north-american-buyers-take-fsd-at-purchase-who-needs-spacex?ref=yahoofinance&tlnk=yf-261210-j62vqw9c&.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:00:08 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Nscale Hits Pause on a Campus Built for Anthropic",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nscale-hits-pause-campus-built-145753943.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:57:53 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Elon Musk's AI Cash Crunch Warning Comes A Month Early With Anthropic Hit First",
+   "url": "https://beincrypto.com/musk-ai-cash-crunch-anthropic-nscale/?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:47:06 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Nike (NKE) Expected to Beat Earnings Estimates: Can the Stock Move Higher?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-nke-expected-beat-earnings-140005333.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 14:00:05 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:37",
+   "source": "Yahoo",
+   "title": "Why Birkenstock Earnings May Be a ‘Breaking Point’ for Wall Street",
+   "url": "https://finance.yahoo.com/m/c3c414ab-f441-3107-af5b-ee1e01d7e17d/why-birkenstock-earnings-may.html?.tsrc=rss",
+   "pub": "Thu, 10 Dec 2026 13:58:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
   }
  ],
- "asOf": "2026-12-10T13:34:04+00:00"
+ "asOf": "2026-12-10T15:37:22+00:00"
 }
