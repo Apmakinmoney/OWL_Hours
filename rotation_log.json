@@ -911,6 +911,41 @@
    ],
    "compassOut": "FIN",
    "defensive": false
+  },
+  {
+   "date": "2026-12-10",
+   "time": "09:49",
+   "next": null,
+   "in": [
+    "COMM",
+    "UTIL",
+    "REIT"
+   ],
+   "out": [
+    "SEMI",
+    "MAT",
+    "IND"
+   ],
+   "compass": "UTIL",
+   "compassDay": "UTIL",
+   "compassWave": "COMM",
+   "compassTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassDayTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "trend20",
+    "clock"
+   ],
+   "compassOut": "HLTH",
+   "defensive": true
   }
  ],
  "summary": {
@@ -951,26 +986,6 @@
   },
   "since": "2026-11-30",
   "pending": 5,
-  "trust": {
-   "day": {
-    "n": 2,
-    "wins": 1,
-    "rate": 0.5,
-    "ready": false
-   },
-   "swing": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "ready": false
-   },
-   "wave": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "ready": false
-   }
-  },
   "rotation": {
    "closed": 9,
    "wins": 3,
