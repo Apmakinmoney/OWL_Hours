@@ -1696,6 +1696,76 @@
     "needs 2 agreeing setups (ELEVATED, midday)",
     "ELEVATED: no midday entries"
    ]
+  },
+  {
+   "t": "12:05",
+   "sym": "NBIS",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 91.47,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 91.89
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "12:11",
+   "sym": "DIS",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 132.96,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 132.96
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "12:14",
+   "sym": "AMD",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 413.26,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 414.67
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "12:14",
+   "sym": "GS",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 798.23,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 799.72
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1704,29 +1774,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 21.52,
+   "price": 23.34,
    "prev": 22.54,
-   "pct": -4.53
+   "pct": 3.55
   },
   "VIX9D": {
-   "price": 26.19,
+   "price": 27.21,
    "prev": 21.69,
-   "pct": 20.75
+   "pct": 25.45
   },
   "VIX": {
-   "price": 24.66,
+   "price": 25.51,
    "prev": 20.73,
-   "pct": 18.96
+   "pct": 23.06
   },
   "VIX3M": {
-   "price": 24.98,
+   "price": 25.63,
    "prev": 22.08,
-   "pct": 13.13
+   "pct": 16.08
   },
   "VIX6M": {
-   "price": 25.18,
+   "price": 25.68,
    "prev": 23.18,
-   "pct": 8.63
+   "pct": 10.79
   }
  },
  "day": {
@@ -1736,7 +1806,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 66,
+  "checks": 77,
   "stale": 0
  }
 }
