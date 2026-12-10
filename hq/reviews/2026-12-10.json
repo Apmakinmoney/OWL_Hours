@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-10",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "CPI-morning + STRESS gates held: strict, explore, scalp and robot books took 0 entries into SPY -2.9% (725.6 -> 702.8)",
+    "Retest-own-confirmation fix shipped 12:55 CT (de8bbcc) after the blocked put retests; first full day tomorrow"
+   ],
+   "weak": [
+    "'2 agreeing setups' rule blocked GOOGL/QQQ/CRM put retests on a -3% day while the CEO's bear tilt (through Dec 10) was right",
+    "Strict/explore books idle since Dec 3 ($9,328 each, 0-1) (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "Paper data mode: >=10 near-miss trades/day at 5% size, tagged by failed test, builds sample size fast",
+    "Scalp sat out the CPI morning (0 trades) instead of adding a 4th loss"
+   ],
+   "weak": [
+    "Kronos direction hit rate 37/94 (39%) (still open)",
+    "No arcos/paper shadow log today; arcos/patterns last written Dec 3 (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "All GitHub robots ran; 1 Pages build failure at 15:47 UTC recovered on the next run",
+    "Secret scan of 50 commits clean"
+   ],
+   "weak": [
+    "Sage backtest.json 313h old, limit 192h (still open)",
+    "latest.json/calendar.json/paper.json 23h old at 4:45 report time: report clock is yesterday's",
+    "Office metals stale: robot gold $3,828 +1.0% vs spot ~$3,683; GLD -4.1%"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Defensive rotation (Staples, Utilities, REITs in) was right on a -2.9% SPY day; 5-day arrow 2/2",
+    "Energy confirmed by price + flow (+$4.7M net calls) while Tech flow -$452M"
+   ],
+   "weak": [
+    "Arrow says Utilities 'options flow in' from 12/9 flow; 12/10 UTIL net -$2.75M (still open)",
+    "No sector tide for SEMI/CYB/GOLD: 3 of 14 ring sectors blank"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All Claude runs today succeeded (starter, executor, close-out, fills pull); no usage-limit failures"
+   ],
+   "weak": [
+    "Executor ran 8:40-12:50 CT on a $0.54 account (still open; 12/07 pick 2A unbuilt)",
+    "17 review items from Dec 3/8/9 still awaiting CEO picks"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "ARCOS desk",
+   "change": "On STRESS days with SPY under its OI gamma flip, allow put retests at half size with flow confirm",
+   "why": "SPY -2.9% CPI day had zero entries; CEO's put idea was right",
+   "cost": "Robot code only, no extra Claude usage; real-rule change so default B",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Operations",
+   "change": "Pause the executor until 7123 holds >= $100",
+   "why": "$0.54 cannot buy a contract",
+   "cost": "Saves ~4h Claude usage per trading day",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Engineering",
+   "change": "Move the evening report to 5:35 PM CT after the clock/calendar/paper robots",
+   "why": "Tonight's report used a 23h-old clock",
+   "cost": "None",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Market & clock",
+   "change": "Add ETF tide for SMH, CIBR, GDX to the flow ring",
+   "why": "3 of 14 sectors blank",
+   "cost": "+3 Unusual Whales calls a night",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Quant lab",
+   "change": "Score data-mode trades by failed rule after 30 trades; winners go to the candidate queue",
+   "why": "Turns near-misses into tested rule changes",
+   "cost": "Quant lab time only",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Engineering",
+   "change": "Fix the metals feed (stale gold/silver prices and 20-day moves)",
+   "why": "Robot gold $3,828 vs spot ~$3,683",
+   "cost": "Small code fix",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

@@ -63,6 +63,17 @@
    "scalp_value": 372.0,
    "creator_day": 0.0,
    "note": "Fed day: strict/explore and robot book 0 entries (Fed gate). Scalp S0003 SPY 734C 0DTE -51% (est. fills). Real 7123 unfunded ($0.54), no trades. No CEO trades."
+  },
+  {
+   "date": "2026-12-10",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "scalp_day": 0.0,
+   "scalp_value": 372.0,
+   "creator_day": -21.0,
+   "note": "CPI morning, STRESS regime (SPY -2.9%). No real, strict/explore or scalp trades. CREATOR CEO-003 GOOGL 12/14 272.5P -$21. Real 7123 still unfunded ($0.54)."
   }
  ]
 }

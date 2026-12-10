@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 725.58,
+  "priorLow": 702.75,
+  "priorClose": 703.43,
+  "heavySupport": 700,
+  "heavyResistance": 705,
+  "gammaFlip": 718.9,
+  "callWall": 704,
+  "putWall": 700,
+  "notes": "Volume basis (12/10 flow): flip 702.88, magnet 705, call wall 704, put wall 700. OI basis: flip 718.9 (next 719.04, 720.94), magnet 700, call wall 750, put wall 629. Net GEX negative at every strike near price (700 -451.7K, 705 -331.2K, 703 -217.1K): dealers short gamma, moves can extend. Closed at the 12/10 low area; 700 is the line, 705 then 711-713 above."
+ },
+ "QQQ": {
+  "priorHigh": 657.43,
+  "priorLow": 631.67,
+  "priorClose": 632.42,
+  "heavySupport": 630,
+  "heavyResistance": 640,
+  "gammaFlip": 646.88,
+  "callWall": 633,
+  "putWall": 632,
+  "notes": "Volume basis (12/10 flow): flip 627.59, magnet 632, call wall 633, put wall 632. OI basis: flip 646.88, magnet 640, call wall 680, put wall 549.78. Net GEX negative near price (640 -254.5K, 630 -192.4K, 620 -188.6K). Closed near the low; 630 then 627.6 below, 640 overhead."
+ },
+ "asOf": "2026-12-10T16:50:00-06:00",
+ "source": "Unusual Whales GEX levels (vol + OI basis, 12/10 21:15 UTC) + greek exposure by strike (OI) + Robinhood 12/10 session high/low/close. Vol STRESS (VIX 25.69 > VIX3M 25.48, VIX +24%). After hours SPY ~701.9, QQQ ~630.5. Written by Morgan's evening report."
+}
