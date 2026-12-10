@@ -946,6 +946,41 @@
    ],
    "compassOut": "HLTH",
    "defensive": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "11:39",
+   "next": null,
+   "in": [
+    "ENGY",
+    "UTIL",
+    "COMM"
+   ],
+   "out": [
+    "SEMI",
+    "IND",
+    "MAT"
+   ],
+   "compass": "UTIL",
+   "compassDay": "UTIL",
+   "compassWave": "STPL",
+   "compassTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassDayTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "clock"
+   ],
+   "compassOut": "SEMI",
+   "defensive": true
   }
  ],
  "summary": {
