@@ -231,8 +231,8 @@
    "option": null,
    "earnings": "2027-02-04",
    "fill": 89.0,
-   "mark": 93.42,
-   "ret": 4.97
+   "mark": 85.43,
+   "ret": -4.01
   },
   {
    "id": "W261202-1",
@@ -269,7 +269,7 @@
    "id": "W261202-2",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "open",
+   "status": "closed",
    "sym": "UNH",
    "sector": "HLTH",
    "side": "long",
@@ -290,7 +290,11 @@
    "earnings": "2027-01-26",
    "fill": 360.2650146484375,
    "mark": 359.68,
-   "ret": -0.16
+   "ret": -2.43,
+   "exit": 351.5,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-10"
   },
   {
    "id": "W261202-3",
@@ -376,8 +380,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 283.59,
-   "ret": 7.02
+   "mark": 278.38,
+   "ret": 5.05
   },
   {
    "id": "W261202-6",
@@ -403,14 +407,14 @@
    "option": null,
    "earnings": "2027-03-02",
    "fill": 260.75,
-   "mark": 246.37,
-   "ret": -5.51
+   "mark": 234.57,
+   "ret": -10.04
   },
   {
    "id": "W261209-1",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "closed",
    "sym": "MU",
    "sector": "SEMI",
    "side": "long",
@@ -430,13 +434,19 @@
    "flow": "1-30 DTE ask-side calls $430M vs puts $228M (1.9x); 12/11 705C sweep $7.8M at ask; 750 call wall +11263.6K above",
    "why": "SEMI leads today (rs1 +2.95); MU +11.1% vs SPY on 1.46x volume, closed at the high",
    "option": "MU 12/11 750C (~0.40 delta est.), reference only",
-   "earnings": "2026-12-17"
+   "earnings": "2026-12-17",
+   "fill": 740.0,
+   "exit": 717.5,
+   "exit_reason": "stop",
+   "ret": -3.04,
+   "win": false,
+   "day": "2026-12-10"
   },
   {
    "id": "W261209-2",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "expired",
    "sym": "HONA",
    "sector": "IND",
    "side": "long",
@@ -456,13 +466,15 @@
    "flow": "bullish premium $0.81M vs bearish $0.21M; calls $0.9M vs puts $0.1M; 175 call wall +44114.9K caps the target",
    "why": "New high list today; +3.9% vs SPY on 1.23x volume, closed near the high",
    "option": "HONA 12/18 175C (~0.35 delta est.), reference only",
-   "earnings": "2027-01-27"
+   "earnings": "2027-01-27",
+   "result": "entry never triggered",
+   "day": "2026-12-10"
   },
   {
    "id": "W261209-3",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "expired",
    "sym": "VMC",
    "sector": "MAT",
    "side": "long",
@@ -482,13 +494,15 @@
    "flow": "bullish premium $0.56M vs bearish $0.02M; net call premium +$0.54M; 300 strike +594.2K above",
    "why": "Materials on the money-in list; VMC +4.5% vs SPY on 2.0x volume, closed at the high",
    "option": "VMC 12/18 295C (~0.40 delta est., thin), reference only",
-   "earnings": "2027-02-16"
+   "earnings": "2027-02-16",
+   "result": "entry never triggered",
+   "day": "2026-12-10"
   },
   {
    "id": "W261209-4",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "closed",
    "sym": "CMG",
    "sector": "DISC",
    "side": "long",
@@ -508,13 +522,19 @@
    "flow": "bullish premium $3.97M vs bearish $2.22M; net call +$0.92M, net put -$0.83M (puts sold)",
    "why": "Compass lead (Discretionary) top stock: +7.0% vs SPY, 5d +9.3, 1.73x volume, above 20/50/200",
    "option": "CMG 12/18 41C (~0.45 delta est.), reference only",
-   "earnings": "2027-02-02"
+   "earnings": "2027-02-02",
+   "fill": 40.22999954223633,
+   "exit": 39.9,
+   "exit_reason": "stop",
+   "ret": -0.82,
+   "win": false,
+   "closed": "2026-12-10"
   },
   {
    "id": "W261209-5",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "closed",
    "sym": "SNPS",
    "sector": "TECH",
    "side": "long",
@@ -534,13 +554,19 @@
    "flow": "calls $12.6M vs puts $4.8M; net call +$0.64M; 480 strike +1357.8K overhead",
    "why": "+8.9% vs SPY on 2.8x volume, 5d +8.9; reclaimed the 50-day (453.8)",
    "option": "SNPS 12/18 470C (~0.40 delta est.), reference only",
-   "earnings": "2027-02-24"
+   "earnings": "2027-02-24",
+   "fill": 454.0,
+   "exit": 449.0,
+   "exit_reason": "stop",
+   "ret": -1.1,
+   "win": false,
+   "closed": "2026-12-10"
   },
   {
    "id": "W261209-6",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "open",
    "sym": "CSCO",
    "sector": "TECH",
    "side": "long",
@@ -560,13 +586,16 @@
    "flow": "calls $31.3M vs puts $8.5M (3.7x); net put -$1.47M (puts sold); 125 +98695.4K and 130 +65967.6K walls above",
    "why": "5d +20.8 vs SPY on 1.44x volume; above 20/50/200 (101.0/105.3/104.1). Stop under the 115 wall (+52641.5K)",
    "option": null,
-   "earnings": "2027-02-10"
+   "earnings": "2027-02-10",
+   "fill": 119.5,
+   "mark": 116.08,
+   "ret": -2.86
   },
   {
    "id": "W261209-7",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "open",
    "sym": "GE",
    "sector": "IND",
    "side": "long",
@@ -586,13 +615,16 @@
    "flow": "calls $23.0M vs puts $3.1M (7x); net call +$1.32M; 350/360 call walls above",
    "why": "Industrials money in; +3.4% vs SPY, 5d +4.3, above 20/50/200 (329.5/317.5/324.5). Stop under 330 (+3340.6K)",
    "option": null,
-   "earnings": "2027-01-28"
+   "earnings": "2027-01-28",
+   "fill": 341.8599853515625,
+   "mark": 335.0,
+   "ret": -2.01
   },
   {
    "id": "W261209-8",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "new",
+   "status": "open",
    "sym": "CHTR",
    "sector": "COMM",
    "side": "long",
@@ -612,31 +644,34 @@
    "flow": "calls $16.7M vs puts $10.3M; net put -$1.72M (puts sold); 200 strike +5988.6K is the magnet above",
    "why": "Wave (2-4 wk) lead Communication, top stock: 5d +21.5 vs SPY, 1.68x volume, back above the 200-day (154.7)",
    "option": null,
-   "earnings": "2027-01-29"
+   "earnings": "2027-01-29",
+   "fill": 181.35000610351562,
+   "mark": 174.56,
+   "ret": -3.74
   }
  ],
  "summary": {
   "day": {
-   "closed": 2,
+   "closed": 3,
    "wins": 0,
-   "avgRet": -2.5,
+   "avgRet": -2.68,
    "open": 0,
-   "expired": 2
+   "expired": 4
   },
   "swing": {
-   "closed": 3,
+   "closed": 6,
    "wins": 1,
-   "avgRet": -1.38,
-   "open": 1,
+   "avgRet": -1.41,
+   "open": 0,
    "expired": 0
   },
   "long": {
    "closed": 3,
    "wins": 0,
    "avgRet": -6.69,
-   "open": 3,
+   "open": 6,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-09T22:47:19+00:00"
+ "scoredAt": "2026-12-10T21:55:38+00:00"
 }
