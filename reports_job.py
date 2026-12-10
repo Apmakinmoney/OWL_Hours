@@ -446,6 +446,10 @@ def main(mode, dry=False):
     save(P("hq", "reports", f"{mode}-{TODAY}.json"), {"mode": mode, "date": TODAY.isoformat(), "channel": ch,
                                                       "asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                                       "text": text, "ai_take": None})
+    try:
+        import reports_index; reports_index.update()
+    except Exception as e:
+        print("reports index:", e)
     if os.environ.get("DISCORD_BOT_TOKEN"):
         subprocess.run([sys.executable, "discord_hq.py", "outbox"], cwd=ROOT, check=False)
     if os.environ.get("GITHUB_ACTIONS") or "--push" in sys.argv:

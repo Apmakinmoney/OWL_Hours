@@ -301,7 +301,13 @@ class Scalper:
             if qty >= 1:
                 break
         else:
-            self.log(f"skip {sym} {kind}: 25% of the book can't buy one contract"); return
+            # CEO Dec 10 2026 (same as the real executor): if 25% can't buy one, ONE contract that cash can cover
+            K, mid = pick_strike(S, T, iv, kind, 0.30)
+            px = ask(sym, mid) if K is not None else None
+            if not px or px * 100 > self.b["cash"]:
+                self.log(f"skip {sym} {kind}: cash can't buy one contract"); return
+            qty, target = 1, 0.30
+            self.log(f"{sym} {kind}: 25% too small, taking ONE contract @ {px:.2f} (cash ${self.b['cash']:.0f})")
         self.seq += 1; self.entries += 1
         self.b["days"].setdefault(self.today, {"entries": 0, "trades": 0, "wins": 0, "pnl": 0.0})["entries"] = self.entries
         self.b["cash"] = round(self.b["cash"] - px * 100 * qty, 2)

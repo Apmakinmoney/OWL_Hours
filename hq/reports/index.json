@@ -1,0 +1,82 @@
+{
+ "reports": [
+  {
+   "file": "robotday-2026-12-10.json",
+   "mode": "robotday",
+   "date": "2026-12-10",
+   "name": "ARCOS robot day"
+  },
+  {
+   "file": "brief-2026-12-10.json",
+   "mode": "brief",
+   "date": "2026-12-10",
+   "name": "Morning brief"
+  },
+  {
+   "file": "watchlist-2026-12-09.json",
+   "mode": "watchlist",
+   "date": "2026-12-09",
+   "name": "Night watchlist"
+  },
+  {
+   "file": "robotday-2026-12-09.json",
+   "mode": "robotday",
+   "date": "2026-12-09",
+   "name": "ARCOS robot day"
+  },
+  {
+   "file": "evening-2026-12-09.json",
+   "mode": "evening",
+   "date": "2026-12-09",
+   "name": "Evening report"
+  },
+  {
+   "file": "brief-2026-12-09.json",
+   "mode": "brief",
+   "date": "2026-12-09",
+   "name": "Morning brief"
+  },
+  {
+   "file": "architect-2026-12-09.json",
+   "mode": "architect",
+   "date": "2026-12-09",
+   "name": "Architect"
+  },
+  {
+   "file": "robotday-2026-12-08.json",
+   "mode": "robotday",
+   "date": "2026-12-08",
+   "name": "ARCOS robot day"
+  },
+  {
+   "file": "evening-2026-12-08.json",
+   "mode": "evening",
+   "date": "2026-12-08",
+   "name": "Evening report"
+  },
+  {
+   "file": "brief-2026-12-08.json",
+   "mode": "brief",
+   "date": "2026-12-08",
+   "name": "Morning brief"
+  },
+  {
+   "file": "evening-2026-12-07.json",
+   "mode": "evening",
+   "date": "2026-12-07",
+   "name": "Evening report"
+  },
+  {
+   "file": "cot-2026-12-07.json",
+   "mode": "cot",
+   "date": "2026-12-07",
+   "name": "COT positioning"
+  },
+  {
+   "file": "brief-2026-12-07.json",
+   "mode": "brief",
+   "date": "2026-12-07",
+   "name": "Morning brief"
+  }
+ ]
+}

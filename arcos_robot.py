@@ -1014,6 +1014,10 @@ class Robot:
             save(P("hq", "reports", f"robotday-{self.today}.json"), {"mode": "robotday", "date": self.today, "channel": "arcos-trading",
                                                                    "asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                                                    "text": detail, "ai_take": None})
+            try:
+                import reports_index; reports_index.update()
+            except Exception as e:
+                self.log(f"reports index: {e}")
         if out:
             os.makedirs(P("hq", "outbox"), exist_ok=True)
             fn = P("hq", "outbox", f"arcos-trading__{self.now():%Y%m%d-%H%M}-robot.md")

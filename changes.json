@@ -2,6 +2,20 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.20",
+   "date": "2026-12-10",
+   "status": "shipped",
+   "title": "Results + Reports on the Record tab; robot data mode; scalp one-contract rule",
+   "what": [
+    "Record tab: Today's results card (setups seen, strict/data trades, paper P&L, top blockers, data-mode scorecard by failed test) and a Reports list: tap any report to read it in full (last 7 days).",
+    "Public sees paper results and market reports; REAL ••7123 and CREATOR lines show only to the creator.",
+    "ARCOS robot: a held retest is its own confirmation (no '2 agreeing setups'), half size on ELEVATED/STRESS; paper data mode takes the best near-misses, at least 10 a day, tagged by the tests they failed.",
+    "Scalp book: if 25% of the book can't buy one contract, it takes ONE contract cash can cover (same as the real executor). Dec 10's SPY put retest was skipped for size."
+   ],
+   "approved_by": "CEO",
+   "approved": "approved after completion"
+  },
+  {
    "id": "5.1.19",
    "date": "2026-12-07",
    "status": "shipped",
