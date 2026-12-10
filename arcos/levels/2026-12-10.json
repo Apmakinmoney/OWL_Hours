@@ -22,5 +22,6 @@
   "notes": "Volume basis (12/9 flow): flip 648.54, magnet 654, put wall 648, call wall 676. OI basis: flip 654.49 (next 655.65), put wall 652, magnet 650, call wall 680. Closed 653.81 just under the OI flip; prior high 655.39 is the lid, 652 then 648 below."
  },
  "asOf": "2026-12-09T16:55:00-06:00",
- "source": "Unusual Whales GEX levels (vol + OI basis, 12/9 21:15 UTC) + Robinhood 12/9 session high/low/close. Vol ELEVATED (VIX 21.5, VIX9D 23.1). CPI 12/10 7:30 am CT: CPI-morning rules (-20% stop, half size, max 1 entry before 9:30). After hours SPY ~726.8, QQQ ~657.6 (AVGO +4%)."
+ "source": "Unusual Whales GEX levels (vol + OI basis, 12/9 21:15 UTC) + Robinhood 12/9 session high/low/close. Vol ELEVATED (VIX 21.5, VIX9D 23.1). CPI 12/10 7:30 am CT: CPI-morning rules (-20% stop, half size, max 1 entry before 9:30). After hours SPY ~726.8, QQQ ~657.6 (AVGO +4%).",
+ "confirm": "2026-12-09 8 PM CT night watchlist: confirmed. OI basis (get_gex_levels oi) SPY flip 724.29 / put wall 724 / call wall 750 / magnet 700; QQQ flip 654.49 / put wall 652 / call wall 680 / magnet 650. OI net GEX: SPY 724 +21725.3K (only + strike from 667-724), 750 +73084.9K; QQQ 652 +32349.5K, 650 -154649.0K, 680 +55990.0K. Prior H/L/C match the clean daily series."
 }
