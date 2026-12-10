@@ -1771,32 +1771,32 @@
  "messages": [
   "ARCOS thesis today: NEUTRAL (score -1: SPY below 20-day avg, 5-day -1.9%, VIX -4%)"
  ],
- "regime": "ELEVATED",
+ "regime": "STRESS",
  "vol": {
   "VIX1D": {
-   "price": 23.34,
+   "price": 24.68,
    "prev": 22.54,
-   "pct": 3.55
+   "pct": 9.49
   },
   "VIX9D": {
-   "price": 27.21,
+   "price": 28.15,
    "prev": 21.69,
-   "pct": 25.45
+   "pct": 29.78
   },
   "VIX": {
-   "price": 25.51,
+   "price": 26.1,
    "prev": 20.73,
-   "pct": 23.06
+   "pct": 25.9
   },
   "VIX3M": {
-   "price": 25.63,
+   "price": 25.94,
    "prev": 22.08,
-   "pct": 16.08
+   "pct": 17.48
   },
   "VIX6M": {
-   "price": 25.68,
+   "price": 25.9,
    "prev": 23.18,
-   "pct": 10.79
+   "pct": 11.73
   }
  },
  "day": {
@@ -1806,7 +1806,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 77,
+  "checks": 83,
   "stale": 0
  }
 }
