@@ -60,6 +60,27 @@
    ],
    "account": "••0204",
    "verified": "robinhood-pull 2026-12-03"
+  },
+  {
+   "id": "CEO-003",
+   "date": "2026-12-10",
+   "symbol": "GOOGL",
+   "contract": "GOOGL 12/14 272.5P (4DTE)",
+   "qty": 1,
+   "entry": 3.66,
+   "exit": 3.45,
+   "entry_time_ct": "10:02",
+   "exit_time_ct": "10:54",
+   "pnl": -21.0,
+   "pnl_pct": -5.7,
+   "source": "robinhood-pull",
+   "order_ids": [
+    "6b1acd19-54cf-43b1-97ac-ba97d01d3364",
+    "6b1ad954-d739-4be4-b87f-9a8a6525d572"
+   ],
+   "account": "••0204",
+   "why": "",
+   "context": "GOOGL opened 279.5, ran to 282.29 by 8:40 CT, then faded ~2.7% to new day lows ~274.6 at entry; chopped 273.5–275.6 and was ~274.3 at exit (stock -0.1% over the hold, put lost to decay)."
   }
  ]
 }

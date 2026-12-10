@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-10",
+ "asOf": "2026-12-10T22:20:00Z",
+ "accounts": {
+  "ARCOS ••7123": [],
+  "CREATOR ••0204": [
+   {
+    "order_id": "6b1acd19-54cf-43b1-97ac-ba97d01d3364",
+    "side": "buy",
+    "contract": "GOOGL 12/14 272.5P",
+    "qty": 1,
+    "price": 3.66,
+    "time_ct": "10:02",
+    "tag": "CREATOR"
+   },
+   {
+    "order_id": "6b1ad954-d739-4be4-b87f-9a8a6525d572",
+    "side": "sell",
+    "contract": "GOOGL 12/14 272.5P",
+    "qty": 1,
+    "price": 3.45,
+    "time_ct": "10:54",
+    "tag": "CREATOR"
+   }
+  ]
+ },
+ "note": "Checked ••7123, ••0204, ••6761, ••5025, ••2099, ••7313. One CREATOR round trip (••0204), logged as CEO-003. No ARCOS fills."
+}
