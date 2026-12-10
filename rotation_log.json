@@ -1016,6 +1016,41 @@
    ],
    "compassOut": "SEMI",
    "defensive": true
+  },
+  {
+   "date": "2026-12-10",
+   "time": "14:32",
+   "next": null,
+   "in": [
+    "UTIL",
+    "ENGY",
+    "COMM"
+   ],
+   "out": [
+    "CYB",
+    "SEMI",
+    "MAT"
+   ],
+   "compass": "UTIL",
+   "compassDay": "UTIL",
+   "compassWave": "STPL",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "breadth",
+    "trend"
+   ],
+   "compassOut": "SEMI",
+   "defensive": true
   }
  ],
  "summary": {
