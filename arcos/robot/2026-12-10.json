@@ -1586,6 +1586,24 @@
     "eye rule 2: not beating SPY",
     "needs 2 agreeing setups (ELEVATED)"
    ]
+  },
+  {
+   "t": "10:35",
+   "sym": "BAC",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 45.92,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 45.95
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
   }
  ],
  "messages": [
@@ -1594,29 +1612,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 20.12,
+   "price": 19.06,
    "prev": 22.54,
-   "pct": -10.74
+   "pct": -15.44
   },
   "VIX9D": {
-   "price": 25.54,
+   "price": 24.88,
    "prev": 21.69,
-   "pct": 17.75
+   "pct": 14.71
   },
   "VIX": {
-   "price": 23.82,
+   "price": 23.53,
    "prev": 20.73,
-   "pct": 14.91
+   "pct": 13.51
   },
   "VIX3M": {
-   "price": 24.27,
+   "price": 24.11,
    "prev": 22.08,
-   "pct": 9.92
+   "pct": 9.19
   },
   "VIX6M": {
-   "price": 24.73,
+   "price": 24.62,
    "prev": 23.18,
-   "pct": 6.69
+   "pct": 6.21
   }
  },
  "day": {
@@ -1626,7 +1644,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 33,
+  "checks": 44,
   "stale": 0
  }
 }
