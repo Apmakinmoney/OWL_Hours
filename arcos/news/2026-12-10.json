@@ -66,5 +66,781 @@
   ],
   "cause": "no headline (flow/rotation)",
   "url": null
+ },
+ {
+  "time": "07:34",
+  "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "TSMC’s November sales jump as AI chip demand stays strong",
+  "tickers": [
+   "TSM"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "legal",
+  "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+  "tickers": [
+   "NVDA",
+   "SMCI"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Here is what changed in the new Fed statement",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Peterson: Why this could be the last boring Fed meeting",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "AI is changing the labor market — even if it’s not killing jobs",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "The big November jobs report will be released Friday. Here's what to expect",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Private companies added 76,000 jobs in November, close to expectations",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "India’s economy expands 7.9%, making room for a central bank rate hike",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "earnings",
+  "url": "https://www.proactiveinvestors.com/companies/news/1103325/broadcom-beats-forecasts-and-lifts-ai-outlook-as-revenue-nearly-doubles-1103325.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
+  "tickers": [
+   "SPY",
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Microsoft’s Spending Warning Has Wall Street Worried Again. Investors Have Seen This Pivot Before.",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Stock Market Today: Dow Falls Ahead Of Inflation Report; Broadcom, Nvidia Are Key Market Movers (Live Coverage)",
+  "tickers": [
+   "SPY",
+   "NVDA",
+   "AVGO"
+  ],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Druva Extends FedRAMP Certified Services to Azure Government Workloads and Identity Systems",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/technology/articles/druva-extends-fedramp-certified-services-130000630.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Sprinklr Announces Local Data Hosting Solution in the UAE via Microsoft Azure",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/sprinklr-announces-local-data-hosting-130000742.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due",
+  "tickers": [
+   "NVDA",
+   "AVGO"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Apple Is Up 29% This Year While Tech Slumps. Is It the New Coca-Cola for Long-Term Investors?",
+  "tickers": [
+   "AAPL"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/10/apple-is-up-29-this-year-while-tech-slumps-is-it-the-new-coca-cola-for-long-term-investors/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "AMD Says AI Chip Demand Is Gated by Supply and Still Expects 80%+ Growth in 2027",
+  "tickers": [
+   "AMD"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/10/amd-says-ai-chip-demand-is-gated-by-supply-and-still-expects-80-growth-in-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "NdotLight Officially Lists 3D Assets on NVIDIA SimReady Central, Expanding Physical AI Ecosystem Collaboration",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ndotlight-officially-lists-3d-assets-130000826.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Prediction: This Will Be Intel’s Stock Price by the End of 2027",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/10/prediction-this-will-be-intel-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Oracle Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP AI-Enabled Marketing and Sales Solutions",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/technology/ai/articles/oracle-named-leader-2026-gartner-130000306.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "ADBE Stock ‘Stuck With Few Possible Catalysts,’ Says Bernstein — Analysts Cut Targets Amid Slowing ARR Growth",
+  "tickers": [
+   "ADBE"
+  ],
+  "cause": "other",
+  "url": "https://stocktwits.com/news-articles/markets/equity/adbe-stock-stuck-with-few-possible-catalysts-says-bernstein-analysts-cut-targets-amid-slowing-arr-growth/cN5Nc21R9x0?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Would You Love To Own Micron Stock At A Discount?",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/mu/articles/633517/would-you-love-to-own-micron-stock-at-a-discount/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Adobe Stock Falls as Recurring Revenue Growth Slows to 3%",
+  "tickers": [
+   "SPY",
+   "ADBE"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-stock-falls-recurring-revenue-123745021.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "RBC Just Cut Its Micron Target From $1,500 to $1,000. It Still Sees 35% Upside",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "guidance",
+  "url": "https://www.tikr.com/blog/rbc-just-cut-its-micron-target-from-1500-to-1000-it-still-sees-35-upside?ref=yahoofinance&tlnk=yf-261210-fghcr44p&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Where Could AMD Stock Be A Year From Now?",
+  "tickers": [
+   "AMD"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/amd/articles/633525/where-could-amd-stock-be-a-year-from-now/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Should You Be Worried About Marvell Stock?",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/mrvl/articles/633521/should-you-be-worried-about-marvell-stock-2/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Salesforce Takes the AI Bet Jim Cramer Highlighted Into Pharma",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-takes-ai-bet-jim-120420963.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Own Adobe? The Bar After Its Report Is Low",
+  "tickers": [
+   "ADBE"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/adbe/articles/633520/own-adobe-the-bar-after-its-report-is-low/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "US Stock Market Today: S&P 500 Futures Slip As Traders Eye Crucial CPI",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131129268.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Electrify America Becomes First U.S. Charging Network to Launch with Charge with Uber",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/energy/articles/electrify-america-becomes-first-u-130000064.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "“Autonomous Driving Is Going to Be Its Downfall”: Uber Is Down 13% in a Month. Is the Selling Overdone?",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/autonomous-driving-is-going-to-be-its-downfall-uber-is-down-13-in-a-month-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261210-jc3xj5xm&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/jpmorganchase-infleqtion-test-logical-qubits-123000476.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Should One Number Scare You About Uber Stock?",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/uber/articles/633512/should-one-number-scare-you-about-uber-stock/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "JPMorgan Sees $45B Precision Oncology Opportunity For NeoGenomics – Says Market Is ‘Underappreciating’ This Growth Factor",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "guidance",
+  "url": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sees-45-b-precision-oncology-opportunity-for-neo-genomics-says-market-is-underappreciating-this-growth-factor/cN5NbglR9xa?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Rivian Begins Limited Rollout of Point to Point Driver-Assistance Technology and Unveils Driverless Uber Vehicle",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "product",
+  "url": "https://investorshub.advfn.com/market-news/article/41624/rivian-begins-limited-rollout-of-point-to-point-driver-assistance-technology-and-unveils-driverless-uber-vehicle?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Has The Story Behind Airbnb Stock Run Out?",
+  "tickers": [
+   "ABNB"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/abnb/articles/633501/has-the-story-behind-airbnb-stock-run-out/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Chevron Plans to Spend Up to $19.5 Billion in 2027 and Still Has Room for Its Dividend",
+  "tickers": [
+   "CVX"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/10/chevron-plans-to-spend-up-to-19-5-billion-in-2027-and-still-has-room-for-its-dividend/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Walmart (WMT): Advertising and Membership Are Adding to the Retail Moat",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/media-advertising/articles/walmart-wmt-advertising-membership-adding-130156511.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Costco (COST): A 92.3% Renewal Rate, but Membership Growth Is Slowing",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-92-3-renewal-130132562.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Oppenheimer Pulls Costco Stock From Its Top Picks Before Earnings",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "earnings",
+  "url": "https://247wallst.com/investing/2026/12/10/oppenheimer-pulls-costco-stock-from-its-top-picks-before-earnings/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Are You Overpaying For Amazon Stock Versus Its Rivals?",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/amzn/articles/633551/are-you-overpaying-for-amazon-stock-versus-its-rivals/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Is Costco Stock a Buy Under $1,100?",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/10/is-costco-stock-a-buy-under-usd1-100/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Why Costco's Report Hinges On About $5 A Share",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/cost/articles/633484/why-costco-s-report-hinges-on-about-5-a-share/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Boeing Stock Slips 6.9% in a Month: Is a Recovery Still Possible?",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-stock-slips-6-9-112100187.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "5 Dividend Stocks to Buy Amid Fed Rate Hikes & Market Volatility",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-stocks-buy-amid-121100864.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Is Buying Nike Stock Before 2027 a Brilliant Move or a Disaster Waiting to Happen?",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/10/buying-nike-stock-before-2027-brilliant-move-disaster-waiting-to-happen/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Nebius Group (NBIS) Brings Global Security Tools Into Its AI Cloud",
+  "tickers": [
+   "NBIS"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-brings-global-131006939.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "SpaceX’s CFO Says the Big Phone Carriers Are Ganging Up on Starlink Mobile",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/10/spacexs-cfo-says-the-big-phone-carriers-are-ganging-up-on-starlink-mobile/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "SpaceX Gets a Gift as TSMC Takes Swipe at Equipment Suppliers",
+  "tickers": [
+   "SPCX",
+   "TSM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/m/fb0b38bf-8c37-340c-b360-5693ec734c70/spacex-gets-a-gift-as-tsmc.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Why Nebius Stock At $100 Hinges On Lenders",
+  "tickers": [
+   "NBIS"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/nbis/articles/633518/why-nebius-stock-at-100-hinges-on-lenders/2026-12-10?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Nike vs. Coca-Cola: Which Dividend Stock Is the Better Buy Over the Next 5 Years?",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/10/nike-vs-coca-cola-which-dividend-stock-better-buy-over-next-5-years/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "Good News For SpaceX Stock Investors",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/good-news-spacex-stock-investors-112243522.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "CoreWeave, Oracle and Nebius Stocks Fall as Nscale Delays $45 Billion Anthropic Project",
+  "tickers": [
+   "SPY",
+   "ORCL",
+   "NBIS"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-oracle-nebius-stocks-fall-112210287.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+  "tickers": [
+   "AAPL",
+   "NVDA",
+   "TSM"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:34",
+  "headline": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
+  "tickers": [
+   "TSM"
+  ],
+  "cause": "earnings",
+  "url": "https://investorshub.advfn.com/market-news/article/41620/tsmc-reports-63-5-year-on-year-increase-in-november-revenue-amid-continued-ai-chip-demand?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
