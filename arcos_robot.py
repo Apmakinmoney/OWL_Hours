@@ -54,6 +54,10 @@ TP, STOP, STOP_EVENT, LADDER_AT, KILL_LINE = 50.0, -50.0, -20.0, -999.0, -50.0
 FLOOR_STEPS = [(35.0, 15.0), (20.0, 0.0)]
 RUNNER_FLOOR, RUNNER_CAP, EXIT_GIVE = 35.0, 100.0, 0.05
 MAX_PCT, MAX_OPEN, MAX_ENTRIES = 25.0, 2, 2
+# CEO Dec 10 2026 "data mode": no trades = no data. The paper book also takes the best near-miss setups (fewest failed
+# tests), at least DATA_MIN a day, small size, each tagged with the tests it failed, so we learn which tests matter.
+# Data trades are paper only: they never flag a real trade.
+DATA_MIN, DATA_MAX_OPEN, DATA_PCT, DATA_MAX_FAILS = 10, 4, 5.0, 4
 LEVEL_PCT = {"etf": 0.5, "stock": 1.5}
 CLARITY_MIN = 0.15
 MAX_FIRES = 6          # Claude wake-ups per day (usage guard)
@@ -385,6 +389,7 @@ class Robot:
                "setup": pos["setup"], "qty": qty, "entry": pos["entry"], "exit": px, "exit_reason": reason,
                "opened": pos["opened"], "closed": f"{self.today} {hm(now)} CT", "pnl": pnl, "pnl_pct": pct,
                "vol": pos.get("vol"), "level": pos.get("level"), "est": True,
+               "mode": pos.get("mode", "strict"), "failed": pos.get("failed", []),
                "review": {"entry_score": 4 if pos.get("level", {}).get("distancePct", 9) <= 0.3 else 3,
                           "exit_score": 5 if pct >= 50 else 4 if kept >= 0.6 else 3 if pnl >= 0 else 2,
                           "note": "robot auto-score"}}
@@ -398,6 +403,12 @@ class Robot:
         l = [r["pnl_pct"] for r in self.book["closed"] if r["pnl"] <= 0]
         st["avg_win_pct"] = round(sum(w) / len(w), 1) if w else 0.0
         st["avg_loss_pct"] = round(sum(l) / len(l), 1) if l else 0.0
+        bm = st.setdefault("by_mode", {}).setdefault(pos.get("mode", "strict"), {"trades": 0, "wins": 0, "pnl": 0.0})
+        bm["trades"] += 1; bm["wins"] += pnl > 0; bm["pnl"] = round(bm["pnl"] + pnl, 2)
+        for t in pos.get("failed", []):     # which failed test was in the trade, and did it win?
+            k = t.split(" (")[0].split(":")[0]
+            ft = st.setdefault("by_failed_test", {}).setdefault(k, {"trades": 0, "wins": 0, "pnl": 0.0})
+            ft["trades"] += 1; ft["wins"] += pnl > 0; ft["pnl"] = round(ft["pnl"] + pnl, 2)
         self.day["trades"] += 1; self.day["wins"] += pnl > 0; self.day["pnl"] = round(self.day["pnl"] + pnl, 2)
         if pct >= 50:
             self.day["big_win"] = round(self.day["big_win"] + pnl, 2)
@@ -630,6 +641,8 @@ class Robot:
             extra_needed = max(extra_needed, 1)
         if 7 in failed:
             extra_needed = max(extra_needed, 1)
+        if "retest" in setup.lower():
+            extra_needed = 0      # CEO Dec 10 2026: a held retest is its own confirmation (half size on ELEVATED/STRESS)
         if len(same_side) < 1 + extra_needed:
             why_not.append(f"needs {1 + extra_needed} agreeing setups ({reg}{', ARCOS bear thesis' if ctx['thesis'] == 'bear' and side == 'C' else ''}{', midday' if 7 in failed else ''})")
         if reg == "STRESS" and side == "C" and setup not in ("VWAP reclaim retest", "ORB retest"):
@@ -681,7 +694,7 @@ class Robot:
         return None
 
     # ---------------- entries
-    def enter(self, sym, side, setup, ex, info, now, gate_reason):
+    def enter(self, sym, side, setup, ex, info, now, gate_reason, data=None):
         reg = self.regime(); price = info["last"]["c"]
         dte, exp = ex["dte"], ex["expiry"]
         iv = self.iv_for(sym, dte)
@@ -693,7 +706,7 @@ class Robot:
         ask = ask_px(sym, mid)
         sec = f"{sym} {exp:%m/%d} {k:g}{side}" + (" (0DTE)" if dte == 0 else f" ({dte}DTE)")
         stop = STOP_EVENT if (self.ctx["event_morning"] or self.day["big_win"] > 0) else STOP
-        half = self.ctx["event_morning"] or reg in ("STRESS",)
+        half = self.ctx["event_morning"] or reg in ("STRESS", "ELEVATED")
         cand = {"sym": sym, "side": side, "setup": setup, "security": sec, "strike": k, "expiration": exp.isoformat(),
                 "est_ask": ask, "est_delta": round(abs(delta), 2), "iv": round(iv, 3), "price": round(price, 2),
                 "level": ex["level"], "vwap": round(info["vwap"], 2), "volx": round(info["volx"], 1), "eyes": ex["eyes"],
@@ -706,6 +719,8 @@ class Robot:
                 "news": next((f"{x.get('cause')}: {x.get('headline')}" for x in reversed(load(P("arcos", "news", f"{self.today}.json"), []) or [])
                               if isinstance(x, dict) and sym in (x.get("tickers") or [])), "no headline (flow only)"),
                 "thesis_fit": ("supports" if (self.ctx["thesis"] == "bear") == (side == "P") else "against") if self.ctx["thesis"] else "none"}
+        if data is not None:      # data-mode paper trade: never a real flag
+            return self.data_open(cand, now, data) if gate_reason is None else None
         # ---- the robot's own paper book
         opened = None
         if gate_reason is None:
@@ -716,9 +731,10 @@ class Robot:
 
     def paper_open(self, cand, now, half):
         b, day = self.book, self.day
+        strict_open = [p for p in b["open"] if p.get("mode", "strict") == "strict"]
         if day["entries"] >= MAX_ENTRIES:
             return self.skip(cand, "book: max 2 entries today")
-        if len(b["open"]) >= MAX_OPEN:
+        if len(strict_open) >= MAX_OPEN:
             return self.skip(cand, "book: 2 positions open")
         if b["value"] <= b["high"] * 0.5:
             return self.skip(cand, "book kill switch (−50% from high)")
@@ -726,8 +742,8 @@ class Robot:
             return self.skip(cand, "book day stop")
         if self.regime() == "STRESS" and day["entries"] >= 1:
             return self.skip(cand, "STRESS: 1 trade a day")
-        if b["open"]:
-            first = b["open"][0]
+        if strict_open:
+            first = strict_open[0]
             losing = first.get("pct", 0) < 0
             if losing and first["kind"] == cand["side"]:
                 return self.skip(cand, "second-position rule: first trade red, only a hedge allowed")
@@ -762,6 +778,40 @@ class Robot:
                  f"TP {pos['tp']:.2f} · stop {cand['stop']:.0f}% · kills it: {cand['invalidation']}")
         self.events.append("entry")
         return pos
+
+    def data_open(self, cand, now, failed):
+        b, day = self.book, self.day
+        if len([p for p in b["open"] if p.get("mode") == "data"]) >= DATA_MAX_OPEN:
+            return None
+        if b["value"] <= b["high"] * 0.5:
+            return None
+        budget = min(b["value"] * DATA_PCT / 100, b["cash"])
+        qty = max(int(budget // (cand["est_ask"] * 100)), 0)
+        if qty < 1:
+            return None
+        self.seq += 1
+        pos = {"id": f"D{self.seq:03d}", "mode": "data", "failed": failed, "opened": f"{self.today} {hm(now)} CT",
+               "opened_t": hm(now), "opened_slot": hm(now), "security": cand["security"], "underlying": cand["sym"],
+               "kind": cand["side"], "side": "call" if cand["side"] == "C" else "put", "setup": cand["setup"],
+               "strike": cand["strike"], "expiration": cand["expiration"], "iv": cand["iv"], "qty": qty, "qty_open": qty,
+               "entry": cand["est_ask"], "cost": round(cand["est_ask"] * 100 * qty, 2), "peak": cand["est_ask"],
+               "floor": None, "tp": round(cand["est_ask"] * 1.5, 2), "stop": cand["stop"], "scaled": False,
+               "level": cand["level"], "eyes": cand["eyes"], "vol": cand["vol"], "flow": "unconfirmed (robot)",
+               "thesis": {"why_now": cand["why_now"], "invalidation": cand["invalidation"], "ceo_thesis": cand["thesis_fit"]},
+               "est": True}
+        b["cash"] = round(b["cash"] - pos["cost"], 2)
+        b["open"].append(pos); day["data_entries"] = day.get("data_entries", 0) + 1
+        self.say(f"ROBOT DATA trade: BOUGHT {qty} {pos['security']} @ {pos['entry']:.2f} (est) · {pos['setup']} · "
+                 f"failed: {'; '.join(failed) or 'none'}")
+        self.events.append("data")
+        return pos
+
+    def data_due(self, now):
+        """How many data trades should be open by now to reach DATA_MIN across the entry windows."""
+        def mins(t): h, m = map(int, t.split(":")); return h * 60 + m
+        tot = sum(mins(b) - mins(a) for a, b in WINDOWS)
+        cur = mins(hm(now)); el = sum(max(0, min(cur, mins(b)) - mins(a)) for a, b in WINDOWS)
+        return math.ceil(DATA_MIN * min(el / tot, 1.0)) if tot else 0
 
     def skip(self, cand, why):
         self.signals.append({"t": hm(self.now()), "sym": cand["sym"], "side": cand["side"], "setup": cand["setup"],
@@ -909,6 +959,7 @@ class Robot:
         gate = "Data gate: stale data" if stale else self.gates(now)
         if gate in ("SHUTDOWN",):
             return
+        near = []
         if gate != "outside the entry windows" and not (gate or "").startswith("Data gate"):
             for s in bars1_by:
                 if s in held:
@@ -924,6 +975,13 @@ class Robot:
                     self.signals.append(rec)
                     if ok:
                         self.enter(s, side, name, ex, info, now, gate)
+                        break
+                    if not any(w.startswith("earnings") for w in why_not) and len(why_not) <= DATA_MAX_FAILS:
+                        near.append((len(why_not), s, side, name, ex, info, why_not))
+            if gate is None and near and self.day.get("data_entries", 0) < self.data_due(now):
+                held2 = {p["underlying"] for p in self.book["open"]}
+                for n, s, side, name, ex, info, why_not in sorted(near, key=lambda x: x[0]):
+                    if s not in held2 and self.enter(s, side, name, ex, info, now, None, data=why_not):
                         break
         v = self.book_value(prices, now)
         self.book["value"] = v; self.book["high"] = max(self.book["high"], v)
