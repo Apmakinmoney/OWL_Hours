@@ -1,0 +1,119 @@
+{
+ "note": "Robot night-watchlist picks (test week, scored separately from the Claude watchbook).",
+ "picks": [
+  {
+   "id": "RW261209-1",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "ABNB",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 189.77,
+   "stop": 186.9,
+   "target": 195.5
+  },
+  {
+   "id": "RW261209-2",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "V",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 441.49,
+   "stop": 437.28,
+   "target": 449.91
+  },
+  {
+   "id": "RW261209-3",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "DIS",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 133.89,
+   "stop": 132.49,
+   "target": 136.68
+  },
+  {
+   "id": "RW261209-4",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "LLY",
+   "type": "swing",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 1311.19,
+   "target": 1600.69
+  },
+  {
+   "id": "RW261209-5",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "WMT",
+   "type": "swing",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 120.32,
+   "target": 138.02
+  },
+  {
+   "id": "RW261209-6",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "AAPL",
+   "type": "swing",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 342.18,
+   "target": 372.45
+  },
+  {
+   "id": "RW261209-7",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "DIS",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 102.25
+  },
+  {
+   "id": "RW261209-8",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "LLY",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 1105.72
+  },
+  {
+   "id": "RW261209-9",
+   "made": "2026-12-09",
+   "forDate": "2026-12-10",
+   "status": "new",
+   "sym": "PANW",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 287.78
+  }
+ ]
+}
