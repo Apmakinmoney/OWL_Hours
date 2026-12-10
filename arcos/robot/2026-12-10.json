@@ -1604,6 +1604,98 @@
     "eye rule 2: not beating SPY",
     "needs 2 agreeing setups (ELEVATED)"
    ]
+  },
+  {
+   "t": "10:56",
+   "sym": "PANW",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 452.31,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 452.28
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.9x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED)"
+   ]
+  },
+  {
+   "t": "11:05",
+   "sym": "MU",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 741.52,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 739.76
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:20",
+   "sym": "NKE",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 34.55,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 34.62
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:26",
+   "sym": "ABNB",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 184.99,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 185.19
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:26",
+   "sym": "CVX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 211.25,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 211.08
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "needs 2 agreeing setups (ELEVATED, midday)",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1612,29 +1704,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 19.06,
+   "price": 20.16,
    "prev": 22.54,
-   "pct": -15.44
+   "pct": -10.56
   },
   "VIX9D": {
-   "price": 24.88,
+   "price": 25.21,
    "prev": 21.69,
-   "pct": 14.71
+   "pct": 16.23
   },
   "VIX": {
-   "price": 23.53,
+   "price": 23.8,
    "prev": 20.73,
-   "pct": 13.51
+   "pct": 14.81
   },
   "VIX3M": {
-   "price": 24.11,
+   "price": 24.4,
    "prev": 22.08,
-   "pct": 9.19
+   "pct": 10.51
   },
   "VIX6M": {
-   "price": 24.62,
+   "price": 24.74,
    "prev": 23.18,
-   "pct": 6.21
+   "pct": 6.73
   }
  },
  "day": {
@@ -1644,7 +1736,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 44,
+  "checks": 55,
   "stale": 0
  }
 }
