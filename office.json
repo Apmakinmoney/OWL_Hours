@@ -1,93 +1,93 @@
 {
- "asOf": "2026-12-09T22:38:40+00:00",
+ "asOf": "2026-12-10T13:28:53+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
+   "ageH": 16.4,
+   "ok": true,
+   "warn": 0,
+   "note": "fresh, 16.4h old"
+  },
+  {
+   "n": "Dana",
+   "job": "sector scores",
+   "file": "latest.json",
+   "ageH": 14.2,
+   "ok": true,
+   "warn": 3,
+   "note": "fresh, 14.2h old, 3 warnings"
+  },
+  {
+   "n": "Cal",
+   "job": "calendar",
+   "file": "calendar.json",
+   "ageH": 14.1,
+   "ok": true,
+   "warn": 7,
+   "note": "fresh, 14.1h old, 7 warnings"
+  },
+  {
+   "n": "Penny",
+   "job": "paper portfolios",
+   "file": "paper.json",
+   "ageH": 14.1,
+   "ok": true,
+   "warn": 0,
+   "note": "fresh, 14.1h old"
+  },
+  {
+   "n": "Coco",
+   "job": "crypto",
+   "file": "crypto.json",
    "ageH": 1.6,
    "ok": true,
    "warn": 0,
    "note": "fresh, 1.6h old"
   },
   {
-   "n": "Dana",
-   "job": "sector scores",
-   "file": "latest.json",
-   "ageH": 23.5,
-   "ok": true,
-   "warn": 3,
-   "note": "fresh, 23.5h old, 3 warnings"
-  },
-  {
-   "n": "Cal",
-   "job": "calendar",
-   "file": "calendar.json",
-   "ageH": 23.4,
-   "ok": true,
-   "warn": 7,
-   "note": "fresh, 23.4h old, 7 warnings"
-  },
-  {
-   "n": "Penny",
-   "job": "paper portfolios",
-   "file": "paper.json",
-   "ageH": 23.4,
-   "ok": true,
-   "warn": 0,
-   "note": "fresh, 23.4h old"
-  },
-  {
-   "n": "Coco",
-   "job": "crypto",
-   "file": "crypto.json",
-   "ageH": 0.4,
-   "ok": true,
-   "warn": 0,
-   "note": "fresh, 0.4h old"
-  },
-  {
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 1.2,
+   "ageH": 14.1,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 1.2h old"
+   "note": "fresh, 14.1h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": 8.4,
+   "ageH": 23.2,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 8.4h old"
+   "note": "fresh, 23.2h old"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 289.4,
+   "ageH": 304.2,
    "ok": false,
    "warn": 0,
-   "note": "289h old (limit 192h)"
+   "note": "304h old (limit 192h)"
   },
   {
    "n": "Rotation",
    "job": "S&P 500 money flow",
    "file": "rotation.json",
-   "ageH": 0.9,
+   "ageH": 14.7,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.9h old"
+   "note": "fresh, 14.7h old"
   }
  ],
  "clock": {
-  "angle": 121.3,
+  "angle": 142.3,
   "phase": "Expansion",
   "hour": "Midday",
-  "clarity": 0.01,
+  "clarity": 0.21,
   "word": "mixed",
   "strong": [
    "Cybersecurity",
@@ -95,15 +95,13 @@
    "Energy"
   ],
   "weak": [
-   "Semiconductors",
-   "Gold miners",
-   "Tech"
+   "Semiconductors"
   ],
-  "moved": 0.0,
-  "movedTxt": "back 0\u00b0"
+  "moved": 21.0,
+  "movedTxt": "forward 21\u00b0"
  },
  "watch": {
-  "asOf": "2026-12-09T22:38:40+00:00",
+  "asOf": "2026-12-10T13:28:53+00:00",
   "line": "6 of 13 names up last session. Biggest move: SLV +4.4%.",
   "rows": [
    {
@@ -200,109 +198,109 @@
   ]
  },
  "metals": {
-  "asOf": "2026-12-09T22:38:40+00:00",
-  "line": "Gold $3,753, +2.4% over 20 days, below both its 50- and 200-day averages.",
+  "asOf": "2026-12-10T13:28:53+00:00",
+  "line": "Gold $3,828, +8.7% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
     "name": "Gold",
     "src": "XAU/USD",
-    "price": 3752.89,
-    "chg1": -0.26,
-    "chg20": 2.35,
+    "price": 3827.56,
+    "chg1": 1.02,
+    "chg20": 8.72,
     "trend": "below both"
    },
    {
     "name": "Silver",
     "src": "SI=F",
-    "price": 45.22,
-    "chg1": 1.3,
-    "chg20": -13.98,
+    "price": 46.82,
+    "chg1": 4.22,
+    "chg20": -8.38,
     "trend": "below both"
    },
    {
     "name": "Platinum",
     "src": "PL=F",
-    "price": 1329.3,
-    "chg1": -1.17,
-    "chg20": -14.85,
+    "price": 1366.1,
+    "chg1": 2.76,
+    "chg20": -11.23,
     "trend": "below both"
    },
    {
     "name": "Palladium",
     "src": "PA=F",
-    "price": 936.5,
-    "chg1": -0.44,
-    "chg20": -8.09,
+    "price": 940.5,
+    "chg1": 1.8,
+    "chg20": -7.64,
     "trend": "below both"
    }
   ]
  },
  "risk": {
-  "asOf": "2026-12-09T22:38:40+00:00",
-  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.53%, Owl B -0.01%, Conservative +0.96%, Moderate +2.17%, Aggressive +3.46%",
+  "asOf": "2026-12-10T13:28:53+00:00",
+  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.49%, Owl B -0.38%, Conservative +1.01%, Moderate +1.80%, Aggressive +2.26%",
   "rows": [
    {
     "id": "spy",
     "name": "SPY buy and hold (benchmark)",
-    "nav": 99471,
-    "ret": -0.53,
-    "dd": -1.99,
+    "nav": 99510,
+    "ret": -0.49,
+    "dd": -1.95,
     "guard": false
    },
    {
     "id": "B",
     "name": "Owl B: default client plan",
-    "nav": 99991,
-    "ret": -0.01,
-    "dd": -1.28,
+    "nav": 99616,
+    "ret": -0.38,
+    "dd": -1.65,
     "guard": false
    },
    {
     "id": "t6",
     "name": "Conservative",
-    "nav": 100965,
-    "ret": 0.96,
-    "dd": -0.0,
+    "nav": 101006,
+    "ret": 1.01,
+    "dd": 0.0,
     "guard": false
    },
    {
     "id": "t4",
     "name": "Moderate",
-    "nav": 102166,
-    "ret": 2.17,
-    "dd": 0.0,
+    "nav": 101804,
+    "ret": 1.8,
+    "dd": -0.35,
     "guard": false
    },
    {
     "id": "t2",
     "name": "Aggressive",
-    "nav": 103457,
-    "ret": 3.46,
-    "dd": -0.0,
+    "nav": 102261,
+    "ret": 2.26,
+    "dd": -1.16,
     "guard": false
    }
   ],
   "warn": []
  },
  "site": {
-  "asOf": "2026-12-09T22:38:40+00:00",
+  "asOf": "2026-12-10T13:28:53+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 334,
+    "ms": 155,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 192,
+    "ms": 72,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 136,
+    "ms": 327,
     "note": "loads"
    }
   ],
@@ -310,7 +308,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-12-09T22:38:40+00:00",
+  "asOf": "2026-12-10T13:28:53+00:00",
   "ok": false,
   "checks": [
    {
@@ -342,7 +340,7 @@
   "line": "Data issues: robot warnings."
  },
  "eng": {
-  "asOf": "2026-12-09T22:38:40+00:00",
+  "asOf": "2026-12-10T13:28:53+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
@@ -353,16 +351,16 @@
   "line": "No requests waiting. Last shipped: 5.1.19 Gold Compass v2: built from all 20 CEO grill answers."
  },
  "cos": {
-  "asOf": "2026-12-09T22:38:40+00:00",
-  "slot": "pm",
-  "headline": "After the close, CEO. 2 thing(s) need your eyes.",
+  "asOf": "2026-12-10T13:28:53+00:00",
+  "slot": "am",
+  "headline": "Good morning, CEO. 2 thing(s) need your eyes.",
   "lines": [
-   "Clock: Midday (expansion), mixed signals, moved back 0\u00b0 since last report.",
-   "Strongest: Cybersecurity, Communication, Energy. Weakest: Semiconductors, Gold miners, Tech.",
-   "Robots: 8 of 9 on schedule. Late: Sage (289h old (limit 192h))",
+   "Clock: Midday (expansion), mixed signals, moved forward 21\u00b0 since last report.",
+   "Strongest: Cybersecurity, Communication, Energy. Weakest: Semiconductors.",
+   "Robots: 8 of 9 on schedule. Late: Sage (304h old (limit 192h))",
    "6 of 13 names up last session. Biggest move: SLV +4.4%.",
-   "Gold $3,753, +2.4% over 20 days, below both its 50- and 200-day averages.",
-   "Since 2026-11-27: SPY buy and hold (benchmark) -0.53%, Owl B -0.01%, Conservative +0.96%, Moderate +2.17%, Aggressive +3.46%",
+   "Gold $3,828, +8.7% over 20 days, below both its 50- and 200-day averages.",
+   "Since 2026-11-27: SPY buy and hold (benchmark) -0.49%, Owl B -0.38%, Conservative +1.01%, Moderate +1.80%, Aggressive +2.26%",
    "Website is up, data files load.",
    "Data issues: robot warnings.",
    "No requests waiting. Last shipped: 5.1.19 Gold Compass v2: built from all 20 CEO grill answers."
