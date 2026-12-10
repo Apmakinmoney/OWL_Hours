@@ -268,7 +268,7 @@
   },
   {
    "date": "2026-12-10",
-   "time": "15:55",
+   "time": "16:56",
    "next": "UTIL",
    "in": [
     "STPL",
@@ -286,19 +286,19 @@
    "compassTop": [
     "money",
     "accel",
-    "trend"
+    "flow"
    ],
    "compassDayTop": [
     "money",
     "accel",
-    "rvol"
+    "flow"
    ],
    "compassWaveTop": [
     "trend",
     "trend20",
     "clock"
    ],
-   "compassOut": "SEMI",
+   "compassOut": "IND",
    "defensive": true,
    "live": 193.8
   }
