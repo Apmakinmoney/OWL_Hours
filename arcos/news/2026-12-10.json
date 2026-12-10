@@ -1,0 +1,70 @@
+[
+ {
+  "time": "07:20",
+  "headline": "The Fed raised rates; CPI is the next test for the hawkish path",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+ },
+ {
+  "time": "07:20",
+  "headline": "Fed projections point to more hikes; S&P closed flat but nervous",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+ },
+ {
+  "time": "07:20",
+  "headline": "Adobe falls ~6% pre-market after its annual report",
+  "tickers": [
+   "ADBE"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+ },
+ {
+  "time": "07:20",
+  "headline": "Broadcom up ~3% pre-market after beating and outlining AI revenue",
+  "tickers": [
+   "AVGO",
+   "SMH"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+ },
+ {
+  "time": "07:20",
+  "headline": "Futures slide as traders wait for November CPI",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+ },
+ {
+  "time": "07:20",
+  "headline": "Ciena down ~5% pre-market ahead of its report; no clear cause",
+  "tickers": [
+   "CIEN"
+  ],
+  "cause": "earnings (pending)",
+  "url": "https://unusualwhales.com/news/premarket-brief-stocks-futures-adobe-ciena-2026-12-10"
+ },
+ {
+  "time": "07:20",
+  "headline": "Gold and silver ETFs slip pre-market as the dollar firms into CPI",
+  "tickers": [
+   "GLD",
+   "SLV",
+   "UUP"
+  ],
+  "cause": "no headline (flow/rotation)",
+  "url": null
+ }
+]

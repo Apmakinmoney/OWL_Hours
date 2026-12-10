@@ -590,6 +590,96 @@
    "flow": "Mar-19 calls $1.27M (mostly OTM) vs puts $0.37M; puts sold on bid (12/8)",
    "news": "no headline",
    "why": "Defensive into a hiking Fed; above 20/50/200d. Review on close <179."
+  },
+  {
+   "date": "2026-12-10",
+   "horizon": "short",
+   "sym": "QQQ",
+   "side": "short",
+   "entry": "fails to reclaim 652-654.5 after 8:45 CT + 5-min close below 648",
+   "stop": 656.7,
+   "target": 641.5,
+   "level": {
+    "kind": "OI gamma flip + 20-day SMA (resistance above)",
+    "price": 654.49,
+    "size": "20d 656.64; put wall 652 lost pre-market; call wall 680",
+    "distancePct": 0.7
+   },
+   "flow": "Dec-18 ask puts $105.9M vs ask calls $27.4M; Dec-11 ask puts $49.0M vs $33.6M; Dec-11 640P ask sweeps $11.6M (12/9)",
+   "news": "macro: Fed hiked 12/9, CPI 7:30 CT",
+   "why": "Below 20/50/200d, RSI 45.9; elevated vol, half size. Off if CPI cool and QQQ holds >655."
+  },
+  {
+   "date": "2026-12-10",
+   "horizon": "short",
+   "sym": "ADBE",
+   "side": "short",
+   "entry": "breaks below 194 after 8:45 CT",
+   "stop": 201.0,
+   "target": 186.0,
+   "level": {
+    "kind": "gap + prior-day low (resistance above)",
+    "price": 206.65,
+    "size": "OI gamma flip 232.36 far above; magnet 220",
+    "distancePct": 5.5
+   },
+   "flow": "<=Dec-18 ask puts $12.3M vs ask calls $5.9M (12/9)",
+   "news": "earnings: -5.9% pre after annual report (catalyst trade)",
+   "why": "Below 20/50/200d; RSI 33 already stretched, half size. Next earnings ~March."
+  },
+  {
+   "date": "2026-12-10",
+   "horizon": "mid",
+   "sym": "GLD",
+   "side": "long",
+   "entry": "340-345",
+   "stop": 335.5,
+   "target": 361.0,
+   "level": {
+    "kind": "20-day SMA + 5-day low (support)",
+    "price": 341.6,
+    "size": "5d low 340.0; OI flip 354.17; call wall 400",
+    "distancePct": -1.8
+   },
+   "flow": "30-90d ask calls $13.4M vs ask puts $8.6M; Dec-18 ask put hedge $21.7M (12/9)",
+   "news": "no headline",
+   "why": "Hard assets as the clock drifts toward late cycle; spot gold $3,827/oz at its 50d."
+  },
+  {
+   "date": "2026-12-10",
+   "horizon": "mid",
+   "sym": "XLV",
+   "side": "long",
+   "entry": "182-184",
+   "stop": 179.5,
+   "target": 190.0,
+   "level": {
+    "kind": "OI put wall / gamma flip",
+    "price": 182.0,
+    "size": "flip 184.02; call wall 185",
+    "distancePct": -0.5
+   },
+   "flow": "30-90d ask calls $0.91M vs ask puts $0.68M (thin) (12/9)",
+   "news": "no headline",
+   "why": "Defensive into a hiking Fed; above 50/200d."
+  },
+  {
+   "date": "2026-12-10",
+   "horizon": "long",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "dips toward 450-457",
+   "stop": 444.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall / gamma flip",
+    "price": 450.0,
+    "size": "flip 457.52; call wall 500",
+    "distancePct": -1.6
+   },
+   "flow": "Jan-29 LEAPS ask calls $6.7M vs ask puts $0.9M (12/9)",
+   "news": "no headline",
+   "why": "Cyber is the clock's strongest sector; above 20/50/200d, RSI 67 so dips only. Review on close <444; earnings ~mid-Feb 2027 (est)."
   }
  ],
  "summary": {
