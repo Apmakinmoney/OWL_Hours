@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-11",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "08:50 CT",
+   "live_decision": "SPY 705C VWAP reclaim @ ~1.04 est.",
+   "live_exit": "09:00 stop, -58% est.",
+   "candidate_decision": "same (no PDH/PDL signal today)",
+   "candidate_exit": "09:00 stop, -58% est.",
+   "counts_as_paper_trade": 4
+  }
+ ],
+ "day": {
+  "live_sim_pct": -58.4,
+  "candidate_sim_pct": -58.4
+ },
+ "note": "No PDH/PDL trigger; v1.8 identical to live. Scalp S0004 +7% (est.) outside the PDH/PDL rule. Estimates only; no orders."
+}

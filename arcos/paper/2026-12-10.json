@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-10",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "09:30 CT",
+   "live_decision": "SPY 712P PDL first break @ ~0.79 est.",
+   "live_exit": "09:40 stop, -52% est.",
+   "candidate_decision": "SPY 712P PDL retest same bar @ ~0.79 est.",
+   "candidate_exit": "09:40 stop, -52% est.",
+   "counts_as_paper_trade": 3
+  }
+ ],
+ "day": {
+  "live_sim_pct": -51.6,
+  "candidate_sim_pct": -51.6
+ },
+ "note": "CPI day. Same trade both versions; day stop hit after it. No live ARCOS book took a PDH/PDL entry. Estimates only; no orders."
+}

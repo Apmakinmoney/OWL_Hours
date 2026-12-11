@@ -144,6 +144,42 @@
    "setup": "FOMC day; no REAL orders on ••7123 Dec 8-9 (unfunded, paper-only); Robot book 0 fires Dec 7-9",
    "result": "Live rules sit out (Fed before 1pm). Ignoring the sit-out, the v1.7 sim would have had SPY 728C PDH first break 08:50 (-2%) then SPY 725P VWAP reject 09:20 (+50%); v1.8 would skip the PDH break.",
    "lesson": "Five of the last six losing ARCOS/sim entries (T003, S0002, S0003, Dec 4 + Dec 8 PDH/PDL sims) were taken 08:50-08:58 CT. Lab tests 'no entries before 09:00' as v1.9."
+  },
+  {
+   "date": "2026-12-10",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "CPI day (8:30 ET print). No REAL orders on ••7123 (unfunded, $0.54). SPY 717.95 -> high 725.58 -> close 703.43 (-2.9%), QQQ -2.2% to 632.42.",
+   "result": "v1.7 sim: SPY 712P PDL break 09:35 CT stopped -52% at 09:40 on a bounce; day stop ended the day before the real leg down (SPY 702.75 low).",
+   "lesson": "On a trend-down CPI day the first PDL put was right on direction but stopped on a 5-min bounce; with -50% day stop one stop ends the day. The CPI sit-out was dropped in v1.7, so CPI mornings now trade with no event filter."
+  },
+  {
+   "date": "2026-12-10",
+   "trade_id": "CEO-003",
+   "version": "CEO",
+   "source": "CEO",
+   "setup": "GOOGL 12/14 272.5P (4DTE) at 10:02 CT after a 2.7% fade from 282.29 to new day lows ~274.6",
+   "result": "3.66 -> 3.45 at 10:54 (-5.7%, -$21); GOOGL chopped 273.5-275.6, stock -0.1% over the hold",
+   "lesson": "Buying a put after the fade is already done (late entry at the low) leaves no edge; with no follow-through the CEO cut it small in under an hour instead of letting decay grind - a small fast cut is the right exit when the move stalls."
+  },
+  {
+   "date": "2026-12-11",
+   "trade_id": "S0004",
+   "version": "v1.7 (Scalp paper)",
+   "source": "ARCOS Scalp book",
+   "setup": "QQQ 12/11 641C 0DTE at 09:29 CT: retest of OR high 636.58 held, above VWAP 634.43",
+   "result": "1.81 -> 1.94 at 09:30 time stop (+7.2%, +$13); first Scalp win (1/4, -$115)",
+   "lesson": "First Scalp win came from a retest after 09:15, not a first push before 09:00 - same pattern as the three 08:51-09:07 losers it followed."
+  },
+  {
+   "date": "2026-12-11",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No REAL orders on ••7123. SPY 702.89 -> 705.37 (+0.4%); UW market tide put-heavy first 30 min, then flipped bullish (NPP -$272M, NCP +$53M by close).",
+   "result": "v1.7 sim: SPY 705C VWAP reclaim 08:55 CT stopped -58% at 09:00; v1.9 (no entries before 09:00) took QQQ 639C 09:25 -> +50%.",
+   "lesson": "The price-only first VWAP reclaim at 08:55 fired against put-heavy tide; the live flow confirm should veto it. A 2-close VWAP filter (v1.10) does NOT fix this - it failed every gate."
   }
  ],
  "coach_ran": "2026-12-07"

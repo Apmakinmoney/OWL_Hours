@@ -8,3 +8,4 @@ Current paper candidate: **v1.8** (prior-day high/low entries on a retest only; 
 Needs 10 trading days AND 30 paper trades before it can be ready-for-CEO.
 Shadow rule: whenever a live book takes a PDH/PDL first-break entry, log what v1.8 would do (wait for a 5-min bar within 30 min that tags the level and closes back beyond it, else no trade).
 History: v1.2 (TP +35%) superseded; v1.3 (retest-only ORB) promoted to live in v1.6 by the CEO on Dec 3.
+Status Dec 11: 4/10 paper days, 4/30 paper trades.
