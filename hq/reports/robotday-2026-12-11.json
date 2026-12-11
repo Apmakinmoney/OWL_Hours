@@ -1,0 +1,8 @@
+{
+ "mode": "robotday",
+ "date": "2026-12-11",
+ "channel": "arcos-trading",
+ "asOf": "2026-12-11T18:50:36+00:00",
+ "text": "🤖 ARCOS robot · 2026-12-11 · summary\nVol: ELEVATED · VIX 22.99 · 9D 23.18 · 1D 20.55 · curve front end inverted\nGate: outside the entry windows · checks 83 · stale checks 0\nSetups seen 107 · passed every robot rule 1 · top blockers: eye rule 4 trap 68, eye rule 1 52, eye rule 6 grind 38, eye rule 2 33\nFlags today 1 (0 sent to Claude) · Claude wake-ups 0\nROBOT PAPER: value $9,330 (-6.7% since 2026-12-07) · today $-733 · 11 trades, win 27.3% · open 1\nFills are estimates; the robot can't see UW flow. Educational, not advice.\nBlockers (count): eye rule 4 trap 68; eye rule 1: one-day bounce 52; eye rule 6 grind 38; eye rule 2: not beating SPY 33; volume 0.6x 16; volume 0.8x 14; no 3-bar momentum 14; ELEVATED: no midday entries 14\nPassed every robot rule: 09:35 DIS C Prior-day high retest\nPaper exits today: SPY 12/14 697P (3DTE) -22% Thesis invalidated: two 5-min closes above 703.74; SMCI 12/14 21.5P (3DTE) -32% Thesis invalidated: two 5-min closes above 21.75; DIS 12/14 135C (3DTE) -48% Thesis invalidated: two 5-min closes below 133.25; QQQ 12/14 643C (3DTE) +50% TP +50%; AMZN 12/18 255C (7DTE) -3% Breakeven floor; AAPL 12/14 340C (3DTE) -7% Thesis invalidated: two 5-min closes below 340.19; UNH 12/14 345C (3DTE) -18% Thesis invalidated: two 5-min closes below 343.33; CVX 12/14 200C (3DTE) -22% Thesis invalidated: two 5-min closes below 199.58; NFLX 12/14 61C (3DTE) +52% TP +50%; NFLX 12/14 61C (3DTE) +4% Runner floor +35%; AAPL 12/14 340P (3DTE) -19% Thesis invalidated: two 5-min closes above 340.41",
+ "ai_take": null
+}

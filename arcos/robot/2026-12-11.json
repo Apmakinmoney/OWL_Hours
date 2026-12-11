@@ -1854,29 +1854,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 20.46,
+   "price": 20.55,
    "prev": 27.1,
-   "pct": -24.5
+   "pct": -24.17
   },
   "VIX9D": {
-   "price": 23.42,
+   "price": 23.18,
    "prev": 28.34,
-   "pct": -17.36
+   "pct": -18.21
   },
   "VIX": {
-   "price": 23.09,
+   "price": 22.99,
    "prev": 26.23,
-   "pct": -11.97
+   "pct": -12.35
   },
   "VIX3M": {
-   "price": 23.95,
+   "price": 23.9,
    "prev": 25.83,
-   "pct": -7.28
+   "pct": -7.47
   },
   "VIX6M": {
-   "price": 24.59,
+   "price": 24.53,
    "prev": 25.84,
-   "pct": -4.84
+   "pct": -5.07
   }
  },
  "day": {
@@ -1886,7 +1886,7 @@
   "pnl": -733.0,
   "big_win": 117.0,
   "fires": 0,
-  "checks": 76,
+  "checks": 83,
   "stale": 0,
   "data_entries": 10
  }
