@@ -1,0 +1,100 @@
+{
+ "date": "2026-12-11",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Executor skipped the 9:35 DIS real flag for cost ($0.54): no bad fill",
+    "Robot data mode's first full day: 10 tagged near-miss trades, 3 wins (QQQ 643C +50%, NFLX 61C +52%)"
+   ],
+   "weak": [
+    "Robot strict R004 DIS 135C exited -47.7% (-$589), past the -40% stop: 3-min checks + est. fills",
+    "Strict/explore books idle since Dec 3 ($9,328 each, 0-1) (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.10 (2-close VWAP) failed every gate and was closed the same day; review traced the 8:55 loss to put-heavy flow",
+    "v1.8 paper 4/10 days, 4/30 trades: -62 vs live sim -192 (sum of trade %)"
+   ],
+   "weak": [
+    "Robot doesn't check flow (virtual_robot.json: flow 'unconfirmed (robot)')",
+    "Kronos direction hit rate 39.6% on 106 forecasts (still open)",
+    "arcos/patterns last written Dec 3 (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "5.1.21 shipped 13:29 CT: fear meter fixed (live VIX + Fear & Greed)",
+    "Secret scan of 91 commits clean"
+   ],
+   "weak": [
+    "Sage backtest.json 337h old, limit 192h (still open)",
+    "latest.json/calendar.json/paper.json 23h old at report time (still open)",
+    "Metals feed stale: office silver -5.1% vs SLV +0.1% (still open)",
+    "SMH/CIBR/GDX ETF tide has no premium data: 3 of 14 ring sectors blank (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "5-day arrow 2/2; DISC in since 12/9 +1.45% vs SPY",
+    "Tide flipped bullish: SPY holdings +$263M net, Tech +$133M, Comm +$92M as VIX fell 10.5%"
+   ],
+   "weak": [
+    "1-day arrow 1/4: ENGY -5.06% and UTIL -2.75% (called next) after entry",
+    "rotation.json flowAsOf 2026-12-10: 'MAT options flow out' vs today's +$0.3M (still open)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All Claude runs today succeeded (brief, starter x2, executor, close-out, engine, fills pull); no usage-limit failures"
+   ],
+   "weak": [
+    "Executor ran 8:40-12:50 CT on a $0.54 account (still open; 12/07 pick 2A unbuilt)",
+    "Review lists from Dec 3/8/9/10 still awaiting CEO picks"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "ARCOS desk",
+   "change": "Robot checks stops every minute on Quinn's 1-min prices so -40% stops can't slide",
+   "why": "DIS R004 exited -47.7% vs -40% stop (~$100 extra)",
+   "cost": "GitHub robot only, no Claude usage; enforces existing rules",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Operations",
+   "change": "Pause the executor until 7123 holds >= $100",
+   "why": "$0.54 cannot buy a contract (12/10 #2, still open)",
+   "cost": "Saves ~4h Claude usage per trading day",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Quant lab",
+   "change": "Log UW tide on every robot trade and test a 'flow must agree' filter on paper",
+   "why": "Flow would have vetoed the 12/11 8:55 SPY call",
+   "cost": "~10 data calls/day from GitHub, no Claude usage; rule change so default B",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Market & clock",
+   "change": "Re-run the rotation robot after the evening report saves today's flow",
+   "why": "Tonight's money in/out used Dec 10 flow",
+   "cost": "One extra robot run, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Engineering",
+   "change": "Fix the Sage backtest and the metals feed in one pass",
+   "why": "backtest.json 337h old; metals 1-day moves stale",
+   "cost": "Small code fix",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}
