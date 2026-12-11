@@ -1431,6 +1431,23 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "10:20",
+   "sym": "COST",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 1060.67,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 1059.41
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
   }
  ],
  "messages": [
@@ -1444,44 +1461,45 @@
   "ROBOT DATA trade: BOUGHT 8 SMCI 12/14 21.5P (3DTE) @ 0.59 (est) · VWAP rejection retest · failed: no 3-bar momentum; volume 0.4x (< 1.2x); eye rule 4 trap (Sal objection)",
   "ROBOT PAPER exit: SOLD 8 SMCI 12/14 21.5P (3DTE) @ 0.40 (-32.2%, $-152) · Thesis invalidated: two 5-min closes above 21.75 · est. fill",
   "ROBOT PAPER exit: SOLD 19 DIS 12/14 135C (3DTE) @ 0.34 (-47.7%, $-589) · Thesis invalidated: two 5-min closes below 133.25 · est. fill",
-  "ROBOT DATA trade: BOUGHT 1 AAPL 12/14 340C (3DTE) @ 2.84 (est) · VWAP reclaim retest · failed: eye rule 4 trap (Sal objection); eye rule 2: not beating SPY"
+  "ROBOT DATA trade: BOUGHT 1 AAPL 12/14 340C (3DTE) @ 2.84 (est) · VWAP reclaim retest · failed: eye rule 4 trap (Sal objection); eye rule 2: not beating SPY",
+  "ROBOT PAPER exit: SOLD 1 QQQ 12/14 643C (3DTE) @ 6.58 (+49.9%, $+219) · TP +50% · est. fill"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 18.88,
+   "price": 19.25,
    "prev": 27.1,
-   "pct": -30.33
+   "pct": -28.97
   },
   "VIX9D": {
-   "price": 24.54,
+   "price": 24.9,
    "prev": 28.34,
-   "pct": -13.41
+   "pct": -12.14
   },
   "VIX": {
-   "price": 23.91,
+   "price": 24.07,
    "prev": 26.23,
-   "pct": -8.84
+   "pct": -8.23
   },
   "VIX3M": {
-   "price": 24.49,
+   "price": 24.58,
    "prev": 25.83,
-   "pct": -5.19
+   "pct": -4.84
   },
   "VIX6M": {
-   "price": 24.88,
+   "price": 24.94,
    "prev": 25.84,
-   "pct": -3.72
+   "pct": -3.48
   }
  },
  "day": {
   "entries": 1,
-  "trades": 3,
-  "wins": 0,
-  "pnl": -828.0,
+  "trades": 4,
+  "wins": 1,
+  "pnl": -609.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 31,
+  "checks": 33,
   "stale": 0,
   "data_entries": 5
  }
