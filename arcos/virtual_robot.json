@@ -4,9 +4,9 @@
  "start": 10000.0,
  "started": "2026-12-07",
  "cash": 8835.0,
- "value": 9260.0,
+ "value": 9313.0,
  "high": 10094.0,
- "asOf": "2026-12-11T17:56:34+00:00",
+ "asOf": "2026-12-11T18:29:33+00:00",
  "open": [
   {
    "id": "D011",
@@ -31,7 +31,7 @@
    "qty_open": 1,
    "entry": 4.32,
    "cost": 432.0,
-   "peak": 4.32,
+   "peak": 5.0,
    "floor": null,
    "tp": 6.48,
    "stop": -20.0,
@@ -66,7 +66,10 @@
     "invalidation": "CRWD closes two 5-min bars in a row above 234.97",
     "ceo_thesis": "supports"
    },
-   "est": true
+   "est": true,
+   "seen": "12:29",
+   "mark": 4.87,
+   "pct": 12.8
   }
  ],
  "closed": [
@@ -542,7 +545,7 @@
    "pnl": -733.0,
    "big_win": 117.0,
    "fires": 0,
-   "checks": 65,
+   "checks": 76,
    "stale": 0,
    "data_entries": 10
   }
@@ -631,5 +634,5 @@
    }
   }
  },
- "gate": null
+ "gate": "outside the entry windows"
 }
