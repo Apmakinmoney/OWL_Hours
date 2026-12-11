@@ -3,11 +3,71 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 10000.0,
- "value": 10000.0,
+ "cash": 9561.0,
+ "value": 9998.0,
  "high": 10000.0,
- "asOf": "2026-12-10T18:50:37+00:00",
- "open": [],
+ "asOf": "2026-12-11T14:56:33+00:00",
+ "open": [
+  {
+   "id": "D001",
+   "mode": "data",
+   "failed": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ],
+   "opened": "2026-12-11 08:56 CT",
+   "opened_t": "08:56",
+   "opened_slot": "08:56",
+   "security": "QQQ 12/14 643C (3DTE)",
+   "underlying": "QQQ",
+   "kind": "C",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "strike": 643.0,
+   "expiration": "2026-12-14",
+   "iv": 0.342,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 4.39,
+   "cost": 439.0,
+   "peak": 4.39,
+   "floor": null,
+   "tp": 6.58,
+   "stop": -50.0,
+   "scaled": false,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 634.12,
+    "distancePct": 0.18
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     5,
+     7
+    ],
+    "failed": [
+     4,
+     6
+    ]
+   },
+   "vol": {
+    "regime": "STRESS",
+    "vix": 25.94,
+    "vix9d": 27.34,
+    "vix1d": 20.24,
+    "curve": "inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 634.12 (0.18% away), above VWAP 634.12, volume 0.5x",
+    "invalidation": "QQQ closes two 5-min bars in a row below 634.12",
+    "ceo_thesis": "against"
+   },
+   "est": true
+  }
+ ],
  "closed": [],
  "days": {
   "2026-12-07": {
@@ -49,6 +109,17 @@
    "fires": 0,
    "checks": 83,
    "stale": 0
+  },
+  "2026-12-11": {
+   "entries": 0,
+   "trades": 0,
+   "wins": 0,
+   "pnl": 0.0,
+   "big_win": 0.0,
+   "fires": 0,
+   "checks": 5,
+   "stale": 0,
+   "data_entries": 1
   }
  },
  "stats": {
@@ -61,5 +132,5 @@
   "avg_win_pct": 0.0,
   "avg_loss_pct": 0.0
  },
- "gate": "outside the entry windows"
+ "gate": null
 }
