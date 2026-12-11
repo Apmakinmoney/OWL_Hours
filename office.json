@@ -1,107 +1,109 @@
 {
- "asOf": "2026-12-10T22:47:33+00:00",
+ "asOf": "2026-12-11T13:15:27+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
+   "ageH": 16.2,
+   "ok": true,
+   "warn": 0,
+   "note": "fresh, 16.2h old"
+  },
+  {
+   "n": "Dana",
+   "job": "sector scores",
+   "file": "latest.json",
+   "ageH": 13.7,
+   "ok": true,
+   "warn": 3,
+   "note": "fresh, 13.7h old, 3 warnings"
+  },
+  {
+   "n": "Cal",
+   "job": "calendar",
+   "file": "calendar.json",
+   "ageH": 13.6,
+   "ok": true,
+   "warn": 7,
+   "note": "fresh, 13.6h old, 7 warnings"
+  },
+  {
+   "n": "Penny",
+   "job": "paper portfolios",
+   "file": "paper.json",
+   "ageH": 13.6,
+   "ok": true,
+   "warn": 0,
+   "note": "fresh, 13.6h old"
+  },
+  {
+   "n": "Coco",
+   "job": "crypto",
+   "file": "crypto.json",
    "ageH": 1.7,
    "ok": true,
    "warn": 0,
    "note": "fresh, 1.7h old"
   },
   {
-   "n": "Dana",
-   "job": "sector scores",
-   "file": "latest.json",
-   "ageH": 23.5,
-   "ok": true,
-   "warn": 3,
-   "note": "fresh, 23.5h old, 3 warnings"
-  },
-  {
-   "n": "Cal",
-   "job": "calendar",
-   "file": "calendar.json",
-   "ageH": 23.4,
-   "ok": true,
-   "warn": 7,
-   "note": "fresh, 23.4h old, 7 warnings"
-  },
-  {
-   "n": "Penny",
-   "job": "paper portfolios",
-   "file": "paper.json",
-   "ageH": 23.4,
-   "ok": true,
-   "warn": 0,
-   "note": "fresh, 23.4h old"
-  },
-  {
-   "n": "Coco",
-   "job": "crypto",
-   "file": "crypto.json",
-   "ageH": 1.5,
-   "ok": true,
-   "warn": 0,
-   "note": "fresh, 1.5h old"
-  },
-  {
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 1.2,
+   "ageH": 13.6,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 1.2h old"
+   "note": "fresh, 13.6h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": 8.4,
+   "ageH": 22.9,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 8.4h old"
+   "note": "fresh, 22.9h old"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 313.5,
+   "ageH": 328.0,
    "ok": false,
    "warn": 0,
-   "note": "314h old (limit 192h)"
+   "note": "328h old (limit 192h)"
   },
   {
    "n": "Rotation",
    "job": "S&P 500 money flow",
    "file": "rotation.json",
-   "ageH": 0.9,
+   "ageH": 14.3,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.9h old"
+   "note": "fresh, 14.3h old"
   }
  ],
  "clock": {
-  "angle": 142.3,
-  "phase": "Expansion",
-  "hour": "Midday",
-  "clarity": 0.21,
+  "angle": 286.4,
+  "phase": "Contraction",
+  "hour": "Night",
+  "clarity": 0.1,
   "word": "mixed",
   "strong": [
    "Cybersecurity",
    "Communication",
-   "Energy"
+   "Staples"
   ],
   "weak": [
-   "Semiconductors"
+   "Semiconductors",
+   "Tech",
+   "Gold miners"
   ],
-  "moved": 0.0,
-  "movedTxt": "back 0\u00b0"
+  "moved": 144.1,
+  "movedTxt": "forward 144\u00b0, now Night"
  },
  "watch": {
-  "asOf": "2026-12-10T22:47:33+00:00",
+  "asOf": "2026-12-11T13:15:27+00:00",
   "line": "2 of 13 names up last session. Biggest move: SLV -7.6%.",
   "rows": [
    {
@@ -200,109 +202,109 @@
   ]
  },
  "metals": {
-  "asOf": "2026-12-10T22:47:33+00:00",
-  "line": "Gold $3,828, +8.7% over 20 days, below both its 50- and 200-day averages.",
+  "asOf": "2026-12-11T13:15:27+00:00",
+  "line": "Gold $3,678, +4.0% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
     "name": "Gold",
     "src": "XAU/USD",
-    "price": 3827.56,
-    "chg1": 1.02,
-    "chg20": 8.72,
+    "price": 3678.17,
+    "chg1": -0.54,
+    "chg20": 4.01,
     "trend": "below both"
    },
    {
     "name": "Silver",
     "src": "SI=F",
-    "price": 46.82,
-    "chg1": 4.22,
-    "chg20": -8.38,
+    "price": 43.15,
+    "chg1": -5.1,
+    "chg20": -16.83,
     "trend": "below both"
    },
    {
     "name": "Platinum",
     "src": "PL=F",
-    "price": 1366.1,
-    "chg1": 2.76,
-    "chg20": -11.23,
+    "price": 1286.0,
+    "chg1": -5.13,
+    "chg20": -16.44,
     "trend": "below both"
    },
    {
     "name": "Palladium",
     "src": "PA=F",
-    "price": 940.5,
-    "chg1": 1.8,
-    "chg20": -7.64,
+    "price": 895.0,
+    "chg1": -3.09,
+    "chg20": -14.25,
     "trend": "below both"
    }
   ]
  },
  "risk": {
-  "asOf": "2026-12-10T22:47:33+00:00",
-  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.49%, Owl B -0.38%, Conservative +1.01%, Moderate +1.80%, Aggressive +2.26%",
+  "asOf": "2026-12-11T13:15:27+00:00",
+  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -3.38%, Owl B -3.13%, Conservative -0.03%, Moderate +0.04%, Aggressive -0.06%",
   "rows": [
    {
     "id": "spy",
     "name": "SPY buy and hold (benchmark)",
-    "nav": 99510,
-    "ret": -0.49,
-    "dd": -1.95,
+    "nav": 96622,
+    "ret": -3.38,
+    "dd": -4.79,
     "guard": false
    },
    {
     "id": "B",
     "name": "Owl B: default client plan",
-    "nav": 99616,
-    "ret": -0.38,
-    "dd": -1.65,
+    "nav": 96867,
+    "ret": -3.13,
+    "dd": -4.36,
     "guard": false
    },
    {
     "id": "t6",
     "name": "Conservative",
-    "nav": 101006,
-    "ret": 1.01,
-    "dd": 0.0,
+    "nav": 99965,
+    "ret": -0.03,
+    "dd": -1.03,
     "guard": false
    },
    {
     "id": "t4",
     "name": "Moderate",
-    "nav": 101804,
-    "ret": 1.8,
-    "dd": -0.35,
+    "nav": 100040,
+    "ret": 0.04,
+    "dd": -2.08,
     "guard": false
    },
    {
     "id": "t2",
     "name": "Aggressive",
-    "nav": 102261,
-    "ret": 2.26,
-    "dd": -1.16,
+    "nav": 99944,
+    "ret": -0.06,
+    "dd": -3.4,
     "guard": false
    }
   ],
   "warn": []
  },
  "site": {
-  "asOf": "2026-12-10T22:47:33+00:00",
+  "asOf": "2026-12-11T13:15:27+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 119,
+    "ms": 325,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 53,
+    "ms": 190,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 60,
+    "ms": 96,
     "note": "loads"
    }
   ],
@@ -310,7 +312,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-12-10T22:47:33+00:00",
+  "asOf": "2026-12-11T13:15:27+00:00",
   "ok": false,
   "checks": [
    {
@@ -342,7 +344,7 @@
   "line": "Data issues: robot warnings."
  },
  "eng": {
-  "asOf": "2026-12-10T22:47:33+00:00",
+  "asOf": "2026-12-11T13:15:27+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
@@ -353,16 +355,16 @@
   "line": "No requests waiting. Last shipped: 5.1.20 Results + Reports on the Record tab; robot data mode; scalp one-contract rule."
  },
  "cos": {
-  "asOf": "2026-12-10T22:47:33+00:00",
-  "slot": "pm",
-  "headline": "After the close, CEO. 2 thing(s) need your eyes.",
+  "asOf": "2026-12-11T13:15:27+00:00",
+  "slot": "am",
+  "headline": "Good morning, CEO. 2 thing(s) need your eyes.",
   "lines": [
-   "Clock: Midday (expansion), mixed signals, moved back 0\u00b0 since last report.",
-   "Strongest: Cybersecurity, Communication, Energy. Weakest: Semiconductors.",
-   "Robots: 8 of 9 on schedule. Late: Sage (314h old (limit 192h))",
+   "Clock: Night (contraction), mixed signals, moved forward 144\u00b0, now Night since last report.",
+   "Strongest: Cybersecurity, Communication, Staples. Weakest: Semiconductors, Tech, Gold miners.",
+   "Robots: 8 of 9 on schedule. Late: Sage (328h old (limit 192h))",
    "2 of 13 names up last session. Biggest move: SLV -7.6%.",
-   "Gold $3,828, +8.7% over 20 days, below both its 50- and 200-day averages.",
-   "Since 2026-11-27: SPY buy and hold (benchmark) -0.49%, Owl B -0.38%, Conservative +1.01%, Moderate +1.80%, Aggressive +2.26%",
+   "Gold $3,678, +4.0% over 20 days, below both its 50- and 200-day averages.",
+   "Since 2026-11-27: SPY buy and hold (benchmark) -3.38%, Owl B -3.13%, Conservative -0.03%, Moderate +0.04%, Aggressive -0.06%",
    "Website is up, data files load.",
    "Data issues: robot warnings.",
    "No requests waiting. Last shipped: 5.1.20 Results + Reports on the Record tab; robot data mode; scalp one-contract rule."
