@@ -3,11 +3,72 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 9267.0,
- "value": 9267.0,
+ "cash": 8835.0,
+ "value": 9260.0,
  "high": 10094.0,
- "asOf": "2026-12-11T17:41:33+00:00",
- "open": [],
+ "asOf": "2026-12-11T17:56:34+00:00",
+ "open": [
+  {
+   "id": "D011",
+   "mode": "data",
+   "failed": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "ELEVATED: no midday entries"
+   ],
+   "opened": "2026-12-11 11:56 CT",
+   "opened_t": "11:56",
+   "opened_slot": "11:56",
+   "security": "CRWD 12/14 232.5P (3DTE)",
+   "underlying": "CRWD",
+   "kind": "P",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "strike": 232.5,
+   "expiration": "2026-12-14",
+   "iv": 0.745,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 4.32,
+   "cost": 432.0,
+   "peak": 4.32,
+   "floor": null,
+   "tp": 6.48,
+   "stop": -20.0,
+   "scaled": false,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 234.97,
+    "distancePct": 0.07
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "failed": [
+     6,
+     7
+    ]
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.37,
+    "vix9d": 23.88,
+    "vix1d": 20.81,
+    "curve": "front end inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "VWAP rejection retest at VWAP (lost, retested) 234.97 (0.07% away), below VWAP 234.97, volume 0.5x",
+    "invalidation": "CRWD closes two 5-min bars in a row above 234.97",
+    "ceo_thesis": "supports"
+   },
+   "est": true
+  }
+ ],
  "closed": [
   {
    "id": "D002",
@@ -481,9 +542,9 @@
    "pnl": -733.0,
    "big_win": 117.0,
    "fires": 0,
-   "checks": 60,
+   "checks": 65,
    "stale": 0,
-   "data_entries": 9
+   "data_entries": 10
   }
  },
  "stats": {
@@ -570,5 +631,5 @@
    }
   }
  },
- "gate": "outside the entry windows"
+ "gate": null
 }
