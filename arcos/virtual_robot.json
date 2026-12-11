@@ -3,73 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 9076.0,
- "value": 9304.0,
+ "cash": 9267.0,
+ "value": 9267.0,
  "high": 10094.0,
- "asOf": "2026-12-11T17:26:33+00:00",
- "open": [
-  {
-   "id": "D010",
-   "mode": "data",
-   "failed": [
-    "volume 1.0x (< 1.2x)",
-    "eye rule 4 trap (Sal objection)",
-    "eye rule 1: one-day bounce",
-    "ELEVATED: no midday entries"
-   ],
-   "opened": "2026-12-11 11:26 CT",
-   "opened_t": "11:26",
-   "opened_slot": "11:26",
-   "security": "AAPL 12/14 340P (3DTE)",
-   "underlying": "AAPL",
-   "kind": "P",
-   "side": "put",
-   "setup": "VWAP rejection retest",
-   "strike": 340.0,
-   "expiration": "2026-12-14",
-   "iv": 0.235,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 2.35,
-   "cost": 235.0,
-   "peak": 2.35,
-   "floor": null,
-   "tp": 3.53,
-   "stop": -20.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (lost, retested)",
-    "price": 340.41,
-    "distancePct": 0.0
-   },
-   "eyes": {
-    "passed": [
-     2,
-     5
-    ],
-    "failed": [
-     1,
-     4,
-     6,
-     7
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 23.49,
-    "vix9d": 24.23,
-    "vix1d": 20.27,
-    "curve": "front end inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "VWAP rejection retest at VWAP (lost, retested) 340.41 (0.00% away), below VWAP 340.41, volume 1.0x",
-    "invalidation": "AAPL closes two 5-min bars in a row above 340.41",
-    "ceo_thesis": "supports"
-   },
-   "est": true
-  }
- ],
+ "asOf": "2026-12-11T17:41:33+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -453,6 +391,46 @@
     "exit_score": 3,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D010",
+   "security": "AAPL 12/14 340P (3DTE)",
+   "underlying": "AAPL",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "qty": 1,
+   "entry": 2.35,
+   "exit": 1.91,
+   "exit_reason": "Thesis invalidated: two 5-min closes above 340.41",
+   "opened": "2026-12-11 11:26 CT",
+   "closed": "2026-12-11 11:41 CT",
+   "pnl": -44.0,
+   "pnl_pct": -18.7,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.49,
+    "vix9d": 24.23,
+    "vix1d": 20.27,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 340.41,
+    "distancePct": 0.0
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -498,30 +476,30 @@
   },
   "2026-12-11": {
    "entries": 1,
-   "trades": 10,
+   "trades": 11,
    "wins": 3,
-   "pnl": -689.0,
+   "pnl": -733.0,
    "big_win": 117.0,
    "fires": 0,
-   "checks": 55,
+   "checks": 60,
    "stale": 0,
    "data_entries": 9
   }
  },
  "stats": {
-  "trades": 10,
+  "trades": 11,
   "wins": 3,
-  "losses": 7,
-  "win_rate": 30.0,
-  "pnl": -689.0,
-  "pnl_pct": -6.89,
+  "losses": 8,
+  "win_rate": 27.3,
+  "pnl": -733.0,
+  "pnl_pct": -7.33,
   "avg_win_pct": 35.3,
-  "avg_loss_pct": -21.6,
+  "avg_loss_pct": -21.2,
   "by_mode": {
    "data": {
-    "trades": 9,
+    "trades": 10,
     "wins": 3,
-    "pnl": -100.0
+    "pnl": -144.0
    },
    "strict": {
     "trades": 1,
@@ -536,9 +514,9 @@
     "pnl": -87.0
    },
    "eye rule 4 trap": {
-    "trades": 7,
+    "trades": 8,
     "wins": 1,
-    "pnl": -226.0
+    "pnl": -270.0
    },
    "no 3-bar momentum": {
     "trades": 1,
@@ -576,11 +554,21 @@
     "pnl": 126.0
    },
    "ELEVATED": {
-    "trades": 2,
+    "trades": 3,
     "wins": 2,
-    "pnl": 126.0
+    "pnl": 82.0
+   },
+   "volume 1.0x": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -44.0
+   },
+   "eye rule 1": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -44.0
    }
   }
  },
- "gate": null
+ "gate": "outside the entry windows"
 }
