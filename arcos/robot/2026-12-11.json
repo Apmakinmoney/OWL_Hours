@@ -1536,6 +1536,22 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "10:50",
+   "sym": "CVX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 199.61,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 199.58
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
   }
  ],
  "messages": [
@@ -1551,45 +1567,48 @@
   "ROBOT PAPER exit: SOLD 19 DIS 12/14 135C (3DTE) @ 0.34 (-47.7%, $-589) · Thesis invalidated: two 5-min closes below 133.25 · est. fill",
   "ROBOT DATA trade: BOUGHT 1 AAPL 12/14 340C (3DTE) @ 2.84 (est) · VWAP reclaim retest · failed: eye rule 4 trap (Sal objection); eye rule 2: not beating SPY",
   "ROBOT PAPER exit: SOLD 1 QQQ 12/14 643C (3DTE) @ 6.58 (+49.9%, $+219) · TP +50% · est. fill",
-  "ROBOT DATA trade: BOUGHT 1 UNH 12/14 345C (3DTE) @ 4.73 (est) · VWAP reclaim retest · failed: volume 0.5x (< 1.2x); eye rule 4 trap (Sal objection); eye rule 2: not beating SPY"
+  "ROBOT DATA trade: BOUGHT 1 UNH 12/14 345C (3DTE) @ 4.73 (est) · VWAP reclaim retest · failed: volume 0.5x (< 1.2x); eye rule 4 trap (Sal objection); eye rule 2: not beating SPY",
+  "ROBOT PAPER exit: SOLD 1 AMZN 12/18 255C (7DTE) @ 4.79 (-3.0%, $-15) · Breakeven floor · est. fill",
+  "ROBOT PAPER exit: SOLD 1 AAPL 12/14 340C (3DTE) @ 2.65 (-6.7%, $-19) · Thesis invalidated: two 5-min closes below 340.19 · est. fill",
+  "ROBOT DATA trade: BOUGHT 3 CVX 12/14 200C (3DTE) @ 1.34 (est) · VWAP reclaim retest · failed: eye rule 4 trap (Sal objection); eye rule 2: not beating SPY"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 19.25,
+   "price": 19.2,
    "prev": 27.1,
-   "pct": -28.97
+   "pct": -29.15
   },
   "VIX9D": {
-   "price": 24.9,
+   "price": 24.01,
    "prev": 28.34,
-   "pct": -12.14
+   "pct": -15.28
   },
   "VIX": {
-   "price": 24.07,
+   "price": 23.29,
    "prev": 26.23,
-   "pct": -8.23
+   "pct": -11.21
   },
   "VIX3M": {
-   "price": 24.58,
+   "price": 24.03,
    "prev": 25.83,
-   "pct": -4.84
+   "pct": -6.97
   },
   "VIX6M": {
-   "price": 24.94,
+   "price": 24.61,
    "prev": 25.84,
-   "pct": -3.48
+   "pct": -4.76
   }
  },
  "day": {
   "entries": 1,
-  "trades": 4,
+  "trades": 6,
   "wins": 1,
-  "pnl": -609.0,
+  "pnl": -643.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 36,
+  "checks": 43,
   "stale": 0,
-  "data_entries": 6
+  "data_entries": 7
  }
 }

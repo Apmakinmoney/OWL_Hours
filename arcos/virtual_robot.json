@@ -3,135 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8140.0,
- "value": 9451.0,
+ "cash": 8482.0,
+ "value": 9331.0,
  "high": 10094.0,
- "asOf": "2026-12-11T16:29:33+00:00",
+ "asOf": "2026-12-11T16:50:33+00:00",
  "open": [
-  {
-   "id": "D003",
-   "mode": "data",
-   "failed": [
-    "volume 1.1x (< 1.2x)",
-    "eye rule 4 trap (Sal objection)"
-   ],
-   "opened": "2026-12-11 09:26 CT",
-   "opened_t": "09:26",
-   "opened_slot": "09:26",
-   "security": "AMZN 12/18 255C (7DTE)",
-   "underlying": "AMZN",
-   "kind": "C",
-   "side": "call",
-   "setup": "VWAP reclaim retest",
-   "strike": 255.0,
-   "expiration": "2026-12-18",
-   "iv": 0.368,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 4.94,
-   "cost": 494.0,
-   "peak": 6.13,
-   "floor": 0.0,
-   "tp": 7.41,
-   "stop": -50.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (reclaimed, retested)",
-    "price": 252.03,
-    "distancePct": 0.47
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     5,
-     7
-    ],
-    "failed": [
-     4,
-     6
-    ]
-   },
-   "vol": {
-    "regime": "STRESS",
-    "vix": 25.68,
-    "vix9d": 26.92,
-    "vix1d": 20.0,
-    "curve": "inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 252.03 (0.47% away), above VWAP 252.03, volume 1.1x",
-    "invalidation": "AMZN closes two 5-min bars in a row below 252.03",
-    "ceo_thesis": "against"
-   },
-   "est": true,
-   "seen": "10:29",
-   "mark": 5.72,
-   "pct": 15.8
-  },
-  {
-   "id": "D006",
-   "mode": "data",
-   "failed": [
-    "eye rule 4 trap (Sal objection)",
-    "eye rule 2: not beating SPY"
-   ],
-   "opened": "2026-12-11 10:14 CT",
-   "opened_t": "10:14",
-   "opened_slot": "10:14",
-   "security": "AAPL 12/14 340C (3DTE)",
-   "underlying": "AAPL",
-   "kind": "C",
-   "side": "call",
-   "setup": "VWAP reclaim retest",
-   "strike": 340.0,
-   "expiration": "2026-12-14",
-   "iv": 0.239,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 2.84,
-   "cost": 284.0,
-   "peak": 3.31,
-   "floor": null,
-   "tp": 4.26,
-   "stop": -50.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (reclaimed, retested)",
-    "price": 340.19,
-    "distancePct": 0.0
-   },
-   "eyes": {
-    "passed": [
-     1,
-     5,
-     7
-    ],
-    "failed": [
-     2,
-     4,
-     6
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 23.91,
-    "vix9d": 24.54,
-    "vix1d": 18.88,
-    "curve": "front end inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 340.19 (0.00% away), above VWAP 340.19, volume 1.2x",
-    "invalidation": "AAPL closes two 5-min bars in a row below 340.19",
-    "ceo_thesis": "against"
-   },
-   "est": true,
-   "seen": "10:29",
-   "mark": 3.03,
-   "pct": 6.7
-  },
   {
    "id": "D007",
    "mode": "data",
@@ -155,7 +31,7 @@
    "qty_open": 1,
    "entry": 4.73,
    "cost": 473.0,
-   "peak": 4.73,
+   "peak": 4.98,
    "floor": null,
    "tp": 7.1,
    "stop": -50.0,
@@ -188,6 +64,68 @@
    "thesis": {
     "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 343.33 (0.13% away), above VWAP 343.33, volume 0.5x",
     "invalidation": "UNH closes two 5-min bars in a row below 343.33",
+    "ceo_thesis": "against"
+   },
+   "est": true,
+   "seen": "10:50",
+   "mark": 4.62,
+   "pct": -2.2
+  },
+  {
+   "id": "D008",
+   "mode": "data",
+   "failed": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ],
+   "opened": "2026-12-11 10:50 CT",
+   "opened_t": "10:50",
+   "opened_slot": "10:50",
+   "security": "CVX 12/14 200C (3DTE)",
+   "underlying": "CVX",
+   "kind": "C",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "strike": 200.0,
+   "expiration": "2026-12-14",
+   "iv": 0.233,
+   "qty": 3,
+   "qty_open": 3,
+   "entry": 1.34,
+   "cost": 402.0,
+   "peak": 1.34,
+   "floor": null,
+   "tp": 2.01,
+   "stop": -50.0,
+   "scaled": false,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 199.58,
+    "distancePct": 0.02
+   },
+   "eyes": {
+    "passed": [
+     1,
+     5,
+     6,
+     7
+    ],
+    "failed": [
+     2,
+     4
+    ]
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.29,
+    "vix9d": 24.01,
+    "vix1d": 19.2,
+    "curve": "front end inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 199.58 (0.02% away), above VWAP 199.58, volume 2.7x",
+    "invalidation": "CVX closes two 5-min bars in a row below 199.58",
     "ceo_thesis": "against"
    },
    "est": true
@@ -343,6 +281,82 @@
     "exit_score": 4,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D003",
+   "security": "AMZN 12/18 255C (7DTE)",
+   "underlying": "AMZN",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "qty": 1,
+   "entry": 4.94,
+   "exit": 4.79,
+   "exit_reason": "Breakeven floor",
+   "opened": "2026-12-11 09:26 CT",
+   "closed": "2026-12-11 10:50 CT",
+   "pnl": -15.0,
+   "pnl_pct": -3.0,
+   "vol": {
+    "regime": "STRESS",
+    "vix": 25.68,
+    "vix9d": 26.92,
+    "vix1d": 20.0,
+    "curve": "inverted"
+   },
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 252.03,
+    "distancePct": 0.47
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ],
+   "review": {
+    "entry_score": 3,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
+  },
+  {
+   "id": "D006",
+   "security": "AAPL 12/14 340C (3DTE)",
+   "underlying": "AAPL",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "qty": 1,
+   "entry": 2.84,
+   "exit": 2.65,
+   "exit_reason": "Thesis invalidated: two 5-min closes below 340.19",
+   "opened": "2026-12-11 10:14 CT",
+   "closed": "2026-12-11 10:50 CT",
+   "pnl": -19.0,
+   "pnl_pct": -6.7,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.91,
+    "vix9d": 24.54,
+    "vix1d": 18.88,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 340.19,
+    "distancePct": 0.0
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -388,30 +402,30 @@
   },
   "2026-12-11": {
    "entries": 1,
-   "trades": 4,
+   "trades": 6,
    "wins": 1,
-   "pnl": -609.0,
+   "pnl": -643.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 36,
+   "checks": 43,
    "stale": 0,
-   "data_entries": 6
+   "data_entries": 7
   }
  },
  "stats": {
-  "trades": 4,
+  "trades": 6,
   "wins": 1,
-  "losses": 3,
-  "win_rate": 25.0,
-  "pnl": -609.0,
-  "pnl_pct": -6.09,
+  "losses": 5,
+  "win_rate": 16.7,
+  "pnl": -643.0,
+  "pnl_pct": -6.43,
   "avg_win_pct": 49.9,
-  "avg_loss_pct": -33.9,
+  "avg_loss_pct": -22.3,
   "by_mode": {
    "data": {
-    "trades": 3,
+    "trades": 5,
     "wins": 1,
-    "pnl": -20.0
+    "pnl": -54.0
    },
    "strict": {
     "trades": 1,
@@ -426,9 +440,9 @@
     "pnl": -87.0
    },
    "eye rule 4 trap": {
-    "trades": 3,
+    "trades": 5,
     "wins": 1,
-    "pnl": -20.0
+    "pnl": -54.0
    },
    "no 3-bar momentum": {
     "trades": 1,
@@ -444,6 +458,16 @@
     "trades": 1,
     "wins": 1,
     "pnl": 219.0
+   },
+   "volume 1.1x": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -15.0
+   },
+   "eye rule 2": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -19.0
    }
   }
  },
