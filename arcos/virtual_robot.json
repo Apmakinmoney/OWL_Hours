@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8613.0,
- "value": 9439.0,
+ "cash": 8140.0,
+ "value": 9451.0,
  "high": 10094.0,
- "asOf": "2026-12-11T16:20:34+00:00",
+ "asOf": "2026-12-11T16:29:33+00:00",
  "open": [
   {
    "id": "D003",
@@ -66,9 +66,9 @@
     "ceo_thesis": "against"
    },
    "est": true,
-   "seen": "10:20",
-   "mark": 5.48,
-   "pct": 10.8
+   "seen": "10:29",
+   "mark": 5.72,
+   "pct": 15.8
   },
   {
    "id": "D006",
@@ -92,7 +92,7 @@
    "qty_open": 1,
    "entry": 2.84,
    "cost": 284.0,
-   "peak": 3.0,
+   "peak": 3.31,
    "floor": null,
    "tp": 4.26,
    "stop": -50.0,
@@ -128,9 +128,69 @@
     "ceo_thesis": "against"
    },
    "est": true,
-   "seen": "10:20",
-   "mark": 2.95,
-   "pct": 3.7
+   "seen": "10:29",
+   "mark": 3.03,
+   "pct": 6.7
+  },
+  {
+   "id": "D007",
+   "mode": "data",
+   "failed": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ],
+   "opened": "2026-12-11 10:29 CT",
+   "opened_t": "10:29",
+   "opened_slot": "10:29",
+   "security": "UNH 12/14 345C (3DTE)",
+   "underlying": "UNH",
+   "kind": "C",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "strike": 345.0,
+   "expiration": "2026-12-14",
+   "iv": 0.464,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 4.73,
+   "cost": 473.0,
+   "peak": 4.73,
+   "floor": null,
+   "tp": 7.1,
+   "stop": -50.0,
+   "scaled": false,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 343.33,
+    "distancePct": 0.13
+   },
+   "eyes": {
+    "passed": [
+     1,
+     5,
+     7
+    ],
+    "failed": [
+     2,
+     4,
+     6
+    ]
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 24.07,
+    "vix9d": 24.9,
+    "vix1d": 19.25,
+    "curve": "front end inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 343.33 (0.13% away), above VWAP 343.33, volume 0.5x",
+    "invalidation": "UNH closes two 5-min bars in a row below 343.33",
+    "ceo_thesis": "against"
+   },
+   "est": true
   }
  ],
  "closed": [
@@ -333,9 +393,9 @@
    "pnl": -609.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 33,
+   "checks": 36,
    "stale": 0,
-   "data_entries": 5
+   "data_entries": 6
   }
  },
  "stats": {

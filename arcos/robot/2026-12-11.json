@@ -1448,6 +1448,94 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "10:29",
+   "sym": "ADBE",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 204.7,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 204.25
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "COIN",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 98.89,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 98.93
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "COIN",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 98.89,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 98.9
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "UNH",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 343.77,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 343.33
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "BA",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 160.67,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 160.58
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -1462,7 +1550,8 @@
   "ROBOT PAPER exit: SOLD 8 SMCI 12/14 21.5P (3DTE) @ 0.40 (-32.2%, $-152) · Thesis invalidated: two 5-min closes above 21.75 · est. fill",
   "ROBOT PAPER exit: SOLD 19 DIS 12/14 135C (3DTE) @ 0.34 (-47.7%, $-589) · Thesis invalidated: two 5-min closes below 133.25 · est. fill",
   "ROBOT DATA trade: BOUGHT 1 AAPL 12/14 340C (3DTE) @ 2.84 (est) · VWAP reclaim retest · failed: eye rule 4 trap (Sal objection); eye rule 2: not beating SPY",
-  "ROBOT PAPER exit: SOLD 1 QQQ 12/14 643C (3DTE) @ 6.58 (+49.9%, $+219) · TP +50% · est. fill"
+  "ROBOT PAPER exit: SOLD 1 QQQ 12/14 643C (3DTE) @ 6.58 (+49.9%, $+219) · TP +50% · est. fill",
+  "ROBOT DATA trade: BOUGHT 1 UNH 12/14 345C (3DTE) @ 4.73 (est) · VWAP reclaim retest · failed: volume 0.5x (< 1.2x); eye rule 4 trap (Sal objection); eye rule 2: not beating SPY"
  ],
  "regime": "ELEVATED",
  "vol": {
@@ -1499,8 +1588,8 @@
   "pnl": -609.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 33,
+  "checks": 36,
   "stale": 0,
-  "data_entries": 5
+  "data_entries": 6
  }
 }
