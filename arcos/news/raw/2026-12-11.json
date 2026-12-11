@@ -5763,7 +5763,488 @@
    "tickers": [],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "CNBC",
+   "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "pub": "Fri, 11 Dec 2026 22:29:18 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "CNBC",
+   "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "pub": "Fri, 11 Dec 2026 21:43:24 GMT",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "CNBC",
+   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
+   "pub": "Fri, 11 Dec 2026 22:25:40 GMT",
+   "tickers": [],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "CNBC",
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+   "pub": "Fri, 11 Dec 2026 12:59:15 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:25:17 +0000",
+   "tickers": [
+    "QQQ",
+    "AVGO"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+   "url": "https://www.fool.com/investing/2026/12/11/could-nvidia-stock-fall-below-usd100-before-the-end-of-2026/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:20:02 +0000",
+   "tickers": [
+    "SPY",
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Why Tesla Bears Were Right Before The Drop",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-tesla-bears-were-drop-221044166.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:10:44 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-spacex-stock-jumps-4-as-tesla-merger-talks-end-and-launch-ambitions-accelerate/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:03:15 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "2 Outstanding Dividend Stocks to Load Up On",
+   "url": "https://www.fool.com/investing/2026/12/11/2-outstanding-dividend-stocks-to-load-up-on/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:58:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Johnson Outdoors Inc. Q4 2026 Earnings Call Summary",
+   "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-johnson-outdoors-inc-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:45:05 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+   "url": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:35:39 +0000",
+   "tickers": [
+    "META",
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Tesla Stock Just Lost Its Upside. Can Robotaxis Fill the Gap?",
+   "url": "https://www.fool.com/investing/2026/12/11/tesla-stock-just-lost-its-upside-can-robotaxis-fill-the-gap/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:35:01 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Update: Equity Indexes Mixed Amid Gains in Technology, Communication Services",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equity-indexes-mixed-amid-gains-212145329.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:21:45 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Meta Unveils AI That Decodes Brain Scans. Is This Neuroscience’s ChatGPT Moment?",
+   "url": "https://finance.yahoo.com/m/739168eb-6032-3ee6-ac6a-2e69ccdf9ecc/meta-unveils-ai-that-decodes.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:16:00 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Stock Market Today, Dec. 11: Netflix Rises After Winning World Cup Streaming Rights",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-netflix-rises-after-winning-world-cup-streaming-rights/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:26:22 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
+   "url": "https://www.fool.com/investing/2026/12/11/nike-is-the-dow-s-biggest-loser-of-2026-is-it-a-buy-before-2027/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:58:01 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+   "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:51:14 +0000",
+   "tickers": [
+    "META",
+    "ORCL",
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Wall Street stocks stage partial rebound after AI-led rout",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:38:20 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
+   "url": "https://finance.yahoo.com/m/19a59a98-90db-32f2-88e4-f5f134dce21a/the-ai-race-needs-cash%2C-and.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:38:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
+   "url": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:17:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "CoreWeave Sinks 7% as Wells Fargo Warns Neocloud Credit Risk Is Causing “Project Delays”",
+   "url": "https://www.tikr.com/blog/coreweave-sinks-7-as-wells-fargo-warns-neocloud-credit-risk-is-causing-project-delays?ref=yahoofinance&tlnk=yf-261211-qq357575&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:15:54 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
+   "url": "https://finance.yahoo.com/video/us-shouldnt-have-to-choose-between-ai-safety--competition-fmr-assistant-ag-212555152.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:25:55 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
+   "url": "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:22:37 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Marvell Technology (MRVL) Tests Its AI Story On A Valuation That Still Looks Cheap",
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-tests-ai-211357128.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:13:57 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+   "url": "https://finance.yahoo.com/technology/articles/qualcomm-qcom-facing-headwinds-bigger-211200054.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:12:00 +0000",
+   "tickers": [
+    "QCOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Netflix’s World Cup Deal Is an Expensive Way to Fix Its Engagement Problem",
+   "url": "https://finance.yahoo.com/m/ac8887aa-c068-3ba7-a3c0-9625149f9d82/netflix%E2%80%99s-world-cup-deal-is.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 20:33:00 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Barclays’ $288 Target Says Sandisk’s Selloff Went Too Far",
+   "url": "https://www.tikr.com/blog/barclays-288-target-says-sandisks-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261211-pxmc7j9f&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:10:14 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "“Absurd” That Goldman Sachs Was Trading Like an AI Stock. But Weirdly, It Actually Should.",
+   "url": "https://www.tikr.com/blog/absurd-that-goldman-sachs-was-trading-like-an-ai-stock-but-weirdly-it-actually-should?ref=yahoofinance&tlnk=yf-261211-r3xjjgmj&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:08:51 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Cyber security stocks soar as AI fears mount",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cyber-security-stocks-soar-ai-210006306.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:00:06 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Caterpillar Has Lost Half Its Value Since June. JPMorgan Cut Its Target, but Still Sees $880",
+   "url": "https://www.tikr.com/blog/caterpillar-has-lost-half-its-value-since-june-jpmorgan-cut-its-target-but-still-sees-880?ref=yahoofinance&tlnk=yf-261211-2qc45hwx&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 20:53:26 +0000",
+   "tickers": [
+    "JPM",
+    "CAT"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Outlook 2027: 5 Stocks to Watch Next Year",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/outlook-2027-5-stocks-watch-195600281.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 19:56:00 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Week’s Best: Robinhood Debuts New Service for Wealthy Investors",
+   "url": "https://finance.yahoo.com/m/3d68c410-76a8-34c3-9aa9-d442c9dd4afc/week%E2%80%99s-best%3A-robinhood-debuts.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 20:48:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "AI models keep getting smarter, but 'customers don't really care'",
+   "url": "https://finance.yahoo.com/video/ai-models-keep-getting-smarter-but-customers-dont-really-care-220025081.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:00:25 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Walmart (WMT) Just Gave Investors Something To Think About",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-just-gave-investors-221025965.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:10:25 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Missed The Pop But Dodged The Chop On Eli Lilly",
+   "url": "https://finance.yahoo.com/m/28bade97-58c0-3cef-b26b-9330d555d0c5/missed-the-pop-but-dodged-the.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:02:47 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Eli Lilly and Company Wins FDA Approval for Foundayo Pill to Treat Type 2 Diabetes",
+   "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-company-wins-fda-213348707.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:33:48 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Costco Turned $1,000 Into $6,943 in 10 Years, 2.1x What the S&P 500 Did",
+   "url": "https://www.tikr.com/blog/costco-turned-1000-into-7256-in-10-years-2-2x-what-the-sp-500-did?ref=yahoofinance&tlnk=yf-261211-h7f79cr7&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 20:37:13 +0000",
+   "tickers": [
+    "SPY",
+    "COST"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Costco recoups $489M in tariff refunds with inflows to ebb, CFO says",
+   "url": "https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 20:18:31 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "LeBron James Took a 93% Pay Cut at 41. The Lifetime Nike Deal He Signed 11 Years Ago Still Pays Him, and Nike’s Stock Has Lost About Half Its Value Since",
+   "url": "https://247wallst.com/investing/2026/12/11/lebron-james-took-a-93-pay-cut-at-41-the-lifetime-nike-deal-he-signed-11-years-ago-still-pays-him-and-nikes-stock-has-lost-about-half-its-value-since/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 22:23:00 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+   "url": "https://finance.yahoo.com/video/tesla-merger-deal-made-no-211038342.html?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:10:38 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now",
+   "url": "https://www.fool.com/investing/2026/12/11/spacex-vs-anthropic-heres-where-id-put-1000-right-now/?.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:05:01 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "16:36",
+   "source": "Yahoo",
+   "title": "Anthropic's $2.3 Billion Gift to US Kids Differs From SpaceX's in One Costly Way",
+   "url": "https://beincrypto.com/anthropic-spacex-gift-us-kids-cost/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "pub": "Fri, 11 Dec 2026 21:00:00 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
   }
  ],
- "asOf": "2026-12-11T21:04:33+00:00"
+ "asOf": "2026-12-11T22:37:00+00:00"
 }
