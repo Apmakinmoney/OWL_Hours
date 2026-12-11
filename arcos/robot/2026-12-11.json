@@ -1569,6 +1569,24 @@
     "volume 0.4x (< 1.2x)",
     "eye rule 4 trap (Sal objection)"
    ]
+  },
+  {
+   "t": "11:05",
+   "sym": "NFLX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 60.4,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 60.31
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.2x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1588,7 +1606,9 @@
   "ROBOT PAPER exit: SOLD 1 AMZN 12/18 255C (7DTE) @ 4.79 (-3.0%, $-15) · Breakeven floor · est. fill",
   "ROBOT PAPER exit: SOLD 1 AAPL 12/14 340C (3DTE) @ 2.65 (-6.7%, $-19) · Thesis invalidated: two 5-min closes below 340.19 · est. fill",
   "ROBOT DATA trade: BOUGHT 3 CVX 12/14 200C (3DTE) @ 1.34 (est) · VWAP reclaim retest · failed: eye rule 4 trap (Sal objection); eye rule 2: not beating SPY",
-  "ROBOT PAPER exit: SOLD 1 UNH 12/14 345C (3DTE) @ 3.88 (-18.0%, $-85) · Thesis invalidated: two 5-min closes below 343.33 · est. fill"
+  "ROBOT PAPER exit: SOLD 1 UNH 12/14 345C (3DTE) @ 3.88 (-18.0%, $-85) · Thesis invalidated: two 5-min closes below 343.33 · est. fill",
+  "ROBOT PAPER exit: SOLD 3 CVX 12/14 200C (3DTE) @ 1.05 (-21.6%, $-87) · Thesis invalidated: two 5-min closes below 199.58 · est. fill",
+  "ROBOT DATA trade: BOUGHT 18 NFLX 12/14 61C (3DTE) @ 0.25 (est) · VWAP reclaim retest · failed: volume 0.2x (< 1.2x); eye rule 6 grind (Sal objection); eye rule 2: not beating SPY; ELEVATED: no midday entries"
  ],
  "regime": "ELEVATED",
  "vol": {
@@ -1620,13 +1640,13 @@
  },
  "day": {
   "entries": 1,
-  "trades": 7,
+  "trades": 8,
   "wins": 1,
-  "pnl": -728.0,
+  "pnl": -815.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 46,
+  "checks": 48,
   "stale": 0,
-  "data_entries": 7
+  "data_entries": 8
  }
 }

@@ -3,72 +3,71 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8870.0,
- "value": 9245.0,
+ "cash": 8735.0,
+ "value": 9077.0,
  "high": 10094.0,
- "asOf": "2026-12-11T16:59:33+00:00",
+ "asOf": "2026-12-11T17:05:33+00:00",
  "open": [
   {
-   "id": "D008",
+   "id": "D009",
    "mode": "data",
    "failed": [
-    "eye rule 4 trap (Sal objection)",
-    "eye rule 2: not beating SPY"
+    "volume 0.2x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "ELEVATED: no midday entries"
    ],
-   "opened": "2026-12-11 10:50 CT",
-   "opened_t": "10:50",
-   "opened_slot": "10:50",
-   "security": "CVX 12/14 200C (3DTE)",
-   "underlying": "CVX",
+   "opened": "2026-12-11 11:05 CT",
+   "opened_t": "11:05",
+   "opened_slot": "11:05",
+   "security": "NFLX 12/14 61C (3DTE)",
+   "underlying": "NFLX",
    "kind": "C",
    "side": "call",
    "setup": "VWAP reclaim retest",
-   "strike": 200.0,
+   "strike": 61.0,
    "expiration": "2026-12-14",
-   "iv": 0.233,
-   "qty": 3,
-   "qty_open": 3,
-   "entry": 1.34,
-   "cost": 402.0,
-   "peak": 1.34,
+   "iv": 0.243,
+   "qty": 18,
+   "qty_open": 18,
+   "entry": 0.25,
+   "cost": 450.0,
+   "peak": 0.25,
    "floor": null,
-   "tp": 2.01,
+   "tp": 0.38,
    "stop": -50.0,
    "scaled": false,
    "level": {
     "kind": "VWAP (reclaimed, retested)",
-    "price": 199.58,
-    "distancePct": 0.02
+    "price": 60.31,
+    "distancePct": 0.15
    },
    "eyes": {
     "passed": [
      1,
-     5,
-     6,
-     7
+     4,
+     5
     ],
     "failed": [
      2,
-     4
+     6,
+     7
     ]
    },
    "vol": {
     "regime": "ELEVATED",
-    "vix": 23.29,
-    "vix9d": 24.01,
-    "vix1d": 19.2,
+    "vix": 23.41,
+    "vix9d": 24.26,
+    "vix1d": 19.73,
     "curve": "front end inverted"
    },
    "flow": "unconfirmed (robot)",
    "thesis": {
-    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 199.58 (0.02% away), above VWAP 199.58, volume 2.7x",
-    "invalidation": "CVX closes two 5-min bars in a row below 199.58",
+    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 60.31 (0.15% away), above VWAP 60.31, volume 0.2x",
+    "invalidation": "NFLX closes two 5-min bars in a row below 60.31",
     "ceo_thesis": "against"
    },
-   "est": true,
-   "seen": "10:59",
-   "mark": 1.28,
-   "pct": -4.6
+   "est": true
   }
  ],
  "closed": [
@@ -336,6 +335,44 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D008",
+   "security": "CVX 12/14 200C (3DTE)",
+   "underlying": "CVX",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "qty": 3,
+   "entry": 1.34,
+   "exit": 1.05,
+   "exit_reason": "Thesis invalidated: two 5-min closes below 199.58",
+   "opened": "2026-12-11 10:50 CT",
+   "closed": "2026-12-11 11:05 CT",
+   "pnl": -87.0,
+   "pnl_pct": -21.6,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.29,
+    "vix9d": 24.01,
+    "vix1d": 19.2,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 199.58,
+    "distancePct": 0.02
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -381,30 +418,30 @@
   },
   "2026-12-11": {
    "entries": 1,
-   "trades": 7,
+   "trades": 8,
    "wins": 1,
-   "pnl": -728.0,
+   "pnl": -815.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 46,
+   "checks": 48,
    "stale": 0,
-   "data_entries": 7
+   "data_entries": 8
   }
  },
  "stats": {
-  "trades": 7,
+  "trades": 8,
   "wins": 1,
-  "losses": 6,
-  "win_rate": 14.3,
-  "pnl": -728.0,
-  "pnl_pct": -7.28,
+  "losses": 7,
+  "win_rate": 12.5,
+  "pnl": -815.0,
+  "pnl_pct": -8.15,
   "avg_win_pct": 49.9,
   "avg_loss_pct": -21.6,
   "by_mode": {
    "data": {
-    "trades": 6,
+    "trades": 7,
     "wins": 1,
-    "pnl": -139.0
+    "pnl": -226.0
    },
    "strict": {
     "trades": 1,
@@ -419,9 +456,9 @@
     "pnl": -87.0
    },
    "eye rule 4 trap": {
-    "trades": 6,
+    "trades": 7,
     "wins": 1,
-    "pnl": -139.0
+    "pnl": -226.0
    },
    "no 3-bar momentum": {
     "trades": 1,
@@ -444,9 +481,9 @@
     "pnl": -15.0
    },
    "eye rule 2": {
-    "trades": 2,
+    "trades": 3,
     "wins": 0,
-    "pnl": -104.0
+    "pnl": -191.0
    }
   }
  },
