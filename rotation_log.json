@@ -1172,6 +1172,41 @@
    ],
    "compassOut": "ENGY",
    "defensive": true
+  },
+  {
+   "date": "2026-12-11",
+   "time": "12:50",
+   "next": null,
+   "in": [
+    "SEMI",
+    "DISC",
+    "MAT"
+   ],
+   "out": [
+    "ENGY",
+    "UTIL",
+    "FIN"
+   ],
+   "compass": "GOLD",
+   "compassDay": "GOLD",
+   "compassWave": "CYB",
+   "compassTop": [
+    "flow",
+    "accel",
+    "money"
+   ],
+   "compassDayTop": [
+    "flow",
+    "accel",
+    "money"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "flow"
+   ],
+   "compassOut": "ENGY",
+   "defensive": true
   }
  ],
  "summary": {
