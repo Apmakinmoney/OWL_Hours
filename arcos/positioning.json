@@ -742,6 +742,96 @@
    "flow": "Jan-29 LEAPS ask calls $6.7M vs ask puts $0.9M (12/9)",
    "news": "no headline",
    "why": "Cyber is the clock's strongest sector; above 20/50/200d, RSI 67 so dips only. Review on close <444; earnings ~mid-Feb 2027 (est)."
+  },
+  {
+   "date": "2026-12-11",
+   "horizon": "short",
+   "sym": "SPY",
+   "side": "short",
+   "entry": "break/hold <702.75 or failed retest of 710",
+   "stop": 712.0,
+   "target": 690.0,
+   "level": {
+    "kind": "OI gamma flip (resistance)",
+    "price": 718.9,
+    "size": "magnet 700; call wall 750",
+    "distancePct": 2.0
+   },
+   "flow": "Dec-31 686P $4.6M ask (5.5K, 4x OI); 692P sweeps $6.0M; tide NCP -$514M vs NPP +$194M (12/10)",
+   "news": "AI-funding fears / Fed hike (CNBC)",
+   "why": "Stress vol regime, below 50/200d and gamma flip, bearish 6b at close."
+  },
+  {
+   "date": "2026-12-11",
+   "horizon": "short",
+   "sym": "AMD",
+   "side": "short",
+   "entry": "rejection 420-427",
+   "stop": 433.0,
+   "target": 400.0,
+   "level": {
+    "kind": "OI gamma flip (resistance)",
+    "price": 427.09,
+    "size": "magnet 400; call wall 600",
+    "distancePct": 3.7
+   },
+   "flow": "Jun-27 330P $15.5M ask; ~$9M Jan/Mar/Jun 400-410P vs Sep-27 610C $2.6M ask (12/10)",
+   "news": "no headline",
+   "why": "Semis out of rotation (-11% vs SPY 20d); AMD -6.9% Thu. Earnings Feb 2."
+  },
+  {
+   "date": "2026-12-11",
+   "horizon": "mid",
+   "sym": "QQQ",
+   "side": "short",
+   "entry": "640-647",
+   "stop": 658.0,
+   "target": 606.0,
+   "level": {
+    "kind": "OI gamma flip + Dec-10 open (resistance)",
+    "price": 646.88,
+    "size": "call wall 680; magnet 640",
+    "distancePct": 1.9
+   },
+   "flow": "Feb-Mar ask puts $74M vs ask calls $20M; Jan-15 puts $72M vs calls $34M (12/10)",
+   "news": "AI-funding fears; Fed hiking (CNBC)",
+   "why": "Tech/semis rotating out, clock at Night, Fed hiking."
+  },
+  {
+   "date": "2026-12-11",
+   "horizon": "mid",
+   "sym": "XLU",
+   "side": "long",
+   "entry": "42.0-42.9",
+   "stop": 41.5,
+   "target": 44.2,
+   "level": {
+    "kind": "OI put wall / gamma flip (support)",
+    "price": 42.04,
+    "size": "put wall 42; call wall 45; 50d 42.82",
+    "distancePct": -2.7
+   },
+   "flow": "Jan-Apr ask calls $0.94M vs ask puts $0.53M (thin) (12/10)",
+   "news": "no headline",
+   "why": "Rotation next = Utilities; defensive mode; falling 10y."
+  },
+  {
+   "date": "2026-12-11",
+   "horizon": "long",
+   "sym": "LLY",
+   "side": "long",
+   "entry": "dips 1330-1355",
+   "stop": 1300.0,
+   "target": null,
+   "level": {
+    "kind": "OI gamma magnet + 50d (support)",
+    "price": 1350.0,
+    "size": "50d 1328.7; flip 1383.8; call wall 1500",
+    "distancePct": -1.1
+   },
+   "flow": "Sep-27 ask calls $2.8M vs puts $0.5M; Jun-27 1380P $6.2M sold at bid (12/10)",
+   "news": "no headline",
+   "why": "Clock needle at healthcare (Night phase); above 50/200d. Review on close <1300; earnings Feb 3 2027."
   }
  ],
  "summary": {
