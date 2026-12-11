@@ -371,6 +371,13 @@ def main(opener=urllib.request.urlopen, sleep=time.sleep):
         backfill_history(hist)
         save_history(bench[-1]["date"], {k: v["blend"] for k, v in out["sectors"].items()})
     os.makedirs("snapshots", exist_ok=True)
+    try:   # 5.1.21: Owl Fear & Greed at the close (the app shows it over weekends/nights)
+        import fear_greed
+        fg = fear_greed.build(opener)
+        if fg:
+            out["fg"] = fg
+    except Exception as e:
+        print(f"warning: fear/greed: {e}", file=sys.stderr)
     json.dump(out, open("latest.json", "w"), indent=2)
     day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     json.dump(out, open(f"snapshots/{day}.json", "w"), indent=2)

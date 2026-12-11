@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.20";
+window.OWL_VERSION="5.1.21";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -3187,13 +3187,28 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   /* fear meter */
   function fearScore(){
     var M=latData&&latData.macro;if(!M)return null;
-    var vix=M.vix&&typeof M.vix.level==="number"?M.vix.level:null,hy=M.hy&&typeof M.hy.level==="number"?M.hy.level:null;
+    var lv=tickQ&&tickQ.vol&&tickQ.vol.readings&&tickQ.vol.readings.VIX;   /* 5.1.21: live 5-min VIX beats the lagging nightly copy */
+    var vix=lv&&typeof lv.price==="number"?lv.price:M.vix&&typeof M.vix.level==="number"?M.vix.level:null,hy=M.hy&&typeof M.hy.level==="number"?M.hy.level:null;
     function sc(v,a){if(v==null)return null;if(v<a[0])return v/a[0];if(v<a[1])return 1+(v-a[0])/(a[1]-a[0]);if(v<a[2])return 2+(v-a[1])/(a[2]-a[1]);return Math.min(4,3+(v-a[2])/a[2])}
     var a=sc(vix,[15,20,30]),b=sc(hy,[3.5,5,7]);if(a==null&&b==null)return null;
     var s=a!=null&&b!=null?(a*0.6+b*0.4):(a!=null?a:b);return {s:Math.min(3.99,s),vix:vix,hy:hy};
   }
+  /* 5.1.21 (CEO Dec 11): Owl Fear & Greed 0-100 (6 CNN-style inputs, Quinn rebuilds it every 30 min) */
+  function paintFG(b,g){b.hidden=false;b.textContent="";
+    var cols=["#ff5e7a","#ff9a66","#e0b25b","#7fd48a","#4fd1a5"],names=["Extreme Fear","Fear","Neutral","Greed","Extreme Greed"],cut=[0,25,45,55,75,100];
+    var svg=el("svg",{viewBox:"0 0 100 56","class":"fearG"},b);
+    cols.forEach(function(c,i){var a0=Math.PI*(1-cut[i]/100),a1=Math.PI*(1-cut[i+1]/100)+0.03;
+      el("path",{d:"M"+(50+40*Math.cos(a0))+","+(50-40*Math.sin(a0))+" A40,40 0 0 1 "+(50+40*Math.cos(a1))+","+(50-40*Math.sin(a1)),fill:"none",stroke:c,"stroke-width":8,"stroke-opacity":".85"},svg)});
+    var an=Math.PI*(1-g.score/100);el("line",{x1:50,y1:50,x2:50+30*Math.cos(an),y2:50-30*Math.sin(an),stroke:"#e8ecf8","stroke-width":2.6,"stroke-linecap":"round"},svg);el("circle",{cx:50,cy:50,r:3.5,fill:"#e8ecf8"},svg);
+    var bi=g.score<25?0:g.score<45?1:g.score<=55?2:g.score<=75?3:4;
+    var t=mkEl("div","fearT");var h=mkEl("b",null,"Fear & Greed: "+g.score+" · ");var s=mkEl("span",null,names[bi]);s.style.color=cols[bi];h.appendChild(s);t.appendChild(h);
+    var P=g.parts||{},lab={momentum:"momentum",strength:"strength",breadth:"breadth",junk:"junk bonds",volatility:"volatility",safe_haven:"safe haven"};
+    var lv=tickQ&&tickQ.vol&&tickQ.vol.readings&&tickQ.vol.readings.VIX,vx=lv&&lv.price||g.vix;
+    t.appendChild(mkEl("small",null,(vx?"VIX "+(+vx).toFixed(1)+" live · ":"")+Object.keys(lab).filter(function(k){return P[k]!=null}).map(function(k){return lab[k]+" "+P[k]}).join(" · ")+". 0 = most fearful of the past year. Tap for the Macro lesson."));
+    b.appendChild(t)}
   function paintFear(){
-    var b=$("fearMeter");if(!b)return;var f=fearScore();if(!f){b.hidden=true;return}b.hidden=false;b.textContent="";
+    var b=$("fearMeter");if(!b)return;var g=tickQ&&tickQ.fg,g2=latData&&latData.fg;if(g2&&(!g||Date.parse(g2.asOf)>Date.parse(g.asOf)))g=g2;if(g&&typeof g.score==="number")return paintFG(b,g);
+    var f=fearScore();if(!f){b.hidden=true;return}b.hidden=false;b.textContent="";
     var lab=["Calm","Normal","Nervous","Fear"][Math.floor(f.s)],col=["#4fd1a5","#5b8cff","#e0b25b","#ff7b66"][Math.floor(f.s)];
     var svg=el("svg",{viewBox:"0 0 100 56","class":"fearG"},b);
     ["#4fd1a5","#5b8cff","#e0b25b","#ff7b66"].forEach(function(c,i){var a0=Math.PI*(1-i/4),a1=Math.PI*(1-(i+1)/4)+0.04;
@@ -3725,7 +3740,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   var TICK_ORDER=["SPY","QQQ","DIA","IWM","XLK","XLF","XLY","XLC","XLV","XLI","XLP","XLE","XLU","XLRE","XLB","SMH","CIBR","GDX","GLD","SLV"];
   var TICK_NAME={SPY:"S&P 500",QQQ:"Nasdaq 100",DIA:"Dow",IWM:"Russell 2000",GLD:"Gold ETF",SLV:"Silver ETF"};
   var tickQ=null,tickSig="";
-  async function loadTicker(){try{tickQ=await getJSON("quotes.json")}catch(e){}paintTicker()}
+  async function loadTicker(){try{tickQ=await getJSON("quotes.json")}catch(e){}paintTicker();try{paintFear()}catch(e){}}
   var tickSigs={};
   function tickItems(extra){
     var Q=tickQ&&tickQ.quotes,items=[];if(!Q)return items;

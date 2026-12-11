@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 import fetch_quotes
 import json
 import vol_regime
+import fear_greed
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CT = ZoneInfo("America/Chicago")
@@ -69,6 +70,7 @@ def main():
             late_notice.notify("Quinn quotes (prices + VIX regime)", w0, "index/sector prices and the VIX regime")
         except Exception as e:
             print(f"warning: late notice failed: {e}", file=sys.stderr)
+    FG = {}
     stop = min(w1, ct_now() + MAX_RUN)
     n = 0
     while True:
@@ -82,6 +84,14 @@ def main():
                     json.dump(q, open(qp, "w"), indent=1)
             except Exception as e:
                 print(f"warning: vol: {e}", file=sys.stderr)
+            try:   # 5.1.21: Owl Fear & Greed 0-100, rebuilt every 30 min (6 Yahoo daily series), carried every round
+                if n % MAIN_EVERY == 0 or not FG.get("score"):
+                    FG.clear(); FG.update(fear_greed.build() or {})
+                if FG:
+                    qp = os.path.join(HERE, "quotes.json"); q = json.load(open(qp)); q["fg"] = FG
+                    json.dump(q, open(qp, "w"), indent=1)
+            except Exception as e:
+                print(f"warning: fear/greed: {e}", file=sys.stderr)
             push_branch()
             n += 1
             if n % MAIN_EVERY == 1:

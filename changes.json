@@ -2,6 +2,19 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.21",
+   "date": "2026-12-11",
+   "status": "shipped",
+   "title": "Fear meter fixed: live VIX + Owl Fear & Greed 0-100",
+   "what": [
+    "The old meter read a lagging nightly VIX (20.7 while the real VIX was 26.2) and only 2 inputs, so it said Normal while CNN said Extreme Fear.",
+    "New Owl Fear & Greed 0-100 from 6 of CNN's 7 inputs (momentum, strength, breadth, junk bonds, volatility, safe haven; no free put/call feed), each ranked vs its last year. Quinn rebuilds it every 30 min.",
+    "Until the first score arrives, the old meter uses the live 5-minute VIX."
+   ],
+   "approved_by": "CEO",
+   "approved": "approved after completion"
+  },
+  {
    "id": "5.1.20",
    "date": "2026-12-10",
    "status": "shipped",
