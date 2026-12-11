@@ -1144,6 +1144,71 @@
     "eye rule 2: not beating SPY",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "09:35",
+   "sym": "GOOGL",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 266.33,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 265.45
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.2x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:35",
+   "sym": "COIN",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 99.9,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 98.62
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "09:35",
+   "sym": "DIS",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 133.69,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 133.25
+   },
+   "pass": true,
+   "why_not": []
+  },
+  {
+   "t": "09:35",
+   "sym": "NBIS",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 85.27,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 85.34
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.3x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
   }
  ],
  "messages": [
@@ -1151,44 +1216,46 @@
   "ROBOT DATA trade: BOUGHT 1 QQQ 12/14 643C (3DTE) @ 4.39 (est) · VWAP reclaim retest · failed: volume 0.5x (< 1.2x); eye rule 4 trap (Sal objection)",
   "ROBOT DATA trade: BOUGHT 1 SPY 12/14 697P (3DTE) @ 3.98 (est) · VWAP rejection retest · failed: volume 0.7x (< 1.2x); eye rule 4 trap (Sal objection)",
   "ROBOT DATA trade: BOUGHT 1 AMZN 12/18 255C (7DTE) @ 4.94 (est) · VWAP reclaim retest · failed: volume 1.1x (< 1.2x); eye rule 4 trap (Sal objection)",
-  "ROBOT PAPER exit: SOLD 1 SPY 12/14 697P (3DTE) @ 3.11 (-21.9%, $-87) · Thesis invalidated: two 5-min closes above 703.74 · est. fill"
+  "ROBOT PAPER exit: SOLD 1 SPY 12/14 697P (3DTE) @ 3.11 (-21.9%, $-87) · Thesis invalidated: two 5-min closes above 703.74 · est. fill",
+  "ROBOT PAPER fill: BOUGHT 19 DIS 12/14 135C (3DTE) @ 0.65 (est) · Prior-day high retest · level prior-day high (retest) 133.25 (0.33%) · regime ELEVATED · eyes failed none · TP 0.98 · stop -50% · kills it: DIS closes two 5-min bars in a row below 133.25",
+  "🚩 FLAG F261211-0935-DIS: CALL DIS · Prior-day high retest · ~DIS 12/14 135C (3DTE) est 0.65 · Prior-day high retest at prior-day high (retest) 133.25 (0.33% away), above VWAP 132.84, volume 1.6x"
  ],
- "regime": "STRESS",
+ "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 20.0,
+   "price": 19.46,
    "prev": 27.1,
-   "pct": -26.2
+   "pct": -28.19
   },
   "VIX9D": {
-   "price": 26.92,
+   "price": 26.53,
    "prev": 28.34,
-   "pct": -5.01
+   "pct": -6.39
   },
   "VIX": {
-   "price": 25.68,
+   "price": 25.45,
    "prev": 26.23,
-   "pct": -2.1
+   "pct": -2.97
   },
   "VIX3M": {
-   "price": 25.55,
+   "price": 25.45,
    "prev": 25.83,
-   "pct": -1.08
+   "pct": -1.47
   },
   "VIX6M": {
-   "price": 25.63,
+   "price": 25.55,
    "prev": 25.84,
-   "pct": -0.81
+   "pct": -1.12
   }
  },
  "day": {
-  "entries": 0,
+  "entries": 1,
   "trades": 1,
   "wins": 0,
   "pnl": -87.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 16,
+  "checks": 18,
   "stale": 0,
   "data_entries": 3
  }

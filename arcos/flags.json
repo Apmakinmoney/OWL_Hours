@@ -1,4 +1,60 @@
 {
  "note": "Real-trade candidates from arcos_robot.py. Claude reads, confirms with UW flow, then places the order on ••7123. status: new -> fired -> taken/skipped/expired.",
- "flags": []
+ "flags": [
+  {
+   "id": "F261211-0935-DIS",
+   "date": "2026-12-11",
+   "created": "2026-12-11T09:35:30-06:00",
+   "expires": "2026-12-11T09:41:30-06:00",
+   "type": "entry",
+   "status": "new (no wake-up: fire secrets not set; poll mode)",
+   "note": "",
+   "sym": "DIS",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "security": "DIS 12/14 135C (3DTE)",
+   "strike": 135.0,
+   "expiration": "2026-12-14",
+   "est_ask": 0.65,
+   "est_delta": 0.33,
+   "price": 133.69,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 133.25,
+    "distancePct": 0.33
+   },
+   "vwap": 132.84,
+   "volx": 1.6,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 25.45,
+    "vix9d": 26.53,
+    "vix1d": 19.46,
+    "curve": "front end inverted"
+   },
+   "stop": -50.0,
+   "invalidation": "DIS closes two 5-min bars in a row below 133.25",
+   "why_now": "Prior-day high retest at prior-day high (retest) 133.25 (0.33% away), above VWAP 132.84, volume 1.6x",
+   "thesis_fit": "against",
+   "news": "deal: Walt Disney (DIS) Names Jennifer Prince Its First Head Of Commercial Partnerships",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
+  }
+ ]
 }
