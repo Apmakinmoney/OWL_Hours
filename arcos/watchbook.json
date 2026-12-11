@@ -211,7 +211,7 @@
    "id": "W261201-8",
    "made": "2026-12-01",
    "forDate": "2026-12-02",
-   "status": "open",
+   "status": "closed",
    "sym": "SNDK",
    "sector": "TECH",
    "side": "long",
@@ -232,7 +232,10 @@
    "earnings": "2027-02-04",
    "fill": 89.0,
    "mark": 85.43,
-   "ret": -4.01
+   "ret": -4.61,
+   "exit": 84.9,
+   "exit_reason": "stop",
+   "win": false
   },
   {
    "id": "W261202-1",
@@ -380,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 278.38,
-   "ret": 5.05
+   "mark": 275.3,
+   "ret": 3.89
   },
   {
    "id": "W261202-6",
@@ -407,8 +410,8 @@
    "option": null,
    "earnings": "2027-03-02",
    "fill": 260.75,
-   "mark": 234.57,
-   "ret": -10.04
+   "mark": 231.4,
+   "ret": -11.26
   },
   {
    "id": "W261209-1",
@@ -588,8 +591,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 116.08,
-   "ret": -2.86
+   "mark": 117.58,
+   "ret": -1.61
   },
   {
    "id": "W261209-7",
@@ -617,8 +620,8 @@
    "option": null,
    "earnings": "2027-01-28",
    "fill": 341.8599853515625,
-   "mark": 335.0,
-   "ret": -2.01
+   "mark": 346.19,
+   "ret": 1.27
   },
   {
    "id": "W261209-8",
@@ -646,8 +649,8 @@
    "option": null,
    "earnings": "2027-01-29",
    "fill": 181.35000610351562,
-   "mark": 174.56,
-   "ret": -3.74
+   "mark": 175.76,
+   "ret": -3.08
   }
  ],
  "summary": {
@@ -666,12 +669,12 @@
    "expired": 0
   },
   "long": {
-   "closed": 3,
+   "closed": 4,
    "wins": 0,
-   "avgRet": -6.69,
-   "open": 6,
+   "avgRet": -6.17,
+   "open": 5,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-10T22:56:17+00:00"
+ "scoredAt": "2026-12-11T21:43:03+00:00"
 }

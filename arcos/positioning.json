@@ -96,9 +96,9 @@
    "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04",
    "fill": 258.15,
    "status": "open",
-   "mark": 249.89,
-   "ret": -3.2,
-   "vsSPY": 1.63
+   "mark": 252.39,
+   "ret": -2.23,
+   "vsSPY": 2.35
   },
   {
    "date": "2026-12-03",
@@ -220,9 +220,9 @@
    "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)",
    "fill": 1416.07,
    "status": "open",
-   "mark": 1369.98,
-   "ret": -3.25,
-   "vsSPY": 0.13
+   "mark": 1374.86,
+   "ret": -2.91,
+   "vsSPY": 0.22
   },
   {
    "date": "2026-12-03",
@@ -349,9 +349,9 @@
    "why": "SEMI on money-out list; AVGO earnings Wed after close is constituent event risk",
    "fill": 427.0,
    "status": "open",
-   "mark": 413.49,
-   "ret": 3.16,
-   "vsSPY": 6.04
+   "mark": 427.03,
+   "ret": -0.01,
+   "vsSPY": 2.62
   },
   {
    "date": "2026-12-07",
@@ -372,9 +372,9 @@
    "why": "Defensive growth while clock unclear, 10y 5.08%, hike expected; above 20/50/200d. Review on weekly close <179",
    "fill": 185.13,
    "status": "open",
-   "mark": 179.64,
-   "ret": -2.97,
-   "vsSPY": -0.09
+   "mark": 179.46,
+   "ret": -3.06,
+   "vsSPY": -0.43
   },
   {
    "date": "2026-12-07",
@@ -502,9 +502,9 @@
    "why": "Healthcare in, clock at Night favors defensives; above 20/50/200d",
    "fill": 184.77,
    "status": "open",
-   "mark": 179.64,
-   "ret": -2.78,
-   "vsSPY": 0.15
+   "mark": 179.46,
+   "ret": -2.87,
+   "vsSPY": -0.18
   },
   {
    "date": "2026-12-08",
@@ -525,9 +525,9 @@
    "why": "Cyber = risk-off winner in CEO thesis; LEAPS buying; RSI 70 so no chase. Review on close <427; earnings 2027-02-16 est.",
    "fill": 458.49,
    "status": "open",
-   "mark": 439.12,
-   "ret": -4.22,
-   "vsSPY": -1.29
+   "mark": 439.82,
+   "ret": -4.07,
+   "vsSPY": -1.38
   },
   {
    "date": "2026-12-09",
@@ -625,10 +625,14 @@
    "news": "no headline (-2.7% pre, tech rotation)",
    "why": "Quality growth at 200d support; against CEO bear tilt so needs extra confirmation. Review on close <440; earnings late Jan (est).",
    "fill": 453.41,
-   "status": "open",
+   "status": "closed",
    "mark": 441.6,
-   "ret": -2.6,
-   "vsSPY": -2.6
+   "ret": -2.96,
+   "vsSPY": -3.21,
+   "exit": 440.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-11"
   },
   {
    "date": "2026-12-09",
@@ -649,9 +653,9 @@
    "why": "Defensive into a hiking Fed; above 20/50/200d. Review on close <179.",
    "fill": 182.28,
    "status": "open",
-   "mark": 179.64,
-   "ret": -1.45,
-   "vsSPY": -1.45
+   "mark": 179.46,
+   "ret": -1.55,
+   "vsSPY": -1.8
   },
   {
    "date": "2026-12-10",
@@ -669,7 +673,15 @@
    },
    "flow": "Dec-18 ask puts $105.9M vs ask calls $27.4M; Dec-11 ask puts $49.0M vs $33.6M; Dec-11 640P ask sweeps $11.6M (12/9)",
    "news": "macro: Fed hiked 12/9, CPI 7:30 CT",
-   "why": "Below 20/50/200d, RSI 45.9; elevated vol, half size. Off if CPI cool and QQQ holds >655."
+   "why": "Below 20/50/200d, RSI 45.9; elevated vol, half size. Off if CPI cool and QQQ holds >655.",
+   "fill": 633.65,
+   "status": "closed",
+   "exit": 641.5,
+   "exit_reason": "target",
+   "ret": -1.24,
+   "vsSPY": -1.24,
+   "win": false,
+   "closed": "2026-12-11"
   },
   {
    "date": "2026-12-10",
@@ -687,7 +699,15 @@
    },
    "flow": "<=Dec-18 ask puts $12.3M vs ask calls $5.9M (12/9)",
    "news": "earnings: -5.9% pre after annual report (catalyst trade)",
-   "why": "Below 20/50/200d; RSI 33 already stretched, half size. Next earnings ~March."
+   "why": "Below 20/50/200d; RSI 33 already stretched, half size. Next earnings ~March.",
+   "fill": 201.24,
+   "status": "closed",
+   "exit": 201.0,
+   "exit_reason": "stop",
+   "ret": 0.12,
+   "vsSPY": 0.12,
+   "win": true,
+   "closed": "2026-12-11"
   },
   {
    "date": "2026-12-10",
@@ -705,7 +725,12 @@
    },
    "flow": "30-90d ask calls $13.4M vs ask puts $8.6M; Dec-18 ask put hedge $21.7M (12/9)",
    "news": "no headline",
-   "why": "Hard assets as the clock drifts toward late cycle; spot gold $3,827/oz at its 50d."
+   "why": "Hard assets as the clock drifts toward late cycle; spot gold $3,827/oz at its 50d.",
+   "fill": 341.4,
+   "status": "open",
+   "mark": 340.79,
+   "ret": -0.18,
+   "vsSPY": -0.18
   },
   {
    "date": "2026-12-10",
@@ -723,7 +748,15 @@
    },
    "flow": "30-90d ask calls $0.91M vs ask puts $0.68M (thin) (12/9)",
    "news": "no headline",
-   "why": "Defensive into a hiking Fed; above 50/200d."
+   "why": "Defensive into a hiking Fed; above 50/200d.",
+   "fill": 179.8,
+   "status": "closed",
+   "exit": 179.5,
+   "exit_reason": "stop",
+   "ret": -0.17,
+   "vsSPY": -0.17,
+   "win": false,
+   "closed": "2026-12-11"
   },
   {
    "date": "2026-12-10",
@@ -741,7 +774,15 @@
    },
    "flow": "Jan-29 LEAPS ask calls $6.7M vs ask puts $0.9M (12/9)",
    "news": "no headline",
-   "why": "Cyber is the clock's strongest sector; above 20/50/200d, RSI 67 so dips only. Review on close <444; earnings ~mid-Feb 2027 (est)."
+   "why": "Cyber is the clock's strongest sector; above 20/50/200d, RSI 67 so dips only. Review on close <444; earnings ~mid-Feb 2027 (est).",
+   "fill": 439.16,
+   "status": "closed",
+   "exit": 444.0,
+   "exit_reason": "stop",
+   "ret": 1.1,
+   "vsSPY": 1.1,
+   "win": true,
+   "closed": "2026-12-11"
   },
   {
    "date": "2026-12-11",
@@ -836,26 +877,26 @@
  ],
  "summary": {
   "short": {
-   "closed": 9,
-   "wins": 3,
-   "avgRet": -0.85,
-   "avgVsSPY": -0.2,
+   "closed": 11,
+   "wins": 4,
+   "avgRet": -0.8,
+   "avgVsSPY": -0.27,
    "open": 0
   },
   "mid": {
-   "closed": 7,
+   "closed": 8,
    "wins": 1,
-   "avgRet": -1.36,
-   "avgVsSPY": 0.52,
-   "open": 2
+   "avgRet": -1.21,
+   "avgVsSPY": 0.44,
+   "open": 3
   },
   "long": {
-   "closed": 2,
-   "wins": 0,
-   "avgRet": -7.38,
-   "avgVsSPY": -4.25,
-   "open": 6
+   "closed": 4,
+   "wins": 1,
+   "avgRet": -4.16,
+   "avgVsSPY": -2.66,
+   "open": 5
   }
  },
- "scoredAt": "2026-12-10T22:56:18+00:00"
+ "scoredAt": "2026-12-11T21:43:06+00:00"
 }
