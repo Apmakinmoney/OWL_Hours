@@ -1209,6 +1209,55 @@
     "volume 0.3x (< 1.2x)",
     "eye rule 4 trap (Sal objection)"
    ]
+  },
+  {
+   "t": "09:41",
+   "sym": "ABNB",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 190.0,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 189.89
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:41",
+   "sym": "NKE",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 34.67,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 34.58
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:44",
+   "sym": "SMCI",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 21.67,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 21.75
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.4x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
   }
  ],
  "messages": [
@@ -1218,34 +1267,35 @@
   "ROBOT DATA trade: BOUGHT 1 AMZN 12/18 255C (7DTE) @ 4.94 (est) · VWAP reclaim retest · failed: volume 1.1x (< 1.2x); eye rule 4 trap (Sal objection)",
   "ROBOT PAPER exit: SOLD 1 SPY 12/14 697P (3DTE) @ 3.11 (-21.9%, $-87) · Thesis invalidated: two 5-min closes above 703.74 · est. fill",
   "ROBOT PAPER fill: BOUGHT 19 DIS 12/14 135C (3DTE) @ 0.65 (est) · Prior-day high retest · level prior-day high (retest) 133.25 (0.33%) · regime ELEVATED · eyes failed none · TP 0.98 · stop -50% · kills it: DIS closes two 5-min bars in a row below 133.25",
-  "🚩 FLAG F261211-0935-DIS: CALL DIS · Prior-day high retest · ~DIS 12/14 135C (3DTE) est 0.65 · Prior-day high retest at prior-day high (retest) 133.25 (0.33% away), above VWAP 132.84, volume 1.6x"
+  "🚩 FLAG F261211-0935-DIS: CALL DIS · Prior-day high retest · ~DIS 12/14 135C (3DTE) est 0.65 · Prior-day high retest at prior-day high (retest) 133.25 (0.33% away), above VWAP 132.84, volume 1.6x",
+  "ROBOT DATA trade: BOUGHT 8 SMCI 12/14 21.5P (3DTE) @ 0.59 (est) · VWAP rejection retest · failed: no 3-bar momentum; volume 0.4x (< 1.2x); eye rule 4 trap (Sal objection)"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 19.46,
+   "price": 18.9,
    "prev": 27.1,
-   "pct": -28.19
+   "pct": -30.26
   },
   "VIX9D": {
-   "price": 26.53,
+   "price": 25.64,
    "prev": 28.34,
-   "pct": -6.39
+   "pct": -9.53
   },
   "VIX": {
-   "price": 25.45,
+   "price": 24.84,
    "prev": 26.23,
-   "pct": -2.97
+   "pct": -5.3
   },
   "VIX3M": {
-   "price": 25.45,
+   "price": 25.05,
    "prev": 25.83,
-   "pct": -1.47
+   "pct": -3.02
   },
   "VIX6M": {
-   "price": 25.55,
+   "price": 25.28,
    "prev": 25.84,
-   "pct": -1.12
+   "pct": -2.17
   }
  },
  "day": {
@@ -1255,8 +1305,8 @@
   "pnl": -87.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 18,
+  "checks": 21,
   "stale": 0,
-  "data_entries": 3
+  "data_entries": 4
  }
 }
