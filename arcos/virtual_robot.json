@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 9163.0,
- "value": 9961.0,
+ "cash": 8669.0,
+ "value": 9944.0,
  "high": 10000.0,
- "asOf": "2026-12-11T15:05:33+00:00",
+ "asOf": "2026-12-11T15:26:32+00:00",
  "open": [
   {
    "id": "D001",
@@ -30,7 +30,7 @@
    "qty_open": 1,
    "entry": 4.39,
    "cost": 439.0,
-   "peak": 4.47,
+   "peak": 5.17,
    "floor": null,
    "tp": 6.58,
    "stop": -50.0,
@@ -66,9 +66,9 @@
     "ceo_thesis": "against"
    },
    "est": true,
-   "seen": "09:05",
-   "mark": 3.96,
-   "pct": -9.8
+   "seen": "09:26",
+   "mark": 4.81,
+   "pct": 9.6
   },
   {
    "id": "D002",
@@ -92,7 +92,7 @@
    "qty_open": 1,
    "entry": 3.98,
    "cost": 398.0,
-   "peak": 3.98,
+   "peak": 4.15,
    "floor": null,
    "tp": 5.97,
    "stop": -50.0,
@@ -126,6 +126,68 @@
     "why_now": "VWAP rejection retest at VWAP (lost, retested) 703.74 (0.06% away), below VWAP 703.74, volume 0.7x",
     "invalidation": "SPY closes two 5-min bars in a row above 703.74",
     "ceo_thesis": "supports"
+   },
+   "est": true,
+   "seen": "09:26",
+   "mark": 3.21,
+   "pct": -19.4
+  },
+  {
+   "id": "D003",
+   "mode": "data",
+   "failed": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ],
+   "opened": "2026-12-11 09:26 CT",
+   "opened_t": "09:26",
+   "opened_slot": "09:26",
+   "security": "AMZN 12/18 255C (7DTE)",
+   "underlying": "AMZN",
+   "kind": "C",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "strike": 255.0,
+   "expiration": "2026-12-18",
+   "iv": 0.368,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 4.94,
+   "cost": 494.0,
+   "peak": 4.94,
+   "floor": null,
+   "tp": 7.41,
+   "stop": -50.0,
+   "scaled": false,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 252.03,
+    "distancePct": 0.47
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     5,
+     7
+    ],
+    "failed": [
+     4,
+     6
+    ]
+   },
+   "vol": {
+    "regime": "STRESS",
+    "vix": 25.68,
+    "vix9d": 26.92,
+    "vix1d": 20.0,
+    "curve": "inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 252.03 (0.47% away), above VWAP 252.03, volume 1.1x",
+    "invalidation": "AMZN closes two 5-min bars in a row below 252.03",
+    "ceo_thesis": "against"
    },
    "est": true
   }
@@ -179,9 +241,9 @@
    "pnl": 0.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 8,
+   "checks": 15,
    "stale": 0,
-   "data_entries": 2
+   "data_entries": 3
   }
  },
  "stats": {
