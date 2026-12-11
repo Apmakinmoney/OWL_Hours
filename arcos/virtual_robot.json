@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 7273.0,
- "value": 9895.0,
+ "cash": 7593.0,
+ "value": 9764.0,
  "high": 10094.0,
- "asOf": "2026-12-11T15:44:33+00:00",
+ "asOf": "2026-12-11T15:56:33+00:00",
  "open": [
   {
    "id": "D001",
@@ -30,8 +30,8 @@
    "qty_open": 1,
    "entry": 4.39,
    "cost": 439.0,
-   "peak": 5.79,
-   "floor": 0.0,
+   "peak": 6.26,
+   "floor": 15.0,
    "tp": 6.58,
    "stop": -50.0,
    "scaled": false,
@@ -66,9 +66,9 @@
     "ceo_thesis": "against"
    },
    "est": true,
-   "seen": "09:44",
-   "mark": 4.99,
-   "pct": 13.7
+   "seen": "09:56",
+   "mark": 6.06,
+   "pct": 37.9
   },
   {
    "id": "D003",
@@ -92,8 +92,8 @@
    "qty_open": 1,
    "entry": 4.94,
    "cost": 494.0,
-   "peak": 5.63,
-   "floor": null,
+   "peak": 5.95,
+   "floor": 0.0,
    "tp": 7.41,
    "stop": -50.0,
    "scaled": false,
@@ -128,9 +128,9 @@
     "ceo_thesis": "against"
    },
    "est": true,
-   "seen": "09:44",
-   "mark": 5.44,
-   "pct": 10.0
+   "seen": "09:56",
+   "mark": 5.9,
+   "pct": 19.4
   },
   {
    "id": "R004",
@@ -186,69 +186,9 @@
     "ceo_thesis": "against"
    },
    "est": true,
-   "seen": "09:44",
-   "mark": 0.63,
-   "pct": -3.0
-  },
-  {
-   "id": "D005",
-   "mode": "data",
-   "failed": [
-    "no 3-bar momentum",
-    "volume 0.4x (< 1.2x)",
-    "eye rule 4 trap (Sal objection)"
-   ],
-   "opened": "2026-12-11 09:44 CT",
-   "opened_t": "09:44",
-   "opened_slot": "09:44",
-   "security": "SMCI 12/14 21.5P (3DTE)",
-   "underlying": "SMCI",
-   "kind": "P",
-   "side": "put",
-   "setup": "VWAP rejection retest",
-   "strike": 21.5,
-   "expiration": "2026-12-14",
-   "iv": 0.878,
-   "qty": 8,
-   "qty_open": 8,
-   "entry": 0.59,
-   "cost": 472.0,
-   "peak": 0.59,
-   "floor": null,
-   "tp": 0.89,
-   "stop": -50.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (lost, retested)",
-    "price": 21.75,
-    "distancePct": 0.39
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     5,
-     7
-    ],
-    "failed": [
-     4,
-     6
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 24.84,
-    "vix9d": 25.64,
-    "vix1d": 18.9,
-    "curve": "front end inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "VWAP rejection retest at VWAP (lost, retested) 21.75 (0.39% away), below VWAP 21.75, volume 0.4x",
-    "invalidation": "SMCI closes two 5-min bars in a row above 21.75",
-    "ceo_thesis": "supports"
-   },
-   "est": true
+   "seen": "09:56",
+   "mark": 0.55,
+   "pct": -15.4
   }
  ],
  "closed": [
@@ -286,6 +226,45 @@
    ],
    "review": {
     "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
+  },
+  {
+   "id": "D005",
+   "security": "SMCI 12/14 21.5P (3DTE)",
+   "underlying": "SMCI",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "qty": 8,
+   "entry": 0.59,
+   "exit": 0.4,
+   "exit_reason": "Thesis invalidated: two 5-min closes above 21.75",
+   "opened": "2026-12-11 09:44 CT",
+   "closed": "2026-12-11 09:56 CT",
+   "pnl": -152.0,
+   "pnl_pct": -32.2,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 24.84,
+    "vix9d": 25.64,
+    "vix1d": 18.9,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 21.75,
+    "distancePct": 0.39
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "no 3-bar momentum",
+    "volume 0.4x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ],
+   "review": {
+    "entry_score": 3,
     "exit_score": 2,
     "note": "robot auto-score"
    }
@@ -334,30 +313,30 @@
   },
   "2026-12-11": {
    "entries": 1,
-   "trades": 1,
+   "trades": 2,
    "wins": 0,
-   "pnl": -87.0,
+   "pnl": -239.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 21,
+   "checks": 25,
    "stale": 0,
    "data_entries": 4
   }
  },
  "stats": {
-  "trades": 1,
+  "trades": 2,
   "wins": 0,
-  "losses": 1,
+  "losses": 2,
   "win_rate": 0.0,
-  "pnl": -87.0,
-  "pnl_pct": -0.87,
+  "pnl": -239.0,
+  "pnl_pct": -2.39,
   "avg_win_pct": 0.0,
-  "avg_loss_pct": -21.9,
+  "avg_loss_pct": -27.1,
   "by_mode": {
    "data": {
-    "trades": 1,
+    "trades": 2,
     "wins": 0,
-    "pnl": -87.0
+    "pnl": -239.0
    }
   },
   "by_failed_test": {
@@ -367,9 +346,19 @@
     "pnl": -87.0
    },
    "eye rule 4 trap": {
+    "trades": 2,
+    "wins": 0,
+    "pnl": -239.0
+   },
+   "no 3-bar momentum": {
     "trades": 1,
     "wins": 0,
-    "pnl": -87.0
+    "pnl": -152.0
+   },
+   "volume 0.4x": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -152.0
    }
   }
  },

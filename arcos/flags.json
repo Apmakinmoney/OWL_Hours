@@ -1,5 +1,5 @@
 {
- "note": "Real-trade candidates from arcos_robot.py. Claude reads, confirms with UW flow, then places the order on \u2022\u20227123. status: new -> fired -> taken/skipped/expired.",
+ "note": "Real-trade candidates from arcos_robot.py. Claude reads, confirms with UW flow, then places the order on ••7123. status: new -> fired -> taken/skipped/expired.",
  "flags": [
   {
    "id": "F261211-0935-DIS",
@@ -7,7 +7,7 @@
    "created": "2026-12-11T09:35:30-06:00",
    "expires": "2026-12-11T09:41:30-06:00",
    "type": "entry",
-   "status": "skipped: cost",
+   "status": "new (no wake-up: fire secrets not set; poll mode)",
    "note": "",
    "sym": "DIS",
    "side": "C",
@@ -52,10 +52,9 @@
     "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
     "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
     "dealer gamma: no wall within 0.2% in the trade's direction",
-    "\u2022\u20227123 open positions + second-position rule + settled cash",
+    "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
-   ],
-   "executor_note": "\u2022\u20227123 account value $0.54 / buying power $0.54 \u2014 cannot buy one contract (~$65). Flow also mixed (0DTE/12-18 puts heavy OTM; latest UW alerts are far-dated calls 15:12/15:30Z); GEX call wall 135 ~1% above."
+   ]
   }
  ]
 }
