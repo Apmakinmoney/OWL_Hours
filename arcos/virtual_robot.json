@@ -3,11 +3,73 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 9311.0,
- "value": 9311.0,
+ "cash": 9076.0,
+ "value": 9304.0,
  "high": 10094.0,
- "asOf": "2026-12-11T17:23:33+00:00",
- "open": [],
+ "asOf": "2026-12-11T17:26:33+00:00",
+ "open": [
+  {
+   "id": "D010",
+   "mode": "data",
+   "failed": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ],
+   "opened": "2026-12-11 11:26 CT",
+   "opened_t": "11:26",
+   "opened_slot": "11:26",
+   "security": "AAPL 12/14 340P (3DTE)",
+   "underlying": "AAPL",
+   "kind": "P",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "strike": 340.0,
+   "expiration": "2026-12-14",
+   "iv": 0.235,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 2.35,
+   "cost": 235.0,
+   "peak": 2.35,
+   "floor": null,
+   "tp": 3.53,
+   "stop": -20.0,
+   "scaled": false,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 340.41,
+    "distancePct": 0.0
+   },
+   "eyes": {
+    "passed": [
+     2,
+     5
+    ],
+    "failed": [
+     1,
+     4,
+     6,
+     7
+    ]
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.49,
+    "vix9d": 24.23,
+    "vix1d": 20.27,
+    "curve": "front end inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "VWAP rejection retest at VWAP (lost, retested) 340.41 (0.00% away), below VWAP 340.41, volume 1.0x",
+    "invalidation": "AAPL closes two 5-min bars in a row above 340.41",
+    "ceo_thesis": "supports"
+   },
+   "est": true
+  }
+ ],
  "closed": [
   {
    "id": "D002",
@@ -441,9 +503,9 @@
    "pnl": -689.0,
    "big_win": 117.0,
    "fires": 0,
-   "checks": 54,
+   "checks": 55,
    "stale": 0,
-   "data_entries": 8
+   "data_entries": 9
   }
  },
  "stats": {

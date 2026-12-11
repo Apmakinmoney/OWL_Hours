@@ -1623,6 +1623,24 @@
     "eye rule 2: not beating SPY",
     "ELEVATED: no midday entries"
    ]
+  },
+  {
+   "t": "11:26",
+   "sym": "AAPL",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 340.4,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 340.41
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1646,7 +1664,8 @@
   "ROBOT PAPER exit: SOLD 3 CVX 12/14 200C (3DTE) @ 1.05 (-21.6%, $-87) · Thesis invalidated: two 5-min closes below 199.58 · est. fill",
   "ROBOT DATA trade: BOUGHT 18 NFLX 12/14 61C (3DTE) @ 0.25 (est) · VWAP reclaim retest · failed: volume 0.2x (< 1.2x); eye rule 6 grind (Sal objection); eye rule 2: not beating SPY; ELEVATED: no midday entries",
   "ROBOT PAPER exit: SOLD 9 NFLX 12/14 61C (3DTE) @ 0.38 (+52.0%, $+117) · TP +50% · est. fill",
-  "ROBOT PAPER exit: SOLD 9 NFLX 12/14 61C (3DTE) @ 0.26 (+4.0%, $+9) · Runner floor +35% · est. fill"
+  "ROBOT PAPER exit: SOLD 9 NFLX 12/14 61C (3DTE) @ 0.26 (+4.0%, $+9) · Runner floor +35% · est. fill",
+  "ROBOT DATA trade: BOUGHT 1 AAPL 12/14 340P (3DTE) @ 2.35 (est) · VWAP rejection retest · failed: volume 1.0x (< 1.2x); eye rule 4 trap (Sal objection); eye rule 1: one-day bounce; ELEVATED: no midday entries"
  ],
  "regime": "ELEVATED",
  "vol": {
@@ -1683,8 +1702,8 @@
   "pnl": -689.0,
   "big_win": 117.0,
   "fires": 0,
-  "checks": 54,
+  "checks": 55,
   "stale": 0,
-  "data_entries": 8
+  "data_entries": 9
  }
 }
