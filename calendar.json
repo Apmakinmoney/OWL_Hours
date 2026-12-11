@@ -1,22 +1,6 @@
 {
- "asOf": "2026-12-10T23:38:45+00:00",
+ "asOf": "2026-12-11T23:23:50+00:00",
  "events": [
-  {
-   "date": "2026-12-10",
-   "kind": "cpi",
-   "title": "CPI inflation report",
-   "time": "8:30 am ET",
-   "checked": true
-  },
-  {
-   "date": "2026-12-10",
-   "kind": "earnings",
-   "title": "COST earnings",
-   "symbol": "COST",
-   "time": "after close",
-   "eps": 5.0201,
-   "checked": true
-  },
   {
    "date": "2026-12-14",
    "kind": "earnings",

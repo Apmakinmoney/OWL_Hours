@@ -1,24 +1,24 @@
 {
-  "asOf": "2026-12-10T23:35:15+00:00",
+  "asOf": "2026-12-11T23:20:20+00:00",
   "note": "Auto-generated suggestions. The author reviews and approves everything before publishing.",
   "macro": {
     "btc": {
-      "level": 47061,
+      "level": 46876,
       "dir": -1,
       "source": "CoinGecko"
     },
     "eth": {
-      "level": 1449.69,
+      "level": 1446.62,
       "dir": -1,
       "source": "CoinGecko"
     },
     "xrp": {
-      "level": 0.781183,
-      "dir": -1,
+      "level": 0.774131,
+      "dir": 0,
       "source": "CoinGecko"
     },
     "gold": {
-      "level": 3678.17,
+      "level": 3729.05,
       "dir": -1,
       "source": "XAU/USD spot"
     },
@@ -38,15 +38,11 @@
       "source": "PALL 5-day direction"
     },
     "y10": {
-      "level": 4.92,
-      "date": "2026-12-09",
+      "level": 4.93,
+      "date": "2026-12-10",
       "dir": -1,
       "source": "FRED DGS10",
       "spark": [
-        [
-          "2026-10-01",
-          5.24
-        ],
         [
           "2026-10-02",
           5.28
@@ -230,19 +226,19 @@
         [
           "2026-12-09",
           4.92
+        ],
+        [
+          "2026-12-10",
+          4.93
         ]
       ]
     },
     "y2": {
       "level": 4.78,
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "dir": -1,
       "source": "FRED DGS2",
       "spark": [
-        [
-          "2026-10-01",
-          4.78
-        ],
         [
           "2026-10-02",
           4.83
@@ -426,19 +422,19 @@
         [
           "2026-12-09",
           4.78
+        ],
+        [
+          "2026-12-10",
+          4.78
         ]
       ]
     },
     "curve": {
-      "level": 0.15,
-      "date": "2026-12-10",
+      "level": 0.14,
+      "date": "2026-12-11",
       "dir": -1,
       "source": "FRED T10Y2Y",
       "spark": [
-        [
-          "2026-10-01",
-          0.46
-        ],
         [
           "2026-10-02",
           0.45
@@ -626,19 +622,19 @@
         [
           "2026-12-10",
           0.15
+        ],
+        [
+          "2026-12-11",
+          0.14
         ]
       ]
     },
     "hy": {
-      "level": 3.65,
-      "date": "2026-12-09",
+      "level": 3.76,
+      "date": "2026-12-10",
       "dir": 1,
       "source": "FRED BAMLH0A0HYM2",
       "spark": [
-        [
-          "2026-10-01",
-          3.24
-        ],
         [
           "2026-10-02",
           3.1
@@ -834,6 +830,10 @@
         [
           "2026-12-09",
           3.65
+        ],
+        [
+          "2026-12-10",
+          3.76
         ]
       ]
     },
@@ -843,10 +843,6 @@
       "dir": -1,
       "source": "FRED DCOILWTICO",
       "spark": [
-        [
-          "2026-10-01",
-          99.77
-        ],
         [
           "2026-10-02",
           97.89
@@ -1044,10 +1040,6 @@
       "source": "FRED DCOILBRENTEU",
       "spark": [
         [
-          "2026-10-01",
-          114.82
-        ],
-        [
           "2026-10-02",
           135.51
         ],
@@ -1242,15 +1234,11 @@
       ]
     },
     "vix": {
-      "level": 20.73,
-      "date": "2026-12-09",
+      "level": 26.23,
+      "date": "2026-12-10",
       "dir": 1,
       "source": "FRED VIXCLS",
       "spark": [
-        [
-          "2026-10-01",
-          16.39
-        ],
         [
           "2026-10-02",
           15.31
@@ -1446,26 +1434,26 @@
         [
           "2026-12-09",
           20.73
+        ],
+        [
+          "2026-12-10",
+          26.23
         ]
       ]
     }
   },
   "etf": {
     "SPY": {
-      "date": "2026-12-10",
-      "c": 703.5,
-      "m50": 750.09,
-      "m200": 735.26,
-      "chg5Pct": -4.83,
+      "date": "2026-12-11",
+      "c": 705.29,
+      "m50": 748.92,
+      "m200": 735.34,
+      "chg5Pct": -3.13,
       "s1": 686.75,
       "s2": null,
       "r1": 716.58,
-      "r2": 735.58,
+      "r2": 735.6,
       "h": [
-        [
-          "2026-09-10",
-          757.83
-        ],
         [
           "2026-09-11",
           764.29
@@ -1721,24 +1709,24 @@
         [
           "2026-12-10",
           703.5
+        ],
+        [
+          "2026-12-11",
+          705.29
         ]
       ]
     },
     "QQQ": {
-      "date": "2026-12-10",
-      "c": 632.6,
-      "m50": 690.73,
-      "m200": 685.95,
-      "chg5Pct": -5.89,
+      "date": "2026-12-11",
+      "c": 640.57,
+      "m50": 688.7,
+      "m200": 686.11,
+      "chg5Pct": -2.11,
       "s1": 606.23,
       "s2": null,
       "r1": 647.05,
       "r2": 661.14,
       "h": [
-        [
-          "2026-09-10",
-          708.69
-        ],
         [
           "2026-09-11",
           714.88
@@ -1994,24 +1982,24 @@
         [
           "2026-12-10",
           632.6
+        ],
+        [
+          "2026-12-11",
+          640.57
         ]
       ]
     },
     "DIA": {
-      "date": "2026-12-10",
-      "c": 491.58,
-      "m50": 513.56,
-      "m200": 508.19,
-      "chg5Pct": -3.94,
+      "date": "2026-12-11",
+      "c": 490.21,
+      "m50": 513.19,
+      "m200": 508.16,
+      "chg5Pct": -3.42,
       "s1": 479.4,
       "s2": null,
       "r1": 504.7,
-      "r2": 508.43,
+      "r2": 508.41,
       "h": [
-        [
-          "2026-09-10",
-          520.75
-        ],
         [
           "2026-09-11",
           525.79
@@ -2267,24 +2255,24 @@
         [
           "2026-12-10",
           491.58
+        ],
+        [
+          "2026-12-11",
+          490.21
         ]
       ]
     },
     "IWM": {
-      "date": "2026-12-10",
-      "c": 264.13,
-      "m50": 275.28,
-      "m200": 280.08,
+      "date": "2026-12-11",
+      "c": 263.25,
+      "m50": 274.97,
+      "m200": 280.07,
       "chg5Pct": -4.55,
       "s1": 256.32,
       "s2": null,
       "r1": 270.06,
-      "r2": 275.37,
+      "r2": 275.21,
       "h": [
-        [
-          "2026-09-10",
-          287.7
-        ],
         [
           "2026-09-11",
           288.89
@@ -2540,6 +2528,10 @@
         [
           "2026-12-10",
           264.13
+        ],
+        [
+          "2026-12-11",
+          263.25
         ]
       ]
     }
@@ -2547,175 +2539,171 @@
   "sectors": {
     "FIN": {
       "proxy": "XLF",
-      "relReturnPct": 1.42,
-      "suggested": 1,
-      "rel1": 0.21,
-      "rel20": 0.66,
+      "relReturnPct": -0.66,
+      "suggested": 0,
+      "rel1": -0.91,
+      "rel20": 0.15,
       "blend": 0
     },
     "REIT": {
       "proxy": "XLRE",
-      "relReturnPct": 3.64,
-      "suggested": 2,
-      "rel1": 1.05,
-      "rel20": 4.68,
+      "relReturnPct": 1.35,
+      "suggested": 1,
+      "rel1": 0.21,
+      "rel20": 5.06,
       "blend": 2
     },
     "DISC": {
       "proxy": "XLY",
-      "relReturnPct": -0.48,
+      "relReturnPct": -0.77,
       "suggested": 0,
-      "rel1": 0.92,
-      "rel20": 1.93,
+      "rel1": 0.54,
+      "rel20": 2.54,
       "blend": 1
     },
     "TECH": {
       "proxy": "XLK",
-      "relReturnPct": -2.89,
-      "suggested": -1,
-      "rel1": -1.21,
-      "rel20": -4.15,
-      "blend": -2
+      "relReturnPct": 0.18,
+      "suggested": 0,
+      "rel1": 0.96,
+      "rel20": -3.34,
+      "blend": -1
     },
     "CYB": {
       "proxy": "CIBR",
-      "relReturnPct": 0.74,
-      "suggested": 0,
-      "rel1": -0.15,
-      "rel20": 17.76,
+      "relReturnPct": -1.71,
+      "suggested": -1,
+      "rel1": -0.38,
+      "rel20": 16.82,
       "blend": 2
     },
     "SEMI": {
       "proxy": "SMH",
-      "relReturnPct": -7.04,
-      "suggested": -2,
-      "rel1": -2.18,
-      "rel20": -11.03,
+      "relReturnPct": 0.01,
+      "suggested": 0,
+      "rel1": 3.02,
+      "rel20": -8.04,
       "blend": -2
     },
     "COMM": {
       "proxy": "XLC",
-      "relReturnPct": 5.66,
+      "relReturnPct": 5.86,
       "suggested": 2,
-      "rel1": 1.31,
-      "rel20": 8.27,
+      "rel1": 1.07,
+      "rel20": 10.03,
       "blend": 2
     },
     "IND": {
       "proxy": "XLI",
-      "relReturnPct": -0.88,
-      "suggested": 0,
-      "rel1": -0.7,
-      "rel20": 2.43,
+      "relReturnPct": -1.04,
+      "suggested": -1,
+      "rel1": 0.4,
+      "rel20": 3.36,
       "blend": 1
     },
     "MAT": {
       "proxy": "XLB",
-      "relReturnPct": 0.13,
-      "suggested": 0,
-      "rel1": -0.99,
-      "rel20": 1.24,
-      "blend": 0
+      "relReturnPct": -2.06,
+      "suggested": -1,
+      "rel1": -0.03,
+      "rel20": 2.11,
+      "blend": 1
     },
     "ENGY": {
       "proxy": "XLE",
-      "relReturnPct": 3.17,
-      "suggested": 2,
-      "rel1": 1.29,
-      "rel20": 4.92,
-      "blend": 2
+      "relReturnPct": -3.37,
+      "suggested": -2,
+      "rel1": -5.06,
+      "rel20": -1.72,
+      "blend": -2
     },
     "GOLD": {
       "proxy": "GDX",
-      "relReturnPct": 1.64,
-      "suggested": 1,
-      "rel1": -3.93,
-      "rel20": -0.48,
-      "blend": -1
+      "relReturnPct": -1.7,
+      "suggested": -1,
+      "rel1": 0.22,
+      "rel20": 3.2,
+      "blend": 1
     },
     "STPL": {
       "proxy": "XLP",
-      "relReturnPct": 2.87,
-      "suggested": 1,
-      "rel1": 1.31,
-      "rel20": 5.73,
-      "blend": 2
+      "relReturnPct": -0.48,
+      "suggested": 0,
+      "rel1": -0.96,
+      "rel20": 4.89,
+      "blend": 1
     },
     "HLTH": {
       "proxy": "XLV",
-      "relReturnPct": 3.25,
-      "suggested": 2,
-      "rel1": 0.66,
-      "rel20": 2.48,
+      "relReturnPct": -0.06,
+      "suggested": 0,
+      "rel1": -0.35,
+      "rel20": 2.39,
       "blend": 1
     },
     "UTIL": {
       "proxy": "XLU",
-      "relReturnPct": 0.86,
-      "suggested": 0,
-      "rel1": 1.01,
-      "rel20": 5.27,
-      "blend": 2
+      "relReturnPct": -2.72,
+      "suggested": -1,
+      "rel1": -2.75,
+      "rel20": 2.28,
+      "blend": 0
     }
   },
   "metals": {
     "gold": {
       "proxy": "GLD",
-      "level": 338.14,
+      "level": 340.79,
       "dir": -1,
       "note": "ETF price, not spot"
     },
     "silver": {
       "proxy": "SLV",
-      "level": 39.27,
+      "level": 39.32,
       "dir": -1,
       "note": "ETF price, not spot"
     },
     "platinum": {
       "proxy": "PPLT",
-      "level": 11.82,
+      "level": 11.75,
       "dir": -1,
       "note": "ETF price, not spot"
     },
     "palladium": {
       "proxy": "PALL",
-      "level": 16.35,
+      "level": 16.49,
       "dir": -1,
       "note": "ETF price, not spot"
     }
   },
   "crypto": {
     "btc": {
-      "level": 47061,
+      "level": 46876,
       "dir": -1,
-      "chg7dPct": -12.49
+      "chg7dPct": -2.54
     },
     "eth": {
-      "level": 1449.69,
+      "level": 1446.62,
       "dir": -1,
-      "chg7dPct": -11.36
+      "chg7dPct": -3.64
     },
     "xrp": {
-      "level": 0.781183,
-      "dir": -1,
-      "chg7dPct": -9.67
+      "level": 0.774131,
+      "dir": 0,
+      "chg7dPct": 0.53
     }
   },
   "metals2": {
     "gold": {
       "src": "spot",
       "sym": "XAU/USD",
-      "price": 3678.17,
-      "date": "2026-12-11",
-      "chg1": -0.54,
-      "chg20": 4.01,
-      "m50": 3827.88,
-      "m200": 4225.98,
+      "price": 3729.05,
+      "date": "2026-12-12",
+      "chg1": 0.21,
+      "chg20": 5.55,
+      "m50": 3823.3,
+      "m200": 4221.48,
       "h": [
-        [
-          "2026-10-06",
-          4164.35
-        ],
         [
           "2026-10-07",
           4111.05
@@ -2970,24 +2958,24 @@
         ],
         [
           "2026-12-11",
-          3678.17
+          3721.05
+        ],
+        [
+          "2026-12-12",
+          3729.05
         ]
       ]
     },
     "silver": {
       "src": "futures",
       "sym": "SI=F",
-      "price": 43.15,
-      "date": "2026-12-10",
-      "chg1": -5.1,
-      "chg20": -16.83,
-      "m50": 51.14,
-      "m200": 65.08,
+      "price": 43.88,
+      "date": "2026-12-11",
+      "chg1": -0.04,
+      "chg20": -12.18,
+      "m50": 50.82,
+      "m200": 64.87,
       "h": [
-        [
-          "2026-09-10",
-          64.28
-        ],
         [
           "2026-09-11",
           64.55
@@ -3242,24 +3230,24 @@
         ],
         [
           "2026-12-10",
-          43.15
+          43.9
+        ],
+        [
+          "2026-12-11",
+          43.88
         ]
       ]
     },
     "platinum": {
       "src": "futures",
       "sym": "PL=F",
-      "price": 1286.0,
-      "date": "2026-12-10",
-      "chg1": -5.13,
-      "chg20": -16.44,
-      "m50": 1490.64,
-      "m200": 1766.54,
+      "price": 1290.3,
+      "date": "2026-12-11",
+      "chg1": -0.99,
+      "chg20": -15.01,
+      "m50": 1482.68,
+      "m200": 1761.93,
       "h": [
-        [
-          "2026-09-10",
-          1797.1
-        ],
         [
           "2026-09-11",
           1793.5
@@ -3514,24 +3502,24 @@
         ],
         [
           "2026-12-10",
-          1286.0
+          1303.2
+        ],
+        [
+          "2026-12-11",
+          1290.3
         ]
       ]
     },
     "palladium": {
       "src": "futures",
       "sym": "PA=F",
-      "price": 895.0,
-      "date": "2026-12-10",
-      "chg1": -3.09,
-      "chg20": -14.25,
-      "m50": 1011.39,
-      "m200": 1293.78,
+      "price": 912.0,
+      "date": "2026-12-11",
+      "chg1": 1.25,
+      "chg20": -7.85,
+      "m50": 1006.37,
+      "m200": 1289.63,
       "h": [
-        [
-          "2026-09-10",
-          1281.3
-        ],
         [
           "2026-09-11",
           1310.9
@@ -3786,19 +3774,39 @@
         ],
         [
           "2026-12-10",
-          895.0
+          900.7
+        ],
+        [
+          "2026-12-11",
+          912.0
         ]
       ]
     },
     "miners": {
       "sym": "GDX",
-      "chg20": -7.89,
-      "vsGold20": -11.9
+      "chg20": -3.64,
+      "vsGold20": -9.19
     }
   },
   "warnings": [
     "Twelve Data XAG/USD: HTTP Error 404: Not Found",
     "Twelve Data XPT/USD: HTTP Error 404: Not Found",
     "Twelve Data XPD/USD: HTTP Error 404: Not Found"
-  ]
+  ],
+  "fg": {
+    "asOf": "2026-12-11T23:23:48+00:00",
+    "date": "2026-12-11",
+    "score": 18,
+    "band": "Extreme Fear",
+    "parts": {
+      "momentum": 2,
+      "strength": 1,
+      "breadth": 80,
+      "junk": 1,
+      "volatility": 24,
+      "safe_haven": 1
+    },
+    "vix": 23.25,
+    "note": "6 of CNN's 7 inputs (no free put/call feed); each ranked vs its last 252 days. Educational."
+  }
 }
