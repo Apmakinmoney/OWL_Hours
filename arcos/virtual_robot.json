@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 9561.0,
- "value": 9998.0,
+ "cash": 9163.0,
+ "value": 9961.0,
  "high": 10000.0,
- "asOf": "2026-12-11T14:56:33+00:00",
+ "asOf": "2026-12-11T15:05:33+00:00",
  "open": [
   {
    "id": "D001",
@@ -30,7 +30,7 @@
    "qty_open": 1,
    "entry": 4.39,
    "cost": 439.0,
-   "peak": 4.39,
+   "peak": 4.47,
    "floor": null,
    "tp": 6.58,
    "stop": -50.0,
@@ -64,6 +64,68 @@
     "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 634.12 (0.18% away), above VWAP 634.12, volume 0.5x",
     "invalidation": "QQQ closes two 5-min bars in a row below 634.12",
     "ceo_thesis": "against"
+   },
+   "est": true,
+   "seen": "09:05",
+   "mark": 3.96,
+   "pct": -9.8
+  },
+  {
+   "id": "D002",
+   "mode": "data",
+   "failed": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ],
+   "opened": "2026-12-11 09:05 CT",
+   "opened_t": "09:05",
+   "opened_slot": "09:05",
+   "security": "SPY 12/14 697P (3DTE)",
+   "underlying": "SPY",
+   "kind": "P",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "strike": 697.0,
+   "expiration": "2026-12-14",
+   "iv": 0.273,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 3.98,
+   "cost": 398.0,
+   "peak": 3.98,
+   "floor": null,
+   "tp": 5.97,
+   "stop": -50.0,
+   "scaled": false,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 703.74,
+    "distancePct": 0.06
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     5,
+     7
+    ],
+    "failed": [
+     4,
+     6
+    ]
+   },
+   "vol": {
+    "regime": "STRESS",
+    "vix": 25.94,
+    "vix9d": 27.34,
+    "vix1d": 20.24,
+    "curve": "inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "VWAP rejection retest at VWAP (lost, retested) 703.74 (0.06% away), below VWAP 703.74, volume 0.7x",
+    "invalidation": "SPY closes two 5-min bars in a row above 703.74",
+    "ceo_thesis": "supports"
    },
    "est": true
   }
@@ -117,9 +179,9 @@
    "pnl": 0.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 5,
+   "checks": 8,
    "stale": 0,
-   "data_entries": 1
+   "data_entries": 2
   }
  },
  "stats": {
