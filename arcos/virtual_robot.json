@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8669.0,
- "value": 9944.0,
+ "cash": 8980.0,
+ "value": 9969.0,
  "high": 10000.0,
- "asOf": "2026-12-11T15:26:32+00:00",
+ "asOf": "2026-12-11T15:29:33+00:00",
  "open": [
   {
    "id": "D001",
@@ -66,71 +66,9 @@
     "ceo_thesis": "against"
    },
    "est": true,
-   "seen": "09:26",
-   "mark": 4.81,
-   "pct": 9.6
-  },
-  {
-   "id": "D002",
-   "mode": "data",
-   "failed": [
-    "volume 0.7x (< 1.2x)",
-    "eye rule 4 trap (Sal objection)"
-   ],
-   "opened": "2026-12-11 09:05 CT",
-   "opened_t": "09:05",
-   "opened_slot": "09:05",
-   "security": "SPY 12/14 697P (3DTE)",
-   "underlying": "SPY",
-   "kind": "P",
-   "side": "put",
-   "setup": "VWAP rejection retest",
-   "strike": 697.0,
-   "expiration": "2026-12-14",
-   "iv": 0.273,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 3.98,
-   "cost": 398.0,
-   "peak": 4.15,
-   "floor": null,
-   "tp": 5.97,
-   "stop": -50.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (lost, retested)",
-    "price": 703.74,
-    "distancePct": 0.06
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     5,
-     7
-    ],
-    "failed": [
-     4,
-     6
-    ]
-   },
-   "vol": {
-    "regime": "STRESS",
-    "vix": 25.94,
-    "vix9d": 27.34,
-    "vix1d": 20.24,
-    "curve": "inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "VWAP rejection retest at VWAP (lost, retested) 703.74 (0.06% away), below VWAP 703.74, volume 0.7x",
-    "invalidation": "SPY closes two 5-min bars in a row above 703.74",
-    "ceo_thesis": "supports"
-   },
-   "est": true,
-   "seen": "09:26",
-   "mark": 3.21,
-   "pct": -19.4
+   "seen": "09:29",
+   "mark": 4.98,
+   "pct": 13.4
   },
   {
    "id": "D003",
@@ -154,7 +92,7 @@
    "qty_open": 1,
    "entry": 4.94,
    "cost": 494.0,
-   "peak": 4.94,
+   "peak": 5.07,
    "floor": null,
    "tp": 7.41,
    "stop": -50.0,
@@ -189,10 +127,52 @@
     "invalidation": "AMZN closes two 5-min bars in a row below 252.03",
     "ceo_thesis": "against"
    },
-   "est": true
+   "est": true,
+   "seen": "09:29",
+   "mark": 5.02,
+   "pct": 1.7
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "id": "D002",
+   "security": "SPY 12/14 697P (3DTE)",
+   "underlying": "SPY",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "qty": 1,
+   "entry": 3.98,
+   "exit": 3.11,
+   "exit_reason": "Thesis invalidated: two 5-min closes above 703.74",
+   "opened": "2026-12-11 09:05 CT",
+   "closed": "2026-12-11 09:29 CT",
+   "pnl": -87.0,
+   "pnl_pct": -21.9,
+   "vol": {
+    "regime": "STRESS",
+    "vix": 25.94,
+    "vix9d": 27.34,
+    "vix1d": 20.24,
+    "curve": "inverted"
+   },
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 703.74,
+    "distancePct": 0.06
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
+  }
+ ],
  "days": {
   "2026-12-07": {
    "entries": 0,
@@ -236,25 +216,44 @@
   },
   "2026-12-11": {
    "entries": 0,
-   "trades": 0,
+   "trades": 1,
    "wins": 0,
-   "pnl": 0.0,
+   "pnl": -87.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 15,
+   "checks": 16,
    "stale": 0,
    "data_entries": 3
   }
  },
  "stats": {
-  "trades": 0,
+  "trades": 1,
   "wins": 0,
-  "losses": 0,
+  "losses": 1,
   "win_rate": 0.0,
-  "pnl": 0.0,
-  "pnl_pct": 0.0,
+  "pnl": -87.0,
+  "pnl_pct": -0.87,
   "avg_win_pct": 0.0,
-  "avg_loss_pct": 0.0
+  "avg_loss_pct": -21.9,
+  "by_mode": {
+   "data": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -87.0
+   }
+  },
+  "by_failed_test": {
+   "volume 0.7x": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -87.0
+   },
+   "eye rule 4 trap": {
+    "trades": 1,
+    "wins": 0,
+    "pnl": -87.0
+   }
+  }
  },
  "gate": null
 }
