@@ -981,7 +981,10 @@ class Robot:
                     if ok:
                         self.enter(s, side, name, ex, info, now, gate)
                         break
-                    if not any(w.startswith("earnings") for w in why_not) and len(why_not) <= DATA_MAX_FAILS:
+                    # CEO Dec 12 2026: momentum only + the OR trap is hard, data mode included. A near miss can't be an
+                    # earnings name, an opening-range trap, low volume, or a stock not beating (calls) / lagging (puts) SPY.
+                    hard = ("earnings", "eye rule 4", "volume", "eye rule 2")
+                    if not any(w.startswith(h) for w in why_not for h in hard) and len(why_not) <= DATA_MAX_FAILS:
                         near.append((len(why_not), s, side, name, ex, info, why_not))
             if gate is None and near and self.day.get("data_entries", 0) < self.data_due(now):
                 held2 = {p["underlying"] for p in self.book["open"]}
