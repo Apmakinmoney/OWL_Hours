@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.21";
+window.OWL_VERSION="5.1.22";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -2652,9 +2652,21 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
           el("path",{d:"M"+p1[0]+","+p1[1]+" L"+h1[0]+","+h1[1]+" L"+h2[0]+","+h2[1]+" Z",fill:"#3dffb0"},rotG)}}
       /* 5.1.16 Gold Compass (internal only): gold arrow to the compass leader, every run */
       var C=d.compass,cs=C&&SECTORS.filter(function(s0){return s0.id===C.lead})[0];
-      if(cs){var q0=pt(cs.a,52),q1=pt(cs.a,186),g1=pt(cs.a-5,170),g2=pt(cs.a+5,170),cw=C.conviction==="high"?5:C.conviction==="medium"?4:3;
-        el("line",{x1:q0[0],y1:q0[1],x2:q1[0],y2:q1[1],stroke:"#ffd27a","stroke-width":String(cw),"stroke-linecap":"round","stroke-opacity":C.conviction==="low"?"0.55":"0.95",filter:"url(#glow)"},rotG);
-        el("path",{d:"M"+q1[0]+","+q1[1]+" L"+g1[0]+","+g1[1]+" L"+g2[0]+","+g2[1]+" Z",fill:"#ffd27a"},rotG)}
+      /* 5.1.22 (CEO Dec 12): a grander compass arrow: longer, thicker, gold gradient, glowing halo, notched head, and a
+         pulsing ring on the leader's bubble. Conviction still sets the weight. Motion off for reduce-motion users. */
+      if(cs){var calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches,
+          w=C.conviction==="high"?10:C.conviction==="medium"?8:6,op=C.conviction==="low"?"0.75":"1",
+          tip=pt(cs.a,216),base=pt(cs.a,26),nk=pt(cs.a,192),b1=pt(cs.a-8.5,180),b2=pt(cs.a+8.5,180),sh=pt(cs.a,196),bub=pt(cs.a,R);
+        var gd=el("defs",{},rotG),lg=el("linearGradient",{id:"gcGrad",gradientUnits:"userSpaceOnUse",x1:base[0],y1:base[1],x2:tip[0],y2:tip[1]},gd);
+        el("stop",{offset:"0","stop-color":"#b8862b","stop-opacity":"0.35"},lg);el("stop",{offset:"0.55","stop-color":"#ffd27a"},lg);el("stop",{offset:"1","stop-color":"#fff4cf"},lg);
+        var halo=el("line",{x1:base[0],y1:base[1],x2:sh[0],y2:sh[1],stroke:"#ffd27a","stroke-width":String(w*3.2),"stroke-linecap":"round","stroke-opacity":"0.16",filter:"url(#glow)"},rotG);
+        if(!calm)el("animate",{attributeName:"stroke-opacity",values:"0.10;0.30;0.10",dur:"2.6s",repeatCount:"indefinite"},halo);
+        el("line",{x1:base[0],y1:base[1],x2:sh[0],y2:sh[1],stroke:"url(#gcGrad)","stroke-width":String(w),"stroke-linecap":"round","stroke-opacity":op,filter:"url(#glow)"},rotG);
+        el("path",{d:"M"+tip[0]+","+tip[1]+" L"+b1[0]+","+b1[1]+" L"+nk[0]+","+nk[1]+" L"+b2[0]+","+b2[1]+" Z",fill:"#ffe7a3",stroke:"#fff4cf","stroke-width":"1.5","stroke-linejoin":"round","fill-opacity":op,filter:"url(#glow)"},rotG);
+        el("circle",{cx:base[0],cy:base[1],r:String(w*0.7),fill:"#ffd27a","fill-opacity":op},rotG);
+        var ring=el("circle",{cx:bub[0],cy:bub[1],r:"28",fill:"none",stroke:"#ffd27a","stroke-width":"3","stroke-opacity":"0.9",filter:"url(#glow)"},rotG);
+        if(!calm){el("animate",{attributeName:"r",values:"27;33;27",dur:"2.6s",repeatCount:"indefinite"},ring);
+          el("animate",{attributeName:"stroke-opacity",values:"0.95;0.35;0.95",dur:"2.6s",repeatCount:"indefinite"},ring)}}
       var nt=el("text",{x:CX,y:CY+118,"text-anchor":"middle","font-size":"13","font-weight":"700",fill:"#ffd27a","font-family":"DM Sans, system-ui, sans-serif"},rotG);
       nt.textContent=C?"\ud83e\udded "+C.name+" "+C.score+(d.next&&d.next.sector?"":" \u00b7 no strict arrow"):(d.next&&d.next.sector?"":"No next sector yet")}
     var age=d.asOf?Math.round((Date.now()-new Date(d.asOf).getTime())/60000):null;
