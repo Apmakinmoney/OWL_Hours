@@ -1,0 +1,27 @@
+name: Overnight read (Sunday night + weekday pre-market)
+
+on:
+  schedule:
+    - cron: "30 1 * * 1"        # Sunday 7:30 PM CT (futures + 24-hour stocks open)
+    - cron: "45 12 * * 1-5"     # weekdays 6:45 AM CT (winter)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: overnight-read, cancel-in-progress: false }
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Weekend/overnight headlines, then the read
+        run: |
+          python intel_job.py news || echo "news step failed; reading without fresh headlines"
+          python overnight_read.py
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}

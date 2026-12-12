@@ -50,7 +50,8 @@ CHECK_MIN = 3
 # ---- rules v1.7
 # CEO Dec 8 2026: level-based stops. The exit is two 5-min closes back through the level; the option % stop is only the
 # -50% kill line (jobs/CPI mornings keep the -20% stop). The -35% ladder is gone.
-TP, STOP, STOP_EVENT, LADDER_AT, KILL_LINE = 50.0, -50.0, -20.0, -999.0, -50.0
+# CEO Dec 12 2026: add a -35% option stop next to the level stop (DIS lost -48% on a 3-day contract before its level broke)
+TP, STOP, STOP_EVENT, LADDER_AT, KILL_LINE = 50.0, -35.0, -20.0, -999.0, -50.0
 FLOOR_STEPS = [(35.0, 15.0), (20.0, 0.0)]
 RUNNER_FLOOR, RUNNER_CAP, EXIT_GIVE = 35.0, 100.0, 0.05
 MAX_PCT, MAX_OPEN, MAX_ENTRIES = 25.0, 2, 2
@@ -284,7 +285,7 @@ def context(today):
         "thesis": thesis,
         "clarity": clarity,
         "lean": lean,
-        "core": [s for s in uni.get("core", []) if s not in NEVER],
+        "core": [s for s in uni.get("core", []) if s not in NEVER and s not in (uni.get("avoid") or {})],
         "real_cash": acct.get("cash"),
         "control": load(P("control.json"), {}),
         "levels": load(P("arcos", "levels", f"{today}.json"), {}),
@@ -579,6 +580,7 @@ class Robot:
             return
         if self.ctx.get("thesis"):
             self.ctx["thesis_src"] = "morning brief"; return
+        on = load(P("arcos", "overnight.json"), {})
         sp = self.daily.get("SPY") or []
         if self.prior("SPY") and not sp:
             sp = self.daily.get("SPY") or []
@@ -596,6 +598,9 @@ class Robot:
         v9, v = self.vix("VIX9D"), self.vix("VIX")
         if v9 and v and v9 > v * 1.05:
             score -= 1; why.append("VIX9D over VIX (near-term stress)")
+        es = on.get("es_pct") if on.get("date") in (self.today,) or (on.get("asOf", "")[:10] >= self.today) else None
+        if es is not None and abs(es) >= 0.5:      # CEO Dec 12: the overnight read (futures) feeds the morning thesis
+            score += 1 if es > 0 else -1; why.append(f"S&P futures overnight {es:+.1f}%")
         # headlines: the news robot tags cause, not direction, so they don't score here (the morning brief reads them)
         self.ctx["thesis"] = "bull" if score >= 2 else "bear" if score <= -2 else None
         self.ctx["thesis_src"] = "robot"

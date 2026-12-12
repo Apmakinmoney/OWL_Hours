@@ -142,7 +142,6 @@
   "DGX",
   "DHI",
   "DHR",
-  "DIS",
   "DLR",
   "DLTR",
   "DOC",
@@ -564,7 +563,6 @@
   "HD",
   "BA",
   "CAT",
-  "DIS",
   "V",
   "NKE",
   "SPCX",
@@ -580,5 +578,8 @@
   "crypto": "never",
   "futures": "never",
   "other_etf_options": "never (only SPY and QQQ ETF options are allowed; sector, metal and other ETFs are read for data only)"
+ },
+ "avoid": {
+  "DIS": "CEO Dec 12 2026: no momentum; he would never trade it. Not restricted, just skipped."
  }
 }

@@ -34,7 +34,7 @@ SYMS = ("SPY", "QQQ")
 OPEN, START, END, CLOSE = "08:30", "08:45", "09:30", "15:00"
 # CEO Dec 8 2026: retest entries only + level-based stops (two 5-min closes back through the level); the option %
 # stop is only the -50% kill line (jobs/CPI mornings keep -20%). Trades against ARCOS's daily thesis go half size.
-TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -50.0, 20.0, 0.0
+TP, STOP, TRAIL_AT, TRAIL_FLOOR = 50.0, -35.0, 20.0, 0.0   # CEO Dec 12 2026: -35% option stop + the level stop
 # v1.7 profit management (CEO Dec 3 2026): floors +20%->breakeven, +35%->+15%, TP +50%;
 # after the first sale (2+ contracts) runners' floor +35%, runners capped at +100%; exits fill at the level minus $0.05.
 FLOOR_STEPS = [(35.0, 15.0), (20.0, 0.0)]

@@ -5,7 +5,7 @@ import json, os, re
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIR = os.path.join(ROOT, "hq", "reports")
 NAMES = {"evening": "Evening report", "robotday": "ARCOS robot day", "watchlist": "Night watchlist", "cot": "COT positioning",
-         "brief": "Morning brief", "morning": "Morning brief", "review": "Daily review", "exec": "Executive meeting"}
+         "brief": "Morning brief", "morning": "Morning brief", "review": "Daily review", "exec": "Executive meeting", "overnight": "Overnight read"}
 
 
 def update(keep=90):
