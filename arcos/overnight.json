@@ -1,101 +1,101 @@
 {
- "asOf": "2026-12-14T03:11:45+00:00",
- "date": "2026-12-13",
- "es_pct": -2.14,
+ "asOf": "2026-12-14T14:41:00+00:00",
+ "date": "2026-12-14",
+ "es_pct": -1.57,
  "gap": "BIG GAP DOWN",
  "quotes": {
   "ES": {
-   "price": 7106.0,
-   "prev": 7261.5,
-   "pct": -2.14,
+   "price": 7150.0,
+   "prev": 7264.25,
+   "pct": -1.57,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 26414.25,
-   "prev": 26713.0,
-   "pct": -1.12,
+   "price": 26382.0,
+   "prev": 26884.25,
+   "pct": -1.87,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 49279.0,
-   "prev": 50779.0,
-   "pct": -2.95,
+   "price": 49426.0,
+   "prev": 50793.0,
+   "pct": -2.69,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2656.6,
-   "prev": 2719.3,
-   "pct": -2.31,
+   "price": 2681.8,
+   "prev": 2738.8,
+   "pct": -2.08,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 77.61,
-   "prev": 82.29,
-   "pct": -5.69,
+   "price": 77.82,
+   "prev": 82.01,
+   "pct": -5.11,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3733.7,
-   "prev": 3797.1,
-   "pct": -1.67,
+   "price": 3715.6,
+   "prev": 3801.8,
+   "pct": -2.27,
    "name": "Gold"
   },
   "SI": {
-   "price": 43.59,
-   "prev": 44.92,
-   "pct": -2.98,
+   "price": 42.77,
+   "prev": 45.47,
+   "pct": -5.92,
    "name": "Silver"
   },
   "DXY": {
-   "price": 105.55,
-   "prev": 104.74,
-   "pct": 0.78,
+   "price": 105.75,
+   "prev": 104.65,
+   "pct": 1.05,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 47601.66,
+   "price": 46950.03,
    "prev": 46876.63,
-   "pct": 1.55,
+   "pct": 0.16,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 23.25,
-   "prev": 23.26,
-   "pct": -0.04,
+   "price": 23.24,
+   "prev": 21.83,
+   "pct": 6.46,
    "name": "VIX (last close)"
   }
  },
  "tickers": [
   [
    "NVDA",
-   72
+   30
   ],
   [
    "SPCX",
-   37
-  ],
-  [
-   "TSLA",
-   35
-  ],
-  [
-   "COST",
-   31
+   21
   ],
   [
    "SPY",
-   29
+   18
+  ],
+  [
+   "TSLA",
+   15
+  ],
+  [
+   "ORCL",
+   11
   ],
   [
    "MU",
-   28
+   11
   ]
  ],
  "headlines": [
-  "Anthropic's $2.3 Billion Gift to US Kids Differs From SpaceX's in One Costly Way",
-  "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now",
-  "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
-  "LeBron James Took a 93% Pay Cut at 41. The Lifetime Nike Deal He Signed 11 Years Ago Still Pays Him, and Nike\u2019s Stock Has Lost About Half Its Value Since",
-  "Costco recoups $489M in tariff refunds with inflows to ebb, CFO says"
+  "Opinion: Musk \u201cDoes Not Earn His Cost of Capital,\u201d per George Noble. Tesla\u2019s Returns Will Decide Who\u2019s Right",
+  "Starlink\u2019s Net Adds Slowed to About 280,000 in November From Over 420,000. That\u2019s a Problem for SpaceX",
+  "How Much Could $5,000 Invested in SpaceX Today Be Worth in 5 Years?",
+  "Musk\u2019s SpaceX launches threaten global flight chaos",
+  "Should You Buy Tesla Stock After the Failed Merger With SpaceX?"
  ]
 }
