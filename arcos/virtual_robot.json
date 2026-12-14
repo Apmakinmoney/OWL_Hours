@@ -3,73 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 9156.0,
- "value": 9532.0,
+ "cash": 9490.0,
+ "value": 9490.0,
  "high": 10094.0,
- "asOf": "2026-12-14T18:29:33+00:00",
- "open": [
-  {
-   "id": "D018",
-   "mode": "data",
-   "failed": [
-    "ELEVATED: no midday entries"
-   ],
-   "opened": "2026-12-14 11:20 CT",
-   "opened_t": "11:20",
-   "opened_slot": "11:20",
-   "security": "INTC 12/18 52P (4DTE)",
-   "underlying": "INTC",
-   "kind": "P",
-   "side": "put",
-   "setup": "Prior-day low retest",
-   "strike": 52.0,
-   "expiration": "2026-12-18",
-   "iv": 0.811,
-   "qty": 2,
-   "qty_open": 2,
-   "entry": 1.99,
-   "cost": 398.0,
-   "peak": 2.19,
-   "floor": null,
-   "tp": 2.98,
-   "stop": -20.0,
-   "scaled": false,
-   "level": {
-    "kind": "prior-day low (retest)",
-    "price": 52.9,
-    "distancePct": 0.4
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5,
-     6
-    ],
-    "failed": [
-     7
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 23.49,
-    "vix9d": 23.58,
-    "vix1d": 16.58,
-    "curve": "front end inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "Prior-day low retest at prior-day low (retest) 52.90 (0.40% away), below VWAP 54.15, volume 1.3x",
-    "invalidation": "INTC closes two 5-min bars in a row above 52.90",
-    "ceo_thesis": "supports"
-   },
-   "est": true,
-   "seen": "12:29",
-   "mark": 1.92,
-   "pct": -3.5
-  }
- ],
+ "asOf": "2026-12-14T18:50:33+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -748,6 +686,43 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D018",
+   "security": "INTC 12/18 52P (4DTE)",
+   "underlying": "INTC",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "qty": 2,
+   "entry": 1.99,
+   "exit": 1.67,
+   "exit_reason": "Thesis invalidated: two 5-min closes above 52.90",
+   "opened": "2026-12-14 11:20 CT",
+   "closed": "2026-12-14 12:50 CT",
+   "pnl": -64.0,
+   "pnl_pct": -16.1,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.49,
+    "vix9d": 23.58,
+    "vix1d": 16.58,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 52.9,
+    "distancePct": 0.4
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "ELEVATED: no midday entries"
+   ],
+   "review": {
+    "entry_score": 3,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -804,30 +779,30 @@
   },
   "2026-12-14": {
    "entries": 2,
-   "trades": 7,
+   "trades": 8,
    "wins": 4,
-   "pnl": 287.0,
+   "pnl": 223.0,
    "big_win": 425.0,
    "fires": 0,
-   "checks": 76,
+   "checks": 83,
    "stale": 1,
    "data_entries": 4
   }
  },
  "stats": {
-  "trades": 18,
+  "trades": 19,
   "wins": 7,
-  "losses": 11,
-  "win_rate": 38.9,
-  "pnl": -446.0,
-  "pnl_pct": -4.46,
+  "losses": 12,
+  "win_rate": 36.8,
+  "pnl": -510.0,
+  "pnl_pct": -5.1,
   "avg_win_pct": 34.1,
-  "avg_loss_pct": -23.6,
+  "avg_loss_pct": -22.9,
   "by_mode": {
    "data": {
-    "trades": 14,
+    "trades": 15,
     "wins": 4,
-    "pnl": -347.0
+    "pnl": -411.0
    },
    "strict": {
     "trades": 4,
@@ -882,9 +857,9 @@
     "pnl": -128.0
    },
    "ELEVATED": {
-    "trades": 4,
+    "trades": 5,
     "wins": 2,
-    "pnl": -172.0
+    "pnl": -236.0
    },
    "volume 1.0x": {
     "trades": 1,
