@@ -4,9 +4,9 @@
  "start": 10000.0,
  "started": "2026-12-07",
  "cash": 6509.0,
- "value": 8810.0,
+ "value": 9283.0,
  "high": 10094.0,
- "asOf": "2026-12-14T16:11:32+00:00",
+ "asOf": "2026-12-14T16:44:33+00:00",
  "open": [
   {
    "id": "R013",
@@ -25,7 +25,7 @@
    "qty_open": 16,
    "entry": 0.67,
    "cost": 1072.0,
-   "peak": 0.67,
+   "peak": 0.77,
    "floor": null,
    "tp": 1.01,
    "stop": -35.0,
@@ -62,9 +62,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "10:11",
-   "mark": 0.59,
-   "pct": -12.4
+   "seen": "10:44",
+   "mark": 0.76,
+   "pct": 13.7
   },
   {
    "id": "R014",
@@ -83,8 +83,8 @@
    "qty_open": 10,
    "entry": 1.09,
    "cost": 1090.0,
-   "peak": 1.25,
-   "floor": null,
+   "peak": 1.35,
+   "floor": 0.0,
    "tp": 1.64,
    "stop": -35.0,
    "scaled": false,
@@ -120,9 +120,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "10:11",
-   "mark": 1.11,
-   "pct": 1.6
+   "seen": "10:44",
+   "mark": 1.23,
+   "pct": 12.7
   },
   {
    "id": "D016",
@@ -145,8 +145,8 @@
    "qty_open": 1,
    "entry": 3.06,
    "cost": 306.0,
-   "peak": 3.35,
-   "floor": null,
+   "peak": 3.98,
+   "floor": 0.0,
    "tp": 4.59,
    "stop": -35.0,
    "scaled": false,
@@ -181,9 +181,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "10:11",
-   "mark": 3.32,
-   "pct": 8.3
+   "seen": "10:44",
+   "mark": 3.98,
+   "pct": 30.2
   }
  ],
  "closed": [
@@ -746,7 +746,7 @@
    "pnl": -290.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 30,
+   "checks": 41,
    "stale": 0,
    "data_entries": 2
   }
