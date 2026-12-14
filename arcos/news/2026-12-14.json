@@ -51,5 +51,935 @@
   ],
   "cause": "no headline (flow/rotation)",
   "url": null
+ },
+ {
+  "time": "07:44",
+  "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+  "tickers": [
+   "META"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Here is what changed in the new Fed statement",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Peterson: Why this could be the last boring Fed meeting",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "AI is changing the labor market — even if it’s not killing jobs",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "The big November jobs report will be released Friday. Here's what to expect",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Private companies added 76,000 jobs in November, close to expectations",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Euro zone inflation eases from three-year high — but rate hike still looms",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:44",
+  "headline": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI”",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/14/im-expecting-nvidia-to-go-to-30-says-former-fidelity-fund-manager-george-noble-who-predicts-a-total-meltdown-in-ai/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.fool.com/investing/2026/12/14/the-fed-just-hiked-rates-again-how-many-more-hikes-are-in-store/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Apple Stock Could Outperform Again In 2027 Despite Smartphone Market Pressure, Citi Says — Raises AAPL Price Target",
+  "tickers": [
+   "AAPL"
+  ],
+  "cause": "guidance",
+  "url": "https://stocktwits.com/news-articles/markets/equity/apple-stock-could-outperform-again-in-2027-despite-smartphone-market-pressure-citi-says-raises-target-to-400/cN5vwO3R96e?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "The ‘Chinese Amazon’ trying to take over Christmas",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://uk.finance.yahoo.com/news/chinese-amazon-trying-over-christmas-131314938.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
+  "tickers": [
+   "NVDA",
+   "AMD"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/investing/2026/12/14/nvidia-vs-amd-which-is-the-better-ai-chip-stock-to-own-for-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns,  Rising Scrutiny",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "analyst",
+  "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-price-targets-cut-by-evercore-bof-a-amid-neocloud-funding-concerns-rising-scrutiny/cN5vv6nR96I?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Citi lifts Apple stock target, says it is \"poised to outperform again\"",
+  "tickers": [
+   "AAPL"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/citi-lifts-apple-stock-target-130050617.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Update: Market Chatter: Meta Platforms Services Hit by Widespread US Disruptions",
+  "tickers": [
+   "META"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/market-chatter-meta-platforms-services-130036318.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Micron Can Finally Buy Back Its Stock. Should You?",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/14/micron-can-finally-buy-back-its-stock-should-you/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "AMD Is Down 16% This Week but Still Up Nearly 88% This Year. Is the Pullback a Buying Opportunity?",
+  "tickers": [
+   "AMD"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/14/amd-is-down-16-this-week-but-still-up-nearly-88-this-year-is-the-pullback-a-buying-opportunity/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Target vs. Walmart: Which Stock Is Better Positioned for 2027?",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/coverage/better-buy/2026/12/14/target-vs-walmart-which-stock-is-better-positioned-for-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Dan Ives Says ORCL Stock Faces ‘White Knuckle’ Earnings Moment, Oracle May Have To ‘Rip The Bandaid Off’ On OpenAI Buildout",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "earnings",
+  "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-orcl-stock-faces-white-knuckle-earnings-moment-oracle-may-have-to-rip-the-bandaid-off-on-open-ai-buildout/cN5vHplR96E?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Investors may be underestimating the risk of an economic slowdown, Goldman Sachs strategist warns",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/article/investors-may-be-underestimating-the-risk-of-an-economic-slowdown-goldman-sachs-strategist-warns-125230961.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
+  "tickers": [
+   "SPY",
+   "GS"
+  ],
+  "cause": "guidance",
+  "url": "https://247wallst.com/investing/2026/12/14/goldman-sachs-sees-the-sp-500-rising-23-by-the-end-of-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "macro",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130813531.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Equity Futures Mostly Higher as Investors Assess AI Trade, Await Commerce Secretary's Nvidia Testimony",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/equity-futures-mostly-higher-investors-125720000.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Qualcomm and MediaTek Are “Already Designing Around” Micron’s Car Memory, per Shay Boloor. Micron Claims the Robot Slot Early",
+  "tickers": [
+   "MU",
+   "QCOM"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/qualcomm-and-mediatek-are-already-designing-around-microns-car-memory-per-shay-boloor-micron-claims-the-robot-slot-early?ref=yahoofinance&tlnk=yf-261214-hxr3wcvc&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Harsh: “You’re Lucky if 5%” of Staff Matter at Salesforce or HubSpot, per SaaStr’s Jason Lemkin. Salesforce’s Margins Could Jump",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/salesforce-margins-jason-lemkin-5-percent-employees?ref=yahoofinance&tlnk=yf-261214-qv552pmf&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Netflix Reportedly Paid $3.5 Billion for the World Cup. Can It Turn The Stock Around?",
+  "tickers": [
+   "NFLX"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/14/netflix-reportedly-paid-3-5-billion-for-the-world-cup-can-it-turn-the-stock-around/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Premarket movers: Coherent, Marvell Rise on BofA upgrades; Anthropic, Vanda slide",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-coherent-marvell-rise-124240871.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
+  "tickers": [
+   "AVGO",
+   "MRVL"
+  ],
+  "cause": "guidance",
+  "url": "https://247wallst.com/investing/2026/12/14/marvell-drops-8-before-raising-guidance-while-broadcom-rides-a-125b-ai-run-rate/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Is Now The Right Time To Buy Salesforce Stock?",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/crm/articles/634618/is-now-the-right-time-to-buy-salesforce-stock/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Should You Hold Oracle Stock Through Its Report?",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/orcl/articles/634527/should-you-hold-oracle-stock-through-its-report/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade?",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-break-moment-earnings-save-120815736.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "deal",
+  "url": "https://finance.yahoo.com/technology/articles/quicklogic-announces-contract-signal-processing-120300261.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "product",
+  "url": "https://stocktwits.com/news-articles/markets/equity/ai-stocks-seek-a-santa-rally-bitcoin-tries-to-stay-in-the-green-anthropic-faces-303-m-share-unlock-3-charts-to-watch-this-week/cN5vukDR96b?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/14/coinbases-biggest-opportunity-may-have-little-to-do-with-bitcoin/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Goldman Sachs considers lower junior banker intake – report",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "other",
+  "url": "https://www.privatebankerinternational.com/news/goldman-sachs-lower-junior-banker-intake/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Is Uber Stock A Buy Now, Cheap On Cash?",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/uber/articles/634473/is-uber-stock-a-buy-now-cheap-on-cash/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Coinbase's Fund Arm Overtakes BlackRock in Tokenized Funds",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "other",
+  "url": "https://beincrypto.com/coinbase-overtakes-blackrock-tokenized-funds/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "other",
+  "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/vaneck-ceo-60k-bitcoin-call-michael-saylor-coinbase-blackrock-quantum-threat/cN5vn5cR9Cn?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "COIN, HOOD And BLSH: Wells Fargo Cuts Coinbase, Robinhood, Bullish Price Targets In 2027 Outlook",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "guidance",
+  "url": "https://stocktwits.com/news-articles/markets/equity/coin-hood-and-blsh-wells-fargo-cuts-coinbase-robinhood-bullish-price-targets-in-2027-outlook/cN5vkrER9CX?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "What Just Happened To Chevron Stock On Friday?",
+  "tickers": [
+   "CVX"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/cvx/articles/634619/what-just-happened-to-chevron-stock-on-friday/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Anthropic Gets a Flurry of New Buy Ratings. Why the Stock Is Falling.",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/m/e233efce-6cc3-3729-bb9b-a62f8fad797a/anthropic-gets-a-flurry-of.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
+  "tickers": [
+   "SPY",
+   "XOM"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/xom/articles/634557/is-exxonmobil-stock-s-dividend-safe-after-oil-s-drop/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Costco Keeps Paying Special Dividends Instead of Splitting Its Stock. Will That Change in 2027?",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/14/costco-keeps-paying-special-dividends-instead-of-splitting-its-stock-will-that-change-in-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Eli Lilly (LLY) Stock May Be 21% Undervalued Following Obesity Trial Results",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-stock-may-130906593.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Is Eli Lilly Stock's Winning Streak Skill Or Luck?",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/lly/articles/634556/is-eli-lilly-stock-s-winning-streak-skill-or-luck/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "UnitedHealth Group to Host 2026 Enterprise Summit",
+  "tickers": [
+   "UNH"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-host-2026-enterprise-130000695.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Boeing, GE Aerospace fall as 777X engine fix fails testing",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ge-aerospace-fall-777x-125819766.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "WMT vs. COST: Which Retail Giant Will Win in 2027?",
+  "tickers": [
+   "COST",
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/wmt-vs-cost-retail-giant-122400428.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Lilly bolsters oral GLP-1RA market standing on Foundayo diabetes approval",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "product",
+  "url": "https://www.pharmaceutical-technology.com/news/eli-lilly-foundayo-type-2-diabetes-fda-approval/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Can UNH Stock Climb 50% After Its Slide?",
+  "tickers": [
+   "SPY",
+   "UNH"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/unh/articles/634587/can-unh-stock-climb-50-after-its-slide/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Boeing Wins $29.9 Million B-52 Engine Contract",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "deal",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-wins-29-9-million-120212447.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Market Chatter: Walmart's Myntra Faces $535 Million Indian Penalty for Alleged Breach of E-Commerce Rules",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-walmart-apos-myntra-115553490.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Goldman Sachs Spots Undervalued Stocks That Could Outperform in 2027",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-spots-undervalued-stocks-114430329.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Boeing Adds Another 777X Customer As Sun PhuQuoc Airways Signs Up For Up To 20 Jets",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://stocktwits.com/news-articles/markets/equity/boeing-adds-another-777-x-customer-as-sun-phu-quoc-airways-signs-up-for-up-to-20-jets/cN5vtmNR96G?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Eli Lilly vs. Novo Nordisk: Which Obesity Stock Has the Edge in 2027?",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-vs-novo-nordisk-113100031.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now?",
+  "tickers": [
+   "TSLA",
+   "SPCX"
+  ],
+  "cause": "deal",
+  "url": "https://www.fool.com/investing/2026/12/14/tesla-stock-lost-273-billion-spacex-merger-talks-collapsed-buy-now/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "ASML reports transactions under its current share buyback program",
+  "tickers": [
+   "ASML"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-131100041.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Forget SpaceX: Bloom Energy Has More to Gain From a Senator’s “Dangerous Pollution” Attack",
+  "tickers": [
+   "SPCX",
+   "BE"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/forget-spacex-bloom-energy-has-more-to-gain-from-a-senators-dangerous-pollution-attack?ref=yahoofinance&tlnk=yf-261214-wc5gr22c&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation.",
+  "tickers": [
+   "TSLA",
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/14/tesla-and-spacex-couldn-t-agree-on-a-price-here-s-what-that-says-about-each-stock-s-valuation/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Should You Buy BE Stock After Its Drop?",
+  "tickers": [
+   "SPY",
+   "BE"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/be/articles/634584/should-you-buy-be-stock-after-its-drop/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside China in 2027",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "guidance",
+  "url": "https://www.tikr.com/blog/spacexs-edge-is-how-fast-it-can-bring-power-online-jefferies-sees-21-of-ai-capacity-outside-china-in-2027?ref=yahoofinance&tlnk=yf-261214-vmp3mgp7&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "AI Chips “Outgrew Their Own Packaging,” per SemiAnalysis. It Sees Intel’s EMIB-T at 17% of 2.5D Demand by 2030",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "guidance",
+  "url": "https://www.tikr.com/blog/ai-chips-outgrew-their-own-packaging-per-semianalysis-it-sees-intels-emib-t-at-17-of-2-5d-demand-by-2030?ref=yahoofinance&tlnk=yf-261214-q397c45c&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
+  "tickers": [
+   "QCOM",
+   "ASML"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/coverage/better-buy/2026/12/14/asml-vs-qualcomm-as-ai-bubble-fears-grow-which-semiconductor-giant-is-the-smarter-buy-for-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
+  "tickers": [
+   "GOOGL"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
+  "tickers": [
+   "TSM"
+  ],
+  "cause": "product",
+  "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-plans-10-price-hike-as-chip-demand-tightens-stock-ticks-higher-overnight/cN5v8gxR9Cp?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Is SpaceX a Millionaire-Maker Stock?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/14/is-spacex-a-millionaire-maker-stock/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+  "tickers": [
+   "AAPL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "guidance",
+  "url": "https://investorshub.advfn.com/market-news/article/41746/evercore-lowers-nvidia-price-target-to-151-as-neocloud-financing-risks-increase?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
+  "tickers": [
+   "MSFT",
+   "AVGO"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:44",
+  "headline": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+  "tickers": [
+   "QQQ",
+   "NBIS"
+  ],
+  "cause": "other",
+  "url": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]

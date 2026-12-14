@@ -1,0 +1,1908 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+   "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+   "pub": "Mon, 14 Dec 2026 13:10:49 GMT",
+   "tickers": [],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "pub": "Mon, 14 Dec 2026 04:25:20 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+   "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+   "pub": "Mon, 14 Dec 2026 13:08:19 GMT",
+   "tickers": [
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+   "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+   "pub": "Mon, 14 Dec 2026 13:14:07 GMT",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+   "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+   "pub": "Mon, 14 Dec 2026 08:57:27 GMT",
+   "tickers": [
+    "MSFT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+   "url": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+   "pub": "Mon, 14 Dec 2026 11:57:02 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+   "url": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+   "pub": "Mon, 14 Dec 2026 13:43:44 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "pub": "Sat, 12 Dec 2026 12:00:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+   "url": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+   "pub": "Mon, 14 Dec 2026 10:45:51 GMT",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+   "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+   "pub": "Mon, 14 Dec 2026 06:49:05 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+   "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+   "pub": "Mon, 14 Dec 2026 10:08:57 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+   "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+   "pub": "Mon, 14 Dec 2026 12:13:32 GMT",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+   "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
+   "pub": "Sun, 13 Dec 2026 15:46:31 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+   "url": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+   "pub": "Mon, 14 Dec 2026 06:27:40 GMT",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+   "pub": "Sun, 13 Dec 2026 14:50:37 GMT",
+   "tickers": [
+    "MSFT"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+   "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+   "pub": "Sun, 13 Dec 2026 17:39:45 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "pub": "Fri, 11 Dec 2026 21:41:41 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
+   "url": "https://www.cnbc.com/2026/12/13/jd-vance-employer-trump-accounts.html",
+   "pub": "Sun, 13 Dec 2026 17:42:59 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+   "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+   "pub": "Mon, 14 Dec 2026 03:13:05 GMT",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+   "url": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+   "pub": "Sun, 13 Dec 2026 13:37:55 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+   "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+   "pub": "Mon, 14 Dec 2026 07:36:31 GMT",
+   "tickers": [
+    "MSFT"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "AI is changing how shoppers find gifts this holiday season",
+   "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+   "pub": "Sun, 13 Dec 2026 13:00:01 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "pub": "Sun, 13 Dec 2026 23:00:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "url": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "pub": "Sun, 13 Dec 2026 23:00:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "pub": "Sat, 12 Dec 2026 20:28:14 GMT",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "4 big things we're watching in the stock market this week",
+   "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+   "pub": "Sun, 13 Dec 2026 15:40:54 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+   "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+   "pub": "Sun, 13 Dec 2026 21:13:06 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+   "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+   "pub": "Fri, 11 Dec 2026 07:02:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+   "url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+   "pub": "Fri, 11 Dec 2026 06:02:14 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "pub": "Sat, 12 Dec 2026 18:00:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+   "pub": "Mon, 14 Dec 2026 11:07:32 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "pub": "Mon, 14 Dec 2026 13:08:20 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "pub": "Fri, 11 Dec 2026 20:37:45 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+   "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
+   "pub": "Thu, 10 Dec 2026 19:51:51 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "pub": "Thu, 10 Dec 2026 22:57:36 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+   "url": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
+   "pub": "Thu, 10 Dec 2026 12:52:50 GMT",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+   "pub": "Thu, 10 Dec 2026 16:51:27 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "pub": "Wed, 09 Dec 2026 22:59:12 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+   "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+   "pub": "Wed, 09 Dec 2026 21:38:45 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Here is what changed in the new Fed statement",
+   "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+   "pub": "Wed, 09 Dec 2026 19:17:00 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+   "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+   "pub": "Wed, 09 Dec 2026 17:41:15 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "pub": "Wed, 09 Dec 2026 03:15:59 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "pub": "Wed, 09 Dec 2026 02:19:47 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "pub": "Tue, 08 Dec 2026 14:32:57 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "pub": "Tue, 08 Dec 2026 16:05:05 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+   "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+   "pub": "Mon, 07 Dec 2026 00:52:54 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "AI is changing the labor market — even if it’s not killing jobs",
+   "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+   "pub": "Sun, 06 Dec 2026 15:06:45 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+   "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "pub": "Fri, 04 Dec 2026 13:57:27 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "pub": "Fri, 04 Dec 2026 15:52:20 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+   "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+   "pub": "Fri, 04 Dec 2026 06:03:37 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "The big November jobs report will be released Friday. Here's what to expect",
+   "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+   "pub": "Thu, 03 Dec 2026 21:28:10 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+   "pub": "Fri, 04 Dec 2026 13:25:44 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+   "url": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+   "pub": "Fri, 04 Dec 2026 09:46:44 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Private companies added 76,000 jobs in November, close to expectations",
+   "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "pub": "Wed, 02 Dec 2026 15:25:52 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+   "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+   "pub": "Wed, 02 Dec 2026 09:18:21 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+   "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+   "pub": "Wed, 02 Dec 2026 08:28:24 GMT",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+   "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+   "pub": "Tue, 01 Dec 2026 19:57:38 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Job openings rose in October to highest level in more than two years",
+   "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+   "pub": "Tue, 01 Dec 2026 17:01:17 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+   "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+   "pub": "Tue, 01 Dec 2026 11:23:18 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+   "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+   "pub": "Sat, 12 Dec 2026 16:00:01 GMT",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+   "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "pub": "Fri, 11 Dec 2026 19:52:02 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+   "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+   "pub": "Thu, 10 Dec 2026 21:12:47 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+   "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+   "pub": "Fri, 11 Dec 2026 01:35:49 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+   "pub": "Wed, 09 Dec 2026 22:10:57 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+   "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+   "pub": "Wed, 09 Dec 2026 22:31:06 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "pub": "Wed, 09 Dec 2026 14:35:28 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+   "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+   "pub": "Tue, 08 Dec 2026 16:48:19 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+   "pub": "Mon, 07 Dec 2026 20:42:19 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+   "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+   "pub": "Tue, 08 Dec 2026 17:01:51 GMT",
+   "tickers": [],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+   "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "pub": "Thu, 10 Dec 2026 15:04:52 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "pub": "Fri, 04 Dec 2026 22:49:18 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "pub": "Fri, 04 Dec 2026 05:17:33 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+   "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+   "pub": "Fri, 04 Dec 2026 02:13:48 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "pub": "Thu, 03 Dec 2026 19:08:31 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+   "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+   "pub": "Thu, 03 Dec 2026 20:04:53 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+   "pub": "Thu, 03 Dec 2026 16:13:18 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+   "url": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+   "pub": "Thu, 03 Dec 2026 12:00:01 GMT",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "pub": "Wed, 02 Dec 2026 01:10:27 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+   "url": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+   "pub": "Tue, 01 Dec 2026 17:09:44 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "China restricts exports of humanoid robots — and underlying tech",
+   "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+   "pub": "Wed, 02 Dec 2026 13:11:42 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+   "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+   "pub": "Mon, 30 Nov 2026 13:39:19 GMT",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
+   "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+   "pub": "Fri, 27 Nov 2026 13:21:56 GMT",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+   "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+   "pub": "Thu, 26 Nov 2026 16:00:01 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Semiconductor chips are the new oil. Here's why",
+   "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+   "pub": "Thu, 26 Nov 2026 17:52:15 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+   "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+   "pub": "Wed, 02 Dec 2026 13:22:27 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "CNBC",
+   "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+   "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+   "pub": "Thu, 26 Nov 2026 05:36:01 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-133033447.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:30:33 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "“I’m Expecting Nvidia To Go To $30,” Says Former Fidelity Fund Manager George Noble, Who Predicts “A Total Meltdown In AI”",
+   "url": "https://247wallst.com/investing/2026/12/14/im-expecting-nvidia-to-go-to-30-says-former-fidelity-fund-manager-george-noble-who-predicts-a-total-meltdown-in-ai/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:24:48 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "The Fed Just Hiked Rates Again. How Many More Hikes Are in Store?",
+   "url": "https://www.fool.com/investing/2026/12/14/the-fed-just-hiked-rates-again-how-many-more-hikes-are-in-store/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:20:02 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Apple Stock Could Outperform Again In 2027 Despite Smartphone Market Pressure, Citi Says — Raises AAPL Price Target",
+   "url": "https://stocktwits.com/news-articles/markets/equity/apple-stock-could-outperform-again-in-2027-despite-smartphone-market-pressure-citi-says-raises-target-to-400/cN5vwO3R96e?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:16:19 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "The ‘Chinese Amazon’ trying to take over Christmas",
+   "url": "https://uk.finance.yahoo.com/news/chinese-amazon-trying-over-christmas-131314938.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:13:14 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
+   "url": "https://www.fool.com/investing/2026/12/14/nvidia-vs-amd-which-is-the-better-ai-chip-stock-to-own-for-2027/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:05:02 +0000",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Has AI just created its own next major investment opportunity?",
+   "url": "https://www.fool.com/investing/2026/12/14/has-ai-created-its-own-next-major-investment-opportunity/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:05:02 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns,  Rising Scrutiny",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-price-targets-cut-by-evercore-bof-a-amid-neocloud-funding-concerns-rising-scrutiny/cN5vv6nR96I?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:04:09 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Citi lifts Apple stock target, says it is \"poised to outperform again\"",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-lifts-apple-stock-target-130050617.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:00:50 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Update: Market Chatter: Meta Platforms Services Hit by Widespread US Disruptions",
+   "url": "https://finance.yahoo.com/technology/articles/market-chatter-meta-platforms-services-130036318.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:00:36 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Micron Can Finally Buy Back Its Stock. Should You?",
+   "url": "https://www.fool.com/investing/2026/12/14/micron-can-finally-buy-back-its-stock-should-you/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:27:02 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "AMD Is Down 16% This Week but Still Up Nearly 88% This Year. Is the Pullback a Buying Opportunity?",
+   "url": "https://247wallst.com/investing/2026/12/14/amd-is-down-16-this-week-but-still-up-nearly-88-this-year-is-the-pullback-a-buying-opportunity/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:17:11 +0000",
+   "tickers": [
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Target vs. Walmart: Which Stock Is Better Positioned for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/14/target-vs-walmart-which-stock-is-better-positioned-for-2027/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:11:22 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "3 of Wall Street’s Most-Upgraded Tech Stocks Heading Into 2027",
+   "url": "https://www.marketbeat.com/articles/3-of-wall-streets-most-upgraded-tech-stocks-heading-into-2027/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:10:00 +0000",
+   "tickers": [],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Dan Ives Says ORCL Stock Faces ‘White Knuckle’ Earnings Moment, Oracle May Have To ‘Rip The Bandaid Off’ On OpenAI Buildout",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-orcl-stock-faces-white-knuckle-earnings-moment-oracle-may-have-to-rip-the-bandaid-off-on-open-ai-buildout/cN5vHplR96E?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:55:06 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Investors may be underestimating the risk of an economic slowdown, Goldman Sachs strategist warns",
+   "url": "https://finance.yahoo.com/markets/article/investors-may-be-underestimating-the-risk-of-an-economic-slowdown-goldman-sachs-strategist-warns-125230961.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:52:30 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Goldman Sachs Sees the S&P 500 Rising 23% by the End of 2027",
+   "url": "https://247wallst.com/investing/2026/12/14/goldman-sachs-sees-the-sp-500-rising-23-by-the-end-of-2027/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:13:18 +0000",
+   "tickers": [
+    "SPY",
+    "GS"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "US Stock Market Today: S&P 500 Futures Rise As Bond Yield Relief Builds",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130813531.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:08:13 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Equity Futures Mostly Higher as Investors Assess AI Trade, Await Commerce Secretary's Nvidia Testimony",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/equity-futures-mostly-higher-investors-125720000.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:57:20 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Qualcomm and MediaTek Are “Already Designing Around” Micron’s Car Memory, per Shay Boloor. Micron Claims the Robot Slot Early",
+   "url": "https://www.tikr.com/blog/qualcomm-and-mediatek-are-already-designing-around-microns-car-memory-per-shay-boloor-micron-claims-the-robot-slot-early?ref=yahoofinance&tlnk=yf-261214-hxr3wcvc&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:06:12 +0000",
+   "tickers": [
+    "MU",
+    "QCOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Harsh: “You’re Lucky if 5%” of Staff Matter at Salesforce or HubSpot, per SaaStr’s Jason Lemkin. Salesforce’s Margins Could Jump",
+   "url": "https://www.tikr.com/blog/salesforce-margins-jason-lemkin-5-percent-employees?ref=yahoofinance&tlnk=yf-261214-qv552pmf&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:05:49 +0000",
+   "tickers": [
+    "CRM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-slightly-125739107.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:57:39 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Netflix Reportedly Paid $3.5 Billion for the World Cup. Can It Turn The Stock Around?",
+   "url": "https://247wallst.com/investing/2026/12/14/netflix-reportedly-paid-3-5-billion-for-the-world-cup-can-it-turn-the-stock-around/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:47:58 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Premarket movers: Coherent, Marvell Rise on BofA upgrades; Anthropic, Vanda slide",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-coherent-marvell-rise-124240871.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:42:40 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "US Futures Advance Premarket Monday as AI Stocks Stabilize, Investors Brace for Central Bank Decisions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-futures-advance-premarket-monday-121909404.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:19:09 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
+   "url": "https://247wallst.com/investing/2026/12/14/marvell-drops-8-before-raising-guidance-while-broadcom-rides-a-125b-ai-run-rate/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:15:31 +0000",
+   "tickers": [
+    "AVGO",
+    "MRVL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Is Now The Right Time To Buy Salesforce Stock?",
+   "url": "https://www.trefis.com/stock/crm/articles/634618/is-now-the-right-time-to-buy-salesforce-stock/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:13:59 +0000",
+   "tickers": [
+    "CRM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Should You Hold Oracle Stock Through Its Report?",
+   "url": "https://www.trefis.com/stock/orcl/articles/634527/should-you-hold-oracle-stock-through-its-report/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:09:43 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-break-moment-earnings-save-120815736.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:08:15 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "QuickLogic Announces New Contract for Signal Processing IP Supporting its eFPGA on Intel 18A-P",
+   "url": "https://finance.yahoo.com/technology/articles/quicklogic-announces-contract-signal-processing-120300261.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:03:00 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "ServiceNow’s 50% Six Month Drawdown: This Bank Says 145% Gains Materialize Over The Next 12 Months",
+   "url": "https://247wallst.com/investing/2026/12/14/servicenows-50-six-month-drawdown-this-bank-says-145-gains-materialize-over-the-next-12-months/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:15:30 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ai-stocks-seek-a-santa-rally-bitcoin-tries-to-stay-in-the-green-anthropic-faces-303-m-share-unlock-3-charts-to-watch-this-week/cN5vukDR96b?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:10:01 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:07:16 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "PharmaEssentia to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/pharmaessentia-present-45th-annual-j-130000893.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Buy 3 Top-Ranked AI Infrastructure Giants Despite Recent Turbulence",
+   "url": "https://finance.yahoo.com/technology/ai/articles/buy-3-top-ranked-ai-123000854.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:30:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin",
+   "url": "https://247wallst.com/investing/2026/12/14/coinbases-biggest-opportunity-may-have-little-to-do-with-bitcoin/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:17:45 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Goldman Sachs considers lower junior banker intake – report",
+   "url": "https://www.privatebankerinternational.com/news/goldman-sachs-lower-junior-banker-intake/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:50:00 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Is Uber Stock A Buy Now, Cheap On Cash?",
+   "url": "https://www.trefis.com/stock/uber/articles/634473/is-uber-stock-a-buy-now-cheap-on-cash/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:24:16 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Coinbase's Fund Arm Overtakes BlackRock in Tokenized Funds",
+   "url": "https://beincrypto.com/coinbase-overtakes-blackrock-tokenized-funds/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 10:26:55 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "VanEck CEO Got His $60K Bitcoin Call Wrong But Says Michael Saylor, Coinbase And BlackRock Could Save BTC From Quantum Threat",
+   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/vaneck-ceo-60k-bitcoin-call-michael-saylor-coinbase-blackrock-quantum-threat/cN5vn5cR9Cn?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 07:32:10 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "BofA names top picks in European hearing aids sector",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-top-picks-european-070108317.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 07:01:08 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "COIN, HOOD And BLSH: Wells Fargo Cuts Coinbase, Robinhood, Bullish Price Targets In 2027 Outlook",
+   "url": "https://stocktwits.com/news-articles/markets/equity/coin-hood-and-blsh-wells-fargo-cuts-coinbase-robinhood-bullish-price-targets-in-2027-outlook/cN5vkrER9CX?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 05:26:32 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Bitcoin Miner Takes About $1.1 Million in BTC Sent to Addresses Anyone Could Spend",
+   "url": "https://unchainedcrypto.com/bitcoin-miner-takes-about-1-1-million-in-btc-sent-to-addresses-anyone-could-spend/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:00:23 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "$183 Million in Bitcoin Leaves Address Idle Since 2020",
+   "url": "https://unchainedcrypto.com/183-million-in-bitcoin-leaves-address-idle-since-2020/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:45:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "BofA Analyst Says He is Waiting for Rate Cuts and a Deeper Sell-Off Before Buying Stocks Again",
+   "url": "https://www.ibtimes.com/bofa-strategist-warns-us-stocks-more-downside-3810785?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:08:01 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "What Just Happened To Chevron Stock On Friday?",
+   "url": "https://www.trefis.com/stock/cvx/articles/634619/what-just-happened-to-chevron-stock-on-friday/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:13:59 +0000",
+   "tickers": [
+    "CVX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "MSTR Stock Down 60% To $60: Why Strategy Isn’t A Bitcoin Discount",
+   "url": "https://www.trefis.com/stock/mstr/articles/614378/mstr-stock-down-60-to-60-why-strategy-isnt-a-bitcoin-discount/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:09:43 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Should You Worry About AI In 2027? The Top Spot Changed Hands 41 Times",
+   "url": "https://www.trefis.com/stock/nvda/articles/634438/should-you-worry-about-ai-in-2027-the-top-spot-changed-hands-41-times/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:35:14 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Anthropic Gets a Flurry of New Buy Ratings. Why the Stock Is Falling.",
+   "url": "https://finance.yahoo.com/m/e233efce-6cc3-3729-bb9b-a62f8fad797a/anthropic-gets-a-flurry-of.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:24:00 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
+   "url": "https://www.trefis.com/stock/xom/articles/634557/is-exxonmobil-stock-s-dividend-safe-after-oil-s-drop/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:05:08 +0000",
+   "tickers": [
+    "SPY",
+    "XOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Anthropic Scores Fresh Wave of Buy Ratings as Research Curbs End",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-scores-fresh-wave-buy-065211223.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 06:52:11 +0000",
+   "tickers": [],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Costco Keeps Paying Special Dividends Instead of Splitting Its Stock. Will That Change in 2027?",
+   "url": "https://247wallst.com/investing/2026/12/14/costco-keeps-paying-special-dividends-instead-of-splitting-its-stock-will-that-change-in-2027/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:25:17 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Eli Lilly (LLY) Stock May Be 21% Undervalued Following Obesity Trial Results",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-stock-may-130906593.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:09:06 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Is Eli Lilly Stock's Winning Streak Skill Or Luck?",
+   "url": "https://www.trefis.com/stock/lly/articles/634556/is-eli-lilly-stock-s-winning-streak-skill-or-luck/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:01:06 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "UnitedHealth Group to Host 2026 Enterprise Summit",
+   "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-host-2026-enterprise-130000695.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Boeing, GE Aerospace fall as 777X engine fix fails testing",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ge-aerospace-fall-777x-125819766.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:58:19 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "WMT vs. COST: Which Retail Giant Will Win in 2027?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wmt-vs-cost-retail-giant-122400428.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:24:00 +0000",
+   "tickers": [
+    "COST",
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Lilly bolsters oral GLP-1RA market standing on Foundayo diabetes approval",
+   "url": "https://www.pharmaceutical-technology.com/news/eli-lilly-foundayo-type-2-diabetes-fda-approval/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:09:47 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Can UNH Stock Climb 50% After Its Slide?",
+   "url": "https://www.trefis.com/stock/unh/articles/634587/can-unh-stock-climb-50-after-its-slide/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:05:26 +0000",
+   "tickers": [
+    "SPY",
+    "UNH"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Boeing Wins $29.9 Million B-52 Engine Contract",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-wins-29-9-million-120212447.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:02:12 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Market Chatter: Walmart's Myntra Faces $535 Million Indian Penalty for Alleged Breach of E-Commerce Rules",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-walmart-apos-myntra-115553490.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:55:53 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Goldman Sachs Spots Undervalued Stocks That Could Outperform in 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-spots-undervalued-stocks-114430329.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:44:30 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Boeing Adds Another 777X Customer As Sun PhuQuoc Airways Signs Up For Up To 20 Jets",
+   "url": "https://stocktwits.com/news-articles/markets/equity/boeing-adds-another-777-x-customer-as-sun-phu-quoc-airways-signs-up-for-up-to-20-jets/cN5vtmNR96G?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:34:19 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Eli Lilly vs. Novo Nordisk: Which Obesity Stock Has the Edge in 2027?",
+   "url": "https://finance.yahoo.com/healthcare/articles/eli-lilly-vs-novo-nordisk-113100031.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:31:00 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "SOLV Energy Welcomes New Chief Information Officer, Chatty Bialeschki",
+   "url": "https://finance.yahoo.com/technology/articles/solv-energy-welcomes-chief-information-130000646.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Olenox Extends Growth Momentum as Giant Containers Secures Approximately $1.33 Million in New and Closed Business During Q4 2026",
+   "url": "https://finance.yahoo.com/energy/articles/olenox-extends-growth-momentum-giant-130000145.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:00:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "This Week In Digital Payment - Indonesia's Digital Economy: Growth Opportunities and Strategic Insights",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/week-digital-payment-indonesias-digital-123725847.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:37:25 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "This Group Will Pay For AI Profits In 2027. It Owns 88% Of Stocks",
+   "url": "https://www.trefis.com/stock/googl/articles/634439/this-group-will-pay-for-ai-profits-in-2027-it-owns-88-of-stocks/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:22:34 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now?",
+   "url": "https://www.fool.com/investing/2026/12/14/tesla-stock-lost-273-billion-spacex-merger-talks-collapsed-buy-now/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:20:02 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "ASML reports transactions under its current share buyback program",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-131100041.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:11:00 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Forget SpaceX: Bloom Energy Has More to Gain From a Senator’s “Dangerous Pollution” Attack",
+   "url": "https://www.tikr.com/blog/forget-spacex-bloom-energy-has-more-to-gain-from-a-senators-dangerous-pollution-attack?ref=yahoofinance&tlnk=yf-261214-wc5gr22c&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:51:37 +0000",
+   "tickers": [
+    "SPCX",
+    "BE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation.",
+   "url": "https://www.fool.com/investing/2026/12/14/tesla-and-spacex-couldn-t-agree-on-a-price-here-s-what-that-says-about-each-stock-s-valuation/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:20:02 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Should You Buy BE Stock After Its Drop?",
+   "url": "https://www.trefis.com/stock/be/articles/634584/should-you-buy-be-stock-after-its-drop/2026-12-14?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:07:15 +0000",
+   "tickers": [
+    "SPY",
+    "BE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside China in 2027",
+   "url": "https://www.tikr.com/blog/spacexs-edge-is-how-fast-it-can-bring-power-online-jefferies-sees-21-of-ai-capacity-outside-china-in-2027?ref=yahoofinance&tlnk=yf-261214-vmp3mgp7&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:05:23 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "AI Chips “Outgrew Their Own Packaging,” per SemiAnalysis. It Sees Intel’s EMIB-T at 17% of 2.5D Demand by 2030",
+   "url": "https://www.tikr.com/blog/ai-chips-outgrew-their-own-packaging-per-semianalysis-it-sees-intels-emib-t-at-17-of-2-5d-demand-by-2030?ref=yahoofinance&tlnk=yf-261214-q397c45c&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:05:21 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/14/asml-vs-qualcomm-as-ai-bubble-fears-grow-which-semiconductor-giant-is-the-smarter-buy-for-2027/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 10:38:01 +0000",
+   "tickers": [
+    "QCOM",
+    "ASML"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
+   "url": "https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 09:50:01 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-plans-10-price-hike-as-chip-demand-tightens-stock-ticks-higher-overnight/cN5v8gxR9Cp?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 08:19:42 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Is SpaceX a Millionaire-Maker Stock?",
+   "url": "https://www.fool.com/investing/2026/12/14/is-spacex-a-millionaire-maker-stock/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 05:20:02 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "New Era Energy Stock Almost Tripled in 1 Month. Here's Why It Matters for Neocloud Investors",
+   "url": "https://www.fool.com/investing/2026/12/14/new-era-energy-stock-almost-tripled-in-1-month-here-s-why-it-matters-for-neocloud-investors/?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 12:38:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "OpenAI IPO Tops Wall Street’s Wish List After Blockbuster Year",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/openai-ipo-tops-wall-street-110000718.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 11:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 05:27:33 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "EQT And 2 Top Growth Stocks To Watch",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/eqt-2-top-growth-stocks-131048314.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 13:10:48 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Evercore Lowers Nvidia Price Target to $151 as Neocloud Financing Risks Increase",
+   "url": "https://investorshub.advfn.com/market-news/article/41746/evercore-lowers-nvidia-price-target-to-151-as-neocloud-financing-risks-increase?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 10:57:53 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
+   "url": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 09:28:28 +0000",
+   "tickers": [
+    "MSFT",
+    "AVGO"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Nvidia’s Fall “Has Already Been Steeper” Than Cisco’s Dot-Com Slide, per Joe Weisenthal. Is the Worst Over?",
+   "url": "https://www.tikr.com/blog/nvidias-fall-has-already-been-steeper-than-ciscos-dot-com-slide-per-joe-weisenthal-is-the-worst-over?ref=yahoofinance&tlnk=yf-261214-g94hqmpp&.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 08:36:07 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 06:06:33 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:44",
+   "source": "Yahoo",
+   "title": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nbis-remains-only-neocloud-in-nasdaq-100-after-core-weave-booted-out-in-rebalancing/cN5vlddR9CL?.tsrc=rss",
+   "pub": "Mon, 14 Dec 2026 05:40:56 +0000",
+   "tickers": [
+    "QQQ",
+    "NBIS"
+   ],
+   "cause": "other",
+   "ai": null
+  }
+ ],
+ "asOf": "2026-12-14T13:44:22+00:00"
+}
