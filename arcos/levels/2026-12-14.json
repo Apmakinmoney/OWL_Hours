@@ -22,5 +22,6 @@
   "notes": "OI basis: flip 640.96, magnet 640, call wall 680, put wall 639. Volume basis: flip 640.07, magnet 641, call wall 644, put wall 640. Closed 640.39 pinned between 639 support and the 641 flip; 644-645.3 overhead, 636.6 then 631.7 below."
  },
  "asOf": "2026-12-11T17:05:00-06:00",
- "source": "Unusual Whales GEX levels (OI + volume basis, 12/11 21:15 UTC) + Robinhood 12/11 session high/low/close (30-min bars). Vol ELEVATED (VIX 23.48, -10.5%, curve normal). After hours SPY ~706.8, QQQ ~640.7. Written by Morgan's evening report."
+ "source": "Unusual Whales GEX levels (OI + volume basis, 12/11 21:15 UTC) + Robinhood 12/11 session high/low/close (30-min bars). Vol ELEVATED (VIX 23.48, -10.5%, curve normal). After hours SPY ~706.8, QQQ ~640.7. Written by Morgan's evening report.",
+ "confirm": "Night watchlist 12/13 20:09 CT: re-checked UW OI levels (SPY flip 705.92, call wall 707, magnet 700; QQQ flip 640.96, magnet 640, put wall 639) and Robinhood daily 12/11 (SPY H 711.43 L 701.79 C 705.29; QQQ H 645.28 L 631.675 C 640.57): numbers confirmed, unchanged."
 }
