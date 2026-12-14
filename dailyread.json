@@ -1,21 +1,22 @@
 {
- "date": "2026-12-11",
- "asOf": "2026-12-11T14:09:04+00:00",
- "title": "Night (contraction), early \u00b7 mixed signals",
- "angle": 286.4,
- "clarity": 0.1,
+ "date": "2026-12-14",
+ "asOf": "2026-12-14T14:26:38+00:00",
+ "title": "Dawn (recovery), middle \u00b7 mixed signals",
+ "angle": 44.5,
+ "clarity": 0.12,
  "lines": [
-  "Strongest vs the S&P: Real estate, Cybersecurity (Dawn); Communication (Midday); Energy, Staples (Dusk); Utilities (Night).",
-  "Weakest: Tech, Semiconductors.",
-  "Night means fear is high: money is crowding into the safest sectors. Watch for the turn. In our 2017\u20132026 test, the month after a Night reading was often a good one for the S&P, so Night has been more of an early warning of a bounce than a signal to hide. Past patterns can break.",
+  "Strongest vs the S&P: Real estate, Cybersecurity (Dawn); Communication (Midday).",
+  "Weakest: Semiconductors, Energy.",
   "The sectors are pulling in different directions, so the needle is a low-conviction read. Wait for agreement before trusting one strong day.",
-  "Flipped since the prior close: Discretionary +, Materials flat, Gold miners \u2212, Healthcare +."
+  "Flipped since the prior close: Materials +, Energy \u2212+, Gold miners +, Utilities flat."
  ],
  "watch": [
-  "Next on the clock is Dawn (recovery). Its leaders are Financials, Real estate, Discretionary, Tech, Cybersecurity. If they keep strengthening while today's leaders fade, the needle moves on.",
-  "VIX 20.7: nervous options market."
+  "Next on the clock is Midday (expansion). Its leaders are Semiconductors, Communication, Industrials, Materials. If they keep strengthening while today's leaders fade, the needle moves on.",
+  "VIX 26.2: nervous options market."
  ],
- "events": [],
- "crypto": "BTC -3.0%, ETH -1.4%, XRP -3.6%",
- "basedOn": "2026-12-10T23:35:15+00:00"
+ "events": [
+  "ORCL earnings (after close)"
+ ],
+ "crypto": "BTC -1.9%, ETH -1.5%, XRP -1.0%",
+ "basedOn": "2026-12-11T23:20:20+00:00"
 }
