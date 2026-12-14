@@ -45,6 +45,9 @@ LOGDIR = P("arcos", "robot")
 OPEN_T, ENTRY_START = "08:30", "08:45"
 WINDOWS = [("08:45", "11:30"), ("11:45", "12:15")]      # entries allowed
 MANAGE_END, ZERO_DTE_OUT, NOON = "12:50", "12:50", "12:00"
+# CEO Dec 14 2026: no day trade holds overnight or over a weekend. Every robot position is closed from 12:45 CT
+# (a 3-minute check always lands between 12:45 and 12:50); real positions get an end-of-day manage flag.
+DAY_OUT = "12:45"
 CHECK_MIN = 3
 
 # ---- rules v1.7
@@ -468,8 +471,8 @@ class Robot:
         if exp == self.today and hm(now) >= NOON and m > e and not pos.get("noon_checked"):
             pos["noon_checked"] = True
             return self.close(pos, pos["qty_open"], bid_px(sym, m) - EXIT_GIVE, "Noon 0DTE", now)
-        if exp == self.today and hm(now) >= ZERO_DTE_OUT:
-            return self.close(pos, pos["qty_open"], bid_px(sym, m) - EXIT_GIVE, "Time stop 12:50", now)
+        if hm(now) >= DAY_OUT:
+            return self.close(pos, pos["qty_open"], bid_px(sym, m) - EXIT_GIVE, "Day trade out 12:45 (no overnight holds)", now)
 
     # ---------------- signals
     def setups(self, sym, bars1, bars5, now):
@@ -902,6 +905,8 @@ class Robot:
                 reason, tag = f"est peak {p['est_peak_pct']:.0f}%: floor now +15%", "floor35"
             elif exp == now.date() and hm(now) >= NOON and pct > 0 and "noon" not in asks:
                 reason, tag = "green 0DTE at 12:00: sell (Noon 0DTE)", "noon"
+            elif hm(now) >= DAY_OUT and "eod" not in asks:
+                reason, tag = "end of day 12:45: close it (CEO rule: no day trade holds overnight)", "eod"
             lvl = (p.get("level") or {}).get("price")
             b5 = [x for x in bars5_by.get(p["underlying"], []) if x["n"] >= 5]
             if lvl and len(b5) >= 2 and "invalid" not in asks:

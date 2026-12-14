@@ -2,6 +2,18 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.1.23",
+   "date": "2026-12-14",
+   "status": "shipped",
+   "title": "No overnight day trades + week win-rate goal",
+   "what": [
+    "ARCOS robot closes every position from 12:45 CT (no day trade holds overnight or over a weekend); real positions get an end-of-day flag.",
+    "Results card: 🎯 week goal 70% win rate on the strict (live) rules, plus all books. The CEO funds ••7123 next week if the goal holds."
+   ],
+   "approved_by": "CEO",
+   "approved": "CEO Dec 14"
+  },
+  {
    "id": "5.1.22",
    "date": "2026-12-12",
    "status": "shipped",

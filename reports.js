@@ -51,6 +51,13 @@
       if(fk.length){box.appendChild(mkEl("p","rptL","Data mode scorecard (all days):"));
         fk.sort(function(a,b){return ft[b].trades-ft[a].trades}).slice(0,6).forEach(function(q){var f=ft[q];
           box.appendChild(mkEl("p","rptL mut","· failed "+q+": "+f.trades+" trades, "+f.wins+" wins, "+money(f.pnl)))})}
+      /* 5.1.23 (CEO Dec 14): this week's win-rate goal. 70% on the rules that go live (strict); all books shown too. */
+      var dd=new Date(date+"T12:00:00"),mon=new Date(dd);mon.setDate(dd.getDate()-((dd.getDay()+6)%7));var ms=mon.toISOString().slice(0,10);
+      var wk=(bk.closed||[]).filter(function(x){return (x.closed||"").slice(0,10)>=ms}),sk=(sc.closed||[]).filter(function(x){return (x.closed||"").slice(0,10)>=ms});
+      var sw=wk.filter(function(x){return (x.mode||"strict")==="strict"}),w=function(a){return a.filter(function(x){return (x.pnl||0)>0}).length};
+      var all=wk.concat(sk),rate=sw.length?Math.round(100*w(sw)/sw.length):null;
+      var gl=mkEl("p","rptL","🎯 Week goal 70% (strict, live rules): "+(rate==null?"no strict trades yet":w(sw)+"/"+sw.length+" = "+rate+"% "+(rate>=70?"✅ on track":"⚠️ below goal"))+
+        " · all books "+w(all)+"/"+all.length+(all.length?" ("+Math.round(100*w(all)/all.length)+"%)":""));box.appendChild(gl);
       var bm=st.by_mode||{};box.appendChild(mkEl("p","rptL mut","Robot book all-time: "+(st.trades||0)+" trades, win "+(st.win_rate||0)+"%, "+money(st.pnl)+
         (bm.strict?" · strict "+bm.strict.trades+"/"+money(bm.strict.pnl):"")+(bm.data?" · data "+bm.data.trades+"/"+money(bm.data.pnl):"")+" · est. fills, paper only."))
     })}
