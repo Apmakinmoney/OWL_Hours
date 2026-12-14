@@ -3,72 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8866.0,
- "value": 9613.0,
+ "cash": 9156.0,
+ "value": 9562.0,
  "high": 10094.0,
- "asOf": "2026-12-14T17:41:33+00:00",
+ "asOf": "2026-12-14T17:56:33+00:00",
  "open": [
-  {
-   "id": "D017",
-   "mode": "data",
-   "failed": [
-    "eye rule 1: one-day bounce"
-   ],
-   "opened": "2026-12-14 10:56 CT",
-   "opened_t": "10:56",
-   "opened_slot": "10:56",
-   "security": "HD 12/18 340P (4DTE)",
-   "underlying": "HD",
-   "kind": "P",
-   "side": "put",
-   "setup": "ORB retest",
-   "strike": 340.0,
-   "expiration": "2026-12-18",
-   "iv": 0.227,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 3.56,
-   "cost": 356.0,
-   "peak": 4.02,
-   "floor": null,
-   "tp": 5.34,
-   "stop": -20.0,
-   "scaled": false,
-   "level": {
-    "kind": "opening-range low (retest)",
-    "price": 342.24,
-    "distancePct": 0.23
-   },
-   "eyes": {
-    "passed": [
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": [
-     1
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 22.67,
-    "vix9d": 22.44,
-    "vix1d": 14.34,
-    "curve": "upward (normal)"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "ORB retest at opening-range low (retest) 342.24 (0.23% away), below VWAP 344.04, volume 2.4x",
-    "invalidation": "HD closes two 5-min bars in a row above 342.24",
-    "ceo_thesis": "supports"
-   },
-   "est": true,
-   "seen": "11:41",
-   "mark": 3.68,
-   "pct": 3.5
-  },
   {
    "id": "D018",
    "mode": "data",
@@ -126,9 +65,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "11:41",
-   "mark": 1.97,
-   "pct": -1.0
+   "seen": "11:56",
+   "mark": 2.07,
+   "pct": 3.9
   }
  ],
  "closed": [
@@ -772,6 +711,43 @@
     "exit_score": 3,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D017",
+   "security": "HD 12/18 340P (4DTE)",
+   "underlying": "HD",
+   "side": "put",
+   "setup": "ORB retest",
+   "qty": 1,
+   "entry": 3.56,
+   "exit": 2.9,
+   "exit_reason": "Thesis invalidated: two 5-min closes above 342.24",
+   "opened": "2026-12-14 10:56 CT",
+   "closed": "2026-12-14 11:56 CT",
+   "pnl": -66.0,
+   "pnl_pct": -18.5,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.67,
+    "vix9d": 22.44,
+    "vix1d": 14.34,
+    "curve": "upward (normal)"
+   },
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 342.24,
+    "distancePct": 0.23
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "eye rule 1: one-day bounce"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -828,30 +804,30 @@
   },
   "2026-12-14": {
    "entries": 2,
-   "trades": 6,
+   "trades": 7,
    "wins": 4,
-   "pnl": 353.0,
+   "pnl": 287.0,
    "big_win": 425.0,
    "fires": 0,
-   "checks": 60,
+   "checks": 65,
    "stale": 0,
    "data_entries": 4
   }
  },
  "stats": {
-  "trades": 17,
+  "trades": 18,
   "wins": 7,
-  "losses": 10,
-  "win_rate": 41.2,
-  "pnl": -380.0,
-  "pnl_pct": -3.8,
+  "losses": 11,
+  "win_rate": 38.9,
+  "pnl": -446.0,
+  "pnl_pct": -4.46,
   "avg_win_pct": 34.1,
-  "avg_loss_pct": -24.1,
+  "avg_loss_pct": -23.6,
   "by_mode": {
    "data": {
-    "trades": 13,
+    "trades": 14,
     "wins": 4,
-    "pnl": -281.0
+    "pnl": -347.0
    },
    "strict": {
     "trades": 4,
@@ -916,11 +892,11 @@
     "pnl": -44.0
    },
    "eye rule 1": {
-    "trades": 3,
+    "trades": 4,
     "wins": 1,
-    "pnl": 73.0
+    "pnl": 7.0
    }
   }
  },
- "gate": "outside the entry windows"
+ "gate": null
 }

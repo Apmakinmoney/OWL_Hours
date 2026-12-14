@@ -1775,6 +1775,24 @@
     "eye rule 1: one-day bounce",
     "ELEVATED: no midday entries"
    ]
+  },
+  {
+   "t": "11:56",
+   "sym": "UBER",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 60.5,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 60.52
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1791,44 +1809,45 @@
   "ROBOT PAPER exit: SOLD 10 XOM 12/18 150P (4DTE) @ 1.18 (+8.3%, $+90) · Floor +15% · est. fill",
   "ROBOT DATA trade: BOUGHT 2 INTC 12/18 52P (4DTE) @ 1.99 (est) · Prior-day low retest · failed: ELEVATED: no midday entries",
   "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 1.01 (+50.7%, $+272) · TP +50% · est. fill",
-  "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 0.83 (+23.9%, $+128) · Runner floor +35% · est. fill"
+  "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 0.83 (+23.9%, $+128) · Runner floor +35% · est. fill",
+  "ROBOT PAPER exit: SOLD 1 HD 12/18 340P (4DTE) @ 2.90 (-18.5%, $-66) · Thesis invalidated: two 5-min closes above 342.24 · est. fill"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 18.56,
+   "price": 19.3,
    "prev": 24.0,
-   "pct": -22.67
+   "pct": -19.58
   },
   "VIX9D": {
-   "price": 24.54,
+   "price": 24.8,
    "prev": 23.29,
-   "pct": 5.37
+   "pct": 6.48
   },
   "VIX": {
-   "price": 24.23,
+   "price": 24.12,
    "prev": 23.25,
-   "pct": 4.22
+   "pct": 3.74
   },
   "VIX3M": {
-   "price": 24.99,
+   "price": 24.84,
    "prev": 24.22,
-   "pct": 3.18
+   "pct": 2.56
   },
   "VIX6M": {
-   "price": 25.52,
+   "price": 25.43,
    "prev": 24.89,
-   "pct": 2.53
+   "pct": 2.17
   }
  },
  "day": {
   "entries": 2,
-  "trades": 6,
+  "trades": 7,
   "wins": 4,
-  "pnl": 353.0,
+  "pnl": 287.0,
   "big_win": 425.0,
   "fires": 0,
-  "checks": 60,
+  "checks": 65,
   "stale": 0,
   "data_entries": 4
  }
