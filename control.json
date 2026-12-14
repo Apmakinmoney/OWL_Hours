@@ -2,5 +2,9 @@
  "note": "CEO controls via Discord #ceo-desk: 'pause trading' / 'resume trading', 'shutdown all' / 'restore all'. Nothing here deletes data.",
  "trading_paused": false,
  "shutdown": false,
- "changed": null
+ "changed": null,
+ "shadow_days": [
+  "2026-12-18"
+ ],
+ "shadow_note": "CEO Dec 14 2026: score the 70% goal Mon-Thu; on shadow days the robot and scalp only log proposals (time, setup, would-have result) in separate *_shadow books, no paper trades in the official books, no real flags."
 }

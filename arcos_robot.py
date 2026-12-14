@@ -37,6 +37,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CT = ZoneInfo("America/Chicago")
 P = lambda *a: os.path.join(ROOT, *a)
 BOOK = P("arcos", "virtual_robot.json")
+SHADOW = False
 FLAGS = P("arcos", "flags.json")
 REAL_OPEN = P("arcos", "real_open.json")
 LOGDIR = P("arcos", "robot")
@@ -828,6 +829,8 @@ class Robot:
 
     # ---------------- flags + Claude wake-up
     def flag(self, cand, now, gate_reason):
+        if SHADOW:          # shadow day: proposals are logged in the shadow book only, never a real flag
+            return None
         fl = self.flags["flags"]
         dup = any(f["sym"] == cand["sym"] and f["side"] == cand["side"] and f["date"] == self.today
                   and (now - datetime.fromisoformat(f["created"])).total_seconds() < 1800 for f in fl)
@@ -1043,7 +1046,7 @@ class Robot:
             subprocess.run([sys.executable, "discord_hq.py", "outbox"], cwd=ROOT, check=False)
         import owlgit
         owlgit.push("ARCOS robot: " + (", ".join(sorted(set(self.events))) or "check"),
-                    "arcos/virtual_robot.json", "arcos/flags.json", "arcos/real_open.json", "arcos/robot", "hq")
+                    os.path.relpath(BOOK, ROOT), "arcos/flags.json", "arcos/real_open.json", "arcos/robot", "hq")
         self.events = []
 
     def summary(self):
@@ -1090,8 +1093,24 @@ def is_trading_day(d):
     return d.isoformat() not in hol
 
 
+def shadow_mode(today):
+    """CEO Dec 14 2026: on control.json shadow_days the robot only logs proposals in a separate shadow book."""
+    global BOOK, SHADOW
+    if today in (load(P("control.json"), {}).get("shadow_days") or []):
+        SHADOW, BOOK = True, P("arcos", "virtual_robot_shadow.json")
+        if not os.path.exists(BOOK):
+            main = load(P("arcos", "virtual_robot.json"), None) or new_book(today)
+            b = new_book(today); b.update({"name": "ARCOS Robot SHADOW book (proposals only)", "cash": main.get("value", b["cash"]),
+                                          "value": main.get("value", b["value"]), "high": main.get("value", b["high"]),
+                                          "note": "CEO Dec 14 2026: shadow days log what the robot WOULD have traded (time, setup, result). "
+                                                  "Not part of the official paper record; never flags real trades."})
+            save(BOOK, b)
+        print("SHADOW day: proposals only (no official paper trades, no real flags).")
+
+
 def run(once=False):
     now = ct_now()
+    shadow_mode(now.strftime("%Y-%m-%d"))
     if not is_trading_day(now.date()):
         print("Market closed today."); return
     if hm(now) >= MANAGE_END and not once:

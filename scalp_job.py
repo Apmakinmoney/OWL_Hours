@@ -346,7 +346,7 @@ def summary(b, today):
 
 
 def commit(msg, today, final=False):
-    paths = ["arcos/virtual_scalp.json"]
+    paths = [os.path.relpath(BOOK, ROOT)]
     if final:
         os.makedirs(os.path.join(ROOT, "hq", "outbox"), exist_ok=True)
         p = os.path.join("hq", "outbox", f"arcos-trading__{datetime.now(CT):%Y%m%d-%H%M}-scalp.md")
@@ -364,7 +364,16 @@ def event_morning(today):
 
 
 def run():
+    global BOOK
     now = datetime.now(CT); today = now.strftime("%Y-%m-%d")
+    if today in (control().get("shadow_days") or []):     # CEO Dec 14 2026: shadow day, proposals only
+        main = BOOK; BOOK = os.path.join(ROOT, "arcos", "virtual_scalp_shadow.json")
+        if not os.path.exists(BOOK):
+            import shutil; shutil.copy(main, BOOK)
+            b = load_book(); b.update({"name": "ARCOS Scalp SHADOW book (proposals only)", "open": [], "closed": [], "days": {}})
+            if "stats" in b: b["stats"] = {k: 0 for k in b["stats"]} if isinstance(b["stats"], dict) else b["stats"]
+            save_book(b)
+        print("SHADOW day: scalp proposals only.")
     if now.weekday() >= 5:
         print("Weekend: no scalps."); return
     start = now.replace(hour=8, minute=45, second=5, microsecond=0)
