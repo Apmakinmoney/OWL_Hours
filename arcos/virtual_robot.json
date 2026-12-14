@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 6246.0,
- "value": 8708.0,
+ "cash": 6509.0,
+ "value": 8810.0,
  "high": 10094.0,
- "asOf": "2026-12-14T15:50:32+00:00",
+ "asOf": "2026-12-14T16:11:32+00:00",
  "open": [
   {
    "id": "R013",
@@ -62,9 +62,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "09:50",
-   "mark": 0.58,
-   "pct": -13.1
+   "seen": "10:11",
+   "mark": 0.59,
+   "pct": -12.4
   },
   {
    "id": "R014",
@@ -83,7 +83,7 @@
    "qty_open": 10,
    "entry": 1.09,
    "cost": 1090.0,
-   "peak": 1.1,
+   "peak": 1.25,
    "floor": null,
    "tp": 1.64,
    "stop": -35.0,
@@ -120,70 +120,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "09:50",
-   "mark": 1.02,
-   "pct": -6.8
-  },
-  {
-   "id": "D015",
-   "mode": "data",
-   "failed": [
-    "eye rule 1: one-day bounce"
-   ],
-   "opened": "2026-12-14 09:35 CT",
-   "opened_t": "09:35",
-   "opened_slot": "09:35",
-   "security": "ABNB 12/18 187.5P (4DTE)",
-   "underlying": "ABNB",
-   "kind": "P",
-   "side": "put",
-   "setup": "ORB retest",
-   "strike": 187.5,
-   "expiration": "2026-12-18",
-   "iv": 0.294,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 2.99,
-   "cost": 299.0,
-   "peak": 2.99,
-   "floor": null,
-   "tp": 4.49,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "opening-range low (retest)",
-    "price": 188.0,
-    "distancePct": 0.13
-   },
-   "eyes": {
-    "passed": [
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": [
-     1
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 22.43,
-    "vix9d": 22.48,
-    "vix1d": 12.66,
-    "curve": "front end inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "ORB retest at opening-range low (retest) 188.00 (0.13% away), below VWAP 188.85, volume 1.4x",
-    "invalidation": "ABNB closes two 5-min bars in a row above 188.00",
-    "ceo_thesis": "supports"
-   },
-   "est": true,
-   "seen": "09:50",
-   "mark": 2.88,
-   "pct": -3.7
+   "seen": "10:11",
+   "mark": 1.11,
+   "pct": 1.6
   },
   {
    "id": "D016",
@@ -206,7 +145,7 @@
    "qty_open": 1,
    "entry": 3.06,
    "cost": 306.0,
-   "peak": 3.06,
+   "peak": 3.35,
    "floor": null,
    "tp": 4.59,
    "stop": -35.0,
@@ -241,7 +180,10 @@
     "invalidation": "AAPL closes two 5-min bars in a row above 338.15",
     "ceo_thesis": "supports"
    },
-   "est": true
+   "est": true,
+   "seen": "10:11",
+   "mark": 3.32,
+   "pct": 8.3
   }
  ],
  "closed": [
@@ -706,6 +648,43 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D015",
+   "security": "ABNB 12/18 187.5P (4DTE)",
+   "underlying": "ABNB",
+   "side": "put",
+   "setup": "ORB retest",
+   "qty": 1,
+   "entry": 2.99,
+   "exit": 2.63,
+   "exit_reason": "Thesis invalidated: two 5-min closes above 188.00",
+   "opened": "2026-12-14 09:35 CT",
+   "closed": "2026-12-14 10:11 CT",
+   "pnl": -36.0,
+   "pnl_pct": -12.0,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.43,
+    "vix9d": 22.48,
+    "vix1d": 12.66,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 188.0,
+    "distancePct": 0.13
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "eye rule 1: one-day bounce"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -762,30 +741,30 @@
   },
   "2026-12-14": {
    "entries": 2,
-   "trades": 1,
+   "trades": 2,
    "wins": 0,
-   "pnl": -254.0,
+   "pnl": -290.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 23,
+   "checks": 30,
    "stale": 0,
    "data_entries": 2
   }
  },
  "stats": {
-  "trades": 12,
+  "trades": 13,
   "wins": 3,
-  "losses": 9,
-  "win_rate": 25.0,
-  "pnl": -987.0,
-  "pnl_pct": -9.87,
+  "losses": 10,
+  "win_rate": 23.1,
+  "pnl": -1023.0,
+  "pnl_pct": -10.23,
   "avg_win_pct": 35.3,
-  "avg_loss_pct": -25.4,
+  "avg_loss_pct": -24.1,
   "by_mode": {
    "data": {
-    "trades": 11,
+    "trades": 12,
     "wins": 3,
-    "pnl": -398.0
+    "pnl": -434.0
    },
    "strict": {
     "trades": 1,
@@ -850,9 +829,9 @@
     "pnl": -44.0
    },
    "eye rule 1": {
-    "trades": 1,
+    "trades": 2,
     "wins": 0,
-    "pnl": -44.0
+    "pnl": -80.0
    }
   }
  },
