@@ -62,7 +62,8 @@
    "change": "Long watchlist picks only if above 50-day MA and sector is money-in",
    "why": "Long picks 0/3, -6.7% avg",
    "risk": "Fewer picks",
-   "status": "awaiting CEO"
+   "status": "superseded",
+   "note": "Re-posed as V-20261213-4"
   },
   {
    "id": "V-20261209-2",
@@ -80,6 +81,73 @@
    "change": "Fund Record v1: daily NAV of the official paper book vs SPY from 12/7, one line, never edited",
    "why": "Allocators buy one audited track record, not 5 books",
    "risk": "None material",
+   "status": "superseded",
+   "note": "Folded into V-20261213-1"
+  },
+  {
+   "id": "V-20261213-1",
+   "date": "2026-12-13",
+   "n": 1,
+   "memo": "sunday",
+   "decision": "Robot book = the ONE official Fund Record from 12/7 (daily NAV vs SPY, never edited); retire explore, strict becomes shadow",
+   "change": "Robot book = the ONE official Fund Record from 12/7 (daily NAV vs SPY, never edited); retire explore, strict becomes shadow",
+   "why": "Allocators buy one record; explore duplicates strict, strict 1 trade in 8 sessions",
+   "risk": "Robot fills are estimates",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261213-2",
+   "date": "2026-12-13",
+   "n": 2,
+   "memo": "sunday",
+   "decision": "Hard stops: 1-min stop checks, exit booked at stop or worse, breaks flagged in daily review",
+   "change": "Hard stops: 1-min stop checks, exit booked at stop or worse, breaks flagged in daily review",
+   "why": "R004 -47.7% and S0003 -51% vs -40% stop",
+   "risk": "More compute",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261213-3",
+   "date": "2026-12-13",
+   "n": 3,
+   "memo": "sunday",
+   "decision": "2-week app UI freeze; Engineering fixes stale-data bugs (Sage backtest, latest.json fresh label, SMH/CIBR/GDX tide)",
+   "change": "2-week app UI freeze; Engineering fixes stale-data bugs (Sage backtest, latest.json fresh label, SMH/CIBR/GDX tide)",
+   "why": "19 of 23 ships this week were UI while 3 data bugs stayed open all week",
+   "risk": "Beta slower",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261213-4",
+   "date": "2026-12-13",
+   "n": 4,
+   "memo": "sunday",
+   "decision": "Long watchlist picks only above 50-day MA in a money-in sector",
+   "change": "Long watchlist picks only above 50-day MA in a money-in sector",
+   "why": "Watchlist 1/13 closed winners, avg -3.2%",
+   "risk": "Fewer picks",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261213-5",
+   "date": "2026-12-13",
+   "n": 5,
+   "memo": "sunday",
+   "decision": "Pause scalp book until v1.9 (no entries before 9:00) is live",
+   "change": "Pause scalp book until v1.9 (no entries before 9:00) is live",
+   "why": "Scalp 0/3, $385/$500, all losses 8:51-9:26",
+   "risk": "Lose sample",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261213-6",
+   "date": "2026-12-13",
+   "n": 6,
+   "memo": "sunday",
+   "decision": "Set a Series 65 exam date by 12/31 (target Apr 2027)",
+   "change": "Set a Series 65 exam date by 12/31 (target Apr 2027)",
+   "why": "Advisory launch ~Jun 2027 needs it; it has no date",
+   "risk": "Competes with fund build",
    "status": "awaiting CEO"
   }
  ]
