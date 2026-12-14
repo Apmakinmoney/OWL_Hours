@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 7792.0,
- "value": 9350.0,
+ "cash": 7394.0,
+ "value": 9427.0,
  "high": 10094.0,
- "asOf": "2026-12-14T17:08:33+00:00",
+ "asOf": "2026-12-14T17:20:33+00:00",
  "open": [
   {
    "id": "R013",
@@ -25,7 +25,7 @@
    "qty_open": 16,
    "entry": 0.67,
    "cost": 1072.0,
-   "peak": 0.85,
+   "peak": 0.88,
    "floor": 0.0,
    "tp": 1.01,
    "stop": -35.0,
@@ -62,9 +62,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "11:08",
-   "mark": 0.78,
-   "pct": 15.8
+   "seen": "11:20",
+   "mark": 0.83,
+   "pct": 24.5
   },
   {
    "id": "D017",
@@ -87,7 +87,7 @@
    "qty_open": 1,
    "entry": 3.56,
    "cost": 356.0,
-   "peak": 3.66,
+   "peak": 4.02,
    "floor": null,
    "tp": 5.34,
    "stop": -20.0,
@@ -123,9 +123,67 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "11:08",
-   "mark": 3.66,
-   "pct": 2.8
+   "seen": "11:20",
+   "mark": 3.67,
+   "pct": 3.0
+  },
+  {
+   "id": "D018",
+   "mode": "data",
+   "failed": [
+    "ELEVATED: no midday entries"
+   ],
+   "opened": "2026-12-14 11:20 CT",
+   "opened_t": "11:20",
+   "opened_slot": "11:20",
+   "security": "INTC 12/18 52P (4DTE)",
+   "underlying": "INTC",
+   "kind": "P",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "strike": 52.0,
+   "expiration": "2026-12-18",
+   "iv": 0.811,
+   "qty": 2,
+   "qty_open": 2,
+   "entry": 1.99,
+   "cost": 398.0,
+   "peak": 1.99,
+   "floor": null,
+   "tp": 2.98,
+   "stop": -20.0,
+   "scaled": false,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 52.9,
+    "distancePct": 0.4
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "failed": [
+     7
+    ]
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.49,
+    "vix9d": 23.58,
+    "vix1d": 16.58,
+    "curve": "front end inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "Prior-day low retest at prior-day low (retest) 52.90 (0.40% away), below VWAP 54.15, volume 1.3x",
+    "invalidation": "INTC closes two 5-min bars in a row above 52.90",
+    "ceo_thesis": "supports"
+   },
+   "est": true
   }
  ],
  "closed": [
@@ -760,9 +818,9 @@
    "pnl": -47.0,
    "big_win": 153.0,
    "fires": 0,
-   "checks": 49,
+   "checks": 53,
    "stale": 0,
-   "data_entries": 3
+   "data_entries": 4
   }
  },
  "stats": {

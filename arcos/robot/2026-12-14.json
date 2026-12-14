@@ -1656,6 +1656,57 @@
    "why_not": [
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "11:11",
+   "sym": "GOOGL",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 270.08,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 269.72
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:20",
+   "sym": "INTC",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 52.69,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 52.9
+   },
+   "pass": false,
+   "why_not": [
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:20",
+   "sym": "CRWD",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 229.59,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 229.75
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1669,34 +1720,35 @@
   "ROBOT PAPER exit: SOLD 1 ABNB 12/18 187.5P (4DTE) @ 2.63 (-12.0%, $-36) · Thesis invalidated: two 5-min closes above 188.00 · est. fill",
   "ROBOT PAPER exit: SOLD 1 AAPL 12/18 335P (4DTE) @ 4.59 (+50.0%, $+153) · TP +50% · est. fill",
   "ROBOT DATA trade: BOUGHT 1 HD 12/18 340P (4DTE) @ 3.56 (est) · ORB retest · failed: eye rule 1: one-day bounce",
-  "ROBOT PAPER exit: SOLD 10 XOM 12/18 150P (4DTE) @ 1.18 (+8.3%, $+90) · Floor +15% · est. fill"
+  "ROBOT PAPER exit: SOLD 10 XOM 12/18 150P (4DTE) @ 1.18 (+8.3%, $+90) · Floor +15% · est. fill",
+  "ROBOT DATA trade: BOUGHT 2 INTC 12/18 52P (4DTE) @ 1.99 (est) · Prior-day low retest · failed: ELEVATED: no midday entries"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 17.53,
+   "price": 16.58,
    "prev": 24.0,
-   "pct": -26.96
+   "pct": -30.92
   },
   "VIX9D": {
-   "price": 24.43,
+   "price": 23.58,
    "prev": 23.29,
-   "pct": 4.89
+   "pct": 1.25
   },
   "VIX": {
-   "price": 24.11,
+   "price": 23.49,
    "prev": 23.25,
-   "pct": 3.7
+   "pct": 1.03
   },
   "VIX3M": {
-   "price": 24.8,
+   "price": 24.47,
    "prev": 24.22,
-   "pct": 2.39
+   "pct": 1.03
   },
   "VIX6M": {
-   "price": 25.29,
+   "price": 25.11,
    "prev": 24.89,
-   "pct": 1.61
+   "pct": 0.88
   }
  },
  "day": {
@@ -1706,8 +1758,8 @@
   "pnl": -47.0,
   "big_win": 153.0,
   "fires": 0,
-  "checks": 49,
+  "checks": 53,
   "stale": 0,
-  "data_entries": 3
+  "data_entries": 4
  }
 }
