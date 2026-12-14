@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11T23:23:50+00:00",
+ "asOf": "2026-12-14T23:36:50+00:00",
  "events": [
   {
    "date": "2026-12-14",
@@ -7,7 +7,7 @@
    "title": "ORCL earnings",
    "symbol": "ORCL",
    "time": "after close",
-   "eps": 1.9338,
+   "eps": 1.9322,
    "checked": true
   },
   {
@@ -30,7 +30,7 @@
    "title": "MU earnings",
    "symbol": "MU",
    "time": "after close",
-   "eps": 39.3915,
+   "eps": 39.3884,
    "checked": true
   },
   {
@@ -39,7 +39,7 @@
    "title": "NKE earnings",
    "symbol": "NKE",
    "time": "after close",
-   "eps": 0.3801,
+   "eps": 0.3852,
    "checked": true
   },
   {
@@ -83,6 +83,27 @@
    "title": "Retail sales",
    "time": "8:30 am ET",
    "checked": true
+  },
+  {
+   "date": "2027-01-27",
+   "kind": "fed",
+   "title": "Fed rate decision",
+   "time": "2:00 pm ET",
+   "checked": true
+  },
+  {
+   "date": "2027-01-28",
+   "kind": "gdp",
+   "title": "GDP",
+   "time": "8:30 am ET",
+   "checked": true
+  },
+  {
+   "date": "2027-01-28",
+   "kind": "pce",
+   "title": "PCE inflation (Fed's favorite)",
+   "time": "8:30 am ET",
+   "checked": true
   }
  ],
  "prints": {
@@ -113,6 +134,8 @@
   "Fact-check: added PPI (wholesale inflation) on 2026-12-15 from the official schedule",
   "Fact-check: added PPI (wholesale inflation) on 2027-01-14 from the official schedule",
   "Fact-check: added Retail sales on 2027-01-15 from the official schedule",
+  "Fact-check: added GDP on 2027-01-28 from the official schedule",
+  "Fact-check: added PCE inflation (Fed's favorite) on 2027-01-28 from the official schedule",
   "Fact-check: NKE earnings moved 2026-12-16 -> 2026-12-17 (Robinhood earnings calendar (verified), checked 2026-12-07)"
  ]
 }
