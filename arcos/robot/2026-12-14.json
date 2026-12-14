@@ -1707,6 +1707,74 @@
     "eye rule 6 grind (Sal objection)",
     "ELEVATED: no midday entries"
    ]
+  },
+  {
+   "t": "11:26",
+   "sym": "SPY",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 701.58,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 701.79
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:26",
+   "sym": "LLY",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 1363.4,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 1367.64
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:29",
+   "sym": "GOOGL",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 269.02,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 269.18
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:29",
+   "sym": "MRVL",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 150.62,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 151.44
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1721,44 +1789,45 @@
   "ROBOT PAPER exit: SOLD 1 AAPL 12/18 335P (4DTE) @ 4.59 (+50.0%, $+153) · TP +50% · est. fill",
   "ROBOT DATA trade: BOUGHT 1 HD 12/18 340P (4DTE) @ 3.56 (est) · ORB retest · failed: eye rule 1: one-day bounce",
   "ROBOT PAPER exit: SOLD 10 XOM 12/18 150P (4DTE) @ 1.18 (+8.3%, $+90) · Floor +15% · est. fill",
-  "ROBOT DATA trade: BOUGHT 2 INTC 12/18 52P (4DTE) @ 1.99 (est) · Prior-day low retest · failed: ELEVATED: no midday entries"
+  "ROBOT DATA trade: BOUGHT 2 INTC 12/18 52P (4DTE) @ 1.99 (est) · Prior-day low retest · failed: ELEVATED: no midday entries",
+  "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 1.01 (+50.7%, $+272) · TP +50% · est. fill"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 16.58,
+   "price": 18.56,
    "prev": 24.0,
-   "pct": -30.92
+   "pct": -22.67
   },
   "VIX9D": {
-   "price": 23.58,
+   "price": 24.54,
    "prev": 23.29,
-   "pct": 1.25
+   "pct": 5.37
   },
   "VIX": {
-   "price": 23.49,
+   "price": 24.23,
    "prev": 23.25,
-   "pct": 1.03
+   "pct": 4.22
   },
   "VIX3M": {
-   "price": 24.47,
+   "price": 24.99,
    "prev": 24.22,
-   "pct": 1.03
+   "pct": 3.18
   },
   "VIX6M": {
-   "price": 25.11,
+   "price": 25.52,
    "prev": 24.89,
-   "pct": 0.88
+   "pct": 2.53
   }
  },
  "day": {
   "entries": 2,
-  "trades": 4,
-  "wins": 2,
-  "pnl": -47.0,
-  "big_win": 153.0,
+  "trades": 5,
+  "wins": 3,
+  "pnl": 225.0,
+  "big_win": 425.0,
   "fires": 0,
-  "checks": 53,
+  "checks": 57,
   "stale": 0,
   "data_entries": 4
  }
