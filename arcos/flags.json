@@ -165,6 +165,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261214-1050-NVDA",
+   "date": "2026-12-14",
+   "created": "2026-12-14T10:50:30-06:00",
+   "expires": "2026-12-14T10:56:30-06:00",
+   "type": "entry",
+   "status": "too_expensive",
+   "note": "est $555 > real cash $79",
+   "sym": "NVDA",
+   "side": "P",
+   "setup": "ORB retest",
+   "security": "NVDA 12/18 125P (4DTE)",
+   "strike": 125.0,
+   "expiration": "2026-12-18",
+   "est_ask": 5.55,
+   "est_delta": 0.44,
+   "price": 126.29,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 126.88,
+    "distancePct": 0.47
+   },
+   "vwap": 127.98,
+   "volx": 1.5,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.31,
+    "vix9d": 22.05,
+    "vix1d": 13.62,
+    "curve": "upward (normal)"
+   },
+   "stop": -20.0,
+   "invalidation": "NVDA closes two 5-min bars in a row above 126.88",
+   "why_now": "ORB retest at opening-range low (retest) 126.88 (0.47% away), below VWAP 127.98, volume 1.5x",
+   "thesis_fit": "supports",
+   "news": "guidance: ‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }

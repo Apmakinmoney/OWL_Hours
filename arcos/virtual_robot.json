@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 6509.0,
- "value": 9283.0,
+ "cash": 6968.0,
+ "value": 9578.0,
  "high": 10094.0,
- "asOf": "2026-12-14T16:44:33+00:00",
+ "asOf": "2026-12-14T16:50:32+00:00",
  "open": [
   {
    "id": "R013",
@@ -25,8 +25,8 @@
    "qty_open": 16,
    "entry": 0.67,
    "cost": 1072.0,
-   "peak": 0.77,
-   "floor": null,
+   "peak": 0.83,
+   "floor": 0.0,
    "tp": 1.01,
    "stop": -35.0,
    "scaled": false,
@@ -62,9 +62,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "10:44",
-   "mark": 0.76,
-   "pct": 13.7
+   "seen": "10:50",
+   "mark": 0.82,
+   "pct": 22.8
   },
   {
    "id": "R014",
@@ -83,7 +83,7 @@
    "qty_open": 10,
    "entry": 1.09,
    "cost": 1090.0,
-   "peak": 1.35,
+   "peak": 1.36,
    "floor": 0.0,
    "tp": 1.64,
    "stop": -35.0,
@@ -120,70 +120,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "10:44",
-   "mark": 1.23,
-   "pct": 12.7
-  },
-  {
-   "id": "D016",
-   "mode": "data",
-   "failed": [
-    "eye rule 1: one-day bounce"
-   ],
-   "opened": "2026-12-14 09:50 CT",
-   "opened_t": "09:50",
-   "opened_slot": "09:50",
-   "security": "AAPL 12/18 335P (4DTE)",
-   "underlying": "AAPL",
-   "kind": "P",
-   "side": "put",
-   "setup": "Prior-day low retest",
-   "strike": 335.0,
-   "expiration": "2026-12-18",
-   "iv": 0.222,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 3.06,
-   "cost": 306.0,
-   "peak": 3.98,
-   "floor": 0.0,
-   "tp": 4.59,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "prior-day low (retest)",
-    "price": 338.15,
-    "distancePct": 0.2
-   },
-   "eyes": {
-    "passed": [
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": [
-     1
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 22.21,
-    "vix9d": 22.12,
-    "vix1d": 12.28,
-    "curve": "upward (normal)"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "Prior-day low retest at prior-day low (retest) 338.15 (0.20% away), below VWAP 338.53, volume 3.3x",
-    "invalidation": "AAPL closes two 5-min bars in a row above 338.15",
-    "ceo_thesis": "supports"
-   },
-   "est": true,
-   "seen": "10:44",
-   "mark": 3.98,
-   "pct": 30.2
+   "seen": "10:50",
+   "mark": 1.36,
+   "pct": 24.4
   }
  ],
  "closed": [
@@ -685,6 +624,43 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D016",
+   "security": "AAPL 12/18 335P (4DTE)",
+   "underlying": "AAPL",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "qty": 1,
+   "entry": 3.06,
+   "exit": 4.59,
+   "exit_reason": "TP +50%",
+   "opened": "2026-12-14 09:50 CT",
+   "closed": "2026-12-14 10:50 CT",
+   "pnl": 153.0,
+   "pnl_pct": 50.0,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.21,
+    "vix9d": 22.12,
+    "vix1d": 12.28,
+    "curve": "upward (normal)"
+   },
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 338.15,
+    "distancePct": 0.2
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "eye rule 1: one-day bounce"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 5,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -741,30 +717,30 @@
   },
   "2026-12-14": {
    "entries": 2,
-   "trades": 2,
-   "wins": 0,
-   "pnl": -290.0,
-   "big_win": 0.0,
+   "trades": 3,
+   "wins": 1,
+   "pnl": -137.0,
+   "big_win": 153.0,
    "fires": 0,
-   "checks": 41,
+   "checks": 43,
    "stale": 0,
    "data_entries": 2
   }
  },
  "stats": {
-  "trades": 13,
-  "wins": 3,
+  "trades": 14,
+  "wins": 4,
   "losses": 10,
-  "win_rate": 23.1,
-  "pnl": -1023.0,
-  "pnl_pct": -10.23,
-  "avg_win_pct": 35.3,
+  "win_rate": 28.6,
+  "pnl": -870.0,
+  "pnl_pct": -8.7,
+  "avg_win_pct": 39.0,
   "avg_loss_pct": -24.1,
   "by_mode": {
    "data": {
-    "trades": 12,
-    "wins": 3,
-    "pnl": -434.0
+    "trades": 13,
+    "wins": 4,
+    "pnl": -281.0
    },
    "strict": {
     "trades": 1,
@@ -829,9 +805,9 @@
     "pnl": -44.0
    },
    "eye rule 1": {
-    "trades": 2,
-    "wins": 0,
-    "pnl": -80.0
+    "trades": 3,
+    "wins": 1,
+    "pnl": 73.0
    }
   }
  },
