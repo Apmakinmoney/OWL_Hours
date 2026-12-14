@@ -3,75 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8835.0,
- "value": 9330.0,
+ "cash": 9013.0,
+ "value": 9013.0,
  "high": 10094.0,
- "asOf": "2026-12-11T18:50:36+00:00",
- "open": [
-  {
-   "id": "D011",
-   "mode": "data",
-   "failed": [
-    "volume 0.5x (< 1.2x)",
-    "eye rule 6 grind (Sal objection)",
-    "ELEVATED: no midday entries"
-   ],
-   "opened": "2026-12-11 11:56 CT",
-   "opened_t": "11:56",
-   "opened_slot": "11:56",
-   "security": "CRWD 12/14 232.5P (3DTE)",
-   "underlying": "CRWD",
-   "kind": "P",
-   "side": "put",
-   "setup": "VWAP rejection retest",
-   "strike": 232.5,
-   "expiration": "2026-12-14",
-   "iv": 0.745,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 4.32,
-   "cost": 432.0,
-   "peak": 5.12,
-   "floor": null,
-   "tp": 6.48,
-   "stop": -20.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (lost, retested)",
-    "price": 234.97,
-    "distancePct": 0.07
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5
-    ],
-    "failed": [
-     6,
-     7
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 23.37,
-    "vix9d": 23.88,
-    "vix1d": 20.81,
-    "curve": "front end inverted"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "VWAP rejection retest at VWAP (lost, retested) 234.97 (0.07% away), below VWAP 234.97, volume 0.5x",
-    "invalidation": "CRWD closes two 5-min bars in a row above 234.97",
-    "ceo_thesis": "supports"
-   },
-   "est": true,
-   "seen": "12:50",
-   "mark": 5.05,
-   "pct": 16.9
-  }
- ],
+ "asOf": "2026-12-14T14:44:37+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -495,6 +431,45 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D011",
+   "security": "CRWD 12/14 232.5P (3DTE)",
+   "underlying": "CRWD",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "qty": 1,
+   "entry": 4.32,
+   "exit": 1.78,
+   "exit_reason": "Market out −50% (kill line)",
+   "opened": "2026-12-11 11:56 CT",
+   "closed": "2026-12-14 08:44 CT",
+   "pnl": -254.0,
+   "pnl_pct": -58.8,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 23.37,
+    "vix9d": 23.88,
+    "vix1d": 20.81,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 234.97,
+    "distancePct": 0.07
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "ELEVATED: no midday entries"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -548,22 +523,32 @@
    "checks": 83,
    "stale": 0,
    "data_entries": 10
+  },
+  "2026-12-14": {
+   "entries": 0,
+   "trades": 1,
+   "wins": 0,
+   "pnl": -254.0,
+   "big_win": 0.0,
+   "fires": 0,
+   "checks": 1,
+   "stale": 0
   }
  },
  "stats": {
-  "trades": 11,
+  "trades": 12,
   "wins": 3,
-  "losses": 8,
-  "win_rate": 27.3,
-  "pnl": -733.0,
-  "pnl_pct": -7.33,
+  "losses": 9,
+  "win_rate": 25.0,
+  "pnl": -987.0,
+  "pnl_pct": -9.87,
   "avg_win_pct": 35.3,
-  "avg_loss_pct": -21.2,
+  "avg_loss_pct": -25.4,
   "by_mode": {
    "data": {
-    "trades": 10,
+    "trades": 11,
     "wins": 3,
-    "pnl": -144.0
+    "pnl": -398.0
    },
    "strict": {
     "trades": 1,
@@ -593,9 +578,9 @@
     "pnl": -152.0
    },
    "volume 0.5x": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "pnl": 134.0
+    "pnl": -120.0
    },
    "volume 1.1x": {
     "trades": 1,
@@ -613,14 +598,14 @@
     "pnl": 126.0
    },
    "eye rule 6 grind": {
-    "trades": 2,
-    "wins": 2,
-    "pnl": 126.0
-   },
-   "ELEVATED": {
     "trades": 3,
     "wins": 2,
-    "pnl": 82.0
+    "pnl": -128.0
+   },
+   "ELEVATED": {
+    "trades": 4,
+    "wins": 2,
+    "pnl": -172.0
    },
    "volume 1.0x": {
     "trades": 1,

@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-14",
+ "signals": [],
+ "messages": [
+  "ROBOT PAPER exit: SOLD 1 CRWD 12/14 232.5P (3DTE) @ 1.78 (-58.8%, $-254) · Market out −50% (kill line) · est. fill"
+ ],
+ "regime": "ELEVATED",
+ "vol": {
+  "VIX1D": {
+   "price": 24.0,
+   "prev": 27.1,
+   "pct": -11.44
+  },
+  "VIX9D": {
+   "price": 23.29,
+   "prev": 28.34,
+   "pct": -17.82
+  },
+  "VIX": {
+   "price": 23.24,
+   "prev": 23.25,
+   "pct": -0.04
+  },
+  "VIX3M": {
+   "price": 24.22,
+   "prev": 25.83,
+   "pct": -6.23
+  },
+  "VIX6M": {
+   "price": 24.89,
+   "prev": 25.84,
+   "pct": -3.68
+  }
+ },
+ "day": {
+  "entries": 0,
+  "trades": 1,
+  "wins": 0,
+  "pnl": -254.0,
+  "big_win": 0.0,
+  "fires": 0,
+  "checks": 1,
+  "stale": 0
+ }
+}
