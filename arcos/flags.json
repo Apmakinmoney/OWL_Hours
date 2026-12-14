@@ -55,6 +55,116 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261214-0935-BAC",
+   "date": "2026-12-14",
+   "created": "2026-12-14T09:35:30-06:00",
+   "expires": "2026-12-14T09:41:30-06:00",
+   "type": "entry",
+   "status": "new (no wake-up: fire secrets not set; poll mode)",
+   "note": "",
+   "sym": "BAC",
+   "side": "P",
+   "setup": "ORB retest",
+   "security": "BAC 12/18 45P (4DTE)",
+   "strike": 45.0,
+   "expiration": "2026-12-18",
+   "est_ask": 0.67,
+   "est_delta": 0.54,
+   "price": 44.83,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 45.17,
+    "distancePct": 0.76
+   },
+   "vwap": 45.33,
+   "volx": 2.1,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.43,
+    "vix9d": 22.48,
+    "vix1d": 12.66,
+    "curve": "front end inverted"
+   },
+   "stop": -35.0,
+   "invalidation": "BAC closes two 5-min bars in a row above 45.17",
+   "why_now": "ORB retest at opening-range low (retest) 45.17 (0.76% away), below VWAP 45.33, volume 2.1x",
+   "thesis_fit": "supports",
+   "news": "no headline (flow only)",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
+  },
+  {
+   "id": "F261214-0935-XOM",
+   "date": "2026-12-14",
+   "created": "2026-12-14T09:35:30-06:00",
+   "expires": "2026-12-14T09:41:30-06:00",
+   "type": "entry",
+   "status": "too_expensive",
+   "note": "est $109 > real cash $79",
+   "sym": "XOM",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "security": "XOM 12/18 150P (4DTE)",
+   "strike": 150.0,
+   "expiration": "2026-12-18",
+   "est_ask": 1.09,
+   "est_delta": 0.33,
+   "price": 151.93,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 152.26,
+    "distancePct": 0.21
+   },
+   "vwap": 152.91,
+   "volx": 1.4,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.43,
+    "vix9d": 22.48,
+    "vix1d": 12.66,
+    "curve": "front end inverted"
+   },
+   "stop": -35.0,
+   "invalidation": "XOM closes two 5-min bars in a row above 152.26",
+   "why_now": "Prior-day low retest at prior-day low (retest) 152.26 (0.21% away), below VWAP 152.91, volume 1.4x",
+   "thesis_fit": "supports",
+   "news": "other: Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }

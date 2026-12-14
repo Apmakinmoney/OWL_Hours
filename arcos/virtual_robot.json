@@ -3,11 +3,180 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 9013.0,
- "value": 9013.0,
+ "cash": 6552.0,
+ "value": 8778.0,
  "high": 10094.0,
- "asOf": "2026-12-14T15:17:32+00:00",
- "open": [],
+ "asOf": "2026-12-14T15:35:33+00:00",
+ "open": [
+  {
+   "id": "R013",
+   "opened": "2026-12-14 09:35 CT",
+   "opened_t": "09:35",
+   "opened_slot": "09:35",
+   "security": "BAC 12/18 45P (4DTE)",
+   "underlying": "BAC",
+   "kind": "P",
+   "side": "put",
+   "setup": "ORB retest",
+   "strike": 45.0,
+   "expiration": "2026-12-18",
+   "iv": 0.224,
+   "qty": 16,
+   "qty_open": 16,
+   "entry": 0.67,
+   "cost": 1072.0,
+   "peak": 0.67,
+   "floor": null,
+   "tp": 1.01,
+   "stop": -35.0,
+   "scaled": false,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 45.17,
+    "distancePct": 0.76
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.43,
+    "vix9d": 22.48,
+    "vix1d": 12.66,
+    "curve": "front end inverted"
+   },
+   "news": "not checked (robot)",
+   "flow": "unconfirmed (robot)",
+   "news_line": "no headline (flow only)",
+   "thesis": {
+    "why_now": "ORB retest at opening-range low (retest) 45.17 (0.76% away), below VWAP 45.33, volume 2.1x",
+    "invalidation": "BAC closes two 5-min bars in a row above 45.17",
+    "ceo_thesis": "supports"
+   },
+   "est": true
+  },
+  {
+   "id": "R014",
+   "opened": "2026-12-14 09:35 CT",
+   "opened_t": "09:35",
+   "opened_slot": "09:35",
+   "security": "XOM 12/18 150P (4DTE)",
+   "underlying": "XOM",
+   "kind": "P",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "strike": 150.0,
+   "expiration": "2026-12-18",
+   "iv": 0.224,
+   "qty": 10,
+   "qty_open": 10,
+   "entry": 1.09,
+   "cost": 1090.0,
+   "peak": 1.09,
+   "floor": null,
+   "tp": 1.64,
+   "stop": -35.0,
+   "scaled": false,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 152.26,
+    "distancePct": 0.21
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.43,
+    "vix9d": 22.48,
+    "vix1d": 12.66,
+    "curve": "front end inverted"
+   },
+   "news": "not checked (robot)",
+   "flow": "unconfirmed (robot)",
+   "news_line": "other: Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
+   "thesis": {
+    "why_now": "Prior-day low retest at prior-day low (retest) 152.26 (0.21% away), below VWAP 152.91, volume 1.4x",
+    "invalidation": "XOM closes two 5-min bars in a row above 152.26",
+    "ceo_thesis": "supports"
+   },
+   "est": true
+  },
+  {
+   "id": "D015",
+   "mode": "data",
+   "failed": [
+    "eye rule 1: one-day bounce"
+   ],
+   "opened": "2026-12-14 09:35 CT",
+   "opened_t": "09:35",
+   "opened_slot": "09:35",
+   "security": "ABNB 12/18 187.5P (4DTE)",
+   "underlying": "ABNB",
+   "kind": "P",
+   "side": "put",
+   "setup": "ORB retest",
+   "strike": 187.5,
+   "expiration": "2026-12-18",
+   "iv": 0.294,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 2.99,
+   "cost": 299.0,
+   "peak": 2.99,
+   "floor": null,
+   "tp": 4.49,
+   "stop": -35.0,
+   "scaled": false,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 188.0,
+    "distancePct": 0.13
+   },
+   "eyes": {
+    "passed": [
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": [
+     1
+    ]
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.43,
+    "vix9d": 22.48,
+    "vix1d": 12.66,
+    "curve": "front end inverted"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "ORB retest at opening-range low (retest) 188.00 (0.13% away), below VWAP 188.85, volume 1.4x",
+    "invalidation": "ABNB closes two 5-min bars in a row above 188.00",
+    "ceo_thesis": "supports"
+   },
+   "est": true
+  }
+ ],
  "closed": [
   {
    "id": "D002",
@@ -525,14 +694,15 @@
    "data_entries": 10
   },
   "2026-12-14": {
-   "entries": 0,
+   "entries": 2,
    "trades": 1,
    "wins": 0,
    "pnl": -254.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 12,
-   "stale": 0
+   "checks": 18,
+   "stale": 0,
+   "data_entries": 1
   }
  },
  "stats": {
