@@ -96,9 +96,9 @@
    "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04",
    "fill": 258.15,
    "status": "open",
-   "mark": 252.39,
-   "ret": -2.23,
-   "vsSPY": 2.35
+   "mark": 253.28,
+   "ret": -1.89,
+   "vsSPY": 3.76
   },
   {
    "date": "2026-12-03",
@@ -220,9 +220,9 @@
    "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)",
    "fill": 1416.07,
    "status": "open",
-   "mark": 1374.86,
-   "ret": -2.91,
-   "vsSPY": 0.22
+   "mark": 1363.35,
+   "ret": -3.72,
+   "vsSPY": 0.49
   },
   {
    "date": "2026-12-03",
@@ -349,9 +349,9 @@
    "why": "SEMI on money-out list; AVGO earnings Wed after close is constituent event risk",
    "fill": 427.0,
    "status": "open",
-   "mark": 427.03,
-   "ret": -0.01,
-   "vsSPY": 2.62
+   "mark": 414.88,
+   "ret": 2.84,
+   "vsSPY": 6.56
   },
   {
    "date": "2026-12-07",
@@ -371,10 +371,14 @@
    "news": "no headline",
    "why": "Defensive growth while clock unclear, 10y 5.08%, hike expected; above 20/50/200d. Review on weekly close <179",
    "fill": 185.13,
-   "status": "open",
+   "status": "closed",
    "mark": 179.46,
-   "ret": -3.06,
-   "vsSPY": -0.43
+   "ret": -3.31,
+   "vsSPY": 0.41,
+   "exit": 179.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "date": "2026-12-07",
@@ -501,10 +505,14 @@
    "news": "no headline",
    "why": "Healthcare in, clock at Night favors defensives; above 20/50/200d",
    "fill": 184.77,
-   "status": "open",
+   "status": "closed",
    "mark": 179.46,
-   "ret": -2.87,
-   "vsSPY": -0.18
+   "ret": -3.12,
+   "vsSPY": 0.65,
+   "exit": 179.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "date": "2026-12-08",
@@ -524,10 +532,14 @@
    "news": "no headline",
    "why": "Cyber = risk-off winner in CEO thesis; LEAPS buying; RSI 70 so no chase. Review on close <427; earnings 2027-02-16 est.",
    "fill": 458.49,
-   "status": "open",
+   "status": "closed",
    "mark": 439.82,
-   "ret": -4.07,
-   "vsSPY": -1.38
+   "ret": -6.87,
+   "vsSPY": -3.1,
+   "exit": 427.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "date": "2026-12-09",
@@ -652,10 +664,14 @@
    "news": "no headline",
    "why": "Defensive into a hiking Fed; above 20/50/200d. Review on close <179.",
    "fill": 182.28,
-   "status": "open",
+   "status": "closed",
    "mark": 179.46,
-   "ret": -1.55,
-   "vsSPY": -1.8
+   "ret": -1.8,
+   "vsSPY": -0.94,
+   "exit": 179.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "date": "2026-12-10",
@@ -727,10 +743,14 @@
    "news": "no headline",
    "why": "Hard assets as the clock drifts toward late cycle; spot gold $3,827/oz at its 50d.",
    "fill": 341.4,
-   "status": "open",
+   "status": "closed",
    "mark": 340.79,
-   "ret": -0.18,
-   "vsSPY": -0.18
+   "ret": -1.73,
+   "vsSPY": -0.62,
+   "exit": 335.5,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "date": "2026-12-10",
@@ -800,7 +820,12 @@
    },
    "flow": "Dec-31 686P $4.6M ask (5.5K, 4x OI); 692P sweeps $6.0M; tide NCP -$514M vs NPP +$194M (12/10)",
    "news": "AI-funding fears / Fed hike (CNBC)",
-   "why": "Stress vol regime, below 50/200d and gamma flip, bearish 6b at close."
+   "why": "Stress vol regime, below 50/200d and gamma flip, bearish 6b at close.",
+   "fill": 707.55,
+   "status": "open",
+   "mark": 697.43,
+   "ret": 1.43,
+   "vsSPY": 1.43
   },
   {
    "date": "2026-12-11",
@@ -818,7 +843,15 @@
    },
    "flow": "Jun-27 330P $15.5M ask; ~$9M Jan/Mar/Jun 400-410P vs Sep-27 610C $2.6M ask (12/10)",
    "news": "no headline",
-   "why": "Semis out of rotation (-11% vs SPY 20d); AMD -6.9% Thu. Earnings Feb 2."
+   "why": "Semis out of rotation (-11% vs SPY 20d); AMD -6.9% Thu. Earnings Feb 2.",
+   "fill": 417.17,
+   "status": "closed",
+   "exit": 433.0,
+   "exit_reason": "stop",
+   "ret": -3.79,
+   "vsSPY": -3.79,
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "date": "2026-12-11",
@@ -836,7 +869,12 @@
    },
    "flow": "Feb-Mar ask puts $74M vs ask calls $20M; Jan-15 puts $72M vs calls $34M (12/10)",
    "news": "AI-funding fears; Fed hiking (CNBC)",
-   "why": "Tech/semis rotating out, clock at Night, Fed hiking."
+   "why": "Tech/semis rotating out, clock at Night, Fed hiking.",
+   "fill": 641.58,
+   "status": "open",
+   "mark": 631.8,
+   "ret": 1.52,
+   "vsSPY": 1.52
   },
   {
    "date": "2026-12-11",
@@ -854,7 +892,12 @@
    },
    "flow": "Jan-Apr ask calls $0.94M vs ask puts $0.53M (thin) (12/10)",
    "news": "no headline",
-   "why": "Rotation next = Utilities; defensive mode; falling 10y."
+   "why": "Rotation next = Utilities; defensive mode; falling 10y.",
+   "fill": 42.04,
+   "status": "open",
+   "mark": 42.15,
+   "ret": 0.26,
+   "vsSPY": 0.26
   },
   {
    "date": "2026-12-11",
@@ -872,7 +915,12 @@
    },
    "flow": "Sep-27 ask calls $2.8M vs puts $0.5M; Jun-27 1380P $6.2M sold at bid (12/10)",
    "news": "no headline",
-   "why": "Clock needle at healthcare (Night phase); above 50/200d. Review on close <1300; earnings Feb 3 2027."
+   "why": "Clock needle at healthcare (Night phase); above 50/200d. Review on close <1300; earnings Feb 3 2027.",
+   "fill": 1368.95,
+   "status": "open",
+   "mark": 1363.35,
+   "ret": -0.41,
+   "vsSPY": -0.41
   },
   {
    "date": "2026-12-14",
@@ -967,26 +1015,26 @@
  ],
  "summary": {
   "short": {
-   "closed": 11,
+   "closed": 12,
    "wins": 4,
-   "avgRet": -0.8,
-   "avgVsSPY": -0.27,
-   "open": 0
+   "avgRet": -1.05,
+   "avgVsSPY": -0.56,
+   "open": 1
   },
   "mid": {
-   "closed": 8,
+   "closed": 10,
    "wins": 1,
-   "avgRet": -1.21,
-   "avgVsSPY": 0.44,
+   "avgRet": -1.45,
+   "avgVsSPY": 0.35,
    "open": 3
   },
   "long": {
-   "closed": 4,
+   "closed": 7,
    "wins": 1,
-   "avgRet": -4.16,
-   "avgVsSPY": -2.66,
-   "open": 5
+   "avgRet": -4.09,
+   "avgVsSPY": -2.04,
+   "open": 3
   }
  },
- "scoredAt": "2026-12-11T22:45:14+00:00"
+ "scoredAt": "2026-12-14T22:54:54+00:00"
 }

@@ -383,14 +383,14 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 275.3,
-   "ret": 3.89
+   "mark": 270.75,
+   "ret": 2.17
   },
   {
    "id": "W261202-6",
    "made": "2026-12-02",
    "forDate": "2026-12-03",
-   "status": "open",
+   "status": "closed",
    "sym": "CRWD",
    "sector": "CYB",
    "side": "long",
@@ -411,7 +411,10 @@
    "earnings": "2027-03-02",
    "fill": 260.75,
    "mark": 231.4,
-   "ret": -11.26
+   "ret": -12.94,
+   "exit": 227.0,
+   "exit_reason": "stop",
+   "win": false
   },
   {
    "id": "W261209-1",
@@ -591,8 +594,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 117.58,
-   "ret": -1.61
+   "mark": 119.01,
+   "ret": -0.41
   },
   {
    "id": "W261209-7",
@@ -620,8 +623,8 @@
    "option": null,
    "earnings": "2027-01-28",
    "fill": 341.8599853515625,
-   "mark": 346.19,
-   "ret": 1.27
+   "mark": 338.4,
+   "ret": -1.01
   },
   {
    "id": "W261209-8",
@@ -649,14 +652,14 @@
    "option": null,
    "earnings": "2027-01-29",
    "fill": 181.35000610351562,
-   "mark": 175.76,
-   "ret": -3.08
+   "mark": 174.55,
+   "ret": -3.75
   },
   {
    "id": "W261213-1",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "closed",
    "sym": "META",
    "sector": "COMM",
    "side": "long",
@@ -676,13 +679,19 @@
    "flow": "1-30 DTE ask-side calls $87.4M vs puts $21.7M (4.0x); 12/18 700C sweeps; 700 strike +47119.0K magnet above",
    "why": "COMM top stock: +5.85% vs SPY Fri, +13.0 5d, 1.67x volume, closed at the high above 20/50/200-day",
    "option": "META 12/18 700C (~0.38 delta), reference only",
-   "earnings": "2027-01-27"
+   "earnings": "2027-01-27",
+   "fill": 688.0,
+   "exit": 682.0,
+   "exit_reason": "stop",
+   "ret": -0.87,
+   "win": false,
+   "day": "2026-12-14"
   },
   {
    "id": "W261213-2",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "closed",
    "sym": "MU",
    "sector": "SEMI",
    "side": "long",
@@ -702,13 +711,19 @@
    "flow": "1-30 DTE ask-side calls $200.6M vs puts $115.6M (1.7x); 760 strike +36796.3K is the magnet",
    "why": "SEMI leads (rs1 +2.95, breadth 100%); MU +6.6% vs SPY on 1.26x volume",
    "option": "MU 12/16 770C (~0.40 delta est., expires before earnings), reference only",
-   "earnings": "2026-12-17 (after close; day trade only)"
+   "earnings": "2026-12-17 (after close; day trade only)",
+   "fill": 765.2999877929688,
+   "exit": 746.0,
+   "exit_reason": "stop",
+   "ret": -2.52,
+   "win": false,
+   "day": "2026-12-14"
   },
   {
    "id": "W261213-3",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "closed",
    "sym": "XOM",
    "sector": "ENGY",
    "side": "short",
@@ -728,13 +743,19 @@
    "flow": "clean short: 1-30 DTE ask-side puts $3.95M vs calls $1.01M (3.9x); 12/18 160P sweep",
    "why": "ENGY worst sector (rs1 -5.29, money -8.1, breadth 0%); XOM -5.3% vs SPY on 1.31x vol, closed at the low under 20/50/200-day",
    "option": "XOM 12/18 150P (~0.38 delta est.), reference only",
-   "earnings": "2027-01-29"
+   "earnings": "2027-01-29",
+   "fill": 152.26,
+   "exit": 151.23,
+   "exit_reason": "close",
+   "ret": 0.68,
+   "win": true,
+   "day": "2026-12-14"
   },
   {
    "id": "W261213-4",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "open",
    "sym": "AVGO",
    "sector": "SEMI",
    "side": "long",
@@ -754,13 +775,16 @@
    "flow": "1-30 DTE ask-side calls $76.8M vs puts $19.4M (4.0x); 2027-06 310C $1.4M at ask",
    "why": "Post-earnings breakout: +8.7% vs SPY, 5d +13.7, 1.98x volume, new high list, back above 20/50-day",
    "option": "AVGO 12/24 360C (~0.40 delta est.), reference only",
-   "earnings": "2027-03-03"
+   "earnings": "2027-03-03",
+   "fill": 353.04998779296875,
+   "mark": 348.12,
+   "ret": -1.4
   },
   {
    "id": "W261213-5",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "closed",
    "sym": "UAL",
    "sector": "IND",
    "side": "long",
@@ -780,13 +804,19 @@
    "flow": "1-30 DTE ask-side calls $1.50M vs puts $0.40M (3.8x); 115 call wall +201594.9K just above, 125 +104053.5K",
    "why": "Top S&P mover: +10.8% vs SPY, 5d +9.0, 2.17x volume (airlines on the energy drop), above 20/50/200-day",
    "option": "UAL 12/24 115C (~0.45 delta est.), reference only",
-   "earnings": "none in 2-week window (late Jan)"
+   "earnings": "none in 2-week window (late Jan)",
+   "fill": 113.25499725341797,
+   "exit": 108.9,
+   "exit_reason": "stop",
+   "ret": -3.85,
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "id": "W261213-6",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "closed",
    "sym": "GOOGL",
    "sector": "COMM",
    "side": "short",
@@ -806,13 +836,19 @@
    "flow": "clean short: 1-30 DTE ask-side puts $38.1M vs calls $13.9M (2.75x); 12/18 puts $32.8M at ask; 2027-01 225P sweep $0.8M",
    "why": "Gap-down close under 20/50/200-day (282/305/335), -1.15 vs SPY on 1.09x vol, 5d -2.7; negative gamma from 255-290",
    "option": "GOOGL 12/24 265P (~0.40 delta est.), reference only",
-   "earnings": "2027-02-03"
+   "earnings": "2027-02-03",
+   "fill": 269.8500061035156,
+   "exit": 274.5,
+   "exit_reason": "stop",
+   "ret": -1.72,
+   "win": false,
+   "closed": "2026-12-14"
   },
   {
    "id": "W261213-7",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "open",
    "sym": "AVGO",
    "sector": "SEMI",
    "side": "long",
@@ -832,13 +868,16 @@
    "flow": "long-dated call buying: 2027-06 calls $11.8M ask vs $1.4M puts; 2028-01 calls $10.0M ask vs $2.7M",
    "why": "Earnings breakout to a new high with 2x volume; SEMI is the compass lead; stop under the earnings gap base",
    "option": null,
-   "earnings": "2027-03-03"
+   "earnings": "2027-03-03",
+   "fill": 353.04998779296875,
+   "mark": 348.12,
+   "ret": -1.4
   },
   {
    "id": "W261213-8",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "new",
+   "status": "open",
    "sym": "META",
    "sector": "COMM",
    "side": "long",
@@ -858,31 +897,34 @@
    "flow": "2027-05 700C sweep $6.8M at ask; 2027-06 calls $44.3M ask vs $1.7M puts",
    "why": "5d +13.0 vs SPY on 1.67x volume, reclaimed 50/200-day; stop under 650 strike and Thu low 642.8",
    "option": null,
-   "earnings": "2027-01-27"
+   "earnings": "2027-01-27",
+   "fill": 687.0800170898438,
+   "mark": 659.14,
+   "ret": -4.07
   }
  ],
  "summary": {
   "day": {
-   "closed": 3,
-   "wins": 0,
-   "avgRet": -2.68,
+   "closed": 6,
+   "wins": 1,
+   "avgRet": -1.79,
    "open": 0,
    "expired": 4
   },
   "swing": {
-   "closed": 6,
+   "closed": 8,
    "wins": 1,
-   "avgRet": -1.41,
-   "open": 0,
+   "avgRet": -1.76,
+   "open": 1,
    "expired": 0
   },
   "long": {
-   "closed": 4,
+   "closed": 5,
    "wins": 0,
-   "avgRet": -6.17,
-   "open": 5,
+   "avgRet": -7.53,
+   "open": 6,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-11T22:45:12+00:00"
+ "scoredAt": "2026-12-14T22:54:50+00:00"
 }
