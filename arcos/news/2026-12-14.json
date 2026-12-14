@@ -1,0 +1,55 @@
+[
+ {
+  "time": "2026-12-14T07:20-06:00",
+  "headline": "Stock futures rise after a losing week",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "macro: rebound after -3% week post-Fed",
+  "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+ },
+ {
+  "time": "2026-12-11",
+  "headline": "Oil drops about 6% on hopes of Iran war de-escalation",
+  "tickers": [
+   "XOM",
+   "XLE",
+   "UAL"
+  ],
+  "cause": "macro: oil/geopolitics",
+  "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+ },
+ {
+  "time": "2026-12-14",
+  "headline": "Oracle and Anthropic seen splitting the tech trade; Oracle reports after the close",
+  "tickers": [
+   "ORCL",
+   "SMH",
+   "AVGO"
+  ],
+  "cause": "earnings: ORCL tonight",
+  "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html"
+ },
+ {
+  "time": "2026-12-11",
+  "headline": "Broadcom and United Airlines led Friday's biggest movers",
+  "tickers": [
+   "AVGO",
+   "UAL"
+  ],
+  "cause": "earnings (AVGO); oil drop (UAL)",
+  "url": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html"
+ },
+ {
+  "time": "2026-12-14T07:20-06:00",
+  "headline": "Pre-market: CRWD -2.0%, PANW -1.6%, TSLA +1.3% with no headline found",
+  "tickers": [
+   "CRWD",
+   "PANW",
+   "TSLA"
+  ],
+  "cause": "no headline (flow/rotation)",
+  "url": null
+ }
+]

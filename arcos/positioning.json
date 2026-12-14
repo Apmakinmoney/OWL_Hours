@@ -873,6 +873,96 @@
    "flow": "Sep-27 ask calls $2.8M vs puts $0.5M; Jun-27 1380P $6.2M sold at bid (12/10)",
    "news": "no headline",
    "why": "Clock needle at healthcare (Night phase); above 50/200d. Review on close <1300; earnings Feb 3 2027."
+  },
+  {
+   "date": "2026-12-14",
+   "horizon": "short",
+   "sym": "META",
+   "side": "long",
+   "entry": "trigger: reclaim and hold 685 put wall (pre 682.9)",
+   "stop": 666.0,
+   "target": 700.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 685,
+    "size": "gamma flip 667.5; call wall/magnet 700; 50d 654.5",
+    "distancePct": 0.3
+   },
+   "flow": "Dec-18 calls $43.5M ask vs puts $9.8M ask; Jan-15 calls $55.6M ask vs $8.7M (Fri)",
+   "news": "no headline today (Fri momentum, COMM leads)",
+   "why": "COMM strongest (+10% vs SPY 20d), above 20/50/200d; earnings Jan 27. Also on the watchlist."
+  },
+  {
+   "date": "2026-12-14",
+   "horizon": "short",
+   "sym": "UAL",
+   "side": "long",
+   "entry": "trigger: hold 112.5 and break 115 call wall",
+   "stop": 108.9,
+   "target": 117.9,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 110,
+    "size": "call wall 115; gamma flip 117.9; 50d 106.7",
+    "distancePct": -2.2
+   },
+   "flow": "Mar-27 110P $614K sold at bid; Jun-27 145C $211K bought at ask (Fri/Thu)",
+   "news": "news: oil -6% on Iran de-escalation hopes (CNBC)",
+   "why": "Cheaper-fuel catalyst; +10.8% vs SPY Fri on 2.2x vol; earnings Jan 19. Also on the watchlist."
+  },
+  {
+   "date": "2026-12-14",
+   "horizon": "mid",
+   "sym": "AVGO",
+   "side": "long",
+   "entry": "335-350",
+   "stop": 327.0,
+   "target": 390.0,
+   "level": {
+    "kind": "OI put wall + gamma magnet (support)",
+    "price": 350,
+    "size": "net GEX +110M at 350; flip 331.4; 20d 326.7; 50d 334.6",
+    "distancePct": 0.0
+   },
+   "flow": "Jan-15 calls $16.6M ask vs puts $4.3M; Mar-19 calls $12.9M vs $2.6M; Feb-19 puts $17.1M sold at bid; caveat Apr-16 puts $11.5M bought (hedge)",
+   "news": "news: post-earnings breakout (CNBC Fri movers)",
+   "why": "SEMI compass lead; new high on 2x volume; earnings Mar 3. Also on the watchlist."
+  },
+  {
+   "date": "2026-12-14",
+   "horizon": "long",
+   "sym": "META",
+   "side": "long",
+   "entry": "650-690",
+   "stop": 644.0,
+   "target": 780.0,
+   "level": {
+    "kind": "+gamma strike / 50d",
+    "price": 650,
+    "size": "50d 654.5; 200d 627.4",
+    "distancePct": -4.8
+   },
+   "flow": "Jun-27 calls $44.3M ask vs $1.7M puts; May-27 $11.0M vs $0.8M",
+   "news": "no headline",
+   "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist."
+  },
+  {
+   "date": "2026-12-14",
+   "horizon": "long",
+   "sym": "AVGO",
+   "side": "long",
+   "entry": "330-350",
+   "stop": 318.0,
+   "target": 440.0,
+   "level": {
+    "kind": "gamma flip / earnings-gap base",
+    "price": 331.4,
+    "size": "200d 367.1 overhead",
+    "distancePct": -5.5
+   },
+   "flow": "Jan-28 calls $10.0M ask vs $2.7M; Dec-28 calls $10.0M vs $0.55M",
+   "news": "news: earnings breakout",
+   "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist."
   }
  ],
  "summary": {
