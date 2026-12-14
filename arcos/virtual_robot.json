@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 6552.0,
- "value": 8778.0,
+ "cash": 6246.0,
+ "value": 8708.0,
  "high": 10094.0,
- "asOf": "2026-12-14T15:35:33+00:00",
+ "asOf": "2026-12-14T15:50:32+00:00",
  "open": [
   {
    "id": "R013",
@@ -61,7 +61,10 @@
     "invalidation": "BAC closes two 5-min bars in a row above 45.17",
     "ceo_thesis": "supports"
    },
-   "est": true
+   "est": true,
+   "seen": "09:50",
+   "mark": 0.58,
+   "pct": -13.1
   },
   {
    "id": "R014",
@@ -80,7 +83,7 @@
    "qty_open": 10,
    "entry": 1.09,
    "cost": 1090.0,
-   "peak": 1.09,
+   "peak": 1.1,
    "floor": null,
    "tp": 1.64,
    "stop": -35.0,
@@ -116,7 +119,10 @@
     "invalidation": "XOM closes two 5-min bars in a row above 152.26",
     "ceo_thesis": "supports"
    },
-   "est": true
+   "est": true,
+   "seen": "09:50",
+   "mark": 1.02,
+   "pct": -6.8
   },
   {
    "id": "D015",
@@ -172,6 +178,67 @@
    "thesis": {
     "why_now": "ORB retest at opening-range low (retest) 188.00 (0.13% away), below VWAP 188.85, volume 1.4x",
     "invalidation": "ABNB closes two 5-min bars in a row above 188.00",
+    "ceo_thesis": "supports"
+   },
+   "est": true,
+   "seen": "09:50",
+   "mark": 2.88,
+   "pct": -3.7
+  },
+  {
+   "id": "D016",
+   "mode": "data",
+   "failed": [
+    "eye rule 1: one-day bounce"
+   ],
+   "opened": "2026-12-14 09:50 CT",
+   "opened_t": "09:50",
+   "opened_slot": "09:50",
+   "security": "AAPL 12/18 335P (4DTE)",
+   "underlying": "AAPL",
+   "kind": "P",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "strike": 335.0,
+   "expiration": "2026-12-18",
+   "iv": 0.222,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 3.06,
+   "cost": 306.0,
+   "peak": 3.06,
+   "floor": null,
+   "tp": 4.59,
+   "stop": -35.0,
+   "scaled": false,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 338.15,
+    "distancePct": 0.2
+   },
+   "eyes": {
+    "passed": [
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": [
+     1
+    ]
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.21,
+    "vix9d": 22.12,
+    "vix1d": 12.28,
+    "curve": "upward (normal)"
+   },
+   "flow": "unconfirmed (robot)",
+   "thesis": {
+    "why_now": "Prior-day low retest at prior-day low (retest) 338.15 (0.20% away), below VWAP 338.53, volume 3.3x",
+    "invalidation": "AAPL closes two 5-min bars in a row above 338.15",
     "ceo_thesis": "supports"
    },
    "est": true
@@ -700,9 +767,9 @@
    "pnl": -254.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 18,
+   "checks": 23,
    "stale": 0,
-   "data_entries": 1
+   "data_entries": 2
   }
  },
  "stats": {
