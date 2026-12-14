@@ -1790,7 +1790,8 @@
   "ROBOT DATA trade: BOUGHT 1 HD 12/18 340P (4DTE) @ 3.56 (est) · ORB retest · failed: eye rule 1: one-day bounce",
   "ROBOT PAPER exit: SOLD 10 XOM 12/18 150P (4DTE) @ 1.18 (+8.3%, $+90) · Floor +15% · est. fill",
   "ROBOT DATA trade: BOUGHT 2 INTC 12/18 52P (4DTE) @ 1.99 (est) · Prior-day low retest · failed: ELEVATED: no midday entries",
-  "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 1.01 (+50.7%, $+272) · TP +50% · est. fill"
+  "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 1.01 (+50.7%, $+272) · TP +50% · est. fill",
+  "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 0.83 (+23.9%, $+128) · Runner floor +35% · est. fill"
  ],
  "regime": "ELEVATED",
  "vol": {
@@ -1822,12 +1823,12 @@
  },
  "day": {
   "entries": 2,
-  "trades": 5,
-  "wins": 3,
-  "pnl": 225.0,
+  "trades": 6,
+  "wins": 4,
+  "pnl": 353.0,
   "big_win": 425.0,
   "fires": 0,
-  "checks": 57,
+  "checks": 60,
   "stale": 0,
   "data_entries": 4
  }
