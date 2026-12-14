@@ -1668,44 +1668,45 @@
   "ROBOT DATA trade: BOUGHT 1 AAPL 12/18 335P (4DTE) @ 3.06 (est) · Prior-day low retest · failed: eye rule 1: one-day bounce",
   "ROBOT PAPER exit: SOLD 1 ABNB 12/18 187.5P (4DTE) @ 2.63 (-12.0%, $-36) · Thesis invalidated: two 5-min closes above 188.00 · est. fill",
   "ROBOT PAPER exit: SOLD 1 AAPL 12/18 335P (4DTE) @ 4.59 (+50.0%, $+153) · TP +50% · est. fill",
-  "ROBOT DATA trade: BOUGHT 1 HD 12/18 340P (4DTE) @ 3.56 (est) · ORB retest · failed: eye rule 1: one-day bounce"
+  "ROBOT DATA trade: BOUGHT 1 HD 12/18 340P (4DTE) @ 3.56 (est) · ORB retest · failed: eye rule 1: one-day bounce",
+  "ROBOT PAPER exit: SOLD 10 XOM 12/18 150P (4DTE) @ 1.18 (+8.3%, $+90) · Floor +15% · est. fill"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 14.34,
+   "price": 17.53,
    "prev": 24.0,
-   "pct": -40.25
+   "pct": -26.96
   },
   "VIX9D": {
-   "price": 22.44,
+   "price": 24.43,
    "prev": 23.29,
-   "pct": -3.65
+   "pct": 4.89
   },
   "VIX": {
-   "price": 22.67,
+   "price": 24.11,
    "prev": 23.25,
-   "pct": -2.49
+   "pct": 3.7
   },
   "VIX3M": {
-   "price": 23.85,
+   "price": 24.8,
    "prev": 24.22,
-   "pct": -1.53
+   "pct": 2.39
   },
   "VIX6M": {
-   "price": 24.64,
+   "price": 25.29,
    "prev": 24.89,
-   "pct": -1.0
+   "pct": 1.61
   }
  },
  "day": {
   "entries": 2,
-  "trades": 3,
-  "wins": 1,
-  "pnl": -137.0,
+  "trades": 4,
+  "wins": 2,
+  "pnl": -47.0,
   "big_win": 153.0,
   "fires": 0,
-  "checks": 45,
+  "checks": 49,
   "stale": 0,
   "data_entries": 3
  }

@@ -3,10 +3,10 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 6612.0,
- "value": 9635.0,
+ "cash": 7792.0,
+ "value": 9350.0,
  "high": 10094.0,
- "asOf": "2026-12-14T16:56:33+00:00",
+ "asOf": "2026-12-14T17:08:33+00:00",
  "open": [
   {
    "id": "R013",
@@ -62,67 +62,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "10:56",
-   "mark": 0.82,
-   "pct": 23.1
-  },
-  {
-   "id": "R014",
-   "opened": "2026-12-14 09:35 CT",
-   "opened_t": "09:35",
-   "opened_slot": "09:35",
-   "security": "XOM 12/18 150P (4DTE)",
-   "underlying": "XOM",
-   "kind": "P",
-   "side": "put",
-   "setup": "Prior-day low retest",
-   "strike": 150.0,
-   "expiration": "2026-12-18",
-   "iv": 0.224,
-   "qty": 10,
-   "qty_open": 10,
-   "entry": 1.09,
-   "cost": 1090.0,
-   "peak": 1.48,
-   "floor": 15.0,
-   "tp": 1.64,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "prior-day low (retest)",
-    "price": 152.26,
-    "distancePct": 0.21
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": []
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 22.43,
-    "vix9d": 22.48,
-    "vix1d": 12.66,
-    "curve": "front end inverted"
-   },
-   "news": "not checked (robot)",
-   "flow": "unconfirmed (robot)",
-   "news_line": "other: Is ExxonMobil Stock's Dividend Safe After Oil's Drop?",
-   "thesis": {
-    "why_now": "Prior-day low retest at prior-day low (retest) 152.26 (0.21% away), below VWAP 152.91, volume 1.4x",
-    "invalidation": "XOM closes two 5-min bars in a row above 152.26",
-    "ceo_thesis": "supports"
-   },
-   "est": true,
-   "seen": "10:56",
-   "mark": 1.44,
-   "pct": 31.9
+   "seen": "11:08",
+   "mark": 0.78,
+   "pct": 15.8
   },
   {
    "id": "D017",
@@ -145,7 +87,7 @@
    "qty_open": 1,
    "entry": 3.56,
    "cost": 356.0,
-   "peak": 3.56,
+   "peak": 3.66,
    "floor": null,
    "tp": 5.34,
    "stop": -20.0,
@@ -180,7 +122,10 @@
     "invalidation": "HD closes two 5-min bars in a row above 342.24",
     "ceo_thesis": "supports"
    },
-   "est": true
+   "est": true,
+   "seen": "11:08",
+   "mark": 3.66,
+   "pct": 2.8
   }
  ],
  "closed": [
@@ -719,6 +664,41 @@
     "exit_score": 5,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "R014",
+   "security": "XOM 12/18 150P (4DTE)",
+   "underlying": "XOM",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "qty": 10,
+   "entry": 1.09,
+   "exit": 1.18,
+   "exit_reason": "Floor +15%",
+   "opened": "2026-12-14 09:35 CT",
+   "closed": "2026-12-14 11:08 CT",
+   "pnl": 90.0,
+   "pnl_pct": 8.3,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 22.43,
+    "vix9d": 22.48,
+    "vix1d": 12.66,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 152.26,
+    "distancePct": 0.21
+   },
+   "est": true,
+   "mode": "strict",
+   "failed": [],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 3,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -775,24 +755,24 @@
   },
   "2026-12-14": {
    "entries": 2,
-   "trades": 3,
-   "wins": 1,
-   "pnl": -137.0,
+   "trades": 4,
+   "wins": 2,
+   "pnl": -47.0,
    "big_win": 153.0,
    "fires": 0,
-   "checks": 45,
+   "checks": 49,
    "stale": 0,
    "data_entries": 3
   }
  },
  "stats": {
-  "trades": 14,
-  "wins": 4,
+  "trades": 15,
+  "wins": 5,
   "losses": 10,
-  "win_rate": 28.6,
-  "pnl": -870.0,
-  "pnl_pct": -8.7,
-  "avg_win_pct": 39.0,
+  "win_rate": 33.3,
+  "pnl": -780.0,
+  "pnl_pct": -7.8,
+  "avg_win_pct": 32.8,
   "avg_loss_pct": -24.1,
   "by_mode": {
    "data": {
@@ -801,9 +781,9 @@
     "pnl": -281.0
    },
    "strict": {
-    "trades": 1,
-    "wins": 0,
-    "pnl": -589.0
+    "trades": 2,
+    "wins": 1,
+    "pnl": -499.0
    }
   },
   "by_failed_test": {
