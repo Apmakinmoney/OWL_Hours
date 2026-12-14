@@ -85,6 +85,17 @@
    "scalp_value": 385.0,
    "creator_day": 0.0,
    "note": "Relief bounce, vol ELEVATED. No real trades (DIS flag skipped for cost; 7123 still $0.54). Strict/explore 0 trades. Scalp S0004 QQQ 641C +$13 (est.). Robot book ($10,000, est. fills) 11 trades, -$733, tracked separately. No CEO trades pulled."
+  },
+  {
+   "date": "2026-12-14",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "scalp_day": -28.0,
+   "scalp_value": 357.0,
+   "creator_day": 0.0,
+   "note": "No real trades (7123 still $0.54; executor skipped BAC flag for cost, XOM/NVDA flags too expensive). Strict/explore 0 trades. Scalp S0005 SPY 716C 0DTE stopped -35.9% (-$28, est.). Robot book ($10,000, est. fills) 8 closes +$223 (strict 3/3 +$490), tracked separately. No CEO trades pulled."
   }
  ]
 }
