@@ -1,0 +1,8 @@
+{
+ "mode": "robotday",
+ "date": "2026-12-14",
+ "channel": "arcos-trading",
+ "asOf": "2026-12-14T18:50:36+00:00",
+ "text": "🤖 ARCOS robot · 2026-12-14 · summary\nVol: ELEVATED · VIX 23.9 · 9D 24.29 · 1D 18.44 · curve front end inverted\nGate: outside the entry windows · checks 83 · stale checks 1\nSetups seen 108 · passed every robot rule 3 · top blockers: eye rule 4 trap 67, eye rule 1 49, eye rule 2 36, eye rule 6 grind 30\nFlags today 3 (0 sent to Claude) · Claude wake-ups 0\nROBOT PAPER: value $9,490 (-5.1% since 2026-12-07) · today $+223 · 19 trades, win 36.8% · open 0\nFills are estimates; the robot can't see UW flow. Educational, not advice.\nBlockers (count): eye rule 4 trap 67; eye rule 1: one-day bounce 49; eye rule 2: not beating SPY 36; eye rule 6 grind 30; no 3-bar momentum 17; volume 0.5x 14; volume 0.9x 13; volume 0.7x 13\nPassed every robot rule: 09:35 BAC P ORB retest, 09:35 XOM P Prior-day low retest, 10:50 NVDA P ORB retest\nPaper exits today: CRWD 12/14 232.5P (3DTE) -59% Market out −50% (kill line); ABNB 12/18 187.5P (4DTE) -12% Thesis invalidated: two 5-min closes above 188.00; AAPL 12/18 335P (4DTE) +50% TP +50%; XOM 12/18 150P (4DTE) +8% Floor +15%; BAC 12/18 45P (4DTE) +51% TP +50%; BAC 12/18 45P (4DTE) +24% Runner floor +35%; HD 12/18 340P (4DTE) -18% Thesis invalidated: two 5-min closes above 342.24; INTC 12/18 52P (4DTE) -16% Thesis invalidated: two 5-min closes above 52.90",
+ "ai_take": null
+}
