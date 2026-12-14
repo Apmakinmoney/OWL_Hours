@@ -1375,5 +1375,467 @@
   "cause": "other",
   "url": "https://www.fool.com/investing/2026/12/14/spacex-just-helped-a-starlink-rival-get-stronger-is-that-good-for-spacex-stock/?.tsrc=rss",
   "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+  "tickers": [
+   "NVDA",
+   "ASML"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Tesla's merger premium is gone. SpaceX has nearly erased its losses.",
+  "tickers": [
+   "TSLA",
+   "SPCX"
+  ],
+  "cause": "deal",
+  "url": "https://finance.yahoo.com/technology/article/teslas-merger-premium-is-gone-spacex-has-nearly-erased-its-losses-145414341.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "AI Inference GPU Market Forecast to Grow from $14.87 Billion (2026) to $57.29 Billion by 2031, Profiling NVIDIA, AMD, Intel & 12 Other Key Players",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "INTC"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ai-inference-gpu-market-forecast-154200804.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Tesla Trades at About 200 Times Earnings and Just Lost Its Takeover Premium. Here's the Price at Which I'd Finally Buy.",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "earnings",
+  "url": "https://www.fool.com/investing/2026/12/14/tesla-trades-at-about-200-times-earnings-and-just-lost-its-takeover-premium-here-s-the-price-at-which-i-d-finally-buy/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Can I still get money from Apple class action? How, when to claim",
+  "tickers": [
+   "AAPL"
+  ],
+  "cause": "other",
+  "url": "https://www.usatoday.com/story/money/2026/12/14/can-i-still-claim-apple-class-action-settlement-check-how-much-money/93228635007/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Own Astera Labs? Broadcom's Quarter Doesn't Settle Your Risk",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "earnings",
+  "url": "https://www.trefis.com/stock/alab/articles/634583/own-astera-labs-broadcom-s-quarter-doesn-t-settle-your-risk/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Apple Prepares Its Biggest Product Push in Years as iPhone's 20th Anniversary Nears",
+  "tickers": [
+   "AAPL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/apple-prepares-biggest-product-push-151835817.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Oracle, Micron, Anthropic, Bristol Myers, Boeing, and More Stocks That Explain Today’s Market",
+  "tickers": [
+   "ORCL",
+   "MU",
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-micron%2C-anthropic%2C.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/m/1684efef-b78b-3c3f-b75c-b67dce5690c1/nvidia-stock%E2%80%99s-next-big.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Action (Enterprise Workflow Automation) Market Forecast to Grow from $1.33 Billion (2026) to $2.33 Billion by 2030, Profiling ServiceNow, UiPath, Microsoft & 17 Other Key Players",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/articles/action-enterprise-workflow-automation-market-150300931.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Business Applications and Development Market Forecast to Grow from $56.74 Billion (2026) to $99.06 Billion by 2030, Profiling Microsoft, Oracle, SAP & 21 Other Key Players",
+  "tickers": [
+   "MSFT",
+   "ORCL"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/articles/business-applications-development-market-forecast-150200895.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "IT and Telecom Optoelectronics Market Forecast to Grow from $7.93 Billion (2026) to $10.28 Billion by 2030, Profiling Hamamatsu Photonics, Broadcom, Lumentum & 17 Other Key Players",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/articles/telecom-optoelectronics-market-forecast-grow-145800317.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Brand Logo Detection AI Market Forecast to Grow from $2.61 Billion (2026) to $6.2 Billion by 2030, Profiling Google, Microsoft, Clarifai & 17 Other Key Players",
+  "tickers": [
+   "MSFT",
+   "GOOGL"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/brand-logo-detection-ai-market-145500758.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Patch Prioritization AI Market Forecast to Grow from $2.43 Billion (2026) to $6.56 Billion by 2030, Profiling Microsoft, CrowdStrike, Qualys & 17 Other Key Players",
+  "tickers": [
+   "MSFT",
+   "CRWD"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/patch-prioritization-ai-market-forecast-145400397.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Meta Outage Disrupts Instagram, Facebook and WhatsApp",
+  "tickers": [
+   "META"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/meta-outage-disrupts-instagram-facebook-144932311.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Susquehanna’s Mehdi Hosseini Cut His Micron Target to $1,750. Today the Stock Is Rising 6% Anyway as JPMorgan Reportedly Sees 40%-Plus Memory Returns",
+  "tickers": [
+   "MU",
+   "JPM"
+  ],
+  "cause": "guidance",
+  "url": "https://247wallst.com/investing/2026/12/14/susquehannas-mehdi-hosseini-cut-his-micron-target-to-1750-today-the-stock-is-rising-6-anyway-as-jpmorgan-reportedly-sees-40-plus-memory-returns/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Oracle Stock Is Down 50%. Earnings Could Show Whether Its Massive AI Bet Is Paying Off.",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/m/30090c53-d59f-3023-89ab-99fe0f7a083f/oracle-stock-is-down-50%25..html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+  "tickers": [
+   "MSFT",
+   "META"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Lumentum Soars 6% as BofA Upgrades Acquirer Marvell, Says Its Drop “Overcompensates for Financial/Integration Risks”",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "deal",
+  "url": "https://www.tikr.com/blog/lumentum-soars-6-as-bofa-upgrades-acquirer-marvell-says-its-drop-overcompensates-for-financial-integration-risks?ref=yahoofinance&tlnk=yf-261214-83pj3xp5&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "AI Use Doubled to “1 Out of 5 People,” Says Micron’s CEO. That’s Memory Demand Bears Can’t Ignore",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "product",
+  "url": "https://www.tikr.com/blog/ai-use-doubled-to-1-out-of-5-people-says-microns-ceo-thats-memory-demand-bears-cant-ignore?ref=yahoofinance&tlnk=yf-261214-xg7xgw2f&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Partner Incentive Optimization AI Market Forecast to Grow from $2.11 Billion (2026) to $4.63 Billion by 2030, Profiling Cisco, SAP, Salesforce & 17 Other Key Players",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/partner-incentive-optimization-ai-market-145100785.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Micron Stock Rises Ahead of Earnings. 3 Reasons It Can Jump Further.",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/m/a4acf059-ae63-399a-acd6-af901a20fa21/micron-stock-rises-ahead-of.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Oracle stock setup analysis into today’s earnings",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-stock-setup-analysis-today-144419329.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Anthropic initiated, Costco downgraded: Wall Street's top analyst calls",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/intel-downgraded-marvell-upgraded-wall-133448639.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Down 30%, Is It Time to Buy the Bank of America Stock Dip?",
+  "tickers": [
+   "BAC"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/14/down-30-is-it-time-to-buy-the-bank-of-america-stock-dip/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Goldman Sachs Lists Top U.S. Power Stocks for 2027",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-lists-top-u-151045675.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Is CrowdStrike Stock Overvalued Once Stock Pay Counts?",
+  "tickers": [
+   "CRWD"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/crwd/articles/634716/is-crowdstrike-stock-overvalued-once-stock-pay-counts/2026-12-14?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Bank of America names 5 top chip stocks for 2027",
+  "tickers": [
+   "BAC"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/articles/bank-america-names-5-top-144024593.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "JPMorgan Garners $21.8B in Germany Deposits: Will Growth Continue?",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-garners-21-8b-germany-135000298.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "guidance",
+  "url": "https://247wallst.com/investing/2026/12/14/estimate-cuts-are-why-the-multiple-keeps-shrinking-says-jim-cramer-nvidia-has-tumbled-26-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Boeing stock sinks as the 777X's latest setback puts 2027 deliveries at risk",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/video/boeing-stock-sinks-as-the-777xs-latest-setback-puts-2027-deliveries-at-risk-151313243.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "UnitedHealth Group (UNH) Stock Still Looks Like A Bargain On A 31% Slide",
+  "tickers": [
+   "SPY",
+   "UNH"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-stock-still-150914905.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Is Walmart's Soaring Share Price Signaling a Recession Is Imminent? Jim Paulsen Thinks It Might Be.",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "macro",
+  "url": "https://www.fool.com/investing/2026/12/14/is-walmarts-soaring-share-price-signaling-a-recession-is-imminent-jim-paulsen-thinks-it-might-be/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Why Is Boeing Stock Sliding Today?",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://investorshub.advfn.com/market-news/article/41786/why-is-boeing-stock-sliding-today?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Lilly Gets FDA Nod for Oral GLP-1 Pill Foundayo in Type II Diabetes",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/healthcare/articles/lilly-gets-fda-nod-oral-140700080.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "A $1,000 bet on SpaceX: What it could be worth in 2030",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/personal-finance/investing/article/a-1000-bet-on-spacex-what-it-could-be-worth-in-2030-153426758.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "TSMC and Samsung Top This Emerging Markets ETF. It Also Adds $6,000 of Treasury Exposure to Every $10,000 Invested",
+  "tickers": [
+   "TSM"
+  ],
+  "cause": "macro",
+  "url": "https://247wallst.com/investing/etf/2026/12/14/tsmc-and-samsung-top-this-emerging-markets-etf-it-also-adds-6000-of-treasury-exposure-to-every-10000-invested/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "SpaceX shares begin flowing into Trump Accounts",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.proactiveinvestors.com/companies/news/1103501/spacex-shares-begin-flowing-into-trump-accounts-1103501.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "SpaceX Runs a “Full-Duration Static Fire” on the Booster for Starship Flight 16. Cadence Is What the Stock Needs",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/spacex-runs-a-full-duration-static-fire-on-the-booster-for-starship-flight-16-cadence-is-what-the-stock-needs?ref=yahoofinance&tlnk=yf-261214-963g3pp9&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Musk: Grok Bot Is the “Fastest Growth of a Product” He’s Ever Seen. Can SpaceX Make It Pay?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/musk-grok-bot-is-the-fastest-growth-of-a-product-hes-ever-seen-can-spacex-make-it-pay?ref=yahoofinance&tlnk=yf-261214-9jxqgvjf&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "The AI Trade Has a Delivery Problem—Cloudflare and Nebius Have a Plan",
+  "tickers": [
+   "NBIS"
+  ],
+  "cause": "product",
+  "url": "https://www.marketbeat.com/articles/the-ai-trade-has-a-delivery-problemcloudflare-and-nebius-have-a-plan/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Musk: Asking Grok Bot First “Will Save You Thousands of Dollars.” Meta’s Muse Got There First",
+  "tickers": [
+   "META"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/musk-asking-grok-bot-first-will-save-you-thousands-of-dollars-metas-muse-got-there-first?ref=yahoofinance&tlnk=yf-261214-xjgr5h22&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "SpaceX shares donated to 2 million Trump accounts",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-shares-donated-2-million-144553642.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "SpaceX Promises “Long-Lasting Value” Where It Builds Supercomputers. Vermilion Parish Teachers Got 12% Raises. Can It Win Over Texas?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "guidance",
+  "url": "https://www.tikr.com/blog/spacex-promises-long-lasting-value-where-it-builds-supercomputers-vermilion-parish-teachers-got-12-raises-can-it-win-over-texas?ref=yahoofinance&tlnk=yf-261214-7457rcj8&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "09:49",
+  "headline": "Anthropic Stock Has Outperformed the S&P 500 So Far. Here's What's Changing.",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/m/b032115d-45b5-3c65-8f71-723f7e9b4fac/anthropic-stock-has.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
