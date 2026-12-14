@@ -53,6 +53,7 @@ CANDIDATES = {   # one change per candidate vs LIVE
     "v1.8": variant(id="v1.8", pd_mode="retest"),   # Dec 7 2026: prior-day high/low entries on a retest only
     "v1.9": variant(id="v1.9", entry_start="09:00"),  # Dec 9 2026: no entries before 09:00 CT (first decision on the 08:55-09:00 bar close)
     "v1.10": variant(id="v1.10", vwap_closes=2),  # Dec 11 2026: VWAP reclaim/reject needs 2 straight 5-min closes beyond VWAP
+    "v1.11": variant(id="v1.11", vwap_skip_first=True),  # Dec 14 2026: ignore the FIRST VWAP cross of the session (after entry_start); later crosses trade as live
 }
 
 
@@ -136,6 +137,7 @@ def day_signals(bars, prev, cfg):
         tp_ = (b["h"] + b["l"] + b["c"]) / 3
         cum_pv += tp_ * b["v"]; cum_v += b["v"]
         vwaps.append(cum_pv / cum_v if cum_v else b["c"])
+    vwap_crosses = 0
     pending = {}  # retest mode: level -> (kind, trigger, bar of break)
     first_eligible = None
     for i in range(n_or, len(bars) - 1):
@@ -186,8 +188,13 @@ def day_signals(bars, prev, cfg):
                     cands.append(("P", "pdl_retest")); pending["pdl"] = ("done", 10**9)
         # VWAP reclaim / reject
         if cfg.get("vwap_closes", 1) == 1:
-            if c > vw and pc <= pvw: cands.append(("C", "vwap_reclaim"))
-            if c < vw and pc >= pvw: cands.append(("P", "vwap_reject"))
+            vc = []
+            if c > vw and pc <= pvw: vc.append(("C", "vwap_reclaim"))
+            if c < vw and pc >= pvw: vc.append(("P", "vwap_reject"))
+            if vc and cfg.get("vwap_skip_first"):   # v1.11: first cross since entry_start is skipped (uses only bars <= i)
+                vwap_crosses += 1
+                if vwap_crosses == 1: vc = []
+            cands += vc
         elif i >= 2:  # v1.10 candidate: need 2 straight 5-min closes beyond VWAP (skip the first-bar cross)
             ppc = bars[i - 2]["c"]; ppvw = vwaps[i - 2]
             if c > vw and pc > pvw and ppc <= ppvw: cands.append(("C", "vwap_reclaim2"))
