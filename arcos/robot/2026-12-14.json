@@ -1810,34 +1810,36 @@
   "ROBOT DATA trade: BOUGHT 2 INTC 12/18 52P (4DTE) @ 1.99 (est) · Prior-day low retest · failed: ELEVATED: no midday entries",
   "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 1.01 (+50.7%, $+272) · TP +50% · est. fill",
   "ROBOT PAPER exit: SOLD 8 BAC 12/18 45P (4DTE) @ 0.83 (+23.9%, $+128) · Runner floor +35% · est. fill",
-  "ROBOT PAPER exit: SOLD 1 HD 12/18 340P (4DTE) @ 2.90 (-18.5%, $-66) · Thesis invalidated: two 5-min closes above 342.24 · est. fill"
+  "ROBOT PAPER exit: SOLD 1 HD 12/18 340P (4DTE) @ 2.90 (-18.5%, $-66) · Thesis invalidated: two 5-min closes above 342.24 · est. fill",
+  "⚠️ DATA LATE 12:02 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
+  "✅ DATA BACK 12:05 CT (stale since 12:02)."
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 19.3,
+   "price": 19.2,
    "prev": 24.0,
-   "pct": -19.58
+   "pct": -20.0
   },
   "VIX9D": {
-   "price": 24.8,
+   "price": 25.03,
    "prev": 23.29,
-   "pct": 6.48
+   "pct": 7.47
   },
   "VIX": {
-   "price": 24.12,
+   "price": 24.46,
    "prev": 23.25,
-   "pct": 3.74
+   "pct": 5.2
   },
   "VIX3M": {
-   "price": 24.84,
+   "price": 25.14,
    "prev": 24.22,
-   "pct": 2.56
+   "pct": 3.8
   },
   "VIX6M": {
-   "price": 25.43,
+   "price": 25.6,
    "prev": 24.89,
-   "pct": 2.17
+   "pct": 2.85
   }
  },
  "day": {
@@ -1847,8 +1849,8 @@
   "pnl": 287.0,
   "big_win": 425.0,
   "fires": 0,
-  "checks": 65,
-  "stale": 0,
+  "checks": 76,
+  "stale": 1,
   "data_entries": 4
  }
 }

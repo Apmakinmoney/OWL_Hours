@@ -4,9 +4,9 @@
  "start": 10000.0,
  "started": "2026-12-07",
  "cash": 9156.0,
- "value": 9562.0,
+ "value": 9532.0,
  "high": 10094.0,
- "asOf": "2026-12-14T17:56:33+00:00",
+ "asOf": "2026-12-14T18:29:33+00:00",
  "open": [
   {
    "id": "D018",
@@ -65,9 +65,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "11:56",
-   "mark": 2.07,
-   "pct": 3.9
+   "seen": "12:29",
+   "mark": 1.92,
+   "pct": -3.5
   }
  ],
  "closed": [
@@ -809,8 +809,8 @@
    "pnl": 287.0,
    "big_win": 425.0,
    "fires": 0,
-   "checks": 65,
-   "stale": 0,
+   "checks": 76,
+   "stale": 1,
    "data_entries": 4
   }
  },
@@ -898,5 +898,5 @@
    }
   }
  },
- "gate": null
+ "gate": "outside the entry windows"
 }
