@@ -1487,6 +1487,41 @@
    ],
    "compassOut": "SEMI",
    "defensive": false
+  },
+  {
+   "date": "2026-12-15",
+   "time": "09:43",
+   "next": null,
+   "in": [
+    "CYB",
+    "SEMI",
+    "COMM"
+   ],
+   "out": [
+    "DISC",
+    "FIN",
+    "ENGY"
+   ],
+   "compass": "SEMI",
+   "compassDay": "SEMI",
+   "compassWave": "DISC",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "flow",
+    "clock"
+   ],
+   "compassOut": "HLTH",
+   "defensive": false
   }
  ],
  "summary": {
@@ -1527,26 +1562,6 @@
   },
   "since": "2026-11-30",
   "pending": 5,
-  "trust": {
-   "day": {
-    "n": 5,
-    "wins": 1,
-    "rate": 0.2,
-    "ready": false
-   },
-   "swing": {
-    "n": 1,
-    "wins": 0,
-    "rate": 0.0,
-    "ready": false
-   },
-   "wave": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "ready": false
-   }
-  },
   "rotation": {
    "closed": 16,
    "wins": 6,
