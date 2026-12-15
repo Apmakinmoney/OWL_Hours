@@ -1,5 +1,5 @@
 {
- "note": "Real-trade candidates from arcos_robot.py. Claude reads, confirms with UW flow, then places the order on \u2022\u20227123. status: new -> fired -> taken/skipped/expired.",
+ "note": "Real-trade candidates from arcos_robot.py. Claude reads, confirms with UW flow, then places the order on ••7123. status: new -> fired -> taken/skipped/expired.",
  "flags": [
   {
    "id": "F261211-0935-DIS",
@@ -52,7 +52,7 @@
     "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
     "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
     "dealer gamma: no wall within 0.2% in the trade's direction",
-    "\u2022\u20227123 open positions + second-position rule + settled cash",
+    "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
   },
@@ -107,10 +107,10 @@
     "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
     "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
     "dealer gamma: no wall within 0.2% in the trade's direction",
-    "\u2022\u20227123 open positions + second-position rule + settled cash",
+    "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ],
-   "executor_note": "\u2022\u20227123 account value $0.54 / buying power $0.54 \u2014 cannot buy one contract (~$49-67). Flow agreed (12/18 put ask prem $141k vs call ask $37k; 44.5P repeated hits 09:35); put wall 43 not near."
+   "executor_note": "••7123 account value $0.54 / buying power $0.54 — cannot buy one contract (~$49-67). Flow agreed (12/18 put ask prem $141k vs call ask $37k; 44.5P repeated hits 09:35); put wall 43 not near."
   },
   {
    "id": "F261214-0935-XOM",
@@ -163,7 +163,7 @@
     "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
     "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
     "dealer gamma: no wall within 0.2% in the trade's direction",
-    "\u2022\u20227123 open positions + second-position rule + settled cash",
+    "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
   },
@@ -213,12 +213,12 @@
    "invalidation": "NVDA closes two 5-min bars in a row above 126.88",
    "why_now": "ORB retest at opening-range low (retest) 126.88 (0.47% away), below VWAP 127.98, volume 1.5x",
    "thesis_fit": "supports",
-   "news": "guidance: \u2018Estimate Cuts Are Why the Multiple Keeps Shrinking,\u2019 Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
+   "news": "guidance: ‘Estimate Cuts Are Why the Multiple Keeps Shrinking,’ Says Jim Cramer. Nvidia Has Tumbled 26% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
    "claude_must_check": [
     "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
     "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
     "dealer gamma: no wall within 0.2% in the trade's direction",
-    "\u2022\u20227123 open positions + second-position rule + settled cash",
+    "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
   }
