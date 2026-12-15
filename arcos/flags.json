@@ -221,6 +221,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261215-0944-ADBE",
+   "date": "2026-12-15",
+   "created": "2026-12-15T09:44:30-06:00",
+   "expires": "2026-12-15T09:50:30-06:00",
+   "type": "entry",
+   "status": "too_expensive",
+   "note": "est $255 > real cash $79",
+   "sym": "ADBE",
+   "side": "P",
+   "setup": "ORB retest",
+   "security": "ADBE 12/18 195P (3DTE)",
+   "strike": 195.0,
+   "expiration": "2026-12-18",
+   "est_ask": 2.55,
+   "est_delta": 0.39,
+   "price": 197.3,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 198.42,
+    "distancePct": 0.57
+   },
+   "vwap": 200.7,
+   "volx": 1.6,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 25.06,
+    "vix9d": 25.5,
+    "vix1d": 17.62,
+    "curve": "front end inverted"
+   },
+   "stop": -35.0,
+   "invalidation": "ADBE closes two 5-min bars in a row above 198.42",
+   "why_now": "ORB retest at opening-range low (retest) 198.42 (0.57% away), below VWAP 200.70, volume 1.6x",
+   "thesis_fit": "none",
+   "news": "guidance: Graphical User Interface (GUI) Development Market Forecast to Grow from $236.28 Billion (2026) to $368.55 Billion by 2030, Profiling Adobe, Qt Group, Webflow & 20 Other Key Players",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }
