@@ -1551,6 +1551,77 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "10:44",
+   "sym": "BA",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 150.85,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 151.08
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "NFLX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 58.59,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 58.54
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "NFLX",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 58.46,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 58.53
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "ADBE",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 200.29,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 200.23
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
@@ -1563,29 +1634,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 16.86,
+   "price": 16.98,
    "prev": 23.03,
-   "pct": -26.79
+   "pct": -26.27
   },
   "VIX9D": {
-   "price": 25.1,
+   "price": 24.7,
    "prev": 25.27,
-   "pct": -0.67
+   "pct": -2.26
   },
   "VIX": {
-   "price": 24.91,
+   "price": 24.62,
    "prev": 24.61,
-   "pct": 1.22
+   "pct": 0.04
   },
   "VIX3M": {
-   "price": 25.43,
+   "price": 25.22,
    "prev": 25.06,
-   "pct": 1.48
+   "pct": 0.64
   },
   "VIX6M": {
-   "price": 25.84,
+   "price": 25.69,
    "prev": 25.54,
-   "pct": 1.17
+   "pct": 0.59
   }
  },
  "day": {
@@ -1595,7 +1666,7 @@
   "pnl": -496.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 40,
+  "checks": 51,
   "stale": 0
  }
 }
