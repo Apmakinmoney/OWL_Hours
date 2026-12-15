@@ -276,6 +276,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261215-1026-PLTR",
+   "date": "2026-12-15",
+   "created": "2026-12-15T10:26:30-06:00",
+   "expires": "2026-12-15T10:32:30-06:00",
+   "type": "entry",
+   "status": "too_expensive",
+   "note": "est $369 > real cash $79",
+   "sym": "PLTR",
+   "side": "C",
+   "setup": "ORB retest",
+   "security": "PLTR 12/18 185C (3DTE)",
+   "strike": 185.0,
+   "expiration": "2026-12-18",
+   "est_ask": 3.69,
+   "est_delta": 0.4,
+   "price": 181.37,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 180.39,
+    "distancePct": 0.54
+   },
+   "vwap": 178.67,
+   "volx": 1.4,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 25.22,
+    "vix9d": 25.56,
+    "vix1d": 17.15,
+    "curve": "front end inverted"
+   },
+   "stop": -35.0,
+   "invalidation": "PLTR closes two 5-min bars in a row below 180.39",
+   "why_now": "ORB retest at opening-range high (retest) 180.39 (0.54% away), above VWAP 178.67, volume 1.4x",
+   "thesis_fit": "none",
+   "news": "no headline (flow only)",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }
