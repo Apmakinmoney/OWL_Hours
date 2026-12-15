@@ -1,6 +1,12 @@
 {
  "reports": [
   {
+   "file": "robotday-2026-12-15.json",
+   "mode": "robotday",
+   "date": "2026-12-15",
+   "name": "ARCOS robot day"
+  },
+  {
    "file": "overnight-2026-12-15.json",
    "mode": "overnight",
    "date": "2026-12-15",
