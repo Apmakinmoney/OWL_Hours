@@ -1243,48 +1243,150 @@
    "side": "P",
    "setup": "ORB retest",
    "flag": "too_expensive: est $255 > real cash $79"
+  },
+  {
+   "t": "09:50",
+   "sym": "META",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 671.35,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 670.42
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "MU",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 765.1,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 763.88
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "earnings 2026-12-17 before expiry"
+   ]
+  },
+  {
+   "t": "09:56",
+   "sym": "TSLA",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 369.11,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 369.6
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:56",
+   "sym": "UNH",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 337.88,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 338.25
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:59",
+   "sym": "MSFT",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 427.36,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 427.95
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:05",
+   "sym": "NVDA",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 121.41,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 121.1
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
   "ARCOS thesis today: NEUTRAL (score -1: SPY below 20-day avg, 5-day -3.3%, VIX -3%)",
-  "ROBOT PAPER fill: BOUGHT 4 ADBE 12/18 195P (3DTE) @ 2.55 (est) · ORB retest · level opening-range low (retest) 198.42 (0.57%) · regime ELEVATED · eyes failed none · TP 3.82 · stop -35% · kills it: ADBE closes two 5-min bars in a row above 198.42"
+  "ROBOT PAPER fill: BOUGHT 4 ADBE 12/18 195P (3DTE) @ 2.55 (est) · ORB retest · level opening-range low (retest) 198.42 (0.57%) · regime ELEVATED · eyes failed none · TP 3.82 · stop -35% · kills it: ADBE closes two 5-min bars in a row above 198.42",
+  "ROBOT PAPER exit: SOLD 4 ADBE 12/18 195P (3DTE) @ 1.85 (-27.5%, $-280) · Thesis invalidated: two 5-min closes above 198.42 · est. fill"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 17.62,
+   "price": 17.07,
    "prev": 23.03,
-   "pct": -23.49
+   "pct": -25.88
   },
   "VIX9D": {
-   "price": 25.5,
+   "price": 25.45,
    "prev": 25.27,
-   "pct": 0.91
+   "pct": 0.71
   },
   "VIX": {
-   "price": 25.06,
+   "price": 25.12,
    "prev": 24.61,
-   "pct": 1.83
+   "pct": 2.07
   },
   "VIX3M": {
-   "price": 25.52,
+   "price": 25.54,
    "prev": 25.06,
-   "pct": 1.84
+   "pct": 1.92
   },
   "VIX6M": {
-   "price": 25.93,
+   "price": 25.95,
    "prev": 25.54,
-   "pct": 1.53
+   "pct": 1.61
   }
  },
  "day": {
   "entries": 1,
-  "trades": 0,
+  "trades": 1,
   "wins": 0,
-  "pnl": 0.0,
+  "pnl": -280.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 21,
+  "checks": 30,
   "stale": 0
  }
 }

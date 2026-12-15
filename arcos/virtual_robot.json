@@ -3,67 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8470.0,
- "value": 9450.0,
+ "cash": 9210.0,
+ "value": 9210.0,
  "high": 10094.0,
- "asOf": "2026-12-15T15:44:35+00:00",
- "open": [
-  {
-   "id": "R020",
-   "opened": "2026-12-15 09:44 CT",
-   "opened_t": "09:44",
-   "opened_slot": "09:44",
-   "security": "ADBE 12/18 195P (3DTE)",
-   "underlying": "ADBE",
-   "kind": "P",
-   "side": "put",
-   "setup": "ORB retest",
-   "strike": 195.0,
-   "expiration": "2026-12-18",
-   "iv": 0.367,
-   "qty": 4,
-   "qty_open": 4,
-   "entry": 2.55,
-   "cost": 1020.0,
-   "peak": 2.55,
-   "floor": null,
-   "tp": 3.82,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "opening-range low (retest)",
-    "price": 198.42,
-    "distancePct": 0.57
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": []
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 25.06,
-    "vix9d": 25.5,
-    "vix1d": 17.62,
-    "curve": "front end inverted"
-   },
-   "news": "not checked (robot)",
-   "flow": "unconfirmed (robot)",
-   "news_line": "guidance: Graphical User Interface (GUI) Development Market Forecast to Grow from $236.28 Billion (2026) to $368.55 Billion by 2030, Profiling Adobe, Qt Group, Webflow & 20 Other Key Players",
-   "thesis": {
-    "why_now": "ORB retest at opening-range low (retest) 198.42 (0.57% away), below VWAP 200.70, volume 1.6x",
-    "invalidation": "ADBE closes two 5-min bars in a row above 198.42",
-    "ceo_thesis": "none"
-   },
-   "est": true
-  }
- ],
+ "asOf": "2026-12-15T16:11:35+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -779,6 +723,41 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "R020",
+   "security": "ADBE 12/18 195P (3DTE)",
+   "underlying": "ADBE",
+   "side": "put",
+   "setup": "ORB retest",
+   "qty": 4,
+   "entry": 2.55,
+   "exit": 1.85,
+   "exit_reason": "Thesis invalidated: two 5-min closes above 198.42",
+   "opened": "2026-12-15 09:44 CT",
+   "closed": "2026-12-15 10:11 CT",
+   "pnl": -280.0,
+   "pnl_pct": -27.5,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 25.06,
+    "vix9d": 25.5,
+    "vix1d": 17.62,
+    "curve": "front end inverted"
+   },
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 198.42,
+    "distancePct": 0.57
+   },
+   "est": true,
+   "mode": "strict",
+   "failed": [],
+   "review": {
+    "entry_score": 3,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -846,24 +825,24 @@
   },
   "2026-12-15": {
    "entries": 1,
-   "trades": 0,
+   "trades": 1,
    "wins": 0,
-   "pnl": 0.0,
+   "pnl": -280.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 21,
+   "checks": 30,
    "stale": 0
   }
  },
  "stats": {
-  "trades": 19,
+  "trades": 20,
   "wins": 7,
-  "losses": 12,
-  "win_rate": 36.8,
-  "pnl": -510.0,
-  "pnl_pct": -5.1,
+  "losses": 13,
+  "win_rate": 35.0,
+  "pnl": -790.0,
+  "pnl_pct": -7.9,
   "avg_win_pct": 34.1,
-  "avg_loss_pct": -22.9,
+  "avg_loss_pct": -23.3,
   "by_mode": {
    "data": {
     "trades": 15,
@@ -871,9 +850,9 @@
     "pnl": -411.0
    },
    "strict": {
-    "trades": 4,
+    "trades": 5,
     "wins": 3,
-    "pnl": -99.0
+    "pnl": -379.0
    }
   },
   "by_failed_test": {
