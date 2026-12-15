@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-15",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Both robot losers (ADBE 195P -27.5%, PLTR 185C -19.5%) cut by the two-5-min-close thesis rule before the -35% ladder",
+    "Every robot trade logged vol regime (ELEVATED) and its level"
+   ],
+   "weak": [
+    "Strict/explore books idle since Dec 3 ($9,328 each, 0 trades in 8 sessions) (still open)",
+    "Robot book 0/2 today (-$496), 7/21 won, -10.1% since Dec 7",
+    "PLTR call taken at 10:26 CT against a -$250M SPY-holdings tide"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "Kronos forecast log at 126 scored forecasts (SPY 63, QQQ 63)"
+   ],
+   "weak": [
+    "Kronos direction hit rate 43.7% (still open)",
+    "arcos/patterns last written Dec 3 (still open)",
+    "No arcos/paper shadow log for today (last 12/14)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Flow ring 11/14 sectors written",
+    "arcos/levels/2026-12-16.json written (SPY vol flip 688.46, QQQ 626.59)"
+   ],
+   "weak": [
+    "Sage backtest.json 434h old, limit 192h (still open)",
+    "SMH/CIBR/GDX ETF tide returns no premium data (still open)",
+    "Metals feed: silver -2.98% vs SLV +2.2% (still open)",
+    "history.json needle last entry Dec 11"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Defensives beat SPY in the selloff: REIT +0.55, UTIL +0.30, CYB +3.2 vs SPY",
+    "5-day arrow 2/3"
+   ],
+   "weak": [
+    "Compass UTIL 'big call buying' uses 12/14 flow (flowAsOf 12/14 22:50) while 12/15 UTIL flow -$3.1M (still open)",
+    "1-day arrow 2/6 (still open)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All Claude runs (starter x2, executor, close-out, fills pull) and GitHub robots succeeded; no usage-limit failures"
+   ],
+   "weak": [
+    "Executor ran 8:40-12:51 CT on a $0.54 account (still open; 12/07 pick 2A unbuilt)",
+    "Review lists Dec 1/3/8/9/10/11/14 still awaiting picks"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Operations",
+   "change": "Pause the executor until 7123 holds >= $100",
+   "why": "Executor ran 4h11m on $0.54 again",
+   "cost": "Saves ~4h Claude usage/trading day; no rule change",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Engineering",
+   "change": "Rescore the rotation compass after the evening flow ring is written",
+   "why": "Compass UTIL 'big call buying' on a -$3.1M UTIL flow day",
+   "cost": "GitHub robot only, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "ARCOS desk",
+   "change": "Count the robot's strict-mode trades as the official strict paper book",
+   "why": "Strict book 0 trades since Dec 3",
+   "cost": "Changes what PAPER means; no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Quant lab",
+   "change": "Robot skips stock entries when market tide is against the trade's side",
+   "why": "PLTR call at 10:26 CT fought a -$250M tide and lost -19.5%",
+   "cost": "Rule change: paper first, 30 trades; needs a tide feed for the robot",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Engineering",
+   "change": "Fix and rerun the Sage weekly backtest and the silver price feed",
+   "why": "backtest.json 434h old; silver -3.0% vs SLV +2.2%",
+   "cost": "GitHub only",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Auto-expire review lists older than 5 days",
+   "why": "8 lists awaiting picks",
+   "cost": "None",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

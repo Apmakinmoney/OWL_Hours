@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 701.88,
+  "priorLow": 688.45,
+  "priorClose": 688.54,
+  "heavySupport": 688,
+  "heavyResistance": 691,
+  "gammaFlip": 702.96,
+  "callWall": 691,
+  "putWall": 688,
+  "notes": "OI basis (12/15 21:15 UTC): flip 702.96 (next 703.05, 706.83), magnet 690, call wall 800, put wall 629. Volume basis: flip 688.46, magnet 690, call wall 691, put wall 688. Closed 688.54 on the low, sitting right on the vol flip/put wall: below 688 opens 685.3; back over 690.8-692 targets 693-694, then 696."
+ },
+ "QQQ": {
+  "priorHigh": 639.23,
+  "priorLow": 626.34,
+  "priorClose": 626.34,
+  "heavySupport": 625,
+  "heavyResistance": 628,
+  "gammaFlip": 635.96,
+  "callWall": 628,
+  "putWall": 625,
+  "notes": "OI basis: flip 635.96, magnet 630, call wall 680, put wall 556. Volume basis: flip 626.59, magnet 625, call wall 628, put wall 625. Closed 626.34 at the day low, just under the vol flip: 625 then 624.1/623.5 below; 628-629 overhead, 630 magnet."
+ },
+ "asOf": "2026-12-15T16:55:00-06:00",
+ "source": "Unusual Whales GEX levels (OI + volume basis, 12/15 21:15 UTC) + Robinhood 12/15 session high/low/close (30-min + hourly bars). Vol ELEVATED (VIX 24.71, front end inverted). After hours SPY ~688.8, QQQ ~627.3. Retail sales 8:30 ET tomorrow. Written by Morgan's evening report."
+}
