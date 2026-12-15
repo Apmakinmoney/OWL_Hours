@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 270.75,
-   "ret": 2.17
+   "mark": 265.64,
+   "ret": 0.24
   },
   {
    "id": "W261202-6",
@@ -594,14 +594,14 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 119.01,
-   "ret": -0.41
+   "mark": 118.44,
+   "ret": -0.89
   },
   {
    "id": "W261209-7",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "open",
+   "status": "closed",
    "sym": "GE",
    "sector": "IND",
    "side": "long",
@@ -624,7 +624,10 @@
    "earnings": "2027-01-28",
    "fill": 341.8599853515625,
    "mark": 338.4,
-   "ret": -1.01
+   "ret": -3.76,
+   "exit": 329.0,
+   "exit_reason": "stop",
+   "win": false
   },
   {
    "id": "W261209-8",
@@ -652,8 +655,8 @@
    "option": null,
    "earnings": "2027-01-29",
    "fill": 181.35000610351562,
-   "mark": 174.55,
-   "ret": -3.75
+   "mark": 173.47,
+   "ret": -4.35
   },
   {
    "id": "W261213-1",
@@ -777,8 +780,8 @@
    "option": "AVGO 12/24 360C (~0.40 delta est.), reference only",
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 348.12,
-   "ret": -1.4
+   "mark": 349.95,
+   "ret": -0.88
   },
   {
    "id": "W261213-5",
@@ -870,8 +873,8 @@
    "option": null,
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 348.12,
-   "ret": -1.4
+   "mark": 349.95,
+   "ret": -0.88
   },
   {
    "id": "W261213-8",
@@ -899,8 +902,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 687.0800170898438,
-   "mark": 659.14,
-   "ret": -4.07
+   "mark": 657.72,
+   "ret": -4.27
   }
  ],
  "summary": {
@@ -919,12 +922,12 @@
    "expired": 0
   },
   "long": {
-   "closed": 5,
+   "closed": 6,
    "wins": 0,
-   "avgRet": -7.53,
-   "open": 6,
+   "avgRet": -6.9,
+   "open": 5,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-14T22:54:50+00:00"
+ "scoredAt": "2026-12-15T21:47:15+00:00"
 }

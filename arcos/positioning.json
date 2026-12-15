@@ -96,9 +96,9 @@
    "why": "Clock Night->Dawn (early recovery favors growth/early cyclicals); DISC leader above 20/50/200-day. Review on weekly close below 246.7. Earnings 2027-02-04",
    "fill": 258.15,
    "status": "open",
-   "mark": 253.28,
-   "ret": -1.89,
-   "vsSPY": 3.76
+   "mark": 250.87,
+   "ret": -2.82,
+   "vsSPY": 4.03
   },
   {
    "date": "2026-12-03",
@@ -220,9 +220,9 @@
    "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)",
    "fill": 1416.07,
    "status": "open",
-   "mark": 1363.35,
-   "ret": -3.72,
-   "vsSPY": 0.49
+   "mark": 1347.48,
+   "ret": -4.84,
+   "vsSPY": 0.59
   },
   {
    "date": "2026-12-03",
@@ -349,9 +349,9 @@
    "why": "SEMI on money-out list; AVGO earnings Wed after close is constituent event risk",
    "fill": 427.0,
    "status": "open",
-   "mark": 414.88,
-   "ret": 2.84,
-   "vsSPY": 6.56
+   "mark": 409.58,
+   "ret": 4.08,
+   "vsSPY": 9.02
   },
   {
    "date": "2026-12-07",
@@ -822,10 +822,14 @@
    "news": "AI-funding fears / Fed hike (CNBC)",
    "why": "Stress vol regime, below 50/200d and gamma flip, bearish 6b at close.",
    "fill": 707.55,
-   "status": "open",
+   "status": "closed",
    "mark": 697.43,
-   "ret": 1.43,
-   "vsSPY": 1.43
+   "ret": 2.48,
+   "vsSPY": 3.75,
+   "exit": 690.0,
+   "exit_reason": "target",
+   "win": true,
+   "closed": "2026-12-15"
   },
   {
    "date": "2026-12-11",
@@ -872,9 +876,9 @@
    "why": "Tech/semis rotating out, clock at Night, Fed hiking.",
    "fill": 641.58,
    "status": "open",
-   "mark": 631.8,
-   "ret": 1.52,
-   "vsSPY": 1.52
+   "mark": 626.53,
+   "ret": 2.35,
+   "vsSPY": 3.62
   },
   {
    "date": "2026-12-11",
@@ -895,9 +899,9 @@
    "why": "Rotation next = Utilities; defensive mode; falling 10y.",
    "fill": 42.04,
    "status": "open",
-   "mark": 42.15,
-   "ret": 0.26,
-   "vsSPY": 0.26
+   "mark": 41.89,
+   "ret": -0.36,
+   "vsSPY": 0.91
   },
   {
    "date": "2026-12-11",
@@ -918,9 +922,9 @@
    "why": "Clock needle at healthcare (Night phase); above 50/200d. Review on close <1300; earnings Feb 3 2027.",
    "fill": 1368.95,
    "status": "open",
-   "mark": 1363.35,
-   "ret": -0.41,
-   "vsSPY": -0.41
+   "mark": 1347.48,
+   "ret": -1.57,
+   "vsSPY": -0.3
   },
   {
    "date": "2026-12-14",
@@ -938,7 +942,15 @@
    },
    "flow": "Dec-18 calls $43.5M ask vs puts $9.8M ask; Jan-15 calls $55.6M ask vs $8.7M (Fri)",
    "news": "no headline today (Fri momentum, COMM leads)",
-   "why": "COMM strongest (+10% vs SPY 20d), above 20/50/200d; earnings Jan 27. Also on the watchlist."
+   "why": "COMM strongest (+10% vs SPY 20d), above 20/50/200d; earnings Jan 27. Also on the watchlist.",
+   "fill": 673.6,
+   "status": "closed",
+   "exit": 666.0,
+   "exit_reason": "stop",
+   "ret": -1.13,
+   "vsSPY": -1.13,
+   "win": false,
+   "closed": "2026-12-15"
   },
   {
    "date": "2026-12-14",
@@ -956,7 +968,15 @@
    },
    "flow": "Mar-27 110P $614K sold at bid; Jun-27 145C $211K bought at ask (Fri/Thu)",
    "news": "news: oil -6% on Iran de-escalation hopes (CNBC)",
-   "why": "Cheaper-fuel catalyst; +10.8% vs SPY Fri on 2.2x vol; earnings Jan 19. Also on the watchlist."
+   "why": "Cheaper-fuel catalyst; +10.8% vs SPY Fri on 2.2x vol; earnings Jan 19. Also on the watchlist.",
+   "fill": 111.54,
+   "status": "closed",
+   "exit": 108.9,
+   "exit_reason": "stop",
+   "ret": -2.37,
+   "vsSPY": -2.37,
+   "win": false,
+   "closed": "2026-12-15"
   },
   {
    "date": "2026-12-14",
@@ -974,7 +994,12 @@
    },
    "flow": "Jan-15 calls $16.6M ask vs puts $4.3M; Mar-19 calls $12.9M vs $2.6M; Feb-19 puts $17.1M sold at bid; caveat Apr-16 puts $11.5M bought (hedge)",
    "news": "news: post-earnings breakout (CNBC Fri movers)",
-   "why": "SEMI compass lead; new high on 2x volume; earnings Mar 3. Also on the watchlist."
+   "why": "SEMI compass lead; new high on 2x volume; earnings Mar 3. Also on the watchlist.",
+   "fill": 351.97,
+   "status": "open",
+   "mark": 349.95,
+   "ret": -0.57,
+   "vsSPY": -0.57
   },
   {
    "date": "2026-12-14",
@@ -992,7 +1017,12 @@
    },
    "flow": "Jun-27 calls $44.3M ask vs $1.7M puts; May-27 $11.0M vs $0.8M",
    "news": "no headline",
-   "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist."
+   "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist.",
+   "fill": 673.6,
+   "status": "open",
+   "mark": 657.72,
+   "ret": -2.36,
+   "vsSPY": -2.36
   },
   {
    "date": "2026-12-14",
@@ -1010,7 +1040,12 @@
    },
    "flow": "Jan-28 calls $10.0M ask vs $2.7M; Dec-28 calls $10.0M vs $0.55M",
    "news": "news: earnings breakout",
-   "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist."
+   "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist.",
+   "fill": 351.97,
+   "status": "open",
+   "mark": 349.95,
+   "ret": -0.57,
+   "vsSPY": -0.57
   },
   {
    "date": "2026-12-15",
@@ -1087,26 +1122,26 @@
  ],
  "summary": {
   "short": {
-   "closed": 12,
-   "wins": 4,
-   "avgRet": -1.05,
-   "avgVsSPY": -0.56,
-   "open": 1
+   "closed": 15,
+   "wins": 5,
+   "avgRet": -0.91,
+   "avgVsSPY": -0.43,
+   "open": 0
   },
   "mid": {
    "closed": 10,
    "wins": 1,
    "avgRet": -1.45,
    "avgVsSPY": 0.35,
-   "open": 3
+   "open": 4
   },
   "long": {
    "closed": 7,
    "wins": 1,
    "avgRet": -4.09,
    "avgVsSPY": -2.04,
-   "open": 3
+   "open": 5
   }
  },
- "scoredAt": "2026-12-14T22:54:54+00:00"
+ "scoredAt": "2026-12-15T21:47:18+00:00"
 }
