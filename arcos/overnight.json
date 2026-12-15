@@ -1,94 +1,94 @@
 {
- "asOf": "2026-12-14T14:41:00+00:00",
- "date": "2026-12-14",
- "es_pct": -1.57,
- "gap": "BIG GAP DOWN",
+ "asOf": "2026-12-15T14:35:54+00:00",
+ "date": "2026-12-15",
+ "es_pct": 0.65,
+ "gap": "gap up",
  "quotes": {
   "ES": {
-   "price": 7150.0,
-   "prev": 7264.25,
-   "pct": -1.57,
+   "price": 7098.5,
+   "prev": 7053.0,
+   "pct": 0.65,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 26382.0,
-   "prev": 26884.25,
-   "pct": -1.87,
+   "price": 26492.25,
+   "prev": 26015.0,
+   "pct": 1.83,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 49426.0,
-   "prev": 50793.0,
-   "pct": -2.69,
+   "price": 49117.0,
+   "prev": 49184.0,
+   "pct": -0.14,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2681.8,
-   "prev": 2738.8,
-   "pct": -2.08,
+   "price": 2654.2,
+   "prev": 2655.1,
+   "pct": -0.03,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 77.82,
-   "prev": 82.01,
-   "pct": -5.11,
+   "price": 76.66,
+   "prev": 81.91,
+   "pct": -6.41,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3715.6,
-   "prev": 3801.8,
-   "pct": -2.27,
+   "price": 3702.9,
+   "prev": 3745.8,
+   "pct": -1.15,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.77,
-   "prev": 45.47,
-   "pct": -5.92,
+   "price": 42.7,
+   "prev": 43.9,
+   "pct": -2.73,
    "name": "Silver"
   },
   "DXY": {
-   "price": 105.75,
-   "prev": 104.65,
-   "pct": 1.05,
+   "price": 105.99,
+   "prev": 105.67,
+   "pct": 0.3,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 46950.03,
-   "prev": 46876.63,
-   "pct": 0.16,
+   "price": 44880.13,
+   "prev": 46930.44,
+   "pct": -4.37,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 23.24,
-   "prev": 21.83,
-   "pct": 6.46,
+   "price": 23.41,
+   "prev": 20.73,
+   "pct": 12.93,
    "name": "VIX (last close)"
   }
  },
  "tickers": [
   [
    "NVDA",
-   30
+   71
   ],
   [
    "SPCX",
-   21
-  ],
-  [
-   "SPY",
-   18
-  ],
-  [
-   "TSLA",
-   15
+   48
   ],
   [
    "ORCL",
-   11
+   44
   ],
   [
-   "MU",
-   11
+   "SPY",
+   41
+  ],
+  [
+   "TSLA",
+   39
+  ],
+  [
+   "BA",
+   33
   ]
  ],
  "headlines": [
