@@ -429,7 +429,7 @@
   },
   {
    "date": "2026-12-15",
-   "time": "15:47",
+   "time": "16:54",
    "next": "UTIL",
    "in": [
     "CYB",
@@ -441,9 +441,9 @@
     "MAT",
     "ENGY"
    ],
-   "compass": "UTIL",
-   "compassDay": "UTIL",
-   "compassWave": "UTIL",
+   "compass": "GOLD",
+   "compassDay": "GOLD",
+   "compassWave": "REIT",
    "compassTop": [
     "flow",
     "money",
@@ -455,11 +455,11 @@
     "accel"
    ],
    "compassWaveTop": [
-    "flow",
     "trend",
-    "trend20"
+    "trend20",
+    "flow"
    ],
-   "compassOut": "ENGY",
+   "compassOut": "IND",
    "defensive": true,
    "live": 4.1
   }

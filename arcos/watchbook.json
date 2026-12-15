@@ -633,7 +633,7 @@
    "id": "W261209-8",
    "made": "2026-12-09",
    "forDate": "2026-12-10",
-   "status": "open",
+   "status": "closed",
    "sym": "CHTR",
    "sector": "COMM",
    "side": "long",
@@ -656,7 +656,10 @@
    "earnings": "2027-01-29",
    "fill": 181.35000610351562,
    "mark": 173.47,
-   "ret": -4.35
+   "ret": -5.16,
+   "exit": 172.0,
+   "exit_reason": "stop",
+   "win": false
   },
   {
    "id": "W261213-1",
@@ -922,12 +925,12 @@
    "expired": 0
   },
   "long": {
-   "closed": 6,
+   "closed": 7,
    "wins": 0,
-   "avgRet": -6.9,
-   "open": 5,
+   "avgRet": -6.65,
+   "open": 4,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-15T21:47:15+00:00"
+ "scoredAt": "2026-12-15T22:54:48+00:00"
 }
