@@ -1011,6 +1011,78 @@
    "flow": "Jan-28 calls $10.0M ask vs $2.7M; Dec-28 calls $10.0M vs $0.55M",
    "news": "news: earnings breakout",
    "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist."
+  },
+  {
+   "date": "2026-12-15",
+   "horizon": "short",
+   "sym": "SPY",
+   "side": "short",
+   "entry": "trigger: rejection under 706.9 OI gamma flip or loss of 700 after 8:45 CT (pre 703.09)",
+   "stop": 712.0,
+   "target": 695.0,
+   "level": {
+    "kind": "OI gamma flip (resistance)",
+    "price": 706.9,
+    "size": "nearby flips 707.4-711.1; PDH 711.64; vol call wall 702",
+    "distancePct": 0.54
+   },
+   "flow": "Dec-31 684P 6,000x $3.78M ask (vol/OI 2.7); Jun-27 700P $3.87M+$2.81M ask; tide close NCP -$92.6M vs NPP +$42.2M",
+   "news": "PPI 7:30 CT swing factor; ORCL beat lifting futures",
+   "why": "Below 20/50/200d, RSI 34, bearish 6b at close, elevated vol, dealers short gamma below 706.9; 2nd target 687"
+  },
+  {
+   "date": "2026-12-15",
+   "horizon": "mid",
+   "sym": "PCG",
+   "side": "long",
+   "entry": "14.00-14.45",
+   "stop": 13.45,
+   "target": 15.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 14.0,
+    "size": "20d 14.16; OI flip 13.5; call wall/magnet 15; 200d 15.82",
+    "distancePct": -2.98
+   },
+   "flow": "Jan-15 calls $685K ask vs $227K puts; Jan-22 calls $156K vs $2K; Dec-18 calls $111K vs $13K",
+   "news": "no headline (rotation flow)",
+   "why": "UTIL compass lead 99 high conviction; PCG top rotation stock +6.2% Mon on 1.55x vol; earnings Feb 11 (tentative)"
+  },
+  {
+   "date": "2026-12-15",
+   "horizon": "long",
+   "sym": "GLD",
+   "side": "long",
+   "entry": "325-336",
+   "stop": 312.0,
+   "target": null,
+   "level": {
+    "kind": "OI gamma magnet + 60-day low (support)",
+    "price": 330.0,
+    "size": "60d low 313.96; OI flip 341.3; 50d 359.0; 200d 396.2",
+    "distancePct": -2.83
+   },
+   "flow": "Jun-27 calls $2.95M ask vs $0.78M; Jan-29 $1.41M vs $0.10M; Jan-28 $0.74M vs $0.32M",
+   "news": "CNBC: gold steadies after ~2% drop ahead of inflation data",
+   "why": "Clock at Night/Dawn turn (contraction) favors hard assets; LEAPS call buying after 20d flush; ETF, no earnings"
+  },
+  {
+   "date": "2026-12-15",
+   "horizon": "long",
+   "sym": "LLY",
+   "side": "long",
+   "entry": "1335-1360",
+   "stop": 1300.0,
+   "target": 1400.0,
+   "level": {
+    "kind": "50-day MA (support)",
+    "price": 1337.6,
+    "size": "200d 1144.9; OI flip 1376.6; call wall 1400",
+    "distancePct": -1.89
+   },
+   "flow": "Mar-27 calls $2.82M ask vs $1.50M; Feb-27 $1.05M vs $0.36M; Jan-28 $1.65M vs $1.08M; near-term Jan puts heavy",
+   "news": "no headline",
+   "why": "Defensive growth above 50/200d; earnings Feb 3 am (tentative) review point"
   }
  ],
  "summary": {
