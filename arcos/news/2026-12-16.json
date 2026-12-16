@@ -851,5 +851,56 @@
   "cause": "other",
   "url": "https://finance.yahoo.com/technology/articles/spacex-more-satellites-ast-spacemobile-230006458.html?.tsrc=rss",
   "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:25",
+  "headline": "S&P 500 fights to hold its 2026 gain; futures bounce after a losing streak",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
+  "source": "ARCOS Prime (CNBC)"
+ },
+ {
+  "time": "07:25",
+  "headline": "Oil ticks up but stays near four-month lows",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html",
+  "source": "ARCOS Prime (CNBC)"
+ },
+ {
+  "time": "07:25",
+  "headline": "MRVL +5% pre-market with no headline found (flow/rotation)",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "flow",
+  "url": null,
+  "source": "ARCOS Prime"
+ },
+ {
+  "time": "07:25",
+  "headline": "PANW +2.5% pre-market with no headline found (cyber rotation)",
+  "tickers": [
+   "PANW"
+  ],
+  "cause": "flow",
+  "url": null,
+  "source": "ARCOS Prime"
+ },
+ {
+  "time": "07:25",
+  "headline": "Gold and miners lower pre-market (GLD -1.7%, GDX -2.4%) on hawkish Fed tone and firmer dollar",
+  "tickers": [
+   "GLD",
+   "GDX",
+   "NEM"
+  ],
+  "cause": "macro",
+  "url": null,
+  "source": "ARCOS Prime"
  }
 ]

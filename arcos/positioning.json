@@ -1118,6 +1118,96 @@
    "flow": "Mar-27 calls $2.82M ask vs $1.50M; Feb-27 $1.05M vs $0.36M; Jan-28 $1.65M vs $1.08M; near-term Jan puts heavy",
    "news": "no headline",
    "why": "Defensive growth above 50/200d; earnings Feb 3 am (tentative) review point"
+  },
+  {
+   "date": "2026-12-16",
+   "horizon": "short",
+   "sym": "SPY",
+   "side": "short",
+   "entry": "rejection under 701.9-703 or break of 688.45 after 8:45 CT",
+   "stop": 705.5,
+   "target": 686.75,
+   "level": {
+    "kind": "OI gamma flip + prior-day high (heavy resistance)",
+    "price": 702.96,
+    "size": "nearby flips 703.05/706.8; PDH 701.89; magnet 690",
+    "distancePct": 1.48
+   },
+   "flow": "tide close NCP -$182M vs NPP +$18M; 12/31 700P $14.2M, 12/18 700P $10.2M repeated hits; 12/31 672P $5.6M ask (47x OI)",
+   "news": "CNBC: NY Fed Williams signals more hikes (macro)",
+   "why": "Bounce into resistance in ELEVATED vol; bearish 6b at close; below 50/200d (745.8/735.4)"
+  },
+  {
+   "date": "2026-12-16",
+   "horizon": "short",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "hold above 448.1 (PDH) after 8:45 CT",
+   "stop": 436.0,
+   "target": 467.0,
+   "level": {
+    "kind": "OI gamma flip (support)",
+    "price": 442.42,
+    "size": "flip cluster 436-447; put wall 410; call wall/magnet 500",
+    "distancePct": -1.82
+   },
+   "flow": "Dec-18 calls $22.6M ask vs puts $1.1M (20x); Dec-24 calls $0.95M vs $0.35M",
+   "news": "no headline (cyber rotation)",
+   "why": "Cyber is the strongest clock sector (CIBR +21.5% vs SPY 20d); above 20/50d; earnings Feb 16"
+  },
+  {
+   "date": "2026-12-16",
+   "horizon": "mid",
+   "sym": "QQQ",
+   "side": "short",
+   "entry": "636-645",
+   "stop": 648.5,
+   "target": 606.0,
+   "level": {
+    "kind": "OI gamma flip + flip cluster (heavy resistance)",
+    "price": 635.96,
+    "size": "flips 641.6/644/646; PDH 639.23; 20d 647.2",
+    "distancePct": 0.1
+   },
+   "flow": "Jan-08 624P ~$4.6M ask (ascending fills, vol/OI to 7.9x); Feb-19 630P $2.0M ask; Jan-15 650P $1.1M ask vs Jun-27 650C $1.0M",
+   "news": "CNBC: Williams hike talk; AI lawsuits",
+   "why": "Rotation map defensive (GOLD/UTIL/STPL lead, DISC out); QQQ under 50/200d; XLU flow disagrees so growth short is the cleanest expression"
+  },
+  {
+   "date": "2026-12-16",
+   "horizon": "long",
+   "sym": "GLD",
+   "side": "long",
+   "entry": "325-336",
+   "stop": 312.0,
+   "target": null,
+   "level": {
+    "kind": "OI gamma magnet + 60-day low (support)",
+    "price": 330.0,
+    "size": "60d low 313.96; OI flip 339.07; 50d 358.2",
+    "distancePct": -0.97
+   },
+   "flow": "Sep-27 calls $18.6M (ask $2.9M vs bid $1.8M); Dec-28 calls $4.5M ask vs $0.04M puts; near-term Dec/Jan puts heavy",
+   "news": "hawkish Fed tone; gold -1.7% pre (macro)",
+   "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings"
+  },
+  {
+   "date": "2026-12-16",
+   "horizon": "long",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "430-450",
+   "stop": 400.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 410.0,
+    "size": "20d 402.5; 50d 378.3; flip 442.4",
+    "distancePct": -9.0
+   },
+   "flow": "Jan-28 calls $13.5M ask vs $0.87M puts; Jun-28 $3.8M vs $0.79M; May-27 $3.3M vs $0.14M",
+   "news": "no headline",
+   "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)"
   }
  ],
  "summary": {
