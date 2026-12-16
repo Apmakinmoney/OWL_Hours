@@ -1893,6 +1893,41 @@
    ],
    "compassOut": "COMM",
    "defensive": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "14:09",
+   "next": null,
+   "in": [
+    "SEMI",
+    "TECH",
+    "CYB"
+   ],
+   "out": [
+    "REIT",
+    "STPL",
+    "COMM"
+   ],
+   "compass": "SEMI",
+   "compassDay": "SEMI",
+   "compassWave": "CYB",
+   "compassTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassDayTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "flow"
+   ],
+   "compassOut": "COMM",
+   "defensive": false
   }
  ],
  "summary": {
