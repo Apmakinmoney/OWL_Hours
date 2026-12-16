@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.2.3";
+window.OWL_VERSION="5.3.0";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -81,6 +81,7 @@ body[data-mode="customer"] .drift,body[data-mode="customer"] #readCard{display:n
 .learnAd .laBar{height:5px;border-radius:3px;background:rgba(27,20,6,.18);margin-top:8px;overflow:hidden}.learnAd .laBar i{display:block;height:100%;background:#1b1406;border-radius:3px}
 .learnAd .laGo{flex:none;margin-left:auto;padding:8px 12px;border-radius:999px;background:#1b1406;color:#ffd27a;font:700 13px var(--sans);white-space:nowrap}
 .snPill{margin-left:auto;padding:1px 8px;border-radius:999px;background:var(--brass);color:#1b1406;font:700 10.5px var(--sans)}
+.tabbar button[data-tab="hunt"]{position:relative}.tabbar button[data-tab="hunt"].hDot:after{content:"";position:absolute;top:6px;right:calc(50% - 16px);width:8px;height:8px;border-radius:50%;background:#ff5e7a;box-shadow:0 0 8px #ff5e7a}
 .tabbar button[data-tab="letter"]{position:relative}.tabbar button[data-tab="letter"].laNew:after{content:"";position:absolute;top:6px;right:calc(50% - 16px);width:8px;height:8px;border-radius:50%;background:#ffd27a;box-shadow:0 0 8px #ffd27a}
 @media (prefers-reduced-motion:reduce){.learnAd:after{animation:none;display:none}}
 /* 5.1.9 Profile polish */
@@ -984,6 +985,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 <nav class="tabbar" id="tabbar" aria-label="Sections">
   <button type="button" data-tab="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 L16.5 7.5"/><path d="M12 3v2M21 12h-2M12 21v-2M3 12h2"/></svg>Clock</button>
   <button type="button" data-tab="sectors"><svg viewBox="0 0 24 24"><path d="M4 18h4M4 12h10M4 6h16"/><circle cx="8" cy="18" r="1.6"/><circle cx="14" cy="12" r="1.6"/><circle cx="20" cy="6" r="1.6"/></svg>Markets</button>
+  <button type="button" data-tab="hunt"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.2"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4"/></svg>Hunt</button>
   <button type="button" data-tab="macro" class="macroTab"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>Macro</button>
   <button type="button" data-tab="record"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Record</button>
   <button type="button" data-tab="letter"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 6l8 6 8-6"/></svg>Letter</button>
@@ -1001,7 +1003,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var wrap=document.querySelector(".wrap"),header=wrap.querySelector("header");
     function pane(name,title){var d=document.createElement("div");d.className="pane";d.dataset.pane=name;
       if(title){var h=document.createElement("h2");h.className="paneHead";h.textContent=title;d.appendChild(h)}wrap.appendChild(d);return d}
-    var P={clock:pane("clock"),sectors:pane("sectors"),macro:pane("macro","Macro"),record:pane("record"),letter:pane("letter","Letter desk"),lab:pane("lab","Lab"),vision:pane("vision","Vision Room")};
+    var P={clock:pane("clock"),hunt:pane("hunt","The Hunt"),sectors:pane("sectors"),macro:pane("macro","Macro"),record:pane("record"),letter:pane("letter","Letter desk"),lab:pane("lab","Lab"),vision:pane("vision","Vision Room")};
     var grid=wrap.querySelector(".grid"),dial=wrap.querySelector("section.dial"),controls=wrap.querySelector("section.controls");
     P.clock.appendChild(document.getElementById("liveStrip"));P.clock.appendChild(document.getElementById("liveNote"));P.clock.appendChild(dial);P.clock.appendChild(document.getElementById("lesson"));
     var mini=document.createElement("div");mini.className="mini";mini.id="miniRead";
@@ -4557,7 +4559,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   function syncAcc(){document.querySelectorAll(".shimmer").forEach(function(n){if(!n.hidden&&n.childNodes.length)n.classList.remove("shimmer")});document.querySelectorAll(".acc").forEach(function(d){var any=Array.prototype.some.call(d.children,function(c){return c.tagName!=="SUMMARY"&&!c.hidden&&!(c.classList.contains("ownerOnly")&&document.body.dataset.mode==="customer")});d.hidden=!any})}
 
   /* 5.1.2 Drop 2: side menu built from the tab bar, so labels, icons and who-sees-what stay in one place */
-  function orderTabs(){var bar=$("tabbar");if(!bar)return;["clock","letter","sectors","macro","record","lab","vision"].forEach(function(t){var x=bar.querySelector('button[data-tab="'+t+'"]');if(x)bar.appendChild(x)})}
+  function orderTabs(){var bar=$("tabbar");if(!bar)return;["clock","hunt","sectors","macro","letter","record","lab","vision"].forEach(function(t){var x=bar.querySelector('button[data-tab="'+t+'"]');if(x)bar.appendChild(x)})}
   /* 5.1.15 (CEO): on the Clock, a small watchlist preview under the Learn banner; tap to open the full list on Sectors */
   function paintWatchPeek(){var ad=$("learnAd"),pk=$("watchPeek");if(!ad)return;if(!pk){pk=mkEl("button","watchPeek");pk.type="button";pk.id="watchPeek";ad.parentNode.insertBefore(pk,ad.nextSibling);
       pk.addEventListener("click",function(){goTab("sectors");setTimeout(function(){var w=$("watchSec");if(w)w.scrollIntoView({behavior:"smooth",block:"start"})},300)})}
@@ -4606,6 +4608,19 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       if(R.load)return R.load(sec);if(done)return;done=true;
       var sc=document.createElement("script");sc.src="reports.js?v="+window.OWL_VERSION;sc.onload=function(){R.load(sec)};sc.onerror=function(){done=false;sc.remove()};document.head.appendChild(sc)}
     new MutationObserver(go).observe(document.body,{attributes:true,attributeFilter:["data-tab"]});go()}
+
+  /* 5.3 (CEO Dec 16): THE HUNT tab = the Playbook + the Radar + the Script Meter. Code + styles in hunt.js (lazy). */
+  function initHunt(){var hp=document.querySelector('.pane[data-pane="hunt"]');if(!hp)return;var loading=false;
+    window.OHH=window.OHH||{};var H=window.OHH;H.mkEl=mkEl;H.getJSON=getJSON;H.SECTORS=SECTORS;H.phaseOf=phaseOf;H.HOUR=HOUR;H.wx=wx;
+    H.state=function(){var e=estimate(market||currentMap()),g=tickQ&&tickQ.fg,g2=latData&&latData.fg;if(g2&&(!g||Date.parse(g2.asOf)>Date.parse(g.asOf)))g=g2;
+      return {angle:e.angle,clarity:e.clarity,phase:e.angle==null?"Recovery":phaseOf(e.angle),fg:g}};
+    H.setDot=function(on){var b=document.querySelector('#tabbar button[data-tab="hunt"]');if(b)b.classList.toggle("hDot",!!on)};
+    H.say=function(t){try{if(owlTopApi)owlTopApi.say(t)}catch(e){}};
+    function need(cb){if(H.load)return cb();if(loading)return;loading=true;var sc=document.createElement("script");sc.src="hunt.js?v="+window.OWL_VERSION;sc.onload=function(){loading=false;cb()};sc.onerror=function(){loading=false;sc.remove()};document.head.appendChild(sc)}
+    var sec=mkEl("section","huntWrap");hp.appendChild(sec);
+    function go(){if(document.body.dataset.tab!=="hunt")return;need(function(){H.load(sec)})}
+    new MutationObserver(go).observe(document.body,{attributes:true,attributeFilter:["data-tab"]});go();
+    setTimeout(function(){need(function(){H.check()})},6000);setInterval(function(){if(H.check)H.check()},30*60000)}
 
   /* 5.1.8 (CEO): Learn as the main ad: a bright banner on the Clock, a pill in the side menu, a dot on the tab */
   function paintLearnAd(){
@@ -4662,7 +4677,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   $("liveBtn").addEventListener("click",function(){stopPlay();viewing=null;refresh();syncScrub()});
   $("csvBtn").addEventListener("click",exportCsv);
   $("scrub").addEventListener("input",function(e){stopPlay();var h=history[Number(e.target.value)];if(h){viewing=h;refresh();syncScrub()}});
-  renderHistory();refresh();phaseBInit();phaseB2Init();layer3Init();layer35Init();layer375Init();layer38Init();layer395Init();layer396Init();layer399Init();paintRecap();loadAccess();try{initSideNav()}catch(e){}try{initCot()}catch(e){}try{initReports()}catch(e){}try{initMacroPop()}catch(e){}setTimeout(function(){try{paintLearnAd();paintWatchPeek()}catch(e){}},0);setInterval(function(){try{paintWatchPeek()}catch(e){}},60000);document.addEventListener("visibilitychange",function(){try{paintLearnAd()}catch(e){}});window.addEventListener("hashchange",function(){if(location.hash==="#clock")try{paintLearnAd()}catch(e){}});
+  renderHistory();refresh();phaseBInit();phaseB2Init();layer3Init();layer35Init();layer375Init();layer38Init();layer395Init();layer396Init();layer399Init();paintRecap();loadAccess();try{initSideNav()}catch(e){}try{initCot()}catch(e){}try{initReports()}catch(e){}try{initHunt()}catch(e){}try{initMacroPop()}catch(e){}setTimeout(function(){try{paintLearnAd();paintWatchPeek()}catch(e){}},0);setInterval(function(){try{paintWatchPeek()}catch(e){}},60000);document.addEventListener("visibilitychange",function(){try{paintLearnAd()}catch(e){}});window.addEventListener("hashchange",function(){if(location.hash==="#clock")try{paintLearnAd()}catch(e){}});
   requestAnimationFrame(frame);
 
   /* Browser storage with the same shape as the claude.ai collection, so the rest of the page doesn't care where it runs. */

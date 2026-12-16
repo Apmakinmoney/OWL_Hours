@@ -2,6 +2,20 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.3.0",
+   "date": "2026-12-16",
+   "status": "shipped",
+   "title": "The Hunt: 5th tab (the Playbook + the Radar + the Script Meter)",
+   "what": [
+    "New tab 'Hunt' (Clock · Hunt · Markets · Learn · Profile).",
+    "The Play: today's phase and clarity weather, who should lead, who usually lags, what usually comes next, and the backtest stat for the phase.",
+    "Script Meter: how closely the market is following the playbook right now (leaders beating SPY over 5 days + opposite-phase sectors lagging).",
+    "Radar: on-script leaders, off-script leaders, early signs of the next phase, Fear & Greed extremes, needle near a phase change. New hits light a red dot on the tab and the Owl says the top one once a day."
+   ],
+   "approved_by": "CEO",
+   "approved": "CEO picked the name 'The Hunt'"
+  },
+  {
    "id": "5.2.3",
    "date": "2026-12-16",
    "status": "shipped",
