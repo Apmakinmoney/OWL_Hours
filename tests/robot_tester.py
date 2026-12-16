@@ -7,12 +7,19 @@ Checks, in customer mode and engineering (Lab) mode:
   - page weight and load time (reported, with a size ceiling)
 Usage: python tests/robot_tester.py [folder]   (default: repo root). Exit code 1 = failed.
 """
+import json as _json
 import sys, os, json, time, threading, functools, http.server, socketserver
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), ".."))
 MAX_HTML_KB = 425  # 4.9.2: raised from 400 for the prices board + Profile; HQ office code is the next candidate to lazy-load
 IGNORE = ("Failed to load resource", "net::ERR", "favicon", "ServiceWorker", "service worker")
+
+
+try:
+    CLIENT_VER = str(_json.load(open(__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), '..', 'access.json'))).get('client_ver', 1))
+except Exception:
+    CLIENT_VER = '1'
 
 
 def serve():
@@ -32,7 +39,8 @@ def run(page, url, mode, fails, notes):
     page.on("pageerror", lambda e: errs.append(str(e)))
     page.on("console", lambda m: m.type == "error" and not any(i in m.text for i in IGNORE) and errs.append(m.text))
     page.add_init_script(
-        "try{localStorage.setItem('oh_mode','%s');localStorage.setItem('oh_tour2','1');localStorage.setItem('oh_tour','1')}catch(e){}" % mode)
+        "try{localStorage.setItem('oh_mode','%s');localStorage.setItem('oh_tour2','1');localStorage.setItem('oh_tour','1');"
+        "localStorage.setItem('oh_client','%s')}catch(e){}" % (mode, CLIENT_VER))
     t0 = time.time()
     page.goto(url, wait_until="load")
     page.wait_for_timeout(2500)

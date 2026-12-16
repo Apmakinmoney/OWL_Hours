@@ -2,6 +2,19 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.2.1",
+   "date": "2026-12-16",
+   "status": "shipped",
+   "title": "Invite-only gate (turns on when the CEO sets a client code)",
+   "what": [
+    "Lock screen: Owl Hours opens only with an access code (client, Inner Circle or Creator). Client codes are remembered on the device until the CEO changes the code.",
+    "Off until access.json has a client_hash. Old shared links then show only the lock screen.",
+    "Staged plan (CEO Dec 16): 1) this gate now; 2) new address + private repo in one planned move (robots and scheduled tasks migrated together); 3) real logins with accounts at launch."
+   ],
+   "approved_by": "CEO",
+   "approved": "approved after completion"
+  },
+  {
    "id": "5.2.0",
    "date": "2026-12-16",
    "status": "shipped",
