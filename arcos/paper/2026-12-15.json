@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-15",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "08:55 CT",
+   "live_decision": "SPY 698P ORB-low retest @ ~0.96 est.",
+   "live_exit": "09:00 TP +50% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "09:00 TP +50% est.",
+   "counts_as_paper_trade": 6
+  },
+  {
+   "time": "09:15 CT",
+   "live_decision": "QQQ 630P PDL first break @ ~1.26 est.",
+   "live_exit": "09:20 stop -41% est.",
+   "candidate_decision": "SPY 693P PDL retest @ ~0.76 est.",
+   "candidate_exit": "09:20 stop -53% est. (traded through -50)",
+   "counts_as_paper_trade": 7
+  }
+ ],
+ "day": {
+  "live_sim_pct": 9.2,
+  "candidate_sim_pct": -3.5
+ },
+ "note": "v1.8 worse than live today. Estimates only; no orders."
+}

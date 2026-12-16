@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-16",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "09:10 CT",
+   "live_decision": "QQQ 638C VWAP reclaim @ ~1.08 est.",
+   "live_exit": "09:15 stop -41% est.",
+   "candidate_decision": "same (no PDH/PDL signal)",
+   "candidate_exit": "09:15 stop -41% est.",
+   "counts_as_paper_trade": 8
+  },
+  {
+   "time": "10:45 CT",
+   "live_decision": "QQQ 634C VWAP reclaim @ ~1.20 est.",
+   "live_exit": "10:55 floor -1% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "10:55 floor -1% est.",
+   "counts_as_paper_trade": 9
+  }
+ ],
+ "day": {
+  "live_sim_pct": -41.8,
+  "candidate_sim_pct": -41.8
+ },
+ "note": "v1.8 identical to live. Estimates only; no orders."
+}

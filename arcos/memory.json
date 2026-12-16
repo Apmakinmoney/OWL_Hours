@@ -197,6 +197,33 @@
    "setup": "No REAL orders on ••7123. SPY 705.37 -> 711.64 high (09:45 ET) -> 697.44 close (-1.1%); QQQ 640.39 -> 650.15 -> 631.76 (-1.35%), closed on the lows. UW tide call-heavy first hour (NCP +$130M by 10:30 ET), flipped put-side by noon, close NCP -$93M / NPP +$42M.",
    "result": "v1.7 sim: SPY 708P VWAP reject 09:00 CT stopped -56% at 09:05 on the rebound; day stop ended the day before the 11:30-12:30 CT leg down (QQQ -2.9% from high). v1.11 (skip 1st VWAP cross) took a 712C reclaim -41% then a 705P ORB-low retest +50%.",
    "lesson": "Third session in four (Dec 10, 11, 14) where the first 5-min VWAP signal before 09:10 CT is stopped and the -50% day stop closes the day before the real move. Skipping the first cross is NOT the fix (fails the full backtest); the open question is flow agreement on that first signal - today it fought call-heavy tide."
+  },
+  {
+   "date": "2026-12-15",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No REAL orders on ••7123 (PPI 8:30 ET). SPY 701.15 -> 688.53 (-1.8%), QQQ 637.32 -> 626.34 (-1.7%), both closed near the lows.",
+   "result": "v1.7 sim: SPY 698P ORB-low retest 08:55 CT +50% TP at 09:00; QQQ 630P PDL first break 09:15 stopped -41% at 09:20; day +9.2%. v1.8 (PDL retest) took SPY 693P 09:15 -> -53%; day -3.5%.",
+   "lesson": "Retest entries on a trend-down day: the ORB-low retest paid in 5 min; the second (PDL) entry, break or retest, was stopped within one bar while the day kept falling. The stop was noise, not a wrong direction."
+  },
+  {
+   "date": "2026-12-16",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No REAL orders on ••7123 (retail sales 8:30 ET). SPY 691.90 -> 687.77 low -> 696.09 (+1.1%); QQQ 635.35 -> 638.85. UW tide call-heavy all day: NCP +$83M by 10:10 ET, close NCP +$261M / NPP -$175M.",
+   "result": "v1.7 sim: QQQ 638C VWAP reclaim 09:10 CT (with call tide) stopped -41% at 09:15; QQQ 634C VWAP reclaim 10:45 floor exit -1%. Day -42%. All candidates except v1.10/v1.11 identical.",
+   "lesson": "Fourth session in five where the first 0DTE entry is stopped inside one 5-min bar - and this time flow AGREED. The problem is the 0.35-delta contract's sensitivity to noise, not only the signal: tested as v1.12 (ATM 0.50 delta)."
+  },
+  {
+   "date": "2026-12-16",
+   "trade_id": "S0005-S0007",
+   "version": "v1.7 (Scalp paper)",
+   "source": "ARCOS Scalp book",
+   "setup": "S0005 SPY 716C 12/14 08:50 OR-high retest; S0006 SPY 693P 12/15 08:54 OR-low retest; S0007 SPY 684P 12/16 09:01 OR-low retest",
+   "result": "S0005 -35.9% stop in 7 min; S0006 -6.7% and S0007 -6.9% breakeven-floor exits after 5 min (Scalp book 1-6, value $347)",
+   "lesson": "The floor ladder (+20% -> breakeven) is cutting the Scalp book's retest winners to small losses within 5 minutes; Dec 15's 693P was right on direction (SPY fell another 1.5%)."
   }
  ],
  "coach_ran": "2026-12-07"
