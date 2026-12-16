@@ -3,10 +3,10 @@
  "note": "CEO Dec 2 2026: separate $500 paper book for 8:45-9:30 CT momentum scalps on SPY/QQQ, ~30 trades a day target. Fills are ESTIMATES (Black-Scholes from live prices; no free real-time option quotes). Never real money. scalp_job.py.",
  "start": 500.0,
  "started": "2026-12-03",
- "cash": 352.0,
- "value": 352.0,
+ "cash": 347.0,
+ "value": 347.0,
  "high": 500.0,
- "asOf": "2026-12-16T15:00:05+00:00",
+ "asOf": "2026-12-16T15:16:05+00:00",
  "lastRun": "2026-12-16",
  "open": [],
  "closed": [
@@ -99,6 +99,21 @@
    "pnl_pct": -6.7,
    "why": "retest of OR low 699.64 held, below VWAP 700.59",
    "est": true
+  },
+  {
+   "id": "S0007",
+   "security": "SPY 12/16 684P (0DTE)",
+   "kind": "P",
+   "qty": 1,
+   "entry": 0.72,
+   "exit": 0.67,
+   "exit_reason": "Breakeven floor",
+   "opened": "2026-12-16 09:01 CT",
+   "closed": "2026-12-16 09:06 CT",
+   "pnl": -5.0,
+   "pnl_pct": -6.9,
+   "why": "retest of OR low 690.83 held, below VWAP 690.79",
+   "est": true
   }
  ],
  "days": {
@@ -137,14 +152,20 @@
    "trades": 1,
    "wins": 0,
    "pnl": -5.0
+  },
+  "2026-12-16": {
+   "entries": 1,
+   "trades": 1,
+   "wins": 0,
+   "pnl": -5.0
   }
  },
  "stats": {
-  "trades": 6,
+  "trades": 7,
   "wins": 1,
-  "losses": 5,
-  "win_rate": 16.7,
-  "pnl": -148.0,
-  "pnl_pct": -29.6
+  "losses": 6,
+  "win_rate": 14.3,
+  "pnl": -153.0,
+  "pnl_pct": -30.6
  }
 }
