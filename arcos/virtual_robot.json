@@ -6,7 +6,7 @@
  "cash": 8957.0,
  "value": 8957.0,
  "high": 10094.0,
- "asOf": "2026-12-16T18:05:36+00:00",
+ "asOf": "2026-12-16T18:38:39+00:00",
  "open": [],
  "closed": [
   {
@@ -914,7 +914,7 @@
    "pnl": -37.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 68,
+   "checks": 79,
    "stale": 0,
    "data_entries": 1
   }
@@ -1003,5 +1003,5 @@
    }
   }
  },
- "gate": null
+ "gate": "outside the entry windows"
 }
