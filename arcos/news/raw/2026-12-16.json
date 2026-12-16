@@ -6369,7 +6369,413 @@
    "tickers": [],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "CNBC",
+   "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+   "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+   "pub": "Wed, 16 Dec 2026 19:55:39 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "CNBC",
+   "title": "A massive trade just happened in Anthropic. Watch Options Action live",
+   "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+   "pub": "Wed, 16 Dec 2026 19:31:42 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "CNBC",
+   "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+   "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+   "pub": "Wed, 16 Dec 2026 19:40:34 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "CNBC",
+   "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+   "pub": "Wed, 16 Dec 2026 19:42:05 GMT",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
+   "url": "https://finance.yahoo.com/technology/article/this-might-be-your-last-chance-to-buy-a-vision-pro--one-of-apples-biggest-flops-194554208.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:45:54 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Nvidia's board faces growing scrutiny over the decision to reinstate Jensen Huang",
+   "url": "https://finance.yahoo.com/technology/article/nvidias-board-faces-growing-scrutiny-over-the-decision-to-reinstate-jensen-huang-193641996.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:36:41 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "S&P Tech Is “Supposed to Grow 44%” in Earnings Next Year, per CNBC’s Closing Bell. Can Nvidia, Microsoft Deliver?",
+   "url": "https://www.tikr.com/blog/sp-tech-is-supposed-to-grow-44-in-earnings-next-year-per-cnbcs-closing-bell-can-nvidia-microsoft-deliver?ref=yahoofinance&tlnk=yf-261216-qm95qh9j&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:47:34 +0000",
+   "tickers": [
+    "MSFT",
+    "NVDA"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Musk: AI Builders With No Investment-Grade Rating or Other Income Have “Little Hope.” Alphabet’s Cash Flow Is a Moat",
+   "url": "https://www.tikr.com/blog/musk-ai-builders-with-no-investment-grade-rating-or-other-income-have-little-hope-alphabets-cash-flow-is-a-moat?ref=yahoofinance&tlnk=yf-261216-9f5336p4&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:40:57 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-first-193959922.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:39:59 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-fall-1-31-193748921.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:37:48 +0000",
+   "tickers": [
+    "SPY",
+    "AMZN"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Will Nvidia Be a $5 Trillion Stock Again in 2027?",
+   "url": "https://www.fool.com/investing/2026/12/16/will-nvidia-be-a-usd5-trillion-stock-again-in-2027/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:25:01 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "56% of Fund Managers Now Expect Big Tech to Cut AI Spending",
+   "url": "https://247wallst.com/investing/2026/12/16/56-of-fund-managers-now-expect-big-tech-to-cut-ai-spending/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:20:24 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Musk: Agents Will Use “1000X More Tokens Than Humans” Within 2 to 3 Years. That’s Great News for Nvidia",
+   "url": "https://www.tikr.com/blog/musk-agents-will-use-1000x-more-tokens-than-humans-within-2-to-3-years-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261216-jrrj2xmv&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:18:31 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Neocloud Capex Forecast Cut “From $1.2 Trillion Down to $700 Billion,” per George Noble. CoreWeave’s Landlords Feel It First",
+   "url": "https://www.tikr.com/blog/neocloud-capex-forecast-cut-from-1-2-trillion-down-to-700-billion-per-george-noble-coreweaves-landlords-feel-it-first?ref=yahoofinance&tlnk=yf-261216-28q436f4&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:17:25 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron",
+   "url": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:15:14 +0000",
+   "tickers": [
+    "XOM",
+    "CVX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/does-amazon-com-amzn-gain-191219003.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:12:19 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Broadcom Just Raised 2027 Guidance. Here's Why This Could Kickstart a Monster Rally.",
+   "url": "https://www.fool.com/investing/2026/12/16/broadcom-just-raised-2027-guidance-heres-why-this-could-kickstart-a-monster-rally/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:05:02 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "2 Dividend Stocks With Decades of Raises to Buy for 2027",
+   "url": "https://www.fool.com/investing/2026/12/16/2-dividend-stocks-with-decades-of-raises-to-buy-for-2027/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:35:02 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "“Electronics Discounts” Are Shrinking Because of AI Memory, per Bloomberg Economics’ Anna Wong. Micron’s Pricing Now Shows Up in Inflation",
+   "url": "https://www.tikr.com/blog/electronics-discounts-are-shrinking-because-of-ai-memory-per-bloomberg-economics-anna-wong-microns-pricing-now-shows-up-in-inflation?ref=yahoofinance&tlnk=yf-261216-xvjwpx2g&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:16:16 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Medline's Mpower™ demonstrates measurable impact across healthcare supply chains",
+   "url": "https://finance.yahoo.com/healthcare/articles/medlines-mpower-demonstrates-measurable-impact-191400314.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:14:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Dell Technologies (DELL), Why Is Fresh Attention Building Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-why-fresh-191259988.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:12:59 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
+   "url": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:17:12 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Bloom Energy Soars 7%, GE Vernova Up 8% as AI Power Stocks Rebound From Selloff",
+   "url": "https://www.tikr.com/blog/bloom-energy-soars-7-ge-vernova-up-8-as-ai-power-stocks-rebound-from-selloff?ref=yahoofinance&tlnk=yf-261216-759pgh72&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:42:59 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:28:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Michael Burry just bought a luggage brand most travelers know",
+   "url": "https://www.thestreet.com/investing/michael-burry-buys-samsonite-luggage-stock?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:47:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Musk: If SpaceX “Only Achieved 80% Growth, That Would Be a Disappointment.” Here’s What That Takes",
+   "url": "https://www.tikr.com/blog/musk-if-spacex-only-achieved-80-growth-that-would-be-a-disappointment-heres-what-that-takes?ref=yahoofinance&tlnk=yf-261216-j7f6g4v2&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:31:57 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong?",
+   "url": "https://www.tikr.com/blog/could-applied-optoelectronics-actually-climb-37-or-is-piper-sandler-totally-wrong?ref=yahoofinance&tlnk=yf-261216-2xq834f5&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 18:50:43 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Cathie Wood buys $16 million of two tumbling crypto stocks",
+   "url": "https://www.thestreet.com/crypto/markets/cathie-wood-buys-16-million-of-two-tumbling-crypto-stocks?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:37:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Anthropic Could Become a $1 Trillion Revenue Machine. JPMorgan Sees 5 Years of AI Growth Ahead",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-could-become-1-trillion-183011102.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 18:30:11 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield",
+   "url": "https://finance.yahoo.com/energy/articles/exxon-mobil-stocks-move-lower-193155287.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:31:55 +0000",
+   "tickers": [
+    "XOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Rapid7 Stock Is Cheap—But What's Standing in the Way of a Breakout?",
+   "url": "https://www.marketbeat.com/articles/rapid7-stock-is-cheapbut-whats-standing-in-the-way-of-a-breakout/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:10:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer",
+   "url": "https://www.fool.com/investing/2026/12/16/eli-lilly-s-latest-clinical-win-is-surprisingly-good-news-for-pfizer/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:25:01 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Costco (COST) Stock Looks Overvalued Following Its 101% Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-looks-overvalued-191232170.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:12:32 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Nebius Soars 8%, ASE Technology Holding Co. Up 8% as AI Stocks Rebound, Shrugging Off Baird’s Target Cut",
+   "url": "https://www.tikr.com/blog/nebius-soars-8-ase-technology-holding-co-up-8-as-ai-stocks-rebound-shrugging-off-bairds-target-cut?ref=yahoofinance&tlnk=yf-261216-2vqvf77j&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:38:58 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "SK hynix Soars 9% as Trump, Xi Agree to “Cooperate in the Chip Sector”",
+   "url": "https://www.tikr.com/blog/sk-hynix-soars-9-as-trump-xi-agree-to-cooperate-in-the-chip-sector?ref=yahoofinance&tlnk=yf-261216-q29vvx9f&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:46:12 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:59",
+   "source": "Yahoo",
+   "title": "Rocket Lab Sinks 6% as FCC Clears $8 Billion Iridium Deal: Beck Says It’s “All-Systems-Go”",
+   "url": "https://www.tikr.com/blog/rocket-lab-sinks-6-as-fcc-clears-8-billion-iridium-deal-beck-says-its-all-systems-go?ref=yahoofinance&tlnk=yf-261216-3qhx985r&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 19:35:17 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
   }
  ],
- "asOf": "2026-12-16T19:13:08+00:00"
+ "asOf": "2026-12-16T19:59:23+00:00"
 }
