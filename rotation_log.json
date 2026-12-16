@@ -1788,6 +1788,41 @@
    ],
    "compassOut": "COMM",
    "defensive": true
+  },
+  {
+   "date": "2026-12-16",
+   "time": "11:39",
+   "next": null,
+   "in": [
+    "SEMI",
+    "HLTH",
+    "TECH"
+   ],
+   "out": [
+    "COMM",
+    "ENGY",
+    "REIT"
+   ],
+   "compass": "SEMI",
+   "compassDay": "SEMI",
+   "compassWave": "STPL",
+   "compassTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "flow",
+    "trend",
+    "trend20"
+   ],
+   "compassOut": "COMM",
+   "defensive": true
   }
  ],
  "summary": {
