@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-16",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "CEO rules shipped at 3:28-3:35 pm (thesis governs the index, first trade red = done, 45-min time stop, data mode off), so tomorrow's robot stops taking rule-breaking trades like the 11:50 NVDA call",
+    "Scalp S0007 cut by the breakeven floor at -$5 instead of the -40% stop"
+   ],
+   "weak": [
+    "Strict/explore books idle since Dec 3 ($9,328 each, 0 trades in 9 sessions) (still open)",
+    "Robot NVDA 122.5C at 11:50 CT in ELEVATED broke the no-midday rule (data mode), -$37",
+    "arcos/thesis.json missing today; the executor and robot read it from tomorrow (the 7:22 brief now writes it)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.12 (ATM 0.50 delta) passed every backtest gate: PF 0.70 to 0.83, max DD -217 to -133 pts",
+    "Shadow log for today written (arcos/paper/2026-12-16.json)"
+   ],
+   "weak": [
+    "v1.12 still has negative expectancy (-3.27% per trade); it loses less, it doesn't make money",
+    "Kronos direction hit rate ~45% on 140 forecasts (still open)",
+    "arcos/patterns last written Dec 3 (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Owl Hours 5.2.0-5.3.0 shipped today (4 tabs, invite gate, The Hunt tab)",
+    "Flow ring 11/14 sectors and the 12/17 levels file written (SPY flip 695.62, QQQ 638.32)"
+   ],
+   "weak": [
+    "The 4:09 pm Owl office run didn't commit office.json (last 7:44 am)",
+    "Prices file quotes.json 2.9h old at the close (last Refresh quotes run 1:25 pm CT)",
+    "Sage backtest.json 458h old, limit 192h (still open); SMH/CIBR/GDX tide returns no premium (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Semis led the bounce (+4.7% vs SPY) as the compass called (SEMI score 87, high conviction)",
+    "TECH flow flipped from -$176M on 12/15 to +$303M, so price, volume and flow now agree on the next-sector call"
+   ],
+   "weak": [
+    "1-day arrow 2/7 (still open)",
+    "Compass still scores on 12/15 flow (flowAsOf 12/15 22:50) (still open)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "Every Claude run today succeeded (brief, starter x2, executor, close-out, engine, fills, Architect); no usage-limit failures"
+   ],
+   "weak": [
+    "Executor ran 8:40 am-12:50 pm CT on a $0.54 account (still open; 12/07 pick 2A unbuilt)",
+    "9 review lists still awaiting picks (Dec 1-15)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "ARCOS desk",
+   "change": "Count the robot's strict-mode trades as the official strict paper book",
+   "why": "Strict/explore 0 trades in 9 sessions; the robot book has 6 strict trades",
+   "cost": "Changes what PAPER means; no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Engineering",
+   "change": "Fix the 4:30 office report commit and add a 3 pm quotes refresh",
+   "why": "office.json last 7:44 am; quotes.json 3h old at the close",
+   "cost": "GitHub only, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Quant lab",
+   "change": "Paper-test v1.12 (ATM 0.50 delta) right after v1.8 finishes Friday",
+   "why": "Passed every gate; first entries keep stopping inside one 5-min bar",
+   "cost": "Rule change: paper first, 30 trades; still negative expectancy in backtest",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Operations",
+   "change": "Build the 12/07 pick: executor skips the day while 7123 is under $100",
+   "why": "Ran 4h10m today on $0.54",
+   "cost": "Saves ~4h Claude usage per trading day; no rule change",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Engineering",
+   "change": "Fix the Sage weekly backtest and the SMH/CIBR/GDX flow source",
+   "why": "backtest.json 19 days old; 3 clock sectors have no flow",
+   "cost": "GitHub only",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Auto-expire review lists older than 5 days",
+   "why": "9 lists awaiting picks",
+   "cost": "None",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

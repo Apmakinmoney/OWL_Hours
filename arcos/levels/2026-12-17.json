@@ -1,0 +1,25 @@
+{
+ "SPY": {
+  "priorHigh": 698.62,
+  "priorLow": 687.77,
+  "priorClose": 696.09,
+  "heavySupport": 695,
+  "heavyResistance": 700,
+  "gammaFlip": 695.62,
+  "callWall": 700,
+  "putWall": 695,
+  "notes": "Volume basis (12/16 21:15 UTC): flip 695.62 (next 697.63, 700.93), magnet 695, call wall 700, put wall 695. OI basis: flip 695.96, magnet 700, call wall 697, put wall 689. Ripped +1.1% after a 687.77 morning low; closed 696.09 just above the flip. Holding 695-696 keeps 698.6 (today's high) then 700 in play; losing 695 opens 692 then 689."
+ },
+ "QQQ": {
+  "priorHigh": 641.92,
+  "priorLow": 627.83,
+  "priorClose": 638.85,
+  "heavySupport": 637,
+  "heavyResistance": 640,
+  "gammaFlip": 638.32,
+  "callWall": 640,
+  "putWall": 637,
+  "notes": "Volume basis: flip 638.32, magnet 640, call wall 640, put wall 637. OI basis: flip 639.45, magnet 630, call wall 639, put wall 638. Closed 638.85 pinned between the walls; over 641.9 is clean air, under 637 opens 633-635. MU earnings after the 12/17 close (semis led today)."
+ },
+ "asOf": "2026-12-16T22:55:00Z"
+}
