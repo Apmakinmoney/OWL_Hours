@@ -4073,7 +4073,512 @@
    ],
    "cause": "product",
    "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "CNBC",
+   "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+   "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+   "pub": "Wed, 16 Dec 2026 16:05:33 GMT",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "CNBC",
+   "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+   "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+   "pub": "Wed, 16 Dec 2026 16:00:01 GMT",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "CNBC",
+   "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+   "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+   "pub": "Wed, 16 Dec 2026 16:03:55 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Tesla applies for driverless testing permit in California",
+   "url": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:17:36 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Thrive Investigates More Than 70,000 Endpoints in Three Days to Protect Customers During NemesIIS Attacks",
+   "url": "https://finance.yahoo.com/technology/ai/articles/thrive-investigates-more-70-000-161000609.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:10:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Nvidia Shifts Some Responsibilities of Healthcare VP in Huang Scandal Fallout",
+   "url": "https://finance.yahoo.com/video/nvidia-shifts-responsibilities-healthcare-vp-155619400.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:56:19 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Nvidia Stock Faces Latest Ugly CEO Revelations",
+   "url": "https://finance.yahoo.com/m/f336fe9c-8f47-36b0-850c-5a225b8b595f/nvidia-stock-faces-latest.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:52:03 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller",
+   "url": "https://www.tikr.com/blog/oracle-resold-microsofts-returned-gpus-at-a-12-premium-oracles-openai-risk-just-got-smaller?ref=yahoofinance&tlnk=yf-261216-vwf9r3cq&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:50:43 +0000",
+   "tickers": [
+    "MSFT",
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Micron and Apple Expand Memory Partnership With $8.5 Billion in Financial Commitments and Virginia Manufacturing Investment",
+   "url": "https://investorshub.advfn.com/market-news/article/42025/micron-and-apple-expand-memory-partnership-with-8-5-billion-in-financial-commitments-and-virginia-manufacturing-investment?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:45:48 +0000",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Broadcom Expands TrueSource Data Services With Continuous Security Features for Open Source Databases",
+   "url": "https://investorshub.advfn.com/market-news/article/42022/broadcom-expands-truesource-data-services-with-continuous-security-features-for-open-source-databases?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:43:55 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "MU Stock Soars on New Apple Deal, but Options Price 8% Micron Earnings Swing",
+   "url": "https://beincrypto.com/micron-stock-apple-deal-earnings/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:37:26 +0000",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Cosmos Health's U.K. E-Commerce Sales Surpass $2.5 Million in 2026 YTD, Up More Than 85% Versus FY2025, Driven by Amazon and eBay",
+   "url": "https://finance.yahoo.com/healthcare/articles/cosmos-healths-u-k-e-160000924.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:00:00 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Why software isn't going away as AI agents take over",
+   "url": "https://finance.yahoo.com/video/why-software-isnt-going-away-as-ai-agents-take-over-154613525.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:46:13 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Replit Acquires Cline to Accelerate Enterprise AI Software Development",
+   "url": "https://finance.yahoo.com/technology/ai/articles/replit-acquires-cline-accelerate-enterprise-160000365.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:00:00 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Oracle Stock Jumped 10% To $108. Its Last 10 Big Jumps All Faded. Will This One?",
+   "url": "https://www.trefis.com/stock/orcl/articles/635097/oracle-stock-jumped-10-to-108-its-last-10-big-jumps-all-faded-will-this-one/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:54:47 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering",
+   "url": "https://www.cryptoprowl.com/releases/coinbase-adds-11-blackrock-etfs-to-its-tokenized-stock-offering-8415?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:53:00 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Will Bill Ford Come Back As Ford CEO?",
+   "url": "https://247wallst.com/investing/2026/12/16/will-bill-ford-come-back-as-ford-ceo/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:45:31 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "SPYR’s Ledjr AI Secures Barbados Hotel Contract and Provides Corporate Update Following OTC Markets Approval",
+   "url": "https://investorshub.advfn.com/market-news/article/42020/spyrs-ledjr-ai-secures-barbados-hotel-contract-and-provides-corporate-update-following-otc-markets-approval?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:42:44 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "FRVO Stock Jumps To Near 3-Month High On Multibillion-Dollar DOE Funding Commitment For Flagship Geothermal Project",
+   "url": "https://stocktwits.com/news-articles/markets/equity/frvo-stock-jumps-to-near-3-month-high-on-multibillion-dollar-doe-funding-commitment-for-flagship-geothermal-project/cNdGWE6RaTV?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:07:45 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Baird Just Cut Its Nebius Target From $200 to $110",
+   "url": "https://www.tikr.com/blog/nebius-stock-baird-downgrade-110-price-target?ref=yahoofinance&tlnk=yf-261216-8398phq7&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:48:16 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Staten Island Public Adjuster Republic Claims Associates Offers Free Thanksgiving Storm Flood Claim Evaluations as Federal Flood Insurance Is Extended Through March 2027",
+   "url": "https://finance.yahoo.com/real-estate/articles/staten-island-public-adjuster-republic-154700189.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:47:00 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
+   "url": "https://finance.yahoo.com/m/e68b2754-b72d-3a04-8eb8-e2749c93cf6b/micron-stock-jumps-on-%248.5.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:21:01 +0000",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Memory Buyers “Can’t Pay Whatever They Want” Anymore, per Sarah Hunt. Micron’s Pricing May Have a Ceiling",
+   "url": "https://www.tikr.com/blog/memory-buyers-cant-pay-whatever-they-want-anymore-per-sarah-hunt-microns-pricing-may-have-a-ceiling?ref=yahoofinance&tlnk=yf-261216-3gh28c4f&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:07:22 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Global Sports Analytics Market 2026-2034 by Sport, Component, Deployment, End User, Country, and Company, Featuring Agile Sports Analytics, Chyron, HCL Technologies, iSportsAnalysis, Oracle, SAP and M",
+   "url": "https://finance.yahoo.com/media-advertising/articles/global-sports-analytics-market-2026-155900822.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:59:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Did Oracle Just Save the AI Trade?",
+   "url": "https://www.fool.com/investing/2026/12/16/did-oracle-just-save-the-ai-trade/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:35:02 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Pfizer Stock Falls 4%. Is The 6.4% Dividend Safer Than In 2009?",
+   "url": "https://www.trefis.com/stock/pfe/articles/635099/pfizer-stock-falls-4-is-the-6-4-dividend-safer-than-in-2009/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:21:53 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
+   "url": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:10:52 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Salesforce (CRM) Stock Fair Value Falls As Soft Guidance And M And A Risks Weigh",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-fair-value-160752323.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:07:52 +0000",
+   "tickers": [
+    "SPY",
+    "CRM"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Exclusive: Netlist CEO sees broader AI memory opportunities after licensing deals",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-netlist-ceo-sees-broader-160047361.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:00:47 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "The Nasdaq Just Flashed A \"Death Cross.\" 21 Of 24 Times, Sellers Bought Back Higher",
+   "url": "https://www.trefis.com/stock/qqq/articles/635136/the-nasdaq-just-flashed-a-death-cross-21-of-24-times-sellers-bought-back-higher/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:30:47 +0000",
+   "tickers": [
+    "QQQ"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Coinbase gives Wall St. the crypto treatment, Bank of England puts stablecoins on a leash",
+   "url": "https://finance.yahoo.com/video/coinbase-gives-wall-st-the-crypto-treatment-bank-of-england-puts-stablecoins-on-a-leash-161843088.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:18:43 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Micas Networks Appoints Alley Hasan as Vice President of Sales",
+   "url": "https://finance.yahoo.com/technology/ai/articles/micas-networks-appoints-alley-hasan-160000866.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:00:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Bank of America Awards $500,000 Grant to Support the Nature & Culture Museum of Wisconsin",
+   "url": "https://finance.yahoo.com/small-business/articles/bank-america-awards-500-000-160000243.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:00:00 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Why ASML Holding Stock Popped Today",
+   "url": "https://www.fool.com/investing/2026/12/16/why-asml-holding-stock-popped-today/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:29:28 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "How shoppers pay for the holidays",
+   "url": "https://www.paymentsdive.com/news/how-shoppers-pay-for-the-holidays/886021/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:51:26 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ramp-valuation-nearly-doubles-six-155458576.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:54:58 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
+   "url": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:07:03 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "General Dynamics, Boeing, Northrop Among Aero-Defense Companies With Favorable Backdrop, Morgan Stanley Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/general-dynamics-boeing-northrop-among-155743261.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:57:43 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Nike Stock At $34: Buy Or Sell On China's 13%?",
+   "url": "https://www.trefis.com/stock/nke/articles/634319/nike-stock-at-34-buy-or-sell-on-china-s-13/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:43:23 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "How Investors Should Play Costco Stock After Its Q1 Earnings Report",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-play-costco-stock-q1-151400957.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:14:00 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Costco's Digital Sales Surge 19.6%: Can AI Sustain the Momentum?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/costcos-digital-sales-surge-19-150100492.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:01:00 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Symbotic Is 57% Below Its January High. A Director Who Joined in August Just Bought $3.2 Million of Stock",
+   "url": "https://www.tikr.com/blog/symbotic-is-58-below-its-january-high-a-director-who-joined-in-august-just-bought-3-2-million-of-stock?ref=yahoofinance&tlnk=yf-261216-vhxfj8vf&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:22:51 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "DOW wipes out gains for 2026, Huang admits to more affairs, Barron's pulls stock pick of Nvidia",
+   "url": "https://finance.yahoo.com/video/dow-wipes-out-gains-for-2026-huang-admits-to-more-affairs-barrons-pulls-stock-pick-of-nvidia-145545725.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:55:45 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:29",
+   "source": "Yahoo",
+   "title": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
+   "url": "https://www.tikr.com/blog/netherlands-plans-to-lobby-trump-against-a-chip-bill-asml-expected-about-20-of-its-2026-sales-from-china?ref=yahoofinance&tlnk=yf-261216-4xx55375&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:36:43 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "earnings",
+   "ai": null
   }
  ],
- "asOf": "2026-12-16T15:35:38+00:00"
+ "asOf": "2026-12-16T16:29:58+00:00"
 }
