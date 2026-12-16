@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.1.23";
+window.OWL_VERSION="5.2.0";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -555,6 +555,12 @@ button:active,.mcCard:active,.barRow:active,.wlMain:active{transform:scale(.97);
 
 /* ---- Layer 3.95 ---- */
 .labTab{display:none!important}
+/* 5.2 (CEO): 4 tabs for clients. Markets = Sectors + Macro on one page; the Macro button is gone */
+.macroTab{display:none!important}
+/* 5.2 (CEO): Simple / Pro switch. Simple hides the detail tagged .proOnly; Pro shows it */
+html[data-lvl="simple"] .proOnly{display:none!important}
+html[data-lvl="pro"] .simpleOnly{display:none!important}
+.wxPct{font:500 12px var(--sans);color:var(--muted);margin-left:6px}
 .visTab{display:none!important}body[data-tier="creator"] .visTab{display:flex!important}
 body[data-eng="1"] .labTab{display:flex!important}
 body[data-eng="1"] .tabbar{grid-template-columns:repeat(6,1fr)}
@@ -812,7 +818,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       <div class="readouts">
         <div title="Where the sector dots point the needle"><span>The clock reads</span><b id="phaseName">—</b></div>
         <div><span>Needle</span><b id="angleVal">—</b></div>
-        <div title="How much the sectors agree. Weak = they point different ways."><span>Signal strength</span><b id="clarityVal">—</b><div class="bar"><i id="clarityBar"></i></div></div>
+        <div title="How clear the clock's read is: Foggy, Clearing or Clear."><span>Clarity</span><b id="clarityVal">—</b><div class="bar"><i id="clarityBar"></i></div></div>
       </div>
       <div class="drivers" id="drivers" hidden></div>
       <div class="secTip" id="secTip" hidden></div>
@@ -962,8 +968,8 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 
 <nav class="tabbar" id="tabbar" aria-label="Sections">
   <button type="button" data-tab="clock"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 12 L16.5 7.5"/><path d="M12 3v2M21 12h-2M12 21v-2M3 12h2"/></svg>Clock</button>
-  <button type="button" data-tab="sectors"><svg viewBox="0 0 24 24"><path d="M4 18h4M4 12h10M4 6h16"/><circle cx="8" cy="18" r="1.6"/><circle cx="14" cy="12" r="1.6"/><circle cx="20" cy="6" r="1.6"/></svg>Sectors</button>
-  <button type="button" data-tab="macro"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>Macro</button>
+  <button type="button" data-tab="sectors"><svg viewBox="0 0 24 24"><path d="M4 18h4M4 12h10M4 6h16"/><circle cx="8" cy="18" r="1.6"/><circle cx="14" cy="12" r="1.6"/><circle cx="20" cy="6" r="1.6"/></svg>Markets</button>
+  <button type="button" data-tab="macro" class="macroTab"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 8-8"/><path d="M15 7h5v5"/></svg>Macro</button>
   <button type="button" data-tab="record"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Record</button>
   <button type="button" data-tab="letter"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M4 6l8 6 8-6"/></svg>Letter</button>
   <button type="button" data-tab="lab" class="labTab"><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg>Lab</button>
@@ -1003,9 +1009,10 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     P.record.appendChild(op);
     var ft=document.createElement("footer");ft.className="foot";ft.innerHTML="<b>by The Market Talks \u00b7 Disclosure</b><br>Owl Hours is a free, open-source educational research tool. It is not investment, legal or tax advice, and nothing in it is a recommendation to buy or sell any security. Its creator is not acting as your investment adviser or broker through this app. Model, paper and backtest results are hypothetical: they do not reflect real trades, fees or taxes. Results vary depending on the investor, and past results do not guarantee future results. Investing involves risk, including loss of principal. Do your own research and consult a licensed professional before acting.";wrap.appendChild(ft);
     function setTab(t,push){
+      if(t==="macro")t="sectors";   /* 5.2: Markets shows Sectors + Macro together */
       if(!P[t]||(t==="vision"&&!isCreator()))t="clock";
       if(t==="vision")loadVision();if(t==="record"){paintSettings();setTimeout(paintSettings,900)}
-      Object.keys(P).forEach(function(k){P[k].hidden=k!==t});
+      Object.keys(P).forEach(function(k){P[k].hidden=!(k===t||(t==="sectors"&&k==="macro"))});
       document.body.dataset.tab=t;
       document.querySelectorAll("#tabbar button").forEach(function(b){if(b.dataset.tab===t)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
       if(push&&location.hash!=="#"+t){try{history.replaceState(null,"","#"+t)}catch(e){location.hash=t}}
@@ -1220,7 +1227,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       n.setAttribute("transform","rotate("+e.angle.toFixed(1)+" 26 26)");
       var cu=document.body.dataset.mode==="customer";
       $("miniPhase").textContent=HOUR[ph]+(cu?"":" \u00b7 "+Math.round(e.angle)+"\u00b0");
-      $("miniSub").textContent=who+", "+ph.toLowerCase()+(cu?", "+(e.clarity>=0.6?"strong":e.clarity>=0.35?"some":"weak")+" signal":", clarity "+Math.round(e.clarity*100)+"%");
+      $("miniSub").textContent=who+", "+ph.toLowerCase()+(cu?", "+wx(e.clarity).word.toLowerCase()+" reading":", "+wx(e.clarity).word.toLowerCase()+" ("+Math.round(e.clarity*100)+"%)");
       var arc=$("miniArc"),c=phaseObj(e.angle).c;arc.setAttribute("stroke",c);
       var a0=phaseObj(e.angle).from,a1=phaseObj(e.angle).to;
       function P(a){var t=a*Math.PI/180;return (26+21*Math.sin(t)).toFixed(1)+","+(26-21*Math.cos(t)).toFixed(1)}
@@ -1242,7 +1249,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       var ph=phaseOf(e.angle);
       $("phaseName").textContent=ph+" · "+HOUR[ph];
       if(!viewing&&$("modeText").textContent==="Live"&&lsGet("oh_alertPh")!=="0"){var lp=lsGet("oh_lastPh");if(lp&&lp!==ph&&owlTopApi)setTimeout(function(){owlTopApi.say("Phase change: the clock moved to "+ph+".")},2500);lsSet("oh_lastPh",ph)}$("angleVal").textContent=Math.round(e.angle)+"°";
-      $("clarityVal").textContent=Math.round(e.clarity*100)+"%";
+      paintWx(e.clarity);
       $("clarityBar").style.width=Math.round(e.clarity*100)+"%";
       centerPhase.textContent=ph;centerAngle.textContent=HOUR[ph]+" · "+Math.round(e.angle)+"° from the top";
     }
@@ -2009,7 +2016,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 
   /* ---------- owl mascot ---------- */
   var owlSeq=0, owls=[], owlMood="curious", owlNeedle=null, owlExtra="", owlTopApi=null;
-  var OWLSAY={sleepy:"Zzz. Mark a few sectors and I\u2019ll wake up.",alert:"Hoot! The sector moves and the macro data disagree. That gap is worth explaining.",calm:"Steady. The sector read and the macro data tell the same story.",curious:"Still sorting it out. Signal clarity is low, so the market hasn\u2019t picked a side."};
+  var OWLSAY={sleepy:"Zzz. Mark a few sectors and I\u2019ll wake up.",alert:"Hoot! The sector moves and the macro data disagree. That gap is worth explaining.",calm:"Steady. The sector read and the macro data tell the same story.",curious:"Still sorting it out. It\u2019s foggy: the market hasn\u2019t picked a side."};
   /* Owl styles. Each style draws into the svg and returns its moving parts; the behaviour (look, blink, moods, speech)
      is shared. Add a style by adding an entry here; the picker on the Record tab lists them all. */
   function drawScholar(s,id){
@@ -2922,9 +2929,9 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   /* ---- tour ---- */
   var TOUR=[
     {t:"#wheel",s:"Hoot! I\u2019m your guide. This wheel is the market\u2019s clock: Dawn is recovery, Midday is expansion, Dusk is late cycle, Night is contraction. Each dot is a sector. Fill: green is beating the S&P 500 today, red is lagging. Ring: the call (green = money in, red = money out)."},
-    {t:".readouts",s:"The gold needle points to the hour the market is keeping. The sectors pulling it hardest are listed right under the clock. Tap one to see why it matters."},
+    {t:".readouts",s:"The gold needle points to the hour the market is keeping. Clarity is the weather: \u2601\ufe0f Foggy means the sectors disagree, so treat the needle as a hint. \ud83c\udf24\ufe0f Clearing means a direction is forming. \u2600\ufe0f Clear means the sectors agree and the read is strong. The sectors pulling it hardest are listed right under the clock."},
     {t:"#viewbar",s:"Market is my read from real prices, updated all day. The Owl\u2019s call is our published read. Want to test yourself? Start playing on the Sectors tab."},
-    {t:"#tabbar",s:"Sectors for the market map, Macro for the calendar, rates, metals and crypto, Record for the weekly recap, Learn for lessons. Tap \u201cHow to read it\u201d anytime to replay this."}
+    {t:"#tabbar",s:"Markets for the sector map, the calendar, rates, metals and crypto. Learn for lessons. Profile for your settings, including Simple or Pro view. Tap \u201cHow to read it\u201d anytime to replay this."}
   ];
   var tourOn=false;
   function startTour(){
@@ -3216,7 +3223,8 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var t=mkEl("div","fearT");var h=mkEl("b",null,"Fear & Greed: "+g.score+" · ");var s=mkEl("span",null,names[bi]);s.style.color=cols[bi];h.appendChild(s);t.appendChild(h);
     var P=g.parts||{},lab={momentum:"momentum",strength:"strength",breadth:"breadth",junk:"junk bonds",volatility:"volatility",safe_haven:"safe haven"};
     var lv=tickQ&&tickQ.vol&&tickQ.vol.readings&&tickQ.vol.readings.VIX,vx=lv&&lv.price||g.vix;
-    t.appendChild(mkEl("small",null,(vx?"VIX "+(+vx).toFixed(1)+" live · ":"")+Object.keys(lab).filter(function(k){return P[k]!=null}).map(function(k){return lab[k]+" "+P[k]}).join(" · ")+". 0 = most fearful of the past year. Tap for the Macro lesson."));
+    t.appendChild(mkEl("small","simpleOnly","0 = the most fear in a year, 100 = the most greed. Pro view shows what's driving it."));
+    t.appendChild(mkEl("small","proOnly",(vx?"VIX "+(+vx).toFixed(1)+" live · ":"")+Object.keys(lab).filter(function(k){return P[k]!=null}).map(function(k){return lab[k]+" "+P[k]}).join(" · ")+". 0 = most fearful of the past year. Tap for the Macro lesson."));
     b.appendChild(t)}
   function paintFear(){
     var b=$("fearMeter");if(!b)return;var g=tickQ&&tickQ.fg,g2=latData&&latData.fg;if(g2&&(!g||Date.parse(g2.asOf)>Date.parse(g.asOf)))g=g2;if(g&&typeof g.score==="number")return paintFG(b,g);
@@ -3327,11 +3335,11 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     {id:"clock",t:"Reading the clock",lvl:"Beginner",slides:[
       ["Each dot is a sector ETF. The fill is today: green means it's beating the S&P 500, red means it's lagging. The ring is the call: green ring = money in, red ring = money out. A thicker ring and bigger glow mean a stronger call.",null],
       ["The gold needle is the average pull of all the dots. Strong sectors on one side drag the needle toward their hour.",130],
-      ["Clarity tells you how much the sectors agree. High clarity is a clear story. Low clarity means mixed signals, so hold your view loosely.",null],
+      ["Clarity is the clock's weather. \u2601\ufe0f Foggy: the sectors disagree, so treat the needle as a hint. \ud83c\udf24\ufe0f Clearing: a direction is forming. \u2600\ufe0f Clear: the sectors agree and the read is strong.",null],
       ["Market mode is my read from real prices: today's move blended with the last 20 days. My calls mode is your own read.",null],
       ["Save a snapshot when you make calls. The scoreboard grades you against the market at the next close.",null]],
      quiz:[["A red dot means the sector is…",["Lagging the S&P 500","Sure to lose money","Closed today","About to bounce"],0,"Colors compare each sector with the S&P 500."],
-       ["Signal clarity of 20% means…",["The sectors disagree; the picture is mixed","The needle is 20° off","There's a 20% recession chance","The market fell 20%"],0,"Low clarity means the dots pull in different directions."],
+       ["The clock's clarity says \u2601\ufe0f Foggy. That means…",["The sectors disagree; treat the needle as a hint","The market will fall today","It's raining on Wall Street","The needle is broken"],0,"Foggy means the dots pull in different directions, so the read is weak."],
        ["In Market mode, the dots are set by…",["Real sector prices vs the S&P","Your own calls","News headlines","A random draw"],0,"The robot scores each sector ETF against SPY."]]},
     {id:"macro",t:"Macro 101",lvl:"Intermediate",slides:[
       ["The 10-year yield is the price of money. When it rises, future profits are worth less today, which hits growth stocks hardest.",null],
@@ -3748,7 +3756,15 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
 
   /* ================= Layer 3.75: plain words, ticker, clock-first ================= */
   function cust(){return document.body.dataset.mode==="customer"}
-  function clarityWord(c){return c>=0.6?"Strong":c>=0.35?"Some":"Weak"}
+  function clarityWord(c){return wx(c).word}
+  /* 5.2 (CEO): the clock's clarity as weather. Cut points from the clock's own history (median ~29%):
+     under 20% Foggy, 20-40% Clearing, 40%+ Clear. Pro view adds the % next to it. */
+  function wx(c){c=c||0;return c>=0.4?{i:"\u2600\ufe0f",word:"Clear",say:"The sectors agree. The clock has a clear read."}:
+    c>=0.2?{i:"\ud83c\udf24\ufe0f",word:"Clearing",say:"A direction is forming, but not all sectors agree yet."}:
+    {i:"\u2601\ufe0f",word:"Foggy",say:"Sectors are pulling different ways. Treat the needle as a hint, not a signal."}}
+  function paintWx(c){var v=$("clarityVal");if(!v)return;var w=wx(c);v.textContent=w.i+" "+w.word;
+    var cb0=$("clarityBar");if(cb0)cb0.style.width=Math.round((c||0)*100)+"%";
+    var pc=mkEl("span","wxPct proOnly",Math.round(c*100)+"%");v.appendChild(pc);var par=v.parentNode;if(par)par.title=w.say+" Tap \u201cHow to read it\u201d for the full guide."}
   var TICK_ORDER=["SPY","QQQ","DIA","IWM","XLK","XLF","XLY","XLC","XLV","XLI","XLP","XLE","XLU","XLRE","XLB","SMH","CIBR","GDX","GLD","SLV"];
   var TICK_NAME={SPY:"S&P 500",QQQ:"Nasdaq 100",DIA:"Dow",IWM:"Russell 2000",GLD:"Gold ETF",SLV:"Silver ETF"};
   var tickQ=null,tickSig="";
@@ -3787,8 +3803,8 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   }
   function plainClock(){
     if(!cust())return;var e=estimate(currentMap());
-    if(e.angle!=null){var cv=$("clarityVal");if(cv)cv.textContent=clarityWord(e.clarity);
-      if(typeof centerAngle!=="undefined"&&centerAngle)centerAngle.textContent=HOUR[phaseOf(e.angle)]+" · "+clarityWord(e.clarity).toLowerCase()+" signal"}
+    if(e.angle!=null){paintWx(e.clarity);
+      if(typeof centerAngle!=="undefined"&&centerAngle)centerAngle.textContent=HOUR[phaseOf(e.angle)]+" · "+wx(e.clarity).word.toLowerCase()+" reading"}
     var tx=$("driftText"),H0=curHist().filter(function(h){return h.angle!=null});
     if(tx&&H0.length>1){var a=H0[0],z=H0[H0.length-1],pa=phaseOf(a.angle),pz=phaseOf(z.angle);
       tx.textContent=pa===pz?"Over the last "+Math.round((dms(z.date)-dms(a.date))/86400000)+" days the market has stayed in "+HOUR[pz]+" ("+pz.toLowerCase()+").":"Over the last "+Math.round((dms(z.date)-dms(a.date))/86400000)+" days the market moved from "+HOUR[pa]+" ("+pa.toLowerCase()+") into "+HOUR[pz]+" ("+pz.toLowerCase()+")."}
@@ -3798,7 +3814,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     if(dial&&!$("ticker")){var tw=mkEl("div","tkWrap");var tk=mkEl("div","ticker");tk.id="ticker";tk.hidden=true;tw.appendChild(tk);var tn=mkEl("p","tkNote");tn.id="tickNote";tw.appendChild(tn);dial.parentNode.insertBefore(tw,dial.nextSibling)}
     ["liveStrip","liveNote"].forEach(function(id){var n=$(id);if(n)n.classList.add("ownerOnly")});
     var av=$("angleVal");if(av&&av.parentNode)av.parentNode.classList.add("ownerOnly");
-    var cb=$("clarityVal");if(cb&&cb.previousElementSibling)cb.previousElementSibling.textContent=cust()?"Signal":"Signal clarity";
+    var cb=$("clarityVal");if(cb&&cb.previousElementSibling)cb.previousElementSibling.textContent="Clarity";
     var se=$("sess");if(se)se.classList.add("ownerOnly");var ds=$("driftSeg");if(ds)ds.classList.add("ownerOnly");
     var dh=document.querySelector(".driftHead span");if(dh)dh.textContent="Where it’s been";
     var mp=document.querySelector('.pane[data-pane="macro"]'),cal=$("calSec"),cs=$("cryptoStrip");
@@ -3981,12 +3997,17 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     function th(t){D.dataset.theme=t;lsSet("oh_theme",t);var tb=$("themeBtn");if(tb)tb.textContent=t==="dark"?"\u2600":"\u263e"}
     b.appendChild(mkEl("h3",null,"Look"));row("Theme",[["Dark",D.dataset.theme==="dark",function(){th("dark")}],["Light",D.dataset.theme!=="dark",function(){th("light")}]]);
     if(op){var old=op.parentNode,r0=mkEl("div","setRow");r0.appendChild(mkEl("b",null,"Owl style"));r0.appendChild(op);if(vb)r0.appendChild(vb);b.appendChild(r0);if(old&&old!==r0&&old.parentNode===rp)old.remove()}
+    var vw=document.documentElement.dataset.lvl==="pro";
+    row("View",[["Simple",!vw,function(){setLevel("simple")}],["Pro",vw,function(){setLevel("pro")}]]);
     b.appendChild(mkEl("h3",null,"Alerts"));var ph=lsGet("oh_alertPh")!=="0",qt=lsGet("oh_quiet")==="1";
     row("Phase-change alert",[["On",ph,function(){lsSet("oh_alertPh","1")}],["Off",!ph,function(){lsSet("oh_alertPh","0")}]]);
     row("Owl pop-ups",[["On",!qt,function(){lsSet("oh_quiet","0")}],["Off",qt,function(){lsSet("oh_quiet","1")}]]);
     b.appendChild(mkEl("h3",null,"Access"));var lv=isCreator()?"Creator":isOwner()?(tier()==="inner"?"Inner Circle":"Owner"):"Client";
     var ar=mkEl("div","setRow");ar.appendChild(mkEl("b",null,"Your level: "+lv));var cb=mkEl("button","small","Enter or switch code");cb.type="button";cb.addEventListener("click",ownerTap);ar.appendChild(cb);b.appendChild(ar);
   }
+  /* 5.2 (CEO): Simple / Pro view. Simple (default for clients) = clock + plain words; Pro = the numbers and detail. */
+  function setLevel(v){document.documentElement.dataset.lvl=v;lsSet("oh_level",v)}
+  try{setLevel(lsGet("oh_level")||(isOwner()?"pro":"simple"))}catch(e){document.documentElement.dataset.lvl="simple"}
   function loadVision(){if(!isCreator())return;window.OHV={getJSON:getJSON,mkEl:mkEl,copy:copyCmd,sha:sha256,ctl:function(){return CONTROL}};if(window.paintVision){window.paintVision();return}var sc=document.createElement("script");sc.src="vision.js?v=4.8";document.head.appendChild(sc)}
   function copyCmd(t,btn){try{navigator.clipboard.writeText(t);btn.textContent="Copied \u2713"}catch(e){btn.textContent=t}}
   /* daily read card */
@@ -4380,18 +4401,18 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
       ["Dusk is late cycle. Industrials, materials, energy and gold miners tend to lead as demand runs hot and inflation creeps in.",200],
       ["Night is contraction. Staples, healthcare and utilities lead because people buy them no matter what.",300],
       ["Here is the real needle over the last 90 days. It drifts, pauses and sometimes snaps back. One day rarely matters.","needle90"],
-      ["Clarity tells you how much the sectors agree. Clear (60% or more) is a strong reading. Mixed (under 35%) means don't lean hard on it.",null],
+      ["Clarity is the weather of the clock: \u2600\ufe0f Clear (40% or more agreement) is a strong reading, \ud83c\udf24\ufe0f Clearing (20\u201340%) is forming, \u2601\ufe0f Foggy (under 20%) means don't lean on it.",null],
       ["History beats any single day. Here is what the S&P 500 did the month after each hour in our backtest.","phaseStudy"]],
      quiz:[["What counts most in a sector's score?",["The last 20 trading days","Today's move","The news headlines","Analyst ratings"],0,"The 20-day trend counts 80%, today only 20%."],
        ["Which sectors usually lead at Night (contraction)?",["Staples, healthcare, utilities","Chips and tech","Banks and real estate","Energy and materials"],0,"Defensive sectors lead when growth slows."],
        ["The needle sits at Dusk. Which group tends to lead?",["Energy, materials, industrials","Utilities","Real estate","Software"],0,"Late cycle favors things tied to hot demand and inflation."],
-       ["Clarity is 25%. What does that mean?",["Sectors disagree, so it's a low-conviction read","A very strong signal","The market fell 25%","25% of sectors are up"],0,"Low clarity means the sectors are pulling in different directions."],
+       ["Clarity shows \ud83c\udf24\ufe0f Clearing. What does that mean?",["A direction is forming, but conviction is still moderate","A very strong signal","The market fell today","Every sector is up"],0,"Clearing means the sectors are pulling in different directions."],
        ["Why look at the phase study instead of one day's needle?",["It shows what usually followed each hour over many years","It predicts tomorrow exactly","It's required by law","It shows today's prices"],0,"Many months of history tell you more than one day's reading."]]},
     {id:"tilt",t:"The sector tilting playbook",lvl:"Intermediate",slides:[
       ["Tilting means leaning a portfolio toward some sectors and away from others, without betting the whole thing.","sectorsNow"],
       ["Start with a broad core, like an S&P 500 fund. The tilt is a smaller slice on top.","coreTilt"],
       ["Lean toward the two or three strongest sectors near the needle. Trim the weakest ones on the far side of the wheel.",null],
-      ["Check clarity first. Mixed signals? Keep the tilt small. Clear signals? You can lean a little more.",null],
+      ["Check the clarity weather first. Foggy? Keep the tilt small. Clear? You can lean a little more.",null],
       ["Rebalance on a schedule, weekly or monthly. Chasing every daily wiggle racks up costs and whipsaws you.",null],
       ["Our Owl B model holds the needle's phase and rebalances monthly. Here is its live paper record against the S&P 500.","record"],
       ["Set a guard. If the tilt falls a set amount below its high, step back to the core until it recovers.","drawdown"],
@@ -4511,6 +4532,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   /* 5.1.20 (CEO Dec 10): Results + Reports on the Record tab, everyone. Code + styles in reports.js. Public sees paper only. */
   function initReports(){var rp=document.querySelector('.pane[data-pane="record"]');if(!rp)return;var done=false;
     function go(){if(document.body.dataset.tab!=="record")return;
+      if(tier()!=="creator"){var ow=$("rptWrap");if(ow)ow.remove();return}   /* 5.2 (CEO): results hidden from clients until proven */
       var sec=$("rptWrap");if(!sec){sec=mkEl("section","rptWrap");sec.id="rptWrap"}
       var put=function(){var f=rp.firstElementChild;if(f&&f!==sec&&f.nextSibling!==sec)rp.insertBefore(sec,f.nextSibling)};put();setTimeout(put,1000);
       window.OHR=window.OHR||{};var R=window.OHR;R.mkEl=mkEl;R.getJSON=getJSON;R.openSheet=openSheet;R.isCreator=function(){return tier()==="creator"};

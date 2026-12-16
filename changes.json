@@ -2,6 +2,22 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.2.0",
+   "date": "2026-12-16",
+   "status": "shipped",
+   "title": "4 tabs, Simple/Pro, weather clarity, cleaner client view",
+   "what": [
+    "Clients see 4 tabs: Clock, Learn, Markets (Sectors + Macro on one page), Profile. Lab and Vision stay creator/engineer only.",
+    "Simple / Pro switch in Profile → Look. Simple (default for clients) = clock + plain words; Pro adds the numbers (clarity %, Fear & Greed parts).",
+    "'Signal %' is now Clarity as weather: ☁️ Foggy (under 20%), 🌤️ Clearing (20-40%), ☀️ Clear (40%+). The How-to-read guide, the clock lesson and quizzes explain it.",
+    "Results card hidden from clients until the track record is proven (creator only).",
+    "Desktop: slightly larger type and sheets; iPhone stays the primary layout.",
+    "Backlog (not built): Free vs Pro plans, 7-day trial, then $10/mo at launch."
+   ],
+   "approved_by": "CEO",
+   "approved": "approved after completion"
+  },
+  {
    "id": "5.1.23",
    "date": "2026-12-14",
    "status": "shipped",

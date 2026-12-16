@@ -39,3 +39,8 @@ header h1{font-size:40px}
 .tourCard{bottom:auto;top:28px}
 .owlTop .owlBubble{left:0;top:100%;margin:8px 0 0;z-index:60}
 #pxBoard{grid-template-columns:repeat(9,minmax(0,1fr));grid-column:1 / -1}
+/* 5.2 (CEO): desktop is the secondary screen; slightly larger, easier-to-read type and sheets */
+body{font-size:17px}
+.pane p,.pane li{font-size:16px;line-height:1.55}
+.sheetCard{max-width:760px}
+.readouts b{font-size:clamp(30px,2.6vw,44px)}
