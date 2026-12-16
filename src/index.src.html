@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.2.2";
+window.OWL_VERSION="5.2.3";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -516,12 +516,20 @@ button:active,.mcCard:active,.barRow:active,.wlMain:active{transform:scale(.97);
 .whyHi circle{filter:drop-shadow(0 0 10px #fff)!important}
 .whyRow{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:center;font-size:13.5px;margin:4px 0}
 .whyRow b{display:block;height:8px;border-radius:4px;background:#16224a;overflow:hidden}.whyRow i{display:block;height:100%;border-radius:4px}.whyRow i.up{background:#3dffb0;box-shadow:0 0 8px #3dffb0}.whyRow i.dn{background:#ff5e7a}
-.mcGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.mcCard{text-align:left;padding:11px 12px;border-radius:16px;background:linear-gradient(160deg,#111c40,#0a1228);border:1px solid #1e2d5c;color:#e8ecf8;font:400 13px var(--sans)}
-.mcTop{display:flex;justify-content:space-between;align-items:center;gap:6px}.mcTop span{font-size:12.5px;color:#a9b4d6}
+/* 5.2.3 (CEO): Macro at a glance redesign, readable in light and dark */
+.mcGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.mcCard{position:relative;overflow:hidden;text-align:left;padding:12px 12px 10px 14px;border-radius:18px;background:var(--panel);border:1px solid var(--line);color:var(--fg);font:400 13px var(--sans);box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.mcCard:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--mcC,#8d9ac0)}
+.mcCard:after{content:"";position:absolute;inset:0;background:linear-gradient(160deg,var(--mcT,transparent),transparent 55%);pointer-events:none}
+.mcCard>*{position:relative;z-index:1}
+.mcTop{display:flex;justify-content:space-between;align-items:center;gap:6px}.mcTop span{font:600 12.5px var(--sans);color:var(--muted)}
+.mcIc{font-size:15px;margin-right:5px}
+.mcChg{font:700 12px var(--sans);margin-left:6px}.mcChg.up{color:var(--up)}.mcChg.down{color:var(--down)}
+.mcTag{display:inline-block;margin-top:6px;padding:3px 8px;border-radius:999px;font:700 10.5px var(--sans);letter-spacing:.02em}
+.mcTag.tw{background:rgba(79,209,165,.16);color:var(--up)}.mcTag.hw{background:rgba(255,123,102,.16);color:var(--down)}
 .mcDir{font-style:normal;font:700 10px var(--sans);text-transform:uppercase;letter-spacing:.05em;padding:2px 7px;border-radius:999px;background:#1e2b55;color:#8d9ac0}
-.mcDir.up{background:rgba(61,255,176,.14);color:#3dffb0}.mcDir.down{background:rgba(255,94,122,.14);color:#ff5e7a}
-.mcCard b{display:block;font:650 21px var(--serif);margin:4px 0 2px}.mcCard small{color:#8d9ac0;font-size:11px}
+.mcDir.up{background:rgba(79,209,165,.16);color:var(--up)}.mcDir.down{background:rgba(255,123,102,.16);color:var(--down)}.mcDir.mv{background:rgba(224,178,91,.16);color:var(--brass)}.mcDir.flat{background:rgba(141,154,192,.16);color:var(--muted)}
+.mcCard b{display:block;font:650 23px var(--serif);margin:6px 0 0}.mcCard small{color:var(--muted);font-size:11px}
 .spark{display:block;width:100%;height:30px;margin:2px 0}
 .bars{margin-top:12px;padding:12px;border-radius:16px;background:linear-gradient(180deg,#0b1430,#070b18);border:1px solid #1e2d5c}
 .barsH{font:700 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:#7fd6ff;margin-bottom:8px}
@@ -619,7 +627,7 @@ body[data-tier="creator"] .tabbar{grid-template-columns:repeat(6,1fr)}body[data-
 .recL{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:#c9d3f0}
 .earnL{display:grid;gap:6px;margin-top:6px}.earnR{display:grid;grid-template-columns:1fr 1.4fr auto;gap:8px;align-items:center;padding:8px 10px;border-radius:10px;background:#0e1736;font-size:13px}
 .earnR b.up{color:#3dffb0}.earnR b.dn{color:#ff5e7a}
-.newsI{display:block;text-decoration:none;color:#e8ecf8;padding:10px 0;border-bottom:1px solid var(--line)}
+.newsI{display:block;text-decoration:none;color:var(--fg);padding:10px 0;border-bottom:1px solid var(--line)}
 .newsI b{display:block;font-weight:600;font-size:14.5px;line-height:1.35}.newsI small{color:var(--muted);font-size:12px}
 .sheetCard .newsI{border-bottom-color:#2f3d6e}
 .dealSec h3{margin-top:22px}
@@ -4219,15 +4227,39 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   function spark(rows,col){var W=120,H=34,svg=el("svg",{viewBox:"0 0 "+W+" "+H,"class":"spark"});if(!rows||rows.length<3)return svg;var v=rows.map(function(r){return r[1]}),lo=Math.min.apply(null,v),hi=Math.max.apply(null,v);if(hi===lo)hi=lo+1;
     var d="";v.forEach(function(x,i){d+=(i?"L":"M")+(i*(W-4)/(v.length-1)+2).toFixed(1)+","+(H-3-(x-lo)*(H-6)/(hi-lo)).toFixed(1)});el("path",{d:d,fill:"none",stroke:col,"stroke-width":1.8,"stroke-linejoin":"round"},svg);return svg}
   var MC=[["curve","Yield curve","10-yr minus 2-yr, points"],["y10","10-year yield","%"],["hy","Credit spread","high-yield, %"],["vix","VIX","fear gauge"],["oil","Oil","$ per barrel"],["usd","US dollar","index"],["ism","Factory activity","ISM, 50 = flat"],["gold","Gold","$ per oz"],["silver","Silver",""],["btc","Bitcoin","$"],["eth","Ether","$"],["xrp","XRP","$"]];
+  /* 5.2.3 (CEO): Macro at a glance, redesigned. Icon, value, change over the trend window, filled trend line, and a
+     plain "tailwind / headwind for stocks" tag. Simple view shows the 6 key cards; Pro shows all 12. */
+  var MC_IC={curve:"\ud83d\udcc8",y10:"\ud83c\udfe6",hy:"\ud83d\udcb3",vix:"\ud83d\ude28",oil:"\ud83d\udee2\ufe0f",usd:"\ud83d\udcb5",ism:"\ud83c\udfed",gold:"\ud83e\udd47",silver:"\ud83e\udd48",btc:"\u20bf",eth:"\u039e",xrp:"\u2715"};
+  var MC_KEY={curve:1,y10:1,vix:1,oil:1,usd:1,gold:1};
+  var MC_GOOD_DOWN={y10:1,hy:1,vix:1,oil:1,usd:1},MC_GOOD_UP={ism:1};
+  function sparkFill(rows,col,id){var W=140,H=38,svg=el("svg",{viewBox:"0 0 "+W+" "+H,"class":"spark",preserveAspectRatio:"none"});if(!rows||rows.length<3)return svg;
+    var v=rows.map(function(r){return r[1]}),lo=Math.min.apply(null,v),hi=Math.max.apply(null,v);if(hi===lo)hi=lo+1;
+    var pts=v.map(function(x,i){return [(i*(W-4)/(v.length-1)+2),(H-3-(x-lo)*(H-8)/(hi-lo))]});
+    var d=pts.map(function(p,i){return (i?"L":"M")+p[0].toFixed(1)+","+p[1].toFixed(1)}).join("");
+    var gd=el("defs",{},svg),lg=el("linearGradient",{id:id,x1:"0",y1:"0",x2:"0",y2:"1"},gd);el("stop",{offset:"0","stop-color":col,"stop-opacity":".35"},lg);el("stop",{offset:"1","stop-color":col,"stop-opacity":"0"},lg);
+    el("path",{d:d+"L"+pts[pts.length-1][0].toFixed(1)+","+H+"L"+pts[0][0].toFixed(1)+","+H+"Z",fill:"url(#"+id+")",stroke:"none"},svg);
+    el("path",{d:d,fill:"none",stroke:col,"stroke-width":2,"stroke-linejoin":"round","stroke-linecap":"round"},svg);
+    var lp=pts[pts.length-1];el("circle",{cx:lp[0],cy:lp[1],r:2.8,fill:col},svg);return svg}
   function paintMacroCards(){
     var b=$("macroCards");if(!b)return;var M=latData&&latData.macro;if(!M){b.hidden=true;return}b.hidden=false;b.textContent="";
     b.appendChild(mkEl("h3",null,"Macro at a glance"));var g=mkEl("div","mcGrid");
-    MC.forEach(function(x){var v=M[x[0]];if(!v||typeof v.level!=="number")return;var dir=v.dir||"",c=dir==="up"?"#3dffb0":dir==="down"?"#ff5e7a":"#8d9ac0";
-      var card=mkEl("button","mcCard");card.type="button";var top=mkEl("div","mcTop");top.appendChild(mkEl("span",null,x[1]));top.appendChild(mkEl("i","mcDir "+(dir||"flat"),dir==="up"?"rising":dir==="down"?"falling":"steady"));card.appendChild(top);
-      var lv=v.level;card.appendChild(mkEl("b",null,(/btc|eth|oil|gold|silver/.test(x[0])?"$":"")+(lv>=1000?Math.round(lv).toLocaleString():lv>=100?lv.toFixed(1):lv.toFixed(2))+(/y10|hy/.test(x[0])?"%":"")));
-      var series=v.spark||(x[0]==="gold"&&latData.metals2&&latData.metals2.gold&&latData.metals2.gold.h)||(x[0]==="silver"&&latData.metals2&&latData.metals2.silver&&latData.metals2.silver.h);card.appendChild(spark(series,c));
-      card.appendChild(mkEl("small",null,x[2]));card.addEventListener("click",function(){var bx=mkEl("div");var p=mkEl("p","rcL",MSHORT[x[0]]||"");bx.appendChild(p);glossify(p);if(series&&series.length>4)bx.appendChild(lineChart(series,[]));var lb=mkEl("button","small","Learn: Macro 101");lb.type="button";lb.addEventListener("click",function(){closeSheet();openLesson("macro")});bx.appendChild(lb);openSheet(x[1],bx)});g.appendChild(card)});
-    b.appendChild(g);b.appendChild(mkEl("p","ccN","Trend lines fill in day by day from the daily robot. Tap a card for what it means."));
+    MC.forEach(function(x){var k=x[0],v=M[k];if(!v||typeof v.level!=="number")return;var dir=v.dir==="up"||v.dir==="down"?v.dir:"";
+      var series=v.spark||(k==="gold"&&latData.metals2&&latData.metals2.gold&&latData.metals2.gold.h)||(k==="silver"&&latData.metals2&&latData.metals2.silver&&latData.metals2.silver.h);
+      var chg=null;if(series&&series.length>3){var f0=series[0][1],l0=series[series.length-1][1];if(f0)chg=k==="curve"||k==="y10"||k==="hy"?(l0-f0):(l0/f0-1)*100}
+      var ptsK=k==="curve"||k==="y10"||k==="hy";
+      if(!dir&&chg!=null&&isFinite(chg))dir=ptsK?(chg>=0.05?"up":chg<=-0.05?"down":""):(chg>=2?"up":chg<=-2?"down":"");   /* trend over the window */
+      var good=MC_GOOD_DOWN[k]?(dir==="down"?1:dir==="up"?-1:0):MC_GOOD_UP[k]?(dir==="up"?1:dir==="down"?-1:0):0;
+      var col=good?(good>0?"#2fbf8a":"#e85a70"):dir?"#e0b25b":"#8d9ac0";   /* green = helps stocks, red = hurts, gold = moving but neutral */
+      var card=mkEl("button","mcCard"+(MC_KEY[k]?"":" proOnly"));card.type="button";card.style.setProperty("--mcC",col);card.style.setProperty("--mcT",good>0?"rgba(47,191,138,.10)":good<0?"rgba(232,90,112,.10)":dir?"rgba(224,178,91,.08)":"transparent");
+      var top=mkEl("div","mcTop");var nm=mkEl("span");nm.appendChild(mkEl("i","mcIc",MC_IC[k]||"\u2022"));nm.appendChild(document.createTextNode(x[1]));top.appendChild(nm);
+      top.appendChild(mkEl("i","mcDir "+(good>0?"up":good<0?"down":dir?"mv":"flat"),dir==="up"?"rising":dir==="down"?"falling":"steady"));card.appendChild(top);
+      var lv=v.level,val=mkEl("b",null,(/btc|eth|oil|gold|silver|xrp/.test(k)?"$":"")+(lv>=1000?Math.round(lv).toLocaleString():lv>=100?lv.toFixed(1):lv.toFixed(2))+(/y10|hy/.test(k)?"%":""));
+      if(chg!=null&&isFinite(chg)){var pts=ptsK,cc=good?(good>0?"up":"down"):(chg>=0?"up":"down");val.appendChild(mkEl("span","mcChg "+cc,(chg>=0?"\u25b2":"\u25bc")+Math.abs(chg).toFixed(pts?2:1)+(pts?" pts":"%")))}
+      card.appendChild(val);card.appendChild(sparkFill(series,col,"mcg"+k));card.appendChild(mkEl("small",null,x[2]+(series&&series.length>3?" \u00b7 last "+series.length+" days":"")));
+      if(good)card.appendChild(mkEl("span","mcTag "+(good>0?"tw":"hw"),good>0?"Tailwind for stocks":"Headwind for stocks"));
+      card.addEventListener("click",function(){var bx=mkEl("div");var p=mkEl("p","rcL",MSHORT[k]||"");bx.appendChild(p);glossify(p);if(series&&series.length>4)bx.appendChild(lineChart(series,[]));var lb=mkEl("button","small","Learn: Macro 101");lb.type="button";lb.addEventListener("click",function(){closeSheet();openLesson("macro")});bx.appendChild(lb);openSheet(x[1],bx)});
+      g.appendChild(card)});
+    b.appendChild(g);b.appendChild(mkEl("p","ccN","Tap a card for what it means. Green tag = helps stocks, red tag = hurts stocks. Pro view shows all 12."));
   }
   /* ranked glowing bars instead of the board */
   boardNode=function(){

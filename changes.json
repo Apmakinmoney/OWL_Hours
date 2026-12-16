@@ -2,6 +2,18 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.2.3",
+   "date": "2026-12-16",
+   "status": "shipped",
+   "title": "Light-mode fix for big deals + Macro at a glance redesign",
+   "what": [
+    "Mergers & acquisitions headlines are readable in light mode.",
+    "Macro at a glance: icon cards with the value, change over the trend window, a filled trend line, and a 'Tailwind / Headwind for stocks' tag. Green = helps stocks, red = hurts, gold = moving but neutral. Simple view shows the key cards; Pro shows all 12. Works in light and dark."
+   ],
+   "approved_by": "CEO",
+   "approved": "approved after completion (light-mode fix); redesign shown for CEO feedback"
+  },
+  {
    "id": "5.2.2",
    "date": "2026-12-16",
    "status": "shipped",
