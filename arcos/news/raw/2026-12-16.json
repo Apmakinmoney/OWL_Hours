@@ -4578,7 +4578,620 @@
    ],
    "cause": "earnings",
    "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "CNBC",
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "pub": "Wed, 16 Dec 2026 16:57:30 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "CNBC",
+   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+   "url": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+   "pub": "Wed, 16 Dec 2026 17:00:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "CNBC",
+   "title": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
+   "pub": "Wed, 16 Dec 2026 16:27:45 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
+   "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:13:27 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Nvidia Stocks Rise 1.68% After Beijing Says Trump Is Willing to Export More Chips",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rise-1-68-170026685.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:26 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Piper Sandler Sees Google’s Hardware Business Growing “From $8 Billion” to $100 Billion-Plus. Watch Out, Nvidia",
+   "url": "https://www.tikr.com/blog/piper-sandler-sees-googles-hardware-business-growing-from-8-billion-to-100-billion-plus-watch-out-nvidia?ref=yahoofinance&tlnk=yf-261216-gh8h7758&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:58:30 +0000",
+   "tickers": [
+    "NVDA",
+    "GOOGL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors",
+   "url": "https://www.fool.com/investing/2026/12/16/president-trump-just-delivered-fantastic-news-for-nvidia-stock-investors/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:52:01 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Michael Burry switches Nvidia bearish bets for calls as AI rebound hedge",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103691/michael-burry-switches-nvidia-bearish-bets-for-calls-as-ai-rebound-hedge-1103691.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:50:00 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Why Sandisk Stock Popped Again Today",
+   "url": "https://www.fool.com/investing/2026/12/16/why-sandisk-stock-popped-again-today/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:48:40 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Cathie Wood Sold $42 Million of Nvidia at Its Lowest P/E in 5 Years. I Think She’s Wrong",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-sold-42-million-of-nvidia?ref=yahoofinance&tlnk=yf-261216-5h8m4r3v&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:45:21 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "NVDA valuation, technicals, and the risks keeping the stock under pressure",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-valuation-technicals-risks-keeping-164430379.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:44:30 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Four States Sue Anthropic, Meta, Other AI Firms to Suspend Advanced Model Development",
+   "url": "https://finance.yahoo.com/technology/ai/articles/four-states-sue-anthropic-meta-164424357.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:44:24 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Tesla Stocks Edge Lower as EU Assisted-Driving Approval Awaits Final Publication",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-edge-lower-eu-164235056.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:42:35 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders",
+   "url": "https://www.fool.com/investing/2026/12/16/broadcom-ceo-hock-tan-just-shared-bad-news-for-nvidia-and-amd-shareholders/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:42:01 +0000",
+   "tickers": [
+    "NVDA",
+    "AVGO",
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Flox Lets Enterprises Own and Secure their Software Supply Chain With Launch of Flox Enterprise",
+   "url": "https://finance.yahoo.com/technology/ai/articles/flox-lets-enterprises-own-secure-170300764.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:03:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Slalom Closes 2026 with 10 Partner of the Year Awards and more than 60 Recognitions Worldwide",
+   "url": "https://finance.yahoo.com/technology/ai/articles/slalom-closes-2026-10-partner-170000836.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Coinbase’s $11B Tokenized Stock Bet Lands Its Biggest Test Yet: BlackRock ETFs",
+   "url": "https://beincrypto.com/coinbase-blackrock-etf-tokens-base/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:49:35 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "LG ELECTRONICS ANNOUNCES U.S. PRICING AND AVAILABILITY FOR NEW SMART HOME ACCESSORIES DESIGNED IN COLLABORATION WITH APPLE",
+   "url": "https://finance.yahoo.com/technology/articles/lg-electronics-announces-u-pricing-163600820.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:36:00 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "4 Low-Effort Ways To Start Generating Passive Income in 2027",
+   "url": "https://moneylion.com/trending/money/low-effort-ways-start-generating-passive-income-new-year?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:44 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Rare Earths Americas CEO Don Swartz Homer-A Footprint Grew 193% Since Sept.",
+   "url": "https://finance.yahoo.com/video/rare-earths-americas-ceo-don-164230366.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:42:30 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Google to let schools opt out of AI search engine tools, will pay $1B in historic FTC settlement",
+   "url": "https://nypost.com/2026/12/16/business/google-to-pay-1b-let-schools-opt-out-of-ai-mode-in-ftc-settlement/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:56:15 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "They were laid off in the AI boom. But they’re still betting on tech",
+   "url": "https://finance.yahoo.com/technology/ai/articles/were-laid-off-ai-boom-170049676.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:49 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Anthropic, Palo Alto Networks, Adobe, ServiceNow, and Databricks Lead Top Honors in Constellation Research's 2026 Enterprise Awards",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-palo-alto-networks-adobe-170000714.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:00 +0000",
+   "tickers": [
+    "ADBE",
+    "PANW"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/intel-stocks-climb-3-52-165741596.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:57:41 +0000",
+   "tickers": [
+    "SPY",
+    "INTC"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amd-stocks-climb-4-99-165427298.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:54:27 +0000",
+   "tickers": [
+    "AMD"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "SK Hynix’s Revenue Is Projected to Grow 275% by 2030, Micron’s 195%, per an Investor Post. So Why Own Micron?",
+   "url": "https://www.tikr.com/blog/sk-hynixs-revenue-is-projected-to-grow-275-by-2030-microns-195-per-an-investor-post-so-why-own-micron?ref=yahoofinance&tlnk=yf-261216-pjcxv3qq&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:52:01 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Why Micron Stock Popped Again Today",
+   "url": "https://www.fool.com/investing/2026/12/16/why-micron-stock-popped-again-today/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:35:20 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Cathie Wood Has Sold Palantir 4 Times in 3 Weeks. I Wouldn’t Follow Her Out",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-sold-9-million-of-palantir?ref=yahoofinance&tlnk=yf-261216-wprxgqh6&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:34:13 +0000",
+   "tickers": [
+    "PLTR"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
+   "url": "https://www.tikr.com/blog/the-existential-threat-to-netflix-and-disney-is-clawing-viewers-back-from-gta-vi-per-julia-alexander?ref=yahoofinance&tlnk=yf-261216-rqhvpjr7&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:32:52 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Micron Commits $90 Million to Accelerate Lake Hazel Road Extension and Orchard Street Realignment Projects in Boise",
+   "url": "https://finance.yahoo.com/real-estate/articles/micron-commits-90-million-accelerate-163000143.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:30:00 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "How OpenAI’s Delayed IPO Could Become a Risk for Oracle Stock",
+   "url": "https://finance.yahoo.com/m/ae57aab2-ebb8-3dfa-abe8-3bed6fea5fcf/how-openai%E2%80%99s-delayed-ipo.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:27:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Why Arm Holdings Stock Jumped Today",
+   "url": "https://www.fool.com/investing/2026/12/16/why-arm-holdings-stock-jumped-today/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:40:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "28% Upside for Lam Research? Bank of America Thinks So, and Here’s How",
+   "url": "https://www.tikr.com/blog/lam-research-stock-bank-of-america-220-price-target?ref=yahoofinance&tlnk=yf-261216-rpc3g2jf&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:21:22 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
+   "url": "https://www.tikr.com/blog/western-digital-soars-7-on-trump-xi-chip-talks-beijing-says-us-will-cooperate?ref=yahoofinance&tlnk=yf-261216-mj2jr4fx&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:02 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:33:10 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Why Goldman Is Betting on Unloved Steel Stock Cleveland-Cliffs",
+   "url": "https://finance.yahoo.com/m/42fd19ae-55d4-3cef-aeae-87f75a3d2fed/why-goldman-is-betting-on.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:06:00 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Strategy Sinks 7% as Bitcoin Slides Below $45,000: Jim Cramer Blames a “Double Whammy”",
+   "url": "https://www.tikr.com/blog/strategy-sinks-7-as-bitcoin-slides-below-45000-jim-cramer-blames-a-double-whammy?ref=yahoofinance&tlnk=yf-261216-r3gr4rvw&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:21:51 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Cathie Wood Just Bought Circle for the Second Time This Month. Here’s the Catch",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-bought-8-million-of-circle-internet?ref=yahoofinance&tlnk=yf-261216-72vpgfqm&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:45:53 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Don’t Go Long With Long Bonds",
+   "url": "https://finance.yahoo.com/m/060221e8-ef33-3c6a-b782-57353e5097f5/don%E2%80%99t-go-long-with-long-bonds.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:39:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Cathie Wood Goes Bargain Hunting: 3 Stocks She Just Bought",
+   "url": "https://www.fool.com/investing/2026/12/16/cathie-wood-goes-bargain-hunting-3-stocks-she-just-bought/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:44:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Chevron Stocks Edge Higher After Signing Iraq Term Sheets for Two Oilfields",
+   "url": "https://finance.yahoo.com/energy/articles/chevron-stocks-edge-higher-signing-170032227.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:32 +0000",
+   "tickers": [
+    "CVX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "UnitedHealth's comeback faces a costly new challenge",
+   "url": "https://www.thestreet.com/investing/stocks/unh-unitedhealth-morgan-stanley-sees-upside-but-medical-costs-medicare-benefits-complicate-recovery?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:44:57 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Walmart completes over 25 rapid store remodels",
+   "url": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:37:00 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "WWW or NKE: Which Is the Better Value Stock Right Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nke-better-value-stock-now-154003268.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:40:03 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Caterpillar Maintains Dividend: What Does Its Yield Look Like?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-maintains-dividend-does-yield-153800652.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:38:00 +0000",
+   "tickers": [
+    "CAT"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Micron, Nvidia, GE Vernova, Caterpillar, Jabil, and More Stocks That Explain Today’s Market",
+   "url": "https://finance.yahoo.com/m/e999557f-a5f6-3cae-af7d-848b9a30732f/micron%2C-nvidia%2C-ge-vernova%2C.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:21:00 +0000",
+   "tickers": [
+    "NVDA",
+    "MU",
+    "CAT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "How More New Planes Spell Trouble for Heico—and Aerospace Stocks",
+   "url": "https://finance.yahoo.com/m/81e1730e-b42a-3292-8ce5-68193a0f334b/how-more-new-planes-spell.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:17:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "General Dynamics Gets Slashed in Defense Stock Shake-Up. What to Buy Now.",
+   "url": "https://finance.yahoo.com/m/9713f45b-e792-3078-8cb6-8eb9876cd001/general-dynamics-gets-slashed.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:10:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Can B-2 Repair Work Support Northrop Grumman's Growth?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/b-2-repair-support-northrop-153700809.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:37:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "2027 Healthcare Outlook: 3 Medical Stocks Wall Street Really Likes",
+   "url": "https://finance.yahoo.com/healthcare/articles/2027-healthcare-outlook-3-medical-152300646.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:23:00 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "European Equities Traded in the US as American Depositary Receipts Decline Wednesday",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162708940.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:27:08 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "All You Need to Know About Bloom Energy (BE) Rating Upgrade to Buy",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/know-bloom-energy-rating-upgrade-160007021.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 16:00:07 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk’s Terafab.",
+   "url": "https://finance.yahoo.com/m/2ec47d74-593c-39ba-a0b1-9530084725cc/tsmc-commits-to-%2422.6b-texas.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:50:00 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "11:14",
+   "source": "Yahoo",
+   "title": "Samsung lifts Texas chip investment to $133 billion, plans three new fabs",
+   "url": "https://finance.yahoo.com/technology/articles/samsung-lifts-texas-chip-investment-170015296.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 17:00:15 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
   }
  ],
- "asOf": "2026-12-16T16:29:58+00:00"
+ "asOf": "2026-12-16T17:14:33+00:00"
 }
