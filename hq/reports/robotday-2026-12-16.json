@@ -1,0 +1,8 @@
+{
+ "mode": "robotday",
+ "date": "2026-12-16",
+ "channel": "arcos-trading",
+ "asOf": "2026-12-16T18:50:36+00:00",
+ "text": "🤖 ARCOS robot · 2026-12-16 · summary\nVol: ELEVATED · VIX 24.07 · 9D 23.55 · 1D 18.99 · curve upward (normal)\nGate: outside the entry windows · checks 83 · stale checks 0\nSetups seen 120 · passed every robot rule 0 · top blockers: eye rule 4 trap 70, eye rule 1 59, eye rule 2 50, eye rule 6 grind 46\nFlags today 0 (0 sent to Claude) · Claude wake-ups 0\nROBOT PAPER: value $8,957 (-10.4% since 2026-12-07) · today $-37 · 22 trades, win 31.8% · open 0\nFills are estimates; the robot can't see UW flow. Educational, not advice.\nBlockers (count): eye rule 4 trap 70; eye rule 1: one-day bounce 59; eye rule 2: not beating SPY 50; eye rule 6 grind 46; volume 0.6x 24; no 3-bar momentum 16; volume 0.5x 11; volume 0.4x 10\nPassed every robot rule: none\nPaper exits today: NVDA 12/18 122.5C (2DTE) -10% Thesis invalidated: two 5-min closes below 120.10",
+ "ai_take": null
+}
