@@ -288,6 +288,13 @@ class Scalper:
         if not sig:
             return
         kind, why, lvl = sig
+        # CEO Dec 16 2026: one side only. NEUTRAL thesis = no edge, no trade; never against the thesis; red trade = done today.
+        if self.thesis is None:
+            self.log(f"skip {sym} {kind}: NEUTRAL thesis, no edge"); return
+        if kind != self.thesis:
+            self.log(f"skip {sym} {kind}: against the thesis (one side only)"); return
+        if any(x.get("closed", "").startswith(self.today) and x.get("pnl", 0) < 0 for x in self.b["closed"]):
+            self.log(f"skip {sym} {kind}: red trade today, done for the day"); return
         if not self.allowed_kind(kind, prices, now, ivs):
             return
         S, T = bars[-1]["c"], t_years(now)
@@ -441,6 +448,7 @@ def selftest():
     """Synthetic 1-min market: runs the engine end to end with no network and no git."""
     random.seed(11)
     book = new_book(); today = "2026-12-03"; sc = Scalper(book, today, log=lambda m: None)
+    sc.thesis = "C"      # synthetic trend-up day under a BULL thesis (CEO Dec 16: one side only)
     base = {"SPY": 740.0, "QQQ": 665.0}; series = {s: [] for s in SYMS}
     t = datetime(2026, 12, 3, 8, 30, tzinfo=CT)
     for i in range(61):  # 8:30 .. 9:30

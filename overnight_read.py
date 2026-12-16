@@ -18,7 +18,7 @@ P = lambda *a: os.path.join(ROOT, *a)
 CT = timezone(timedelta(hours=-6))
 SYMS = [("ES", "ES=F", "S&P 500 futures"), ("NQ", "NQ=F", "Nasdaq 100 futures"), ("YM", "YM=F", "Dow futures"),
         ("RTY", "RTY=F", "Russell 2000 futures"), ("CL", "CL=F", "Oil (WTI)"), ("GC", "GC=F", "Gold"), ("SI", "SI=F", "Silver"),
-        ("DXY", "DX-Y.NYB", "Dollar index"), ("BTC", "BTC-USD", "Bitcoin"), ("VIX", "^VIX", "VIX (last close)")]
+        ("DXY", "DX-Y.NYB", "Dollar index"), ("BTC", "BTC-USD", "Bitcoin"), ("VIX", "^VIX", "VIX (last close)"), ("VIX9D", "^VIX9D", "VIX 9-day")]
 
 
 def quote(sym, opener=urllib.request.urlopen):
@@ -29,6 +29,38 @@ def quote(sym, opener=urllib.request.urlopen):
     if p is None:
         return None
     return {"price": round(p, 2), "prev": round(prev, 2) if prev else None, "pct": round((p / prev - 1) * 100, 2) if prev else None}
+
+
+def daily_closes(sym, opener=urllib.request.urlopen):
+    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=3mo&interval=1d"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (OwlHours overnight)"})
+    r = json.loads(opener(req, timeout=15).read())["chart"]["result"][0]
+    return [c for c in r["indicators"]["quote"][0]["close"] if c is not None]
+
+
+def thesis(q, opener=urllib.request.urlopen):
+    """ARCOS's daily thesis (CEO Dec 16 2026: one side only; NEUTRAL = no edge = no trades). Same score as the robot:
+    SPY vs 20-day avg, SPY 5-day move, VIX move, VIX9D over VIX, S&P futures overnight. >= +2 BULL, <= -2 BEAR."""
+    score, why = 0, []
+    try:
+        sp = daily_closes("SPY", opener)
+        if len(sp) >= 20:
+            up = sp[-1] > sum(sp[-20:]) / 20; score += 1 if up else -1; why.append(f"SPY {'above' if up else 'below'} 20-day avg")
+        if len(sp) >= 6:
+            r5 = sp[-1] / sp[-6] - 1; score += 1 if r5 > 0 else -1; why.append(f"5-day {r5 * 100:+.1f}%")
+    except Exception as e:
+        print(f"warning: SPY daily: {e}", file=sys.stderr)
+    v = (q.get("VIX") or {}).get("pct")
+    if v is not None and abs(v) >= 3:
+        score += -1 if v > 0 else 1; why.append(f"VIX {v:+.0f}%")
+    v9, vx = (q.get("VIX9D") or {}).get("price"), (q.get("VIX") or {}).get("price")
+    if v9 and vx and v9 > vx * 1.05:
+        score -= 1; why.append("VIX9D over VIX (near-term stress)")
+    es = (q.get("ES") or {}).get("pct")
+    if es is not None and abs(es) >= 0.5:
+        score += 1 if es > 0 else -1; why.append(f"S&P futures overnight {es:+.1f}%")
+    stance = "BULL" if score >= 2 else "BEAR" if score <= -2 else "NEUTRAL"
+    return {"stance": stance, "score": score, "why": ", ".join(why)}
 
 
 def headlines(today):
@@ -67,6 +99,7 @@ def build(opener=urllib.request.urlopen, now=None):
                                    "gap up" if es >= 0.4 else "gap down" if es <= -0.4 else "flat open")
     tick, top = headlines(today)
     sunday = now.weekday() == 6
+    th = thesis(q, opener)
     lines = [f"🌙 Overnight read · {'Sunday night' if sunday else now.strftime('%a %b %-d')} {now:%-I:%M %p} CT"]
     if es is not None:
         lines.append(f"S&P futures {es:+.2f}% → {gap}" + (" · expect a wild first 15 min; ARCOS buys only retests that hold" if abs(es) >= 1 else ""))
@@ -76,19 +109,24 @@ def build(opener=urllib.request.urlopen, now=None):
             lines.append(f"{r['name']}: {r['price']:,} ({r['pct']:+.2f}%)")
     if q.get("VIX"):
         lines.append(f"VIX last close {q['VIX']['price']} (it doesn't update overnight)")
+    lines.append(f"ARCOS thesis: {th['stance']} (score {th['score']:+d}: {th['why'] or 'no data'})"
+                 + (" → no edge, no trades until it's clear" if th["stance"] == "NEUTRAL" else f" → {'puts' if th['stance'] == 'BEAR' else 'calls'} only"))
     if tick:
         lines.append("In the headlines: " + ", ".join(f"{t} ({n})" for t, n in tick))
     for h in top[:3]:
         lines.append(f"· {h}")
     lines.append("Read-only market data; ARCOS never trades futures. Educational, not advice.")
     data = {"asOf": datetime.now(timezone.utc).isoformat(timespec="seconds"), "date": today, "es_pct": es, "gap": gap,
-            "quotes": q, "tickers": tick, "headlines": top}
+            "quotes": q, "tickers": tick, "headlines": top, "thesis": th}
     return data, "\n".join(lines)
 
 
 def main():
     data, text = build()
     json.dump(data, open(P("arcos", "overnight.json"), "w"), indent=1)
+    if datetime.now(CT).weekday() < 5:     # the trading-day thesis both robots read (arcos/thesis.json)
+        json.dump(dict(data["thesis"], date=data["date"], src="overnight read", asOf=data["asOf"]),
+                  open(P("arcos", "thesis.json"), "w"), indent=1)
     os.makedirs(P("hq", "reports"), exist_ok=True); os.makedirs(P("hq", "outbox"), exist_ok=True)
     json.dump({"mode": "overnight", "date": data["date"], "channel": "arcos-trading", "asOf": data["asOf"], "text": text,
                "ai_take": None}, open(P("hq", "reports", f"overnight-{data['date']}.json"), "w"), indent=1)
@@ -101,7 +139,7 @@ def main():
     print(text)
     if os.environ.get("GITHUB_ACTIONS"):
         import owlgit
-        owlgit.push("Overnight read", "arcos/overnight.json", "hq")
+        owlgit.push("Overnight read", "arcos/overnight.json", "arcos/thesis.json", "hq")
 
 
 def selftest():

@@ -62,7 +62,8 @@ MAX_PCT, MAX_OPEN, MAX_ENTRIES = 25.0, 2, 2
 # CEO Dec 10 2026 "data mode": no trades = no data. The paper book also takes the best near-miss setups (fewest failed
 # tests), at least DATA_MIN a day, small size, each tagged with the tests it failed, so we learn which tests matter.
 # Data trades are paper only: they never flag a real trade.
-DATA_MIN, DATA_MAX_OPEN, DATA_PCT, DATA_MAX_FAILS = 10, 4, 5.0, 4
+# CEO Dec 16 2026: "if we aren't seeing any real edge, we don't place any trades" - the 10-a-day data mode is OFF.
+DATA_MIN, DATA_MAX_OPEN, DATA_PCT, DATA_MAX_FAILS = 0, 4, 5.0, 4
 LEVEL_PCT = {"etf": 0.5, "stock": 1.5}
 CLARITY_MIN = 0.15
 MAX_FIRES = 6          # Claude wake-ups per day (usage guard)
@@ -266,7 +267,8 @@ def context(today):
     # The CEO's views (ceo_watch.json) are an input to that brief, not a trading rule. No thesis for today = neutral.
     tj = load(P("arcos", "thesis.json"), {})
     thesis = None
-    if tj.get("date") == today:
+    thesis_file = tj.get("date") == today
+    if thesis_file:
         stance = str(tj.get("stance", "")).upper()
         thesis = "bear" if "BEAR" in stance else "bull" if "BULL" in stance else None
     rot = load(P("rotation.json"), {})
@@ -286,7 +288,7 @@ def context(today):
         "event_morning": any(e.get("kind") in ("jobs", "cpi") for e in ev),
         "releases": [r for r in releases if r],
         "earnings": earnings,
-        "thesis": thesis,
+        "thesis": thesis, "thesis_file": thesis_file, "thesis_why": tj.get("why") if thesis_file else None,
         "clarity": clarity,
         "lean": lean,
         "core": [s for s in uni.get("core", []) if s not in NEVER and s not in (uni.get("avoid") or {})],
@@ -582,8 +584,10 @@ class Robot:
         5-day move). A thesis written by the morning brief (arcos/thesis.json) wins."""
         if self.ctx.get("thesis_src"):
             return
-        if self.ctx.get("thesis"):
-            self.ctx["thesis_src"] = "morning brief"; return
+        if self.ctx.get("thesis_file"):     # written this morning by the overnight read (or the brief): use it, NEUTRAL included
+            self.ctx["thesis_src"] = "overnight read"
+            self.say(f"ARCOS thesis today: {(self.ctx['thesis'] or 'neutral').upper()} ({self.ctx.get('thesis_why') or 'overnight read'})")
+            return
         on = load(P("arcos", "overnight.json"), {})
         sp = self.daily.get("SPY") or []
         if self.prior("SPY") and not sp:
@@ -644,10 +648,11 @@ class Robot:
         extra_needed = 0
         if reg in ("ELEVATED", "EVENT"):
             extra_needed = 1
-        if ctx["thesis"] == "bear" and side == "C" and sym not in CYBER:
-            extra_needed = max(extra_needed, 1)
-        if ctx["thesis"] == "bull" and side == "P":
-            extra_needed = max(extra_needed, 1)
+        # CEO Dec 16 2026: one side only. No edge (NEUTRAL thesis) = no trade; never against the thesis (no hedges, no condors).
+        if not ctx["thesis"]:
+            why_not.append("NEUTRAL thesis: no edge, no trade")
+        elif (ctx["thesis"] == "bear") != (side == "P"):
+            why_not.append(f"against the {ctx['thesis'].upper()} thesis: one side only")
         if 7 in failed:
             extra_needed = max(extra_needed, 1)
         if "retest" in setup.lower():
@@ -751,13 +756,12 @@ class Robot:
             return self.skip(cand, "book day stop")
         if self.regime() == "STRESS" and day["entries"] >= 1:
             return self.skip(cand, "STRESS: 1 trade a day")
-        if strict_open:
-            first = strict_open[0]
-            losing = first.get("pct", 0) < 0
-            if losing and first["kind"] == cand["side"]:
-                return self.skip(cand, "second-position rule: first trade red, only a hedge allowed")
-            if not losing and first["kind"] != cand["side"]:
-                return self.skip(cand, "second-position rule: first trade green, same direction only")
+        red_today = any(x.get("closed", "").startswith(self.today) and x.get("mode", "strict") == "strict" and x.get("pnl", 0) < 0
+                        for x in b["closed"])
+        if red_today or any(p.get("pct", 0) < 0 for p in strict_open):      # CEO Dec 16 2026: red first trade = done for the day
+            return self.skip(cand, "first trade red: done for the day")
+        if strict_open and strict_open[0]["kind"] != cand["side"]:
+            return self.skip(cand, "second position: same direction only")
         if self.ctx["event_morning"] and hm(now) < "09:30" and day["entries"] >= 1:
             return self.skip(cand, "jobs/CPI morning: 1 entry before 9:30")
         budget = min(b["value"] * MAX_PCT / 100, b["cash"])
@@ -1184,7 +1188,7 @@ def selftest():
             return {"readings": {"VIX": {"price": 17.0}, "VIX9D": {"price": 15.5}, "VIX1D": {"price": 13.0}, "VIX3M": {"price": 19.0}},
                     "curve": "upward (normal)", "regime": {"name": "NORMAL"}}
     rb = Robot(Fake(), now_fn=lambda: clock["t"], git=False, fire=False)
-    rb.ctx.update({"clarity": 0.5, "thesis": None, "core": [], "fed": False, "event_morning": False, "releases": [],
+    rb.ctx.update({"clarity": 0.5, "thesis": "bull", "thesis_file": True, "core": [], "fed": False, "event_morning": False, "releases": [],
                    "real_cash": 500})
     while hm(clock["t"]) <= "12:50":
         rb.check()
