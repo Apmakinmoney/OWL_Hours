@@ -3,72 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8621.0,
- "value": 8979.0,
+ "cash": 8957.0,
+ "value": 8957.0,
  "high": 10094.0,
- "asOf": "2026-12-16T17:50:39+00:00",
- "open": [
-  {
-   "id": "D022",
-   "mode": "data",
-   "failed": [
-    "eye rule 6 grind (Sal objection)",
-    "eye rule 1: one-day bounce",
-    "ELEVATED: no midday entries"
-   ],
-   "opened": "2026-12-16 11:50 CT",
-   "opened_t": "11:50",
-   "opened_slot": "11:50",
-   "security": "NVDA 12/18 122.5C (2DTE)",
-   "underlying": "NVDA",
-   "kind": "C",
-   "side": "call",
-   "setup": "VWAP reclaim retest",
-   "strike": 122.5,
-   "expiration": "2026-12-18",
-   "iv": 0.973,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 3.73,
-   "cost": 373.0,
-   "peak": 3.73,
-   "floor": null,
-   "tp": 5.59,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (reclaimed, retested)",
-    "price": 120.1,
-    "distancePct": 0.17
-   },
-   "eyes": {
-    "passed": [
-     2,
-     4,
-     5
-    ],
-    "failed": [
-     1,
-     6,
-     7
-    ]
-   },
-   "vol": {
-    "regime": "ELEVATED",
-    "vix": 24.32,
-    "vix9d": 23.8,
-    "vix1d": 18.1,
-    "curve": "upward (normal)"
-   },
-   "flow": "unconfirmed (robot)",
-   "thesis": {
-    "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 120.10 (0.17% away), above VWAP 120.10, volume 1.2x",
-    "invalidation": "NVDA closes two 5-min bars in a row below 120.10",
-    "ceo_thesis": "against"
-   },
-   "est": true
-  }
- ],
+ "asOf": "2026-12-16T18:05:36+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -854,6 +793,45 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "D022",
+   "security": "NVDA 12/18 122.5C (2DTE)",
+   "underlying": "NVDA",
+   "side": "call",
+   "setup": "VWAP reclaim retest",
+   "qty": 1,
+   "entry": 3.73,
+   "exit": 3.36,
+   "exit_reason": "Thesis invalidated: two 5-min closes below 120.10",
+   "opened": "2026-12-16 11:50 CT",
+   "closed": "2026-12-16 12:05 CT",
+   "pnl": -37.0,
+   "pnl_pct": -9.9,
+   "vol": {
+    "regime": "ELEVATED",
+    "vix": 24.32,
+    "vix9d": 23.8,
+    "vix1d": 18.1,
+    "curve": "upward (normal)"
+   },
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 120.1,
+    "distancePct": 0.17
+   },
+   "est": true,
+   "mode": "data",
+   "failed": [
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -931,30 +909,30 @@
   },
   "2026-12-16": {
    "entries": 0,
-   "trades": 0,
+   "trades": 1,
    "wins": 0,
-   "pnl": 0.0,
+   "pnl": -37.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 63,
+   "checks": 68,
    "stale": 0,
    "data_entries": 1
   }
  },
  "stats": {
-  "trades": 21,
+  "trades": 22,
   "wins": 7,
-  "losses": 14,
-  "win_rate": 33.3,
-  "pnl": -1006.0,
-  "pnl_pct": -10.06,
+  "losses": 15,
+  "win_rate": 31.8,
+  "pnl": -1043.0,
+  "pnl_pct": -10.43,
   "avg_win_pct": 34.1,
-  "avg_loss_pct": -23.0,
+  "avg_loss_pct": -22.1,
   "by_mode": {
    "data": {
-    "trades": 15,
+    "trades": 16,
     "wins": 4,
-    "pnl": -411.0
+    "pnl": -448.0
    },
    "strict": {
     "trades": 6,
@@ -1004,14 +982,14 @@
     "pnl": 126.0
    },
    "eye rule 6 grind": {
-    "trades": 3,
+    "trades": 4,
     "wins": 2,
-    "pnl": -128.0
+    "pnl": -165.0
    },
    "ELEVATED": {
-    "trades": 5,
+    "trades": 6,
     "wins": 2,
-    "pnl": -236.0
+    "pnl": -273.0
    },
    "volume 1.0x": {
     "trades": 1,
@@ -1019,9 +997,9 @@
     "pnl": -44.0
    },
    "eye rule 1": {
-    "trades": 4,
+    "trades": 5,
     "wins": 1,
-    "pnl": 7.0
+    "pnl": -30.0
    }
   }
  },
