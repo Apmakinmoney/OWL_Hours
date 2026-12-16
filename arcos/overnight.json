@@ -1,101 +1,101 @@
 {
- "asOf": "2026-12-15T14:35:54+00:00",
- "date": "2026-12-15",
- "es_pct": 0.65,
- "gap": "gap up",
+ "asOf": "2026-12-16T13:39:07+00:00",
+ "date": "2026-12-16",
+ "es_pct": -0.94,
+ "gap": "gap down",
  "quotes": {
   "ES": {
-   "price": 7098.5,
-   "prev": 7053.0,
-   "pct": 0.65,
+   "price": 7002.5,
+   "prev": 7068.75,
+   "pct": -0.94,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 26492.25,
-   "prev": 26015.0,
-   "pct": 1.83,
+   "price": 26384.0,
+   "prev": 26322.5,
+   "pct": 0.23,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 49117.0,
-   "prev": 49184.0,
-   "pct": -0.14,
+   "price": 48124.0,
+   "prev": 49032.0,
+   "pct": -1.85,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2654.2,
-   "prev": 2655.1,
-   "pct": -0.03,
+   "price": 2617.1,
+   "prev": 2646.4,
+   "pct": -1.11,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 76.66,
-   "prev": 81.91,
-   "pct": -6.41,
+   "price": 77.99,
+   "prev": 77.2,
+   "pct": 1.02,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3702.9,
-   "prev": 3745.8,
-   "pct": -1.15,
+   "price": 3661.8,
+   "prev": 3743.7,
+   "pct": -2.19,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.7,
-   "prev": 43.9,
-   "pct": -2.73,
+   "price": 42.19,
+   "prev": 43.29,
+   "pct": -2.56,
    "name": "Silver"
   },
   "DXY": {
-   "price": 105.99,
-   "prev": 105.67,
-   "pct": 0.3,
+   "price": 106.3,
+   "prev": 105.51,
+   "pct": 0.74,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 44880.13,
-   "prev": 46930.44,
-   "pct": -4.37,
+   "price": 43800.0,
+   "prev": 47602.06,
+   "pct": -7.99,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 23.41,
-   "prev": 20.73,
-   "pct": 12.93,
+   "price": 24.37,
+   "prev": 26.23,
+   "pct": -7.09,
    "name": "VIX (last close)"
   }
  },
  "tickers": [
   [
    "NVDA",
-   71
-  ],
-  [
-   "SPCX",
-   48
+   117
   ],
   [
    "ORCL",
-   44
+   77
   ],
   [
    "SPY",
-   41
+   61
+  ],
+  [
+   "SPCX",
+   57
   ],
   [
    "TSLA",
-   39
+   47
   ],
   [
-   "BA",
-   33
+   "MU",
+   46
   ]
  ],
  "headlines": [
-  "Opinion: Musk \u201cDoes Not Earn His Cost of Capital,\u201d per George Noble. Tesla\u2019s Returns Will Decide Who\u2019s Right",
-  "Starlink\u2019s Net Adds Slowed to About 280,000 in November From Over 420,000. That\u2019s a Problem for SpaceX",
-  "How Much Could $5,000 Invested in SpaceX Today Be Worth in 5 Years?",
-  "Musk\u2019s SpaceX launches threaten global flight chaos",
-  "Should You Buy Tesla Stock After the Failed Merger With SpaceX?"
+  "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
+  "Boeing wins tentative 777-8 order from Uzbekistan\u2019s My Freighter",
+  "Wells Fargo slashes Coinbase, Robinhood price targets",
+  "Adobe Stock (ADBE) Looks Like a Value Buy After Its Latest Earnings",
+  "Why Did Micron Stock Pop Today?"
  ]
 }

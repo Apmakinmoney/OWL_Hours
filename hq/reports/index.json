@@ -1,6 +1,12 @@
 {
  "reports": [
   {
+   "file": "overnight-2026-12-16.json",
+   "mode": "overnight",
+   "date": "2026-12-16",
+   "name": "Overnight read"
+  },
+  {
    "file": "architect-2026-12-16.json",
    "mode": "architect",
    "date": "2026-12-16",
