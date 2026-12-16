@@ -29,7 +29,7 @@ Usage: python arcos_robot.py              (waits for 8:30 CT, runs to 12:55 CT)
        python arcos_robot.py --test-fire  (sends a harmless TEST wake-up to the Claude executor and prints the result)
        python arcos_robot.py --selftest   (synthetic market, no network, no git)
 """
-import json, math, os, subprocess, sys, time, urllib.parse, urllib.request
+import json, re, math, os, subprocess, sys, time, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone, date
 from zoneinfo import ZoneInfo
 
@@ -49,6 +49,15 @@ MANAGE_END, ZERO_DTE_OUT, NOON = "12:50", "12:50", "12:00"
 # CEO Dec 14 2026: no day trade holds overnight or over a weekend. Every robot position is closed from 12:45 CT
 # (a 3-minute check always lands between 12:45 and 12:50); real positions get an end-of-day manage flag.
 DAY_OUT = "12:45"
+# CEO Dec 16 2026: a trade still red 45 minutes after entry is cut (real trades hold only if NEW flow agrees: executor).
+TIME_STOP_MIN = 45
+MOVERS_MAX = 24        # CEO Dec 16 2026: universe = SPY/QQQ + the day's S&P 500 movers (Quinn Live sweep), never HOOD/DIS
+
+
+def mins_between(a, b):
+    """Minutes from HH:MM a to HH:MM b."""
+    h1, m1 = map(int, a[:5].split(":")); h2, m2 = map(int, b[:5].split(":"))
+    return (h2 * 60 + m2) - (h1 * 60 + m1)
 CHECK_MIN = 3
 
 # ---- rules v1.7
@@ -470,6 +479,8 @@ class Robot:
             if broke:
                 return self.close(pos, pos["qty_open"], bid_px(sym, m) - EXIT_GIVE,
                                   f"Thesis invalidated: two 5-min closes {'below' if pos['kind'] == 'C' else 'above'} {lvl:.2f}", now)
+        if mins_between(pos["opened_t"], hm(now)) >= TIME_STOP_MIN and m < e:
+            return self.close(pos, pos["qty_open"], bid_px(sym, m) - EXIT_GIVE, f"Time stop {TIME_STOP_MIN} min (still red)", now)
         exp = pos["expiration"]
         if exp == self.today and hm(now) >= NOON and m > e and not pos.get("noon_checked"):
             pos["noon_checked"] = True
@@ -649,10 +660,13 @@ class Robot:
         if reg in ("ELEVATED", "EVENT"):
             extra_needed = 1
         # CEO Dec 16 2026: one side only. No edge (NEUTRAL thesis) = no trade; never against the thesis (no hedges, no condors).
-        if not ctx["thesis"]:
-            why_not.append("NEUTRAL thesis: no edge, no trade")
-        elif (ctx["thesis"] == "bear") != (side == "P"):
-            why_not.append(f"against the {ctx['thesis'].upper()} thesis: one side only")
+        # CEO Dec 16 2026: the thesis governs the INDEX (SPY/QQQ). Single stocks trade on their own setup + flow + GEX
+        # (the executor confirms the stock's own flow before any real order); the thesis only supports them.
+        if sym in ETFS:
+            if not ctx["thesis"]:
+                why_not.append("NEUTRAL thesis: no index trade")
+            elif (ctx["thesis"] == "bear") != (side == "P"):
+                why_not.append(f"against the {ctx['thesis'].upper()} thesis: index one side only")
         if 7 in failed:
             extra_needed = max(extra_needed, 1)
         if "retest" in setup.lower():
@@ -912,6 +926,9 @@ class Robot:
                 reason, tag = f"est peak {p['est_peak_pct']:.0f}%: floor now +15%", "floor35"
             elif exp == now.date() and hm(now) >= NOON and pct > 0 and "noon" not in asks:
                 reason, tag = "green 0DTE at 12:00: sell (Noon 0DTE)", "noon"
+            elif pct < 0 and "time45" not in asks and re.search(r"(\d{1,2}:\d{2})", p.get("opened", "")) and \
+                    mins_between(re.search(r"(\d{1,2}:\d{2})", p["opened"]).group(1).zfill(5), hm(now)) >= TIME_STOP_MIN:
+                reason, tag = f"{TIME_STOP_MIN} min and still red: cut unless NEW flow into {p['underlying']} agrees (CEO rule)", "time45"
             elif hm(now) >= DAY_OUT and "eod" not in asks:
                 reason, tag = "end of day 12:45: close it (CEO rule: no day trade holds overnight)", "eod"
             lvl = (p.get("level") or {}).get("price")
@@ -934,12 +951,38 @@ class Robot:
         if changed:
             save(REAL_OPEN, ro)
 
+    def movers(self, now):
+        """CEO Dec 16 2026: the day's S&P 500 movers from the Quinn Live sweep (biggest up/down, fastest 15-min, beating
+        their sector), refreshed every ~30 min. Never HOOD, never the avoid list. Falls back to the core list."""
+        if getattr(self, "_mv", None) and (now - self._mv_at).total_seconds() < 1800:
+            return self._mv
+        names = []
+        try:
+            subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", "live"], cwd=ROOT, check=True, timeout=60)
+            sw = json.loads(subprocess.run(["git", "show", "FETCH_HEAD:live/quotes_live.json"], cwd=ROOT, check=True,
+                                           capture_output=True, text=True, timeout=30).stdout).get("sp500") or {}
+            for k in ("fast15", "up", "down", "beatSector"):
+                for r in sw.get(k) or []:
+                    sym = r.get("sym") if isinstance(r, dict) else r
+                    if sym and sym not in names:
+                        names.append(sym)
+        except Exception as e:
+            self.log(f"movers: {e}")
+        avoid = set(NEVER) | set((load(P("arcos", "universe.json"), {}).get("avoid") or {}))
+        names = [s for s in names if s not in avoid][:MOVERS_MAX]
+        if not names:
+            names = list(self.ctx["core"])
+        self._mv, self._mv_at = names, now
+        if getattr(self, "_mv_said", None) != names[:6]:
+            self._mv_said = names[:6]; self.say(f"Movers list ({len(names)}): {', '.join(names[:12])}{'…' if len(names) > 12 else ''}")
+        return names
+
     # ---------------- one check
     def check(self):
         now = self.now()
         self.day["checks"] += 1
         self.refresh_vol(now)
-        syms = list(ETFS) + [s for s in self.ctx["core"] if s not in ETFS]
+        syms = list(ETFS) + [s for s in self.movers(now) if s not in ETFS]
         held = {p["underlying"] for p in self.book["open"]}
         real = {p["underlying"] for p in load(REAL_OPEN, {"positions": []}).get("positions", []) if p.get("status", "open") == "open"}
         bars1_by, bars5_by, prices, pct = {}, {}, {}, {}
