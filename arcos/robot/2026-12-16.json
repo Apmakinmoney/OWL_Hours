@@ -1450,6 +1450,253 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "09:50",
+   "sym": "GOOGL",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 260.3,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 260.37
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "PLTR",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 180.1,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 180.26
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "UNH",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 335.92,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 335.93
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "volume 0.4x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:56",
+   "sym": "ORCL",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 110.62,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 110.29
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:56",
+   "sym": "ASML",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 1322.99,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 1323.34
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:59",
+   "sym": "AMD",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 437.37,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 439.53
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:59",
+   "sym": "WMT",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 120.34,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 119.81
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "09:59",
+   "sym": "NKE",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 33.92,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 33.87
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.4x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "earnings 2026-12-17 before expiry"
+   ]
+  },
+  {
+   "t": "10:05",
+   "sym": "PANW",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 446.91,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 451.89
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:11",
+   "sym": "NVDA",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 118.81,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 119.11
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:11",
+   "sym": "CRWD",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 228.54,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 232.1
+   },
+   "pass": false,
+   "why_not": [
+    "level 1.56% away (> 1.5%)"
+   ]
+  },
+  {
+   "t": "10:11",
+   "sym": "JPM",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 289.42,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 289.59
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:11",
+   "sym": "CVX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 191.44,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 191.32
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:11",
+   "sym": "NBIS",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 85.54,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 86.05
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:14",
+   "sym": "NFLX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 59.01,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 58.88
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "eye rule 4 trap (Sal objection)"
+   ]
   }
  ],
  "messages": [
@@ -1458,29 +1705,29 @@
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 16.07,
+   "price": 16.62,
    "prev": 24.06,
-   "pct": -33.21
+   "pct": -30.92
   },
   "VIX9D": {
-   "price": 24.51,
+   "price": 24.67,
    "prev": 26.04,
-   "pct": -5.88
+   "pct": -5.26
   },
   "VIX": {
-   "price": 24.7,
+   "price": 24.88,
    "prev": 25.4,
-   "pct": -2.76
+   "pct": -2.05
   },
   "VIX3M": {
-   "price": 25.45,
+   "price": 25.49,
    "prev": 25.83,
-   "pct": -1.47
+   "pct": -1.32
   },
   "VIX6M": {
-   "price": 25.87,
+   "price": 25.93,
    "prev": 26.1,
-   "pct": -0.88
+   "pct": -0.65
   }
  },
  "day": {
@@ -1490,7 +1737,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 21,
+  "checks": 31,
   "stale": 0
  }
 }
