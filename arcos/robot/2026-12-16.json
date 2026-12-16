@@ -1938,37 +1938,109 @@
     "eye rule 6 grind (Sal objection)",
     "ELEVATED: no midday entries"
    ]
+  },
+  {
+   "t": "11:26",
+   "sym": "TSLA",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 362.11,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 362.14
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:26",
+   "sym": "HD",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 329.96,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 330.05
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "no 3-bar momentum",
+    "volume 0.4x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:47",
+   "sym": "UNH",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 343.46,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 342.5
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
+  },
+  {
+   "t": "11:50",
+   "sym": "NVDA",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 120.3,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 120.1
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce",
+    "ELEVATED: no midday entries"
+   ]
   }
  ],
  "messages": [
-  "ARCOS thesis today: BEAR (score -2: SPY below 20-day avg, 5-day -4.9%, VIX -4%, S&P futures overnight -0.9%)"
+  "ARCOS thesis today: BEAR (score -2: SPY below 20-day avg, 5-day -4.9%, VIX -4%, S&P futures overnight -0.9%)",
+  "ROBOT DATA trade: BOUGHT 1 NVDA 12/18 122.5C (2DTE) @ 3.73 (est) · VWAP reclaim retest · failed: eye rule 6 grind (Sal objection); eye rule 1: one-day bounce; ELEVATED: no midday entries"
  ],
  "regime": "ELEVATED",
  "vol": {
   "VIX1D": {
-   "price": 17.58,
+   "price": 18.1,
    "prev": 23.03,
-   "pct": -23.66
+   "pct": -21.41
   },
   "VIX9D": {
-   "price": 23.73,
+   "price": 23.8,
    "prev": 25.27,
-   "pct": -6.09
+   "pct": -5.82
   },
   "VIX": {
-   "price": 24.28,
+   "price": 24.32,
    "prev": 24.61,
-   "pct": -1.34
+   "pct": -1.18
   },
   "VIX3M": {
-   "price": 25.0,
+   "price": 25.02,
    "prev": 25.06,
-   "pct": -0.24
+   "pct": -0.16
   },
   "VIX6M": {
-   "price": 25.53,
+   "price": 25.58,
    "prev": 25.54,
-   "pct": -0.04
+   "pct": 0.16
   }
  },
  "day": {
@@ -1978,7 +2050,8 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 53,
-  "stale": 0
+  "checks": 63,
+  "stale": 0,
+  "data_entries": 1
  }
 }
