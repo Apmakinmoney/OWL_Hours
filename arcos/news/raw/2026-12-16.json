@@ -3332,7 +3332,748 @@
    "tickers": [],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "CNBC",
+   "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+   "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+   "pub": "Wed, 16 Dec 2026 15:28:03 GMT",
+   "tickers": [],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "CNBC",
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+   "pub": "Wed, 16 Dec 2026 15:27:07 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "CNBC",
+   "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+   "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+   "pub": "Wed, 16 Dec 2026 15:20:25 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "CNBC",
+   "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+   "url": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+   "pub": "Wed, 16 Dec 2026 15:28:00 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "CNBC",
+   "title": "Property Play: Major technology partnership announced to make buildings healthier",
+   "url": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
+   "pub": "Wed, 16 Dec 2026 15:14:09 GMT",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Could the next stage of the AI boom see new leadership step up to the plate?",
+   "url": "https://finance.yahoo.com/video/could-the-next-stage-of-the-ai-boom-see-new-leadership-step-up-to-the-plate-152529523.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:25:29 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Apple's lead over No. 2 Alphabet hits a record $1.7 trillion as AI giants stumble",
+   "url": "https://finance.yahoo.com/markets/article/apples-lead-over-no-2-alphabet-hits-a-record-17-trillion-as-ai-giants-stumble-151358995.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:13:58 +0000",
+   "tickers": [
+    "AAPL",
+    "GOOGL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Nvidia has shed 51% of its market cap in just 49 trading sessions. What now?",
+   "url": "https://finance.yahoo.com/video/nvidia-has-shed-51-of-its-market-cap-in-just-49-trading-sessions-what-now-150708879.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:07:08 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Off-peak power: British firm trains giant AI model on off peak GPU capacity",
+   "url": "https://finance.yahoo.com/technology/ai/articles/off-peak-power-british-firm-151500118.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:15:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.",
+   "url": "https://www.ibtimes.com/micron-apple-memory-deal-us-production-3810950?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:14:43 +0000",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Marvell Rises 5% as Chip Stocks Rally on Report of Trump’s Willingness to Export More Chips to China",
+   "url": "https://www.tikr.com/blog/marvell-rises-5-as-chip-stocks-rally-on-report-of-trumps-willingness-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261216-r8q7rp26&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:13:32 +0000",
+   "tickers": [
+    "SPY",
+    "MRVL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Meta Platforms (META) Launches Teen Safety Tools Tied To $18 Billion Settlement",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-launches-teen-151233997.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:12:33 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "3 AI Optical Connectivity Stocks Investors Are Watching After Amazon’s Laser Chip Deal",
+   "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-optical-connectivity-stocks-151152052.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:11:52 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Elon Musk says Charlie Munger listed ‘all the ways Tesla would fail,’ and he agreed with one grim warning",
+   "url": "https://www.thestreet.com/investing/elon-musk-says-charlie-munger-listed-all-the-ways-tesla-would-fail-and-he-agreed-with-one-grim-warning?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:07:00 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Semantic Knowledge Graphing: Capture the $4.1 Billion Global Market by 2032 - Track AWS, Google, Microsoft, Neo4j, and IBM",
+   "url": "https://finance.yahoo.com/technology/ai/articles/semantic-knowledge-graphing-capture-4-150600236.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:06:00 +0000",
+   "tickers": [
+    "MSFT",
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Applied Optoelectronics Is the Real Loser in Amazon’s Multibillion-Dollar Laser Deal With STMicro",
+   "url": "https://www.tikr.com/blog/applied-optoelectronics-is-the-real-loser-in-amazons-multibillion-dollar-laser-deal-with-stmicro?ref=yahoofinance&tlnk=yf-261216-h535w79j&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:02:45 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Broadcom (AVGO): Position Trimmed for Sizing as Core AI Thesis Remains Intact",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-position-trimmed-sizing-150225060.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:02:25 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Speech-to-Speech (S2S) Translation - Global Strategic Business Report 2026: Secure Share of the $874.9M Market by 2032 Against Google, Microsoft, NVIDIA, iFLYTEK and KUDO",
+   "url": "https://finance.yahoo.com/technology/ai/articles/speech-speech-s2s-translation-global-150200589.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:02:00 +0000",
+   "tickers": [
+    "MSFT",
+    "NVDA",
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "TSMC to build $22.6 billion chip-making campus in Texas",
+   "url": "https://finance.yahoo.com/video/tsmc-to-build-226-billion-chip-making-campus-in-texas-150715381.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:07:15 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Seagate Technology (STX): Initiating Position on Thesis as Lowest-Cost Solution for AI Data",
+   "url": "https://finance.yahoo.com/technology/articles/seagate-technology-stx-initiating-position-150545861.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:05:45 +0000",
+   "tickers": [],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Checking the pulse of semiconductor ETF performances",
+   "url": "https://finance.yahoo.com/video/checking-the-pulse-of-semiconductor-etf-performances-150143999.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:01:43 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Opinion: Stephanie Link’s Chip Stocks Have “Already Seen the Correction.” Micron Holders Can Exhale",
+   "url": "https://www.tikr.com/blog/opinion-stephanie-links-chip-stocks-have-already-seen-the-correction-micron-holders-can-exhale?ref=yahoofinance&tlnk=yf-261216-798r2xgg&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:07:34 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Micon, Apple, Enter $8.5B Memory Product Partnership",
+   "url": "https://finance.yahoo.com/video/micon-apple-enter-8-5b-151344147.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:13:44 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
+   "url": "https://finance.yahoo.com/video/nvidia-sheds-51-of-market-cap-anthropics-massive-cash-burn-estimates-150752147.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:07:52 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Washington Harbour Partners Acquires Foxtrot to Scale Mission-Critical AI",
+   "url": "https://finance.yahoo.com/technology/ai/articles/washington-harbour-partners-acquires-foxtrot-153000189.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:30:00 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:19:35 +0000",
+   "tickers": [
+    "CRM",
+    "ADBE"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Financial Automation - Capitalize on 15.1% CAGR and a $19.5 Billion Global Market Opportunity by 2032; Track Oracle, IBM, Fiserv, Coupa and Automation Anywhere",
+   "url": "https://finance.yahoo.com/technology/articles/financial-automation-capitalize-15-1-150300250.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:03:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
+   "url": "https://finance.yahoo.com/technology/articles/bechtel-complete-intels-arizona-chipmaking-150000491.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:00:00 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
+   "url": "https://finance.yahoo.com/technology/articles/intel-corporation-intc-positioned-meet-145940618.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:59:40 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
+   "url": "https://www.tikr.com/blog/seagate-soars-8-as-ai-chip-stocks-rebound-ahead-of-micron-earnings?ref=yahoofinance&tlnk=yf-261216-f5vjf5pp&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:58:45 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Micron Lands $8.5 Billion Deal With Apple a Day Before Earnings. Is the Stock a Buy?",
+   "url": "https://www.fool.com/investing/2026/12/16/micron-lands-usd8-5-billion-deal-with-apple-a-day-before-earnings-is-the-stock-a-buy/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:57:04 +0000",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "AMD Rises 4% as China Says Trump Is “Willing to Export More Chips to China”",
+   "url": "https://www.tikr.com/blog/amd-rises-4-as-china-says-trump-is-willing-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261216-66p9283f&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:56:40 +0000",
+   "tickers": [
+    "AMD"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Micron shares climb as Apple signs on for U.S.-made modem memory",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-shares-climb-apple-signs-145631357.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:56:31 +0000",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Micron, Apple Strike $8.5B US-Made Memory Deal, With Production Set For 2028 — MU Stock Surges",
+   "url": "https://stocktwits.com/news-articles/markets/equity/micron-apple-strike-8-5-b-us-made-memory-deal-with-production-set-for-2028-mu-stock-surges/cNdGfeMRaTK?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:55:44 +0000",
+   "tickers": [
+    "SPY",
+    "AAPL",
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump’s China Talks",
+   "url": "https://247wallst.com/investing/2026/12/16/intel-climbs-3-despite-cantor-fitzgerald-cutting-its-price-target-to-60-from-90-as-chip-stocks-rally-on-trumps-china-talks/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:54:50 +0000",
+   "tickers": [
+    "SPY",
+    "INTC"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Micron Earnings: Why Free Cash Flow Matters More Than Sales",
+   "url": "https://www.trefis.com/stock/mu/articles/635269/buy-micron-stock-now-or-wait-for-thursday-s-cash/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:48:02 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "‘Immense Market Demand for Advanced Silicon,’ Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
+   "url": "https://247wallst.com/investing/2026/12/16/immense-market-demand-for-advanced-silicon-says-tsmc-ceo-c-c-wei-taiwan-semiconductor-just-rose-3-as-goldman-sachs-lifts-its-target-to-700/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:57:47 +0000",
+   "tickers": [
+    "GS",
+    "TSM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Retail sales were flat in November, but not for holiday shoppers",
+   "url": "https://finance.yahoo.com/economy/article/retail-sales-were-flat-in-november-but-not-for-holiday-shoppers-152307551.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:23:07 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Exclusive: Coinbase Prediction Markets Chief Says Losing Sports Would Hurt Rivals More Than Coinbase",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64207966/coinbase-prediction-markets-sports?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:30:08 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "How Rising AI Cyber Threats Will Impact Palo Alto Networks Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rising-ai-cyber-threats-impact-151046887.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:10:46 +0000",
+   "tickers": [
+    "PANW"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
+   "url": "https://www.tikr.com/blog/super-micro-soars-7-dell-up-5-as-jabil-sees-ai-revenue-up-an-impressive-92?ref=yahoofinance&tlnk=yf-261216-qc4gp656&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:08:48 +0000",
+   "tickers": [
+    "SMCI"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Coinbase Hops on the Trading Card Trend",
+   "url": "https://finance.yahoo.com/m/32b84d81-ef97-3205-86b8-83e800e8f77b/coinbase-hops-on-the-trading.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:00:00 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Launchpoint Announces $45M in Series A Funding Co-Led by Goodwater and GV",
+   "url": "https://finance.yahoo.com/technology/ai/articles/launchpoint-announces-45m-series-funding-150000252.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:00:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Dick's Sporting Goods vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/16/dick-s-sporting-goods-vs-uber-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:50:02 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Cathie Wood Buys Crypto Stocks As They Hit 52-Week Lows",
+   "url": "https://www.cryptoprowl.com/releases/cathie-wood-buys-crypto-stocks-as-they-hit-52-week-lows-8412?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:44:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Is a China Recession Coming? Why Bank of America Just Put It Back on Its Risk List",
+   "url": "https://beincrypto.com/bofa-china-recession-risk-us-next/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:07:12 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "18% Upside for ExxonMobil? J.P. Morgan Thinks So, and Here’s How",
+   "url": "https://www.tikr.com/blog/exxonmobil-stock-jp-morgan-174-price-target?ref=yahoofinance&tlnk=yf-261216-67xw35xq&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 13:54:18 +0000",
+   "tickers": [
+    "XOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Barclays upgrades Caterpillar as machinery cycle broadens into 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/barclays-upgrades-caterpillar-machinery-cycle-150914732.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:09:14 +0000",
+   "tickers": [
+    "CAT"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Is CAT Stock's Drop A Bargain Or A Warning?",
+   "url": "https://www.trefis.com/stock/cat/articles/635195/is-cat-stock-s-drop-a-bargain-or-a-warning/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:07:52 +0000",
+   "tickers": [
+    "SPY",
+    "CAT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "UnitedHealth Promises 13% More Profit On 2% More Sales. Is The Stock A Buy At $338?",
+   "url": "https://www.trefis.com/stock/unh/articles/635138/unitedhealth-promises-13-more-profit-on-2-more-sales-is-the-stock-a-buy-at-338/2026-12-16?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:07:34 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Top Pharma by Market Cap: Eli Lilly's USD 1.255 Trillion Lead Anchors a Pharmaceutical Market Heading to USD 3.42 Trillion by 2036",
+   "url": "https://finance.yahoo.com/healthcare/articles/top-pharma-market-cap-eli-150000578.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:00:00 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Airborne Surveillance - Capitalize on the $9 Billion Global Market by 2032 Against Airbus, Boeing, Lockheed Martin and Northrop Grumman",
+   "url": "https://finance.yahoo.com/technology/articles/airborne-surveillance-capitalize-9-billion-145100964.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:51:00 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-falls.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:44:17 +0000",
+   "tickers": [
+    "SPY",
+    "NVDA",
+    "CRM",
+    "UNH"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "UnitedHealth lifts 2026 profit forecast, sets cautious revenue target",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103678/unitedhealth-lifts-2026-profit-forecast-sets-cautious-revenue-target-1103678.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:43:00 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Costco’s Dividend Yield Reads 11.6% After a $30 Special. Can Its Free Cash Flow Keep Paying the Regular Check?",
+   "url": "https://www.tikr.com/blog/costco-dividend-yield-30-dollar-special-dividend?ref=yahoofinancedividend&tlnk=yf-261216-vw8vw7m2&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:36:50 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Live Cell Encapsulation - Global Market Size, Share, Growth, and Forecast 2026-2035 Featuring Analysis of Merck, ViaCyte, PharmaCyte Biotech, and Austrianova Singapore",
+   "url": "https://finance.yahoo.com/healthcare/articles/live-cell-encapsulation-global-market-152700094.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:27:00 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "GE Vernova Soars 5% as It Doubles Dividend and Names CEO Strazik Chair",
+   "url": "https://www.tikr.com/blog/ge-vernova-soars-5-as-it-doubles-dividend-and-names-ceo-strazik-chair?ref=yahoofinancedividend&tlnk=yf-261216-x25xmvfp&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:56:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views",
+   "url": "https://finance.yahoo.com/m/4994e23d-e9f0-3df0-be5d-f443d7af593a/general-dynamics-stock-sees.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:18:39 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "BAE Systems selected as prime contractor for NAWCAD WOLF Integrated Command, Control and Intel Systems Kitting",
+   "url": "https://finance.yahoo.com/technology/articles/bae-systems-selected-prime-contractor-150000869.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:00:00 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "Nebius Group (NBIS) Secures Permits For 50 MW Spartanburg AI Data Center",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-secures-permits-151319748.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:13:19 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "TSMC Plans $22.6 Billion Chipmaking Campus in Texas",
+   "url": "https://finance.yahoo.com/technology/articles/tsmc-plans-22-6-billion-150611715.html?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 15:06:11 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "SpaceX Says the Starbase Fire Was “Unrelated to the Starship Vehicle.” Sunday’s Double-Catch Attempt Can Stay on Track",
+   "url": "https://www.tikr.com/blog/spacex-says-the-starbase-fire-was-unrelated-to-the-starship-vehicle-sundays-double-catch-attempt-can-stay-on-track?ref=yahoofinance&tlnk=yf-261216-r2rxxqx6&.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:57:16 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "09:35",
+   "source": "Yahoo",
+   "title": "TSMC to build $22.6bn chip campus in Texas, US",
+   "url": "https://www.investmentmonitor.ai/news/tsmc-22-6bn-chip-campus-texas/?.tsrc=rss",
+   "pub": "Wed, 16 Dec 2026 14:53:04 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "product",
+   "ai": null
   }
  ],
- "asOf": "2026-12-16T14:43:53+00:00"
+ "asOf": "2026-12-16T15:35:38+00:00"
 }
