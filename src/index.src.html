@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>
 /* 4.0 speed: many parts of the app ask for the same data file at once. Share one download per file for 20 seconds. */
-window.OWL_VERSION="5.2.1";
+window.OWL_VERSION="5.2.2";
 (function(){if(!window.fetch)return;var f=window.fetch.bind(window),memo={};
 window.fetch=function(u,o){try{var url=new URL(typeof u==="string"?u:u.url,location.href);
 if(url.origin===location.origin&&/\.json$/.test(url.pathname)&&(!o||!o.method||o.method==="GET")){var k=url.pathname,m=memo[k],now=Date.now();
@@ -3559,7 +3559,8 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var inp=mkEl("input");inp.type="password";inp.placeholder="Access code";inp.autocomplete="off";inp.setAttribute("autocapitalize","characters");
     var go=mkEl("button",null,"Open Owl Hours");go.type="button";var msg=mkEl("p","gMsg","");
     async function tryCode(){var h="";try{h=await sha256(inp.value.trim().toUpperCase())}catch(e){}
-      if(h&&h===ACCESS.client_hash){lsSet("oh_client",String(ACCESS.client_ver||1));g.remove();return}
+      var hc="";try{hc=await sha256(inp.value.replace(/\s+/g,"").toUpperCase())}catch(e){}   /* client code: spaces and case don't matter */
+      if((h&&h===ACCESS.client_hash)||(hc&&hc===ACCESS.client_hash)){lsSet("oh_client",String(ACCESS.client_ver||1));g.remove();return}
       if(h&&(h===CREATOR_HASH||h===OWNER_HASH)){try{sessionStorage.setItem("oh_unl","1")}catch(e){}
         lsSet("oh_mode","owner");if(h===CREATOR_HASH)lsSet("oh_tier","creator");else{lsSet("oh_tier","inner");lsSet("oh_inner_ver",INNER_VER)}
         applyMode();g.remove();return}
@@ -3574,7 +3575,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     var bn=$("offBanner");if(off&&isCreator()){if(!bn){bn=mkEl("div","offBanner","Site OFF for everyone else \u00b7 \u201crestore all\u201d in #ceo-desk");bn.id="offBanner";document.body.appendChild(bn)}}else if(bn)bn.remove();
   }
   function playing(){return isOwner()||lsGet("oh_play")==="1"}
-  function applyMode(){try{if(typeof rotPaint==="function")setTimeout(rotPaint,0)}catch(e){}document.body.dataset.mode=isOwner()?"owner":"customer";document.body.dataset.tier=tier();document.body.dataset.eng=lsGet("oh_mode")==="eng"?"1":"0";if(lsGet("oh_mode")==="eng"&&typeof loadLab==="function")loadLab();if(lsGet("oh_mode")!=="eng"&&location.hash==="#lab")location.hash="#clock";if(!isCreator()&&location.hash==="#vision")location.hash="#clock";document.body.dataset.play=playing()?"1":"0";
+  function applyMode(){try{if(typeof applyLevel==="function")applyLevel()}catch(e){}try{if(typeof rotPaint==="function")setTimeout(rotPaint,0)}catch(e){}document.body.dataset.mode=isOwner()?"owner":"customer";document.body.dataset.tier=tier();document.body.dataset.eng=lsGet("oh_mode")==="eng"?"1":"0";if(lsGet("oh_mode")==="eng"&&typeof loadLab==="function")loadLab();if(lsGet("oh_mode")!=="eng"&&location.hash==="#lab")location.hash="#clock";if(!isCreator()&&location.hash==="#vision")location.hash="#clock";document.body.dataset.play=playing()?"1":"0";
     var mb=document.querySelector('#viewSeg button[data-v="mine"]');if(mb)mb.textContent=isOwner()?"My calls":"My game";
     if(!playing()&&view==="mine")setView(owlCall?"owl":"market");paintOwnerDash();paintPlayCard();if(typeof paintWatch==="function"&&$("watchSec")){paintWatch();paintTicker()}}
   async function sha256(t){var b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return Array.prototype.map.call(new Uint8Array(b),function(x){return ("0"+x.toString(16)).slice(-2)}).join("")}
@@ -4030,7 +4031,7 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
     b.appendChild(mkEl("h3",null,"Look"));row("Theme",[["Dark",D.dataset.theme==="dark",function(){th("dark")}],["Light",D.dataset.theme!=="dark",function(){th("light")}]]);
     if(op){var old=op.parentNode,r0=mkEl("div","setRow");r0.appendChild(mkEl("b",null,"Owl style"));r0.appendChild(op);if(vb)r0.appendChild(vb);b.appendChild(r0);if(old&&old!==r0&&old.parentNode===rp)old.remove()}
     var vw=document.documentElement.dataset.lvl==="pro";
-    row("View",[["Simple",!vw,function(){setLevel("simple")}],["Pro",vw,function(){setLevel("pro")}]]);
+    if(isOwner())row("View",[["Simple",!vw,function(){setLevel("simple")}],["Pro",vw,function(){setLevel("pro")}]]);
     b.appendChild(mkEl("h3",null,"Alerts"));var ph=lsGet("oh_alertPh")!=="0",qt=lsGet("oh_quiet")==="1";
     row("Phase-change alert",[["On",ph,function(){lsSet("oh_alertPh","1")}],["Off",!ph,function(){lsSet("oh_alertPh","0")}]]);
     row("Owl pop-ups",[["On",!qt,function(){lsSet("oh_quiet","0")}],["Off",qt,function(){lsSet("oh_quiet","1")}]]);
@@ -4039,7 +4040,9 @@ body[data-mode="customer"] #mgrid .mval{pointer-events:none;border-color:transpa
   }
   /* 5.2 (CEO): Simple / Pro view. Simple (default for clients) = clock + plain words; Pro = the numbers and detail. */
   function setLevel(v){document.documentElement.dataset.lvl=v;lsSet("oh_level",v)}
-  try{setLevel(lsGet("oh_level")||(isOwner()?"pro":"simple"))}catch(e){document.documentElement.dataset.lvl="simple"}
+  /* 5.2.2 (CEO): Pro view is locked to owners (Inner Circle / Creator). Clients always see Simple. */
+  function applyLevel(){try{setLevel(isOwner()?(lsGet("oh_level")||"pro"):"simple")}catch(e){document.documentElement.dataset.lvl="simple"}}
+  applyLevel();
   function loadVision(){if(!isCreator())return;window.OHV={getJSON:getJSON,mkEl:mkEl,copy:copyCmd,sha:sha256,ctl:function(){return CONTROL}};if(window.paintVision){window.paintVision();return}var sc=document.createElement("script");sc.src="vision.js?v=4.8";document.head.appendChild(sc)}
   function copyCmd(t,btn){try{navigator.clipboard.writeText(t);btn.textContent="Copied \u2713"}catch(e){btn.textContent=t}}
   /* daily read card */

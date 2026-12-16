@@ -2,6 +2,18 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.2.2",
+   "date": "2026-12-16",
+   "status": "shipped",
+   "title": "Invite gate ON (new-user client code) + Pro view locked to owners",
+   "what": [
+    "The lock screen is live: clients open Owl Hours with the new-user code the CEO hands out (spaces and capitals don't matter); Inner Circle and Creator codes also open it.",
+    "Clients always see the Simple view; the Simple/Pro switch shows only for Inner Circle and Creator."
+   ],
+   "approved_by": "CEO",
+   "approved": "approved after completion"
+  },
+  {
    "id": "5.2.1",
    "date": "2026-12-16",
    "status": "shipped",

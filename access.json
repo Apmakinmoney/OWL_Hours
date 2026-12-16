@@ -1,5 +1,7 @@
 {
- "note": "Inner Circle access code (SHA-256 of the code, never the code). Changed by the CEO with 'inner hash <hash>' in #ceo-desk.",
+ "note": "Inner Circle access code (SHA-256 of the code, never the code). Changed by the CEO with 'inner hash <hash>' in #ceo-desk. Client gate (CEO Dec 16 2026): client_hash = SHA-256 of the client code (uppercase, no spaces); bump client_ver to make everyone re-enter a new code.",
  "inner_hash": "eb5b0123560ff34b09ab3b571d9c9d7605fbc2c8fdd060a080c2688e375b4bc7",
- "inner_ver": 2
+ "inner_ver": 2,
+ "client_hash": "d08dbb7b343fbb0a0a548490f4c2b72f7be674f98e72a17052fefb57e55e82c8",
+ "client_ver": 1
 }
