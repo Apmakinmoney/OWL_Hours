@@ -1718,6 +1718,41 @@
    ],
    "compassOut": "MAT",
    "defensive": false
+  },
+  {
+   "date": "2026-12-16",
+   "time": "09:44",
+   "next": "SEMI",
+   "in": [
+    "SEMI",
+    "CYB",
+    "TECH"
+   ],
+   "out": [
+    "COMM",
+    "IND",
+    "DISC"
+   ],
+   "compass": "SEMI",
+   "compassDay": "SEMI",
+   "compassWave": "CYB",
+   "compassTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassDayTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "flow"
+   ],
+   "compassOut": "COMM",
+   "defensive": false
   }
  ],
  "summary": {
