@@ -149,6 +149,50 @@
    "why": "Advisory launch ~Jun 2027 needs it; it has no date",
    "risk": "Competes with fund build",
    "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261216-1",
+   "date": "2026-12-16",
+   "n": 1,
+   "memo": "midweek",
+   "decision": "Robot half-size while VIX >22 and HY widening (activates V-20261209-2 this week)",
+   "change": "Robot half-size while VIX >22 and HY widening (activates V-20261209-2 this week)",
+   "why": "ELEVATED-vol trades 2/5 -$236; book -10.1% since 12/7",
+   "risk": "Smaller winners on a bounce",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261216-2",
+   "date": "2026-12-16",
+   "n": 2,
+   "memo": "midweek",
+   "decision": "Book drawdown limit: at -12% the robot pauses entries (data-mode logging only) until a review root-causes it",
+   "change": "Book drawdown limit: at -12% the robot pauses entries (data-mode logging only) until a review root-causes it",
+   "why": "Allocators ask for it first; no book-level limit exists",
+   "risk": "Slower sample pace",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261216-3",
+   "date": "2026-12-16",
+   "n": 3,
+   "memo": "midweek",
+   "decision": "Stale-data rule: any feed >48h old shows STALE in the app and is excluded from compass/review scoring",
+   "change": "Stale-data rule: any feed >48h old shows STALE in the app and is excluded from compass/review scoring",
+   "why": "Sage 434h, ETF tide, metals bugs open 10+ days; compass scored stale flow 2 days running",
+   "risk": "Thinner dashboard",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261216-4",
+   "date": "2026-12-16",
+   "n": 4,
+   "memo": "midweek",
+   "decision": "Pause long watchlist picks until the 50-day MA filter (V-20261213-4) is live",
+   "change": "Pause long watchlist picks until the 50-day MA filter (V-20261213-4) is live",
+   "why": "Long picks 0/7 closed winners, avg -6.65%",
+   "risk": "Miss a rebound",
+   "status": "awaiting CEO"
   }
  ]
 }
