@@ -1368,5 +1368,26 @@
   "cause": "deal",
   "url": "https://finance.yahoo.com/m/332406cb-d1a9-351f-b953-07782b113b84/this-european-chip-stock-is.html?.tsrc=rss",
   "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:49",
+  "headline": "How much does Oracle actually depend on Nvidia?",
+  "tickers": [
+   "NVDA",
+   "ORCL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/much-does-oracle-actually-depend-134035549.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:49",
+  "headline": "Uber Stock Is Down 42% From Its Record. Is It Time to Buy the Dip?",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/16/uber-stock-is-down-42-from-its-record-is-it-time-to-buy-the-dip/?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
