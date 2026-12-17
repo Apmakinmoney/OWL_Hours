@@ -461,6 +461,23 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "11:20",
+   "sym": "EXPE",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 231.76,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 231.72
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -475,34 +492,37 @@
   "⚠️ DATA LATE 09:56 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
   "✅ DATA BACK 10:05 CT (stale since 09:56).",
   "Movers list (24): TPL, CDW, STZ, ECHO, FISV, WY, PODD, ALGN, FICO, SWKS, MRNA, BE…",
-  "Movers list (24): ACN, NRG, MRNA, TRMB, IT, FTNT, ECHO, DLTR, INTU, CTSH, BE, NBIS…"
+  "Movers list (24): ACN, NRG, MRNA, TRMB, IT, FTNT, ECHO, DLTR, INTU, CTSH, BE, NBIS…",
+  "⚠️ DATA LATE 10:59 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
+  "✅ DATA BACK 11:02 CT (stale since 10:59).",
+  "Movers list (24): NBIS, SNDK, AXON, EXPE, LYV, GIS, ESS, BE, DDOG, ACN, MRNA, NVDA…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 15.71,
+   "price": 16.18,
    "prev": 22.95,
-   "pct": -31.55
+   "pct": -29.5
   },
   "VIX9D": {
-   "price": 19.96,
+   "price": 19.62,
    "prev": 23.25,
-   "pct": -14.15
+   "pct": -15.61
   },
   "VIX": {
-   "price": 20.93,
+   "price": 20.82,
    "prev": 23.77,
-   "pct": -11.95
+   "pct": -12.41
   },
   "VIX3M": {
-   "price": 22.59,
+   "price": 22.47,
    "prev": 24.51,
-   "pct": -7.83
+   "pct": -8.32
   },
   "VIX6M": {
-   "price": 23.76,
+   "price": 23.69,
    "prev": 25.09,
-   "pct": -5.3
+   "pct": -5.58
   }
  },
  "day": {
@@ -512,7 +532,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 44,
-  "stale": 9
+  "checks": 55,
+  "stale": 10
  }
 }
