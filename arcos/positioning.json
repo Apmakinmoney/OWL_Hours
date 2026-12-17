@@ -224,9 +224,9 @@
    "why": "Defensive growth leader; above 20/50/200-day. Review on weekly close <1,300. Earnings 2027-02-03 (tentative)",
    "fill": 1416.07,
    "status": "open",
-   "mark": 1331.11,
-   "ret": -6.0,
-   "vsSPY": -1.61
+   "mark": 1325.0,
+   "ret": -6.43,
+   "vsSPY": -5.2
   },
   {
    "date": "2026-12-03",
@@ -352,10 +352,14 @@
    "news": "NVDA filing/testimony; semis -3.4% pre",
    "why": "SEMI on money-out list; AVGO earnings Wed after close is constituent event risk",
    "fill": 427.0,
-   "status": "open",
+   "status": "closed",
    "mark": 432.29,
-   "ret": -1.24,
-   "vsSPY": 2.65
+   "ret": -3.51,
+   "vsSPY": -2.79,
+   "exit": 442.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-17"
   },
   {
    "date": "2026-12-07",
@@ -879,10 +883,14 @@
    "news": "AI-funding fears; Fed hiking (CNBC)",
    "why": "Tech/semis rotating out, clock at Night, Fed hiking.",
    "fill": 641.58,
-   "status": "open",
+   "status": "closed",
    "mark": 638.94,
-   "ret": 0.41,
-   "vsSPY": 0.59
+   "ret": -2.56,
+   "vsSPY": -5.67,
+   "exit": 658.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-17"
   },
   {
    "date": "2026-12-11",
@@ -903,9 +911,9 @@
    "why": "Rotation next = Utilities; defensive mode; falling 10y.",
    "fill": 42.04,
    "status": "open",
-   "mark": 41.96,
-   "ret": -0.19,
-   "vsSPY": -0.01
+   "mark": 42.72,
+   "ret": 1.62,
+   "vsSPY": -1.49
   },
   {
    "date": "2026-12-11",
@@ -926,9 +934,9 @@
    "why": "Clock needle at healthcare (Night phase); above 50/200d. Review on close <1300; earnings Feb 3 2027.",
    "fill": 1368.95,
    "status": "open",
-   "mark": 1331.11,
-   "ret": -2.76,
-   "vsSPY": -2.58
+   "mark": 1325.0,
+   "ret": -3.21,
+   "vsSPY": -6.32
   },
   {
    "date": "2026-12-14",
@@ -1001,9 +1009,9 @@
    "why": "SEMI compass lead; new high on 2x volume; earnings Mar 3. Also on the watchlist.",
    "fill": 351.97,
    "status": "open",
-   "mark": 360.68,
-   "ret": 2.47,
-   "vsSPY": 1.37
+   "mark": 389.05,
+   "ret": 10.53,
+   "vsSPY": 6.09
   },
   {
    "date": "2026-12-14",
@@ -1024,9 +1032,9 @@
    "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist.",
    "fill": 673.6,
    "status": "open",
-   "mark": 677.91,
-   "ret": 0.64,
-   "vsSPY": -0.46
+   "mark": 703.8,
+   "ret": 4.48,
+   "vsSPY": 0.04
   },
   {
    "date": "2026-12-14",
@@ -1047,9 +1055,9 @@
    "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist.",
    "fill": 351.97,
    "status": "open",
-   "mark": 360.68,
-   "ret": 2.47,
-   "vsSPY": 1.37
+   "mark": 389.05,
+   "ret": 10.53,
+   "vsSPY": 6.09
   },
   {
    "date": "2026-12-15",
@@ -1096,9 +1104,9 @@
    "why": "UTIL compass lead 99 high conviction; PCG top rotation stock +6.2% Mon on 1.55x vol; earnings Feb 11 (tentative)",
    "fill": 14.65,
    "status": "open",
-   "mark": 14.43,
-   "ret": -1.5,
-   "vsSPY": -1.5
+   "mark": 14.74,
+   "ret": 0.61,
+   "vsSPY": -2.69
   },
   {
    "date": "2026-12-15",
@@ -1119,9 +1127,9 @@
    "why": "Clock at Night/Dawn turn (contraction) favors hard assets; LEAPS call buying after 20d flush; ETF, no earnings",
    "fill": 333.76,
    "status": "open",
-   "mark": 335.09,
-   "ret": 0.4,
-   "vsSPY": 0.4
+   "mark": 339.19,
+   "ret": 1.63,
+   "vsSPY": -1.67
   },
   {
    "date": "2026-12-15",
@@ -1142,9 +1150,9 @@
    "why": "Defensive growth above 50/200d; earnings Feb 3 am (tentative) review point",
    "fill": 1332.12,
    "status": "open",
-   "mark": 1331.11,
-   "ret": -0.08,
-   "vsSPY": -0.08
+   "mark": 1325.0,
+   "ret": -0.53,
+   "vsSPY": -3.83
   },
   {
    "date": "2026-12-16",
@@ -1162,7 +1170,15 @@
    },
    "flow": "tide close NCP -$182M vs NPP +$18M; 12/31 700P $14.2M, 12/18 700P $10.2M repeated hits; 12/31 672P $5.6M ask (47x OI)",
    "news": "CNBC: NY Fed Williams signals more hikes (macro)",
-   "why": "Bounce into resistance in ELEVATED vol; bearish 6b at close; below 50/200d (745.8/735.4)"
+   "why": "Bounce into resistance in ELEVATED vol; bearish 6b at close; below 50/200d (745.8/735.4)",
+   "fill": 704.91,
+   "status": "closed",
+   "exit": 705.5,
+   "exit_reason": "stop",
+   "ret": -0.08,
+   "vsSPY": -0.08,
+   "win": false,
+   "closed": "2026-12-17"
   },
   {
    "date": "2026-12-16",
@@ -1180,7 +1196,12 @@
    },
    "flow": "Dec-18 calls $22.6M ask vs puts $1.1M (20x); Dec-24 calls $0.95M vs $0.35M",
    "news": "no headline (cyber rotation)",
-   "why": "Cyber is the strongest clock sector (CIBR +21.5% vs SPY 20d); above 20/50d; earnings Feb 16"
+   "why": "Cyber is the strongest clock sector (CIBR +21.5% vs SPY 20d); above 20/50d; earnings Feb 16",
+   "fill": 461.37,
+   "status": "open",
+   "mark": 465.99,
+   "ret": 1.0,
+   "vsSPY": 1.0
   },
   {
    "date": "2026-12-16",
@@ -1198,7 +1219,15 @@
    },
    "flow": "Jan-08 624P ~$4.6M ask (ascending fills, vol/OI to 7.9x); Feb-19 630P $2.0M ask; Jan-15 650P $1.1M ask vs Jun-27 650C $1.0M",
    "news": "CNBC: Williams hike talk; AI lawsuits",
-   "why": "Rotation map defensive (GOLD/UTIL/STPL lead, DISC out); QQQ under 50/200d; XLU flow disagrees so growth short is the cleanest expression"
+   "why": "Rotation map defensive (GOLD/UTIL/STPL lead, DISC out); QQQ under 50/200d; XLU flow disagrees so growth short is the cleanest expression",
+   "fill": 650.73,
+   "status": "closed",
+   "exit": 648.5,
+   "exit_reason": "stop",
+   "ret": 0.34,
+   "vsSPY": 0.34,
+   "win": true,
+   "closed": "2026-12-17"
   },
   {
    "date": "2026-12-16",
@@ -1216,7 +1245,12 @@
    },
    "flow": "Sep-27 calls $18.6M (ask $2.9M vs bid $1.8M); Dec-28 calls $4.5M ask vs $0.04M puts; near-term Dec/Jan puts heavy",
    "news": "hawkish Fed tone; gold -1.7% pre (macro)",
-   "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings"
+   "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings",
+   "fill": 335.74,
+   "status": "open",
+   "mark": 339.19,
+   "ret": 1.03,
+   "vsSPY": 1.03
   },
   {
    "date": "2026-12-16",
@@ -1234,7 +1268,12 @@
    },
    "flow": "Jan-28 calls $13.5M ask vs $0.87M puts; Jun-28 $3.8M vs $0.79M; May-27 $3.3M vs $0.14M",
    "news": "no headline",
-   "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)"
+   "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)",
+   "fill": 461.37,
+   "status": "open",
+   "mark": 465.99,
+   "ret": 1.0,
+   "vsSPY": 1.0
   },
   {
    "date": "2026-12-17",
@@ -1347,26 +1386,26 @@
  ],
  "summary": {
   "short": {
-   "closed": 16,
+   "closed": 17,
    "wins": 5,
-   "avgRet": -0.88,
-   "avgVsSPY": -0.43,
-   "open": 0
+   "avgRet": -0.83,
+   "avgVsSPY": -0.41,
+   "open": 1
   },
   "mid": {
-   "closed": 10,
-   "wins": 1,
-   "avgRet": -1.45,
-   "avgVsSPY": 0.35,
-   "open": 5
+   "closed": 13,
+   "wins": 2,
+   "avgRet": -1.56,
+   "avgVsSPY": -0.35,
+   "open": 3
   },
   "long": {
    "closed": 8,
    "wins": 1,
    "avgRet": -4.13,
    "avgVsSPY": -1.61,
-   "open": 6
+   "open": 8
   }
  },
- "scoredAt": "2026-12-16T22:16:46+00:00"
+ "scoredAt": "2026-12-17T22:14:41+00:00"
 }

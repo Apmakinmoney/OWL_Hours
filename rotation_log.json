@@ -341,6 +341,16 @@
     "cmpVsSpy": -0.96,
     "inOut": -2.95,
     "inWin": false
+   },
+   "d5": {
+    "to": "2026-12-17",
+    "next": -2.6,
+    "win": false,
+    "cmpRet": -2.1,
+    "cmpWin": false,
+    "cmpVsSpy": -4.33,
+    "inOut": -8.08,
+    "inWin": false
    }
   },
   {
@@ -515,7 +525,52 @@
    ],
    "compassOut": "COMM",
    "defensive": true,
-   "live": 76.6
+   "live": 76.6,
+   "d1": {
+    "to": "2026-12-17",
+    "next": 2.41,
+    "win": true,
+    "cmpRet": 8.33,
+    "cmpWin": true,
+    "cmpVsSpy": 5.02,
+    "inOut": 4.8,
+    "inWin": true
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "time": "16:14",
+   "next": "SEMI",
+   "in": [
+    "SEMI",
+    "TECH"
+   ],
+   "out": [
+    "MAT",
+    "HLTH",
+    "REIT"
+   ],
+   "compass": "SEMI",
+   "compassDay": "TECH",
+   "compassWave": "SEMI",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "clock",
+    "breadth"
+   ],
+   "compassOut": "REIT",
+   "defensive": true,
+   "live": 65.7
   }
  ],
  "intraday": [
@@ -2294,26 +2349,26 @@
  ],
  "summary": {
   "d1": {
-   "n": 7,
-   "wins": 2,
-   "rate": 0.286,
-   "avgEdge": -0.67,
-   "inOutN": 12,
-   "inOutWins": 4,
-   "compassN": 7,
-   "compassWins": 1,
-   "compassAvg": -1.14
+   "n": 8,
+   "wins": 3,
+   "rate": 0.375,
+   "avgEdge": -0.28,
+   "inOutN": 13,
+   "inOutWins": 5,
+   "compassN": 8,
+   "compassWins": 2,
+   "compassAvg": 0.04
   },
   "d5": {
-   "n": 3,
+   "n": 4,
    "wins": 2,
-   "rate": 0.667,
-   "avgEdge": 2.84,
-   "inOutN": 8,
+   "rate": 0.5,
+   "avgEdge": 1.48,
+   "inOutN": 9,
    "inOutWins": 3,
-   "compassN": 3,
+   "compassN": 4,
    "compassWins": 0,
-   "compassAvg": -3.0,
+   "compassAvg": -2.77,
    "needleN": 0,
    "needleWins": 0
   },
@@ -2330,59 +2385,71 @@
   },
   "since": "2026-11-30",
   "pending": 5,
+  "trust": {
+   "day": {
+    "n": 8,
+    "wins": 2,
+    "rate": 0.25,
+    "ready": false
+   },
+   "swing": {
+    "n": 4,
+    "wins": 0,
+    "rate": 0.0,
+    "ready": false
+   },
+   "wave": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "ready": false
+   }
+  },
   "rotation": {
-   "closed": 20,
+   "closed": 21,
    "wins": 8,
-   "rate": 0.4,
-   "avgExcess": -0.14,
+   "rate": 0.381,
+   "avgExcess": -0.3,
    "avgDays": 2.7,
    "open": [
     {
-     "sector": "HLTH",
-     "entry": "2026-12-14",
-     "days": 2,
-     "excess": -0.97,
-     "peakLead": -0.14,
-     "calledNext": false
-    },
-    {
      "sector": "UTIL",
      "entry": "2026-12-14",
-     "days": 2,
-     "excess": -0.27,
+     "days": 3,
+     "excess": -1.76,
      "peakLead": 0.65,
      "calledNext": true
     },
     {
      "sector": "COMM",
      "entry": "2026-12-15",
-     "days": 1,
-     "excess": -0.37,
+     "days": 2,
+     "excess": -1.56,
      "peakLead": -0.37,
      "calledNext": false
     },
     {
      "sector": "CYB",
      "entry": "2026-12-15",
-     "days": 1,
-     "excess": 0.53,
+     "days": 2,
+     "excess": 0.08,
      "peakLead": 0.53,
      "calledNext": false
     },
     {
      "sector": "SEMI",
      "entry": "2026-12-16",
-     "days": 0,
-     "excess": null,
-     "peakLead": null,
-     "calledNext": false
+     "days": 1,
+     "excess": 5.02,
+     "peakLead": 5.02,
+     "calledNext": true
     },
     {
      "sector": "TECH",
      "entry": "2026-12-16",
-     "days": 0,
-     "excess": null,
-     "peakLead": null,
+     "days": 1,
+     "excess": 2.41,
+     "peakLead": 2.41,
      "calledNext": true
     }
    ]
@@ -2654,10 +2721,13 @@
    "etf": "XLV",
    "entry": "2026-12-14",
    "calledNext": false,
-   "status": "open",
-   "days": 2,
-   "excess": -0.97,
-   "peakLead": -0.14
+   "exit": "2026-12-17",
+   "exitWhy": "money out",
+   "status": "closed",
+   "days": 3,
+   "excess": -3.45,
+   "peakLead": -0.14,
+   "win": false
   },
   {
    "sector": "UTIL",
@@ -2665,8 +2735,8 @@
    "entry": "2026-12-14",
    "calledNext": true,
    "status": "open",
-   "days": 2,
-   "excess": -0.27,
+   "days": 3,
+   "excess": -1.76,
    "peakLead": 0.65
   },
   {
@@ -2675,8 +2745,8 @@
    "entry": "2026-12-15",
    "calledNext": false,
    "status": "open",
-   "days": 1,
-   "excess": -0.37,
+   "days": 2,
+   "excess": -1.56,
    "peakLead": -0.37
   },
   {
@@ -2685,19 +2755,19 @@
    "entry": "2026-12-15",
    "calledNext": false,
    "status": "open",
-   "days": 1,
-   "excess": 0.53,
+   "days": 2,
+   "excess": 0.08,
    "peakLead": 0.53
   },
   {
    "sector": "SEMI",
    "etf": "SMH",
    "entry": "2026-12-16",
-   "calledNext": false,
+   "calledNext": true,
    "status": "open",
-   "days": 0,
-   "excess": null,
-   "peakLead": null
+   "days": 1,
+   "excess": 5.02,
+   "peakLead": 5.02
   },
   {
    "sector": "TECH",
@@ -2705,9 +2775,9 @@
    "entry": "2026-12-16",
    "calledNext": true,
    "status": "open",
-   "days": 0,
-   "excess": null,
-   "peakLead": null
+   "days": 1,
+   "excess": 2.41,
+   "peakLead": 2.41
   }
  ]
 }

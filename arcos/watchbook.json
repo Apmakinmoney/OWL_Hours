@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 267.77,
-   "ret": 1.05
+   "mark": 270.82,
+   "ret": 2.2
   },
   {
    "id": "W261202-6",
@@ -594,8 +594,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 120.15,
-   "ret": 0.54
+   "mark": 125.22,
+   "ret": 4.79
   },
   {
    "id": "W261209-7",
@@ -761,7 +761,7 @@
    "id": "W261213-4",
    "made": "2026-12-13",
    "forDate": "2026-12-14",
-   "status": "open",
+   "status": "closed",
    "sym": "AVGO",
    "sector": "SEMI",
    "side": "long",
@@ -784,7 +784,11 @@
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
    "mark": 360.68,
-   "ret": 2.16
+   "ret": 6.22,
+   "exit": 375.0,
+   "exit_reason": "target",
+   "win": true,
+   "closed": "2026-12-17"
   },
   {
    "id": "W261213-5",
@@ -876,8 +880,8 @@
    "option": null,
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 360.68,
-   "ret": 2.16
+   "mark": 389.05,
+   "ret": 10.2
   },
   {
    "id": "W261213-8",
@@ -905,14 +909,14 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 687.0800170898438,
-   "mark": 677.91,
-   "ret": -1.33
+   "mark": 703.8,
+   "ret": 2.43
   },
   {
    "id": "W261216-1",
    "made": "2026-12-16",
    "forDate": "2026-12-17",
-   "status": "new",
+   "status": "closed",
    "sym": "AMD",
    "sector": "SEMI",
    "side": "long",
@@ -932,13 +936,19 @@
    "flow": "1-30DTE ask: calls $99.8M vs puts $62.0M; 427.5C 12/31 $1.08M (vol/OI 27), 450C 12/18 $0.88M at ask",
    "why": "+9.3% today, 5d +7.7 vs SPY, semis lead the compass; 452.5 (+7.5K) and 450 stack support",
    "option": "AMD 12/24 460C (~0.45 delta), reference only",
-   "earnings": "2027-02-02"
+   "earnings": "2027-02-02",
+   "fill": 473.0899963378906,
+   "exit": 460.0,
+   "exit_reason": "target",
+   "ret": -2.77,
+   "win": false,
+   "day": "2026-12-17"
   },
   {
    "id": "W261216-2",
    "made": "2026-12-16",
    "forDate": "2026-12-17",
-   "status": "new",
+   "status": "closed",
    "sym": "CIEN",
    "sector": "TECH",
    "side": "long",
@@ -958,13 +968,19 @@
    "flow": "1-30DTE ask: calls $4.74M vs puts $0.65M (7x)",
    "why": "+13.7% today, 5d +9.7 vs SPY, 1.13x volume, closed at the high",
    "option": "CIEN 12/24 290C (~0.40 delta), reference only",
-   "earnings": "none in next 31 days"
+   "earnings": "none in next 31 days",
+   "fill": 291.29998779296875,
+   "exit": 287.5,
+   "exit_reason": "target",
+   "ret": -1.3,
+   "win": false,
+   "day": "2026-12-17"
   },
   {
    "id": "W261216-3",
    "made": "2026-12-16",
    "forDate": "2026-12-17",
-   "status": "new",
+   "status": "closed",
    "sym": "ANET",
    "sector": "TECH",
    "side": "long",
@@ -984,13 +1000,19 @@
    "flow": "1-30DTE ask: calls $3.54M vs puts $1.05M; all expiries calls $6.7M vs puts $1.6M",
    "why": "+7.2% today, 5d +8.6 vs SPY, above 20/50/200-day; stop under the 200 wall",
    "option": "ANET 12/24 210C (~0.40 delta), reference only",
-   "earnings": "2027-02-11 (tentative)"
+   "earnings": "2027-02-11 (tentative)",
+   "fill": 211.0,
+   "exit": 216.0,
+   "exit_reason": "target",
+   "ret": 2.37,
+   "win": true,
+   "closed": "2026-12-17"
   },
   {
    "id": "W261216-4",
    "made": "2026-12-16",
    "forDate": "2026-12-17",
-   "status": "new",
+   "status": "open",
    "sym": "XOM",
    "sector": "ENGY",
    "side": "short",
@@ -1010,13 +1032,16 @@
    "flow": "clean short: 1-30DTE put ask $14.33M vs call ask $1.31M (10.9x); 145P 12/18 sweep",
    "why": "flat on a +1.1% SPY day, 5d -6.1 vs SPY, below 20/50/200-day; 140 put wall is the target zone",
    "option": "XOM 12/24 145P (~0.40 delta), reference only",
-   "earnings": "2027-01-29"
+   "earnings": "2027-01-29",
+   "fill": 148.65499877929688,
+   "mark": 150.13,
+   "ret": -0.99
   },
   {
    "id": "W261216-5",
    "made": "2026-12-16",
    "forDate": "2026-12-17",
-   "status": "new",
+   "status": "open",
    "sym": "CRM",
    "sector": "TECH",
    "side": "short",
@@ -1036,13 +1061,16 @@
    "flow": "clean short: 1-30DTE put ask $5.53M vs call ask $0.91M (6.1x)",
    "why": "-2.7% on a +1.1% SPY day, new 5d low, below 20/50/200-day",
    "option": "CRM 12/24 155P (~0.42 delta), reference only",
-   "earnings": "none in next 31 days"
+   "earnings": "none in next 31 days",
+   "fill": 157.16000366210938,
+   "mark": 159.24,
+   "ret": -1.32
   },
   {
    "id": "W261216-6",
    "made": "2026-12-16",
    "forDate": "2026-12-17",
-   "status": "new",
+   "status": "open",
    "sym": "ANET",
    "sector": "TECH",
    "side": "long",
@@ -1062,31 +1090,34 @@
    "flow": "calls $6.7M vs puts $1.6M at the ask across all expiries; >30DTE calls $3.1M vs puts $0.6M",
    "why": "only large tech name above its 200-day in this tape; stop under 190 strike, 50-day (187) and 5d low 184.6",
    "option": null,
-   "earnings": "2027-02-11 (tentative)"
+   "earnings": "2027-02-11 (tentative)",
+   "fill": 211.0,
+   "mark": 219.67,
+   "ret": 4.11
   }
  ],
  "summary": {
   "day": {
-   "closed": 6,
+   "closed": 8,
    "wins": 1,
-   "avgRet": -1.79,
+   "avgRet": -1.85,
    "open": 0,
    "expired": 4
   },
   "swing": {
-   "closed": 8,
-   "wins": 1,
-   "avgRet": -1.76,
-   "open": 1,
+   "closed": 10,
+   "wins": 3,
+   "avgRet": -0.55,
+   "open": 2,
    "expired": 0
   },
   "long": {
    "closed": 7,
    "wins": 0,
    "avgRet": -6.65,
-   "open": 4,
+   "open": 5,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-16T22:16:44+00:00"
+ "scoredAt": "2026-12-17T22:14:40+00:00"
 }

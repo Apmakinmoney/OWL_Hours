@@ -31,29 +31,29 @@
  "stats": {
   "day": {
    "flow": {
-    "n": 7,
-    "wins": 1
+    "n": 8,
+    "wins": 2
    },
    "money": {
-    "n": 7,
-    "wins": 1
+    "n": 8,
+    "wins": 2
    },
    "accel": {
-    "n": 7,
-    "wins": 1
+    "n": 8,
+    "wins": 2
    }
   },
   "swing": {
    "flow": {
-    "n": 3,
+    "n": 4,
     "wins": 0
    },
    "money": {
-    "n": 3,
+    "n": 4,
     "wins": 0
    },
    "accel": {
-    "n": 3,
+    "n": 4,
     "wins": 0
    }
   },
@@ -61,13 +61,13 @@
  },
  "trust": {
   "day": {
-   "n": 7,
-   "wins": 1,
-   "rate": 0.143,
+   "n": 8,
+   "wins": 2,
+   "rate": 0.25,
    "ready": false
   },
   "swing": {
-   "n": 3,
+   "n": 4,
    "wins": 0,
    "rate": 0.0,
    "ready": false
@@ -79,7 +79,7 @@
    "ready": false
   }
  },
- "learnedAt": "2026-12-16T22:16:48+00:00",
+ "learnedAt": "2026-12-17T22:14:44+00:00",
  "rule": "auto-nudge only after 20 graded picks; max 0.01 per signal per day",
  "history": []
 }
