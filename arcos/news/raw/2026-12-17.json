@@ -4,48 +4,6 @@
   {
    "seen": "06:39",
    "source": "CNBC",
-   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-   "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-   "pub": "Thu, 17 Dec 2026 12:33:02 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:39",
-   "source": "CNBC",
-   "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-   "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-   "pub": "Thu, 17 Dec 2026 12:00:01 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:39",
-   "source": "CNBC",
-   "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-   "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-   "pub": "Thu, 17 Dec 2026 12:00:01 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:39",
-   "source": "CNBC",
-   "title": "New York City Council votes on delivery bill Amazon has fought for months",
-   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "pub": "Thu, 17 Dec 2026 11:00:01 GMT",
-   "tickers": [
-    "AMZN"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:39",
-   "source": "CNBC",
    "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
    "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
    "pub": "Thu, 17 Dec 2026 08:56:23 GMT",
@@ -6539,7 +6497,316 @@
    "tickers": [],
    "cause": "earnings",
    "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Why Michael Burry Flipped From Nvidia (NVDA) Puts to Calls",
+   "url": "https://finance.yahoo.com/markets/options/articles/why-michael-burry-flipped-nvidia-203000555.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:30:00 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Warren Buffett Said to Be Greedy When Others Are Fearful. Is Nvidia the Ultimate Test?",
+   "url": "https://www.fool.com/investing/2026/12/17/warren-buffett-says-to-be-greedy-when-others-are-fearful-is-nvidia-the-ultimate-test/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:20:02 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Opinion: There’s No “Mega Bear Case for 27 Semi Earnings,” per Warren Pies. Micron Has to Prove It Today",
+   "url": "https://www.tikr.com/blog/opinion-theres-no-mega-bear-case-for-27-semi-earnings-per-warren-pies-micron-has-to-prove-it-today?ref=yahoofinance&tlnk=yf-261217-w7qchw88&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:19:24 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Market Chatter: Meta Platforms to Launch Enterprise Version of Muse Assistant in H1 2027",
+   "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-meta-platforms-launch-201842842.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:18:42 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening",
+   "url": "https://www.tikr.com/blog/musk-tesla-has-superhuman-vision-a-robotaxi-crash-in-round-rock-gives-tesla-bears-an-opening?ref=yahoofinance&tlnk=yf-261217-653fr3g4&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:16:06 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-amd-valuation-comparison-201528625.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:15:28 +0000",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
+   "url": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:09:23 +0000",
+   "tickers": [
+    "NVDA",
+    "GOOGL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval",
+   "url": "https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval?ref=yahoofinance&tlnk=yf-261217-c28rjv6p&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:08:30 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Amazon Leo Could Be Its Next Big Bet. But Is It Worth the Risk?",
+   "url": "https://www.fool.com/investing/2026/12/17/amazon-leo-could-be-its-next-big-bet-but-is-it-worth-the-risk/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:05:01 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
+   "url": "https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:58:30 +0000",
+   "tickers": [
+    "QQQ"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Why GE Vernova Stock Keeps Climbing",
+   "url": "https://www.fool.com/investing/2026/12/17/why-ge-vernova-stock-keeps-climbing/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:03:50 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "SpaceX (SPCX): Colossus 3 Expectations Mask the Cash Flow Burden",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-colossus-3-expectations-195713757.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:57:13 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Why Anthropic Wants $17 Billion in Debt When It Has a $250 Billion Cash Stockpile",
+   "url": "https://finance.yahoo.com/m/d3a16b19-9fd0-3df5-8169-4e6734c13e78/why-anthropic-wants-%2417.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:55:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
+   "url": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:15:14 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "What Is Nvidia (NVDA) Telling Investors As Senate Scrutiny Of China Shipments Grows?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-telling-investors-senate-201025941.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:10:25 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Apollo Soars 7% on $17 Billion Anthropic Chip Talks: Partner Sees “$1.8 Trillion of External Finance Needs”",
+   "url": "https://www.tikr.com/blog/apollo-soars-7-on-17-billion-anthropic-chip-talks-partner-sees-1-8-trillion-of-external-finance-needs?ref=yahoofinance&tlnk=yf-261217-684vxw8h&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:52:44 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "What a 55-Inch Smart TV Costs a Delhi Tenant Over an 11-Month Lease in 2026, Rented, Bought, on EMI or Second-Hand, as Rentomojo Lists a 55-Inch Google TV at ₹2,080 a Month and a 32-Inch at ₹803 on an",
+   "url": "https://finance.yahoo.com/real-estate/articles/55-inch-smart-tv-costs-202300166.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:23:00 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Advanced Micro Devices (AMD) Stock Still Looks Undervalued Despite Its 235% Run",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-stock-201025102.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:10:25 +0000",
+   "tickers": [
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "2 Undervalued AI Stocks That Could Explode by 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/2-undervalued-ai-stocks-could-190000806.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:00:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Prediction: Where Could Bitcoin End 2026?",
+   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/17/prediction-where-could-bitcoin-end-2026/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:58:55 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-42-2-193103328.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:31:03 +0000",
+   "tickers": [
+    "SPY",
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Iambic Therapeutics Soars 30% on AI-Designed Cancer Drug Filing: CEO Sees a “Holy Grail” Profile",
+   "url": "https://www.tikr.com/blog/iambic-therapeutics-soars-30-on-ai-designed-cancer-drug-filing-ceo-sees-a-holy-grail-profile?ref=yahoofinance&tlnk=yf-261217-8wm5jm5r&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:14:07 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
+   "url": "https://www.fool.com/investing/2026/12/17/prediction-taiwan-semiconductor-s-stock-will-be-worth-this-much-by-2030/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:30:01 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "EXCLUSIVE: Elon Musk Wants AI Data Centers in Space, but Lonestar CEO Says Orbit Is Better Suited to Data Storage",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64274053/musk-space-data-centers-lonestar?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:25:06 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Firefly Aerospace (FLY) Could Be 51% Undervalued Following Eclipse Execution Questions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/firefly-aerospace-fly-could-51-201254584.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 20:12:54 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "Bloom Energy Is Up 146% This Year and Jumped Another 11% Today. Can BE Stock Hit $250 by the End of 2027?",
+   "url": "https://247wallst.com/investing/2026/12/17/bloom-energy-is-up-146-this-year-and-jumped-another-11-today-can-be-stock-hit-250-by-the-end-of-2027/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:50:15 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:38",
+   "source": "Yahoo",
+   "title": "AST SpaceMobile Surges 11% After a Public-Safety Satellite Call Milestone on FirstNet. The Stock Is Still Down 65% This Year",
+   "url": "https://247wallst.com/investing/2026/12/17/ast-spacemobile-surges-11-after-a-public-safety-satellite-call-milestone-on-firstnet-the-stock-is-still-down-65-this-year/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 19:54:10 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
   }
  ],
- "asOf": "2026-12-17T19:59:20+00:00"
+ "asOf": "2026-12-17T20:38:20+00:00"
 }
