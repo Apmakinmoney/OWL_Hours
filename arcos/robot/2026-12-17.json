@@ -289,40 +289,81 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "09:32",
+   "sym": "DELL",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 346.0,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 344.88
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 1.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:35",
+   "sym": "LULU",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 91.2,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 91.09
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.7x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
   "Movers list (24): ABT, AOS, ALL, ALB, ARE, ACN, ALLE, LNT, MMM, ABBV, MRNA, NBIS…",
   "ARCOS thesis today: NEUTRAL (SPY below 20-day avg, 5-day -3.9%, VIX -5%, VIX9D over VIX (near-term stress), S&P futures overnight +1.7%)",
   "⚠️ DATA LATE 09:11 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
-  "Movers list (24): MRNA, OKTA, LULU, WDAY, GEV, CTAS, JBL, NBIS, FDS, BE, NVDA, STX…"
+  "Movers list (24): MRNA, OKTA, LULU, WDAY, GEV, CTAS, JBL, NBIS, FDS, BE, NVDA, STX…",
+  "✅ DATA BACK 09:17 CT (stale since 09:11).",
+  "⚠️ DATA LATE 09:20 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
+  "✅ DATA BACK 09:32 CT (stale since 09:20).",
+  "Movers list (24): TT, LII, JCI, NDSN, ELV, CARR, CHTR, IP, SNDK, CTAS, MRNA, BE…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 14.04,
+   "price": 14.88,
    "prev": 22.95,
-   "pct": -38.82
+   "pct": -35.16
   },
   "VIX9D": {
-   "price": 20.45,
+   "price": 20.4,
    "prev": 23.25,
-   "pct": -12.04
+   "pct": -12.26
   },
   "VIX": {
-   "price": 21.44,
+   "price": 21.25,
    "prev": 23.77,
-   "pct": -9.8
+   "pct": -10.6
   },
   "VIX3M": {
-   "price": 23.05,
+   "price": 22.8,
    "prev": 24.51,
-   "pct": -5.96
+   "pct": -6.98
   },
   "VIX6M": {
-   "price": 24.11,
+   "price": 23.94,
    "prev": 25.09,
-   "pct": -3.91
+   "pct": -4.58
   }
  },
  "day": {
@@ -332,7 +373,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 11,
-  "stale": 2
+  "checks": 22,
+  "stale": 6
  }
 }
