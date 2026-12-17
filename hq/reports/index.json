@@ -1,6 +1,12 @@
 {
  "reports": [
   {
+   "file": "watchlist-2026-12-16.json",
+   "mode": "watchlist",
+   "date": "2026-12-16",
+   "name": "Night watchlist"
+  },
+  {
    "file": "robotday-2026-12-16.json",
    "mode": "robotday",
    "date": "2026-12-16",
