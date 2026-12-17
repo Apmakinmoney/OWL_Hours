@@ -21,5 +21,6 @@
   "putWall": 637,
   "notes": "Volume basis: flip 638.32, magnet 640, call wall 640, put wall 637. OI basis: flip 639.45, magnet 630, call wall 639, put wall 638. Closed 638.85 pinned between the walls; over 641.9 is clean air, under 637 opens 633-635. MU earnings after the 12/17 close (semis led today)."
  },
- "asOf": "2026-12-16T22:55:00Z"
+ "asOf": "2026-12-16T22:55:00Z",
+ "confirmNote": "Night desk 20:10 CT: confirmed. OI basis re-pulled: SPY flip 695.96 / call wall 697 / put wall 689 / magnet 700; QQQ flip 639.45 / call wall 639 / put wall 638 / magnet 630. Prior high/low/close match the clean daily series (SPY 698.62/687.77/696.09, QQQ 641.92/627.83/638.85). QQQ 1-30DTE put ask 2.5x calls (hedging)."
 }
