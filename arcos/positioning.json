@@ -1235,6 +1235,114 @@
    "flow": "Jan-28 calls $13.5M ask vs $0.87M puts; Jun-28 $3.8M vs $0.79M; May-27 $3.3M vs $0.14M",
    "news": "no headline",
    "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)"
+  },
+  {
+   "date": "2026-12-17",
+   "horizon": "short",
+   "sym": "AMD",
+   "side": "long",
+   "entry": "hold of 460 (call wall/PDH 460.44) after 8:45 CT",
+   "stop": 451.0,
+   "target": 490.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 452.5,
+    "size": "flip 440.62; 20d 441.2",
+    "distancePct": -3.7
+   },
+   "flow": "<30DTE calls $110.8M vs puts $63.5M ask (1.7x)",
+   "news": "analyst call: named top 2027 chip pick (non-CNBC)",
+   "why": "Semis lead the compass (87 high); +9.3% yesterday; also on the watchlist"
+  },
+  {
+   "date": "2026-12-17",
+   "horizon": "short",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "hold of 461 (week high) after 8:45 CT",
+   "stop": 447.0,
+   "target": 480.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 450.0,
+    "size": "flip 443.16; call wall 500",
+    "distancePct": -3.3
+   },
+   "flow": "<30DTE calls $11.2M vs puts $3.0M ask (3.7x)",
+   "news": "thematic: CNBC Fedwire AI cyber-risk story",
+   "why": "Cyber leadership above 20/50/200d"
+  },
+  {
+   "date": "2026-12-17",
+   "horizon": "mid",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "233-240",
+   "stop": 221.0,
+   "target": 265.0,
+   "level": {
+    "kind": "OI put wall + gamma flip",
+    "price": 235.0,
+    "size": "flip 233.0; 20d 235.6",
+    "distancePct": -2.9
+   },
+   "flow": "30-90d calls $4.77M vs puts $1.98M ask (2.4x); Dec-28 200C $5.2M",
+   "news": "no headline",
+   "why": "Rotation: Cyber wave lead 75; earnings Mar 2"
+  },
+  {
+   "date": "2026-12-17",
+   "horizon": "mid",
+   "sym": "ANET",
+   "side": "long",
+   "entry": "200-206",
+   "stop": 193.5,
+   "target": 225.0,
+   "level": {
+    "kind": "OI put wall / gamma magnet",
+    "price": 200.0,
+    "size": "flip 187.64",
+    "distancePct": -4.7
+   },
+   "flow": "30-90d calls $1.68M vs puts $0.58M ask (2.9x)",
+   "news": "no headline",
+   "why": "Above 20/50/200d; Tech next on the rotation map; exit before Feb 11 earnings; also on the watchlist"
+  },
+  {
+   "date": "2026-12-17",
+   "horizon": "long",
+   "sym": "AMD",
+   "side": "long",
+   "entry": "440-470",
+   "stop": 425.0,
+   "target": null,
+   "level": {
+    "kind": "200-day + gamma flip",
+    "price": 449.25,
+    "size": "flip 440.62",
+    "distancePct": -4.4
+   },
+   "flow": ">90d calls $107.0M vs puts $57.3M ask (1.9x)",
+   "news": "analyst call (non-CNBC)",
+   "why": "Clock Dawn/Recovery favors early-cycle growth; review at earnings Feb 2"
+  },
+  {
+   "date": "2026-12-17",
+   "horizon": "long",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "430-460",
+   "stop": 400.0,
+   "target": null,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 450.0,
+    "size": "20d 409.8; 50d 379.0",
+    "distancePct": -3.3
+   },
+   "flow": ">90d calls $17.5M vs puts $16.6M ask (balanced)",
+   "news": "no headline",
+   "why": "Cyber leader above all MAs; carried from Dec 16; review at earnings Feb 16 (est.)"
   }
  ],
  "summary": {
