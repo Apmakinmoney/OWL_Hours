@@ -500,34 +500,36 @@
   "⚠️ DATA LATE 12:11 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
   "Movers list (24): FDS, CRWD, MRNA, ACN, TWLO, ERIE, XYZ, DOW, GEV, RDDT, NVDA, BE…",
   "✅ DATA BACK 12:14 CT (stale since 12:11).",
-  "⚠️ DATA LATE 12:23 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh."
+  "⚠️ DATA LATE 12:23 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
+  "✅ DATA BACK 12:41 CT (stale since 12:23).",
+  "Movers list (24): MRNA, FDS, STLD, ACN, LII, LEN, EXPE, CMG, P, SWKS, NVDA, BE…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 17.9,
+   "price": 18.17,
    "prev": 22.95,
-   "pct": -22.0
+   "pct": -20.83
   },
   "VIX9D": {
-   "price": 19.33,
+   "price": 19.23,
    "prev": 23.25,
-   "pct": -16.86
+   "pct": -17.29
   },
   "VIX": {
-   "price": 20.54,
+   "price": 20.48,
    "prev": 23.77,
-   "pct": -13.59
+   "pct": -13.84
   },
   "VIX3M": {
-   "price": 22.32,
+   "price": 22.27,
    "prev": 24.51,
-   "pct": -8.94
+   "pct": -9.14
   },
   "VIX6M": {
-   "price": 23.58,
+   "price": 23.54,
    "prev": 25.09,
-   "pct": -6.02
+   "pct": -6.18
   }
  },
  "day": {
@@ -537,7 +539,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 77,
-  "stale": 15
+  "checks": 83,
+  "stale": 17
  }
 }
