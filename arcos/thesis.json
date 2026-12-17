@@ -1,10 +1,8 @@
 {
- "date": "2026-12-17",
  "stance": "NEUTRAL",
- "score": 1,
- "why": "robot inputs rebuilt = 0 (SPY below 20d -1, 5-day -4.0% -1, VIX -6% +1, SPY pre +1.2% +1, VIX9D<VIX 0); +1 news/flow: bullish 6b close (NCP +$262M vs NPP -$175M), chip-led rally, UUP -0.5%; SPY still below 20/50/200d",
- "src": "morning brief",
- "asOf": "2026-12-17T13:26:36+00:00",
- "robot_score": null,
- "note": "6:45 overnight robot did not write today; overnight.json still dated 2026-12-16"
+ "score": -1,
+ "why": "SPY below 20-day avg, 5-day -3.9%, VIX -5%, VIX9D over VIX (near-term stress), S&P futures overnight +1.7%",
+ "date": "2026-12-17",
+ "src": "overnight read",
+ "asOf": "2026-12-17T13:42:45+00:00"
 }

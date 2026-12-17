@@ -1,101 +1,112 @@
 {
- "asOf": "2026-12-16T13:39:07+00:00",
- "date": "2026-12-16",
- "es_pct": -0.94,
- "gap": "gap down",
+ "asOf": "2026-12-17T13:42:45+00:00",
+ "date": "2026-12-17",
+ "es_pct": 1.66,
+ "gap": "BIG GAP UP",
  "quotes": {
   "ES": {
-   "price": 7002.5,
-   "prev": 7068.75,
-   "pct": -0.94,
+   "price": 7108.0,
+   "prev": 6991.75,
+   "pct": 1.66,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 26384.0,
-   "prev": 26322.5,
-   "pct": 0.23,
+   "price": 26928.25,
+   "prev": 25987.25,
+   "pct": 3.62,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 48124.0,
-   "prev": 49032.0,
-   "pct": -1.85,
+   "price": 48577.0,
+   "prev": 48558.0,
+   "pct": 0.04,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2617.1,
-   "prev": 2646.4,
-   "pct": -1.11,
+   "price": 2640.7,
+   "prev": 2623.2,
+   "pct": 0.67,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 77.99,
-   "prev": 77.2,
-   "pct": 1.02,
+   "price": 80.48,
+   "prev": 77.52,
+   "pct": 3.82,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3661.8,
-   "prev": 3743.7,
-   "pct": -2.19,
+   "price": 3702.4,
+   "prev": 3689.6,
+   "pct": 0.35,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.19,
-   "prev": 43.29,
-   "pct": -2.56,
+   "price": 43.75,
+   "prev": 41.73,
+   "pct": 4.84,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.3,
-   "prev": 105.51,
-   "pct": 0.74,
+   "price": 106.16,
+   "prev": 105.92,
+   "pct": 0.23,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 43800.0,
-   "prev": 47602.06,
-   "pct": -7.99,
+   "price": 45457.13,
+   "prev": 47585.77,
+   "pct": -4.47,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 24.37,
-   "prev": 26.23,
-   "pct": -7.09,
+   "price": 22.05,
+   "prev": 23.25,
+   "pct": -5.16,
    "name": "VIX (last close)"
+  },
+  "VIX9D": {
+   "price": 23.25,
+   "prev": 21.69,
+   "pct": 7.19,
+   "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
    "NVDA",
-   117
-  ],
-  [
-   "ORCL",
-   77
-  ],
-  [
-   "SPY",
-   61
-  ],
-  [
-   "SPCX",
-   57
-  ],
-  [
-   "TSLA",
-   47
+   149
   ],
   [
    "MU",
-   46
+   78
+  ],
+  [
+   "ORCL",
+   73
+  ],
+  [
+   "SPY",
+   63
+  ],
+  [
+   "SPCX",
+   54
+  ],
+  [
+   "AAPL",
+   48
   ]
  ],
  "headlines": [
-  "US, Vietnam sign trade deal that includes Boeing planes and end to nearly all tariffs on US goods",
-  "Boeing wins tentative 777-8 order from Uzbekistan\u2019s My Freighter",
-  "Wells Fargo slashes Coinbase, Robinhood price targets",
-  "Adobe Stock (ADBE) Looks Like a Value Buy After Its Latest Earnings",
-  "Why Did Micron Stock Pop Today?"
- ]
+  "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
+  "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk",
+  "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding",
+  "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk\u2019s Worst Fear With \u2018True Talent Is Treasure\u2019",
+  "Which 3 ETFs Change How Much UnitedHealth You Really Own?"
+ ],
+ "thesis": {
+  "stance": "NEUTRAL",
+  "score": -1,
+  "why": "SPY below 20-day avg, 5-day -3.9%, VIX -5%, VIX9D over VIX (near-term stress), S&P futures overnight +1.7%"
+ }
 }
