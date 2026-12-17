@@ -5145,7 +5145,501 @@
    ],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "CNBC",
+   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+   "pub": "Thu, 17 Dec 2026 18:01:52 GMT",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "CNBC",
+   "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+   "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+   "pub": "Thu, 17 Dec 2026 17:44:46 GMT",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Attorney General Blanche unaware of immediate Alice Huang charges",
+   "url": "https://finance.yahoo.com/video/attorney-general-blanche-unaware-of-immediate-alice-huang-charges-175441006.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:54:41 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
+   "url": "https://finance.yahoo.com/video/nycs-amazon-bill-could-do-more-harm-than-good-fmr-instacart-president-explains-175244747.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:52:44 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
+   "url": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:53:40 +0000",
+   "tickers": [
+    "MSFT",
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally",
+   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stocks-rise-5-57-175225749.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:52:25 +0000",
+   "tickers": [
+    "SPY",
+    "AVGO"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Identity Intelligence Powered by Senzing Now Available in Microsoft 365 Copilot",
+   "url": "https://finance.yahoo.com/technology/ai/articles/identity-intelligence-powered-senzing-now-175000295.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:50:00 +0000",
+   "tickers": [
+    "MSFT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Accenture plc Q1 2027 Earnings Call Summary",
+   "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-accenture-plc-q1-2027-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:46:59 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Nvidia Received US Licenses To Sell 127K H200 Chips To China, Highlights Lutnick – Says Jensen Huang Should Not Be Indicted",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-received-us-licenses-to-sell-127-k-h200-chips-to-china-highlights-lutnick-says-jensen-huang-should-not-be-indicted/cNdcnx4Ra2q?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:45:19 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:42:03 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Sen. Warren Grills Lutnick: ‘Do You Just Sit at the Kiddie Table?’",
+   "url": "https://finance.yahoo.com/video/sen-warren-grills-lutnick-just-174100140.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:41:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "5 Hot Stocks to Watch This Dunesday Weekend",
+   "url": "https://www.fool.com/investing/2026/12/17/5-hot-stocks-to-watch-this-dunesday-weekend/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:39:49 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/ai/articles/natural-language-understanding-market-forecast-173900972.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:39:00 +0000",
+   "tickers": [
+    "MSFT",
+    "GOOGL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "A Surprise U.S.–China Chip Headline Just Lit a Fire Under Broadcom, Sending Me to The Buy Button Again",
+   "url": "https://247wallst.com/investing/2026/12/17/a-surprise-u-s-china-chip-headline-just-lit-a-fire-under-broadcom-sending-me-to-the-buy-button-again/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:37:48 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Infotech Names Four Machine Learning Platforms as Champions in 2026 Emotional Footprint Report",
+   "url": "https://finance.yahoo.com/technology/ai/articles/infotech-names-four-machine-learning-175300862.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:53:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+   "url": "https://www.fool.com/investing/2026/12/17/warren-buffett-s-berkshire-once-owned-abbvie-bristol-myers-squibb-and-unitedhealth-here-s-the-one-most-worth-buying-today/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:50:02 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Cipher Digital Soars 13% on Texas Grid Approval for Gigawatt Campus: “Extraordinarily Rare”",
+   "url": "https://www.tikr.com/blog/cipher-digital-soars-13-on-texas-grid-approval-for-gigawatt-campus-extraordinarily-rare?ref=yahoofinance&tlnk=yf-261217-gxrcv8g2&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:42:38 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push",
+   "url": "https://www.tikr.com/blog/intel-soars-8-as-chip-rally-rolls-on-days-after-nikkei-reported-toray-packaging-push?ref=yahoofinance&tlnk=yf-261217-q4hqqj59&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:36:30 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Wolfspeed Soars 36% on $600 Million Micron Deal: “A Defining Step”",
+   "url": "https://www.tikr.com/blog/wolfspeed-soars-36-on-600-million-micron-deal-a-defining-step?ref=yahoofinance&tlnk=yf-261217-7fm63ff8&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:38:10 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "SoloRack Rents Whole Mac mini M6 Machines to Developers From 24 Hours, With Mac Studio M5 Ultra Coming Soon",
+   "url": "https://finance.yahoo.com/technology/articles/solorack-rents-whole-mac-mini-180000861.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 18:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Fervo Energy Stock Soars 23% on a Government Loan of Up to $4.8 Billion",
+   "url": "https://247wallst.com/investing/2026/12/17/fervo-energy-stock-soars-23-on-a-government-loan-of-up-to-4-8-billion/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:43:37 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Oracle stock rises on OpenAI data center gas pipeline approval",
+   "url": "https://finance.yahoo.com/technology/article/oracle-stock-rises-on-openai-data-center-gas-pipeline-approval-173437038.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:34:37 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Qualcomm Climbs 6% as Chip Rally Extends on Trump’s Reported Offer to Export More Chips to China",
+   "url": "https://www.tikr.com/blog/qualcomm-climbs-6-as-chip-rally-extends-on-trumps-reported-offer-to-export-more-chips-to-china?ref=yahoofinance&tlnk=yf-261217-29283g4v&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:44:36 +0000",
+   "tickers": [
+    "QCOM"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "What Would A Netflix-NBCU Combination Look Like?",
+   "url": "https://www.mediapost.com/publications/article/420045/what-would-a-netflix-nbcu-combination-look-like.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:32:50 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside",
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-inc-mrvl-unstoppable-172324195.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:23:24 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Why Goldman Sachs Remains Bullish on Oracle Corporation (ORCL) Despite Lowering Its Price Target",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172301964.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:23:01 +0000",
+   "tickers": [
+    "ORCL",
+    "GS"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Wolfspeed shares jump 37% as Micron signs $600 million chip deal",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103777/wolfspeed-shares-jump-37-as-micron-signs-600-million-chip-deal-1103777.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 16:48:00 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
+   "url": "https://finance.yahoo.com/technology/ai/articles/5-unstoppable-ai-chip-stocks-172240471.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:22:40 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Why Synopsys, Inc. (SNPS) Could Be One of the Biggest AI Winners Through 2030",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-synopsys-inc-snps-could-172341625.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:23:41 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172311493.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:23:11 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "DOJ blasts JPMorgan, other banks in debanking report",
+   "url": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:21:36 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-ai-171440305.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:14:40 +0000",
+   "tickers": [
+    "SMCI"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Nearly 1 million bitcoin moved out of quantum-exposed counts: Where did they go?",
+   "url": "https://finance.yahoo.com/video/nearly-1-million-bitcoin-moved-out-of-quantum-exposed-counts-where-did-they-go-174734502.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:47:34 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "TotalEnergies stock investors face a 5-year Wall Street test",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-stock-investors-face-5-175111176.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:51:11 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Elon Musk Cleared to Gift $10.3 Billion in SpaceX Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-cleared-gift-10-173654522.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:36:54 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Exxon Mobil’s $20 Billion Buyback Plan Could Face More Pressure Than Its Dividend as Oil Prices Fall",
+   "url": "https://247wallst.com/investing/2026/12/17/exxon-mobils-20-billion-buyback-plan-could-face-more-pressure-than-its-dividend-as-oil-prices-fall/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:17:37 +0000",
+   "tickers": [
+    "XOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Chevron vs. Enbridge: Which Energy Giant Is Seeing Better Revenue Trends?",
+   "url": "https://www.fool.com/coverage/charts/2026/12/17/chevron-vs-enbridge-which-energy-giant-is-seeing-better-revenue-trends/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:50:02 +0000",
+   "tickers": [
+    "CVX"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Direct Diesel Injection System Market Forecast to Grow from $18.85 Billion (2026) to $24.82 Billion by 2030, Profiling Bosch, Caterpillar, Volvo Group & 15 Other Key Players",
+   "url": "https://finance.yahoo.com/energy/articles/direct-diesel-injection-system-market-173300098.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:33:00 +0000",
+   "tickers": [
+    "CAT"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "SpaceX Waives Musk’s Lockup So He Can Give Kids Shares Now. Should Holders Worry About the Precedent?",
+   "url": "https://www.tikr.com/blog/spacex-waives-musks-lockup-so-he-can-give-kids-shares-now-should-holders-worry-about-the-precedent?ref=yahoofinance&tlnk=yf-261217-jmwq93g9&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:32:25 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Starlink Says Mini 2 “Preorders Are Now Shipping,” but Only With Residential Max. Can It Revive Slowing Net Adds?",
+   "url": "https://www.tikr.com/blog/starlink-says-mini-2-preorders-are-now-shipping-but-only-with-residential-max-can-it-revive-slowing-net-adds?ref=yahoofinance&tlnk=yf-261217-5qg79w2v&.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:20:36 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Cathie Wood’s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+   "url": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:17:04 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-undervalued-171522397.html?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:15:22 +0000",
+   "tickers": [
+    "QQQ",
+    "ASML"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:05",
+   "source": "Yahoo",
+   "title": "Four states sue Anthropic, and they don't even want its money",
+   "url": "https://www.thestreet.com/technology/anthropic-lawsuit-wants-freeze-on-ai-artificial-intelligence-bigger-risk-than-fine?.tsrc=rss",
+   "pub": "Thu, 17 Dec 2026 17:34:44 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
   }
  ],
- "asOf": "2026-12-17T17:28:29+00:00"
+ "asOf": "2026-12-17T18:05:07+00:00"
 }
