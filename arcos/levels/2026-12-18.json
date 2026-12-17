@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 719.24,
+  "priorLow": 704.86,
+  "priorClose": 719.09,
+  "heavySupport": 718,
+  "heavyResistance": 720,
+  "gammaFlip": 720.9,
+  "callWall": 720,
+  "putWall": 718,
+  "notes": "Volume basis (12/17 21:15 UTC): flip 720.9 (next 715.18, 714.54), magnet 718, call wall 720, put wall 718. OI basis: flip 718.58, magnet 700, call wall 725, put wall 719. Gapped from 696.15 to 704.86 open and trended up all day (+3.3%), closed 719.09 at the high, just under the vol flip. AH 717 as MU fell ~6% after its print. Over 720.9 opens 723.7-725; losing 718 opens 715 then 712."
+ },
+ "QQQ": {
+  "priorHigh": 667.68,
+  "priorLow": 650.19,
+  "priorClose": 667.51,
+  "heavySupport": 665,
+  "heavyResistance": 669,
+  "gammaFlip": 669.68,
+  "callWall": 669,
+  "putWall": 665,
+  "notes": "Volume basis: flip 669.68, magnet 665, call wall 669, put wall 665. OI basis: flip 655.64, magnet 680, call wall 680, put wall 665. +4.5% day, closed at the high 667.51; AH 663.3 (MU -6%, semis soft). Over 669.7 opens 673-680; under 665 opens 662-663."
+ },
+ "asOf": "2026-12-17T23:00:00Z",
+ "note": "Fri 12/18 is a SHADOW day (control.json): proposals only, no official paper trades or real flags. Monthly opex + quad witching. CCL, DRI report pre-market."
+}

@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-17",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Robot obeyed the Dec 16 CEO rules: 0 rule-breaking or data-mode entries (vs the 11:50 NVDA call on 12/16)",
+    "28 stock signals screened and logged with reasons in arcos/robot/2026-12-17.json"
+   ],
+   "weak": [
+    "Missed a +3.3% SPY trend day: thesis NEUTRAL (brief +1, overwritten to -1), so no index or scalp trades",
+    "26 of 28 robot signals failed volume >= 1.2x on a gap-and-go day",
+    "Strict/explore books idle since Dec 3 ($9,328 each) (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "Kronos forecast log at 158 forecasts, scoring itself nightly"
+   ],
+   "weak": [
+    "Kronos direction hit rate 43.5% on 154 scored forecasts (still open)",
+    "No shadow log for today (arcos/paper last 2026-12-16)",
+    "arcos/patterns last written Dec 3 (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Flow ring 11/11 GICS sectors written; 12/18 levels file written (SPY flip 720.9 vol / 718.58 OI)",
+    "Refresh quotes kept the quotes branch fresh to 21:01 UTC"
+   ],
+   "weak": [
+    "Overnight read robot ran 13:42 UTC (7:42 CT, not 6:45) and overwrote the brief's thesis.json",
+    "Owl office run 22:04 UTC succeeded but office.json not committed (asOf 13:48 UTC) (still open)",
+    "Sage backtest.json 482h old, limit 192h (still open); robot 17 stale checks, DATA LATE 9:11 CT"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "SEMI compass lead (score 87 on 12/16) beat SPY by +4.07% today",
+    "TECH options flow +$531M: price, volume and flow agree"
+   ],
+   "weak": [
+    "1-day arrow 3/8 (still open)",
+    "No flow source for CYB, SEMI, GOLD (still open)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All Claude runs today succeeded on time (brief, starter x2, executor, close-out, fills); no usage-limit failures"
+   ],
+   "weak": [
+    "Executor ran 8:40-12:51 CT on a $0.54 account (still open; 12/07 pick 2A unbuilt)",
+    "6 review lists (Dec 10-16) still awaiting picks"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "ARCOS desk",
+   "change": "Lock the thesis: the 7:22 brief's score is final; the overnight robot may only write before it",
+   "why": "Late robot replaced the brief's +1 with -1 today",
+   "cost": "Small code fix, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Quant lab",
+   "change": "Paper-test a trend-day volume rule: gap >1% and VIX down >10% allows 0.8x volume on retests",
+   "why": "26/28 signals failed volume on a +3% day",
+   "cost": "More chop trades possible; 30 paper trades before live",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Operations",
+   "change": "Executor skips the day while 7123 is under $100 (12/07 pick)",
+   "why": "~4h Claude usage per day on $0.54",
+   "cost": "None",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Engineering",
+   "change": "Fix the 4:30 office.json commit and the overnight robot's late start",
+   "why": "Evening PDF used a local rebuild; thesis overwritten",
+   "cost": "Small, no usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "ARCOS desk",
+   "change": "Count the robot's strict-mode trades as the official strict paper book",
+   "why": "Strict/explore idle 10 sessions",
+   "cost": "Estimated fills",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Auto-expire review lists older than 5 days",
+   "why": "6 lists waiting",
+   "cost": "None",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}
