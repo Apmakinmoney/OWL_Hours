@@ -2188,6 +2188,40 @@
    ],
    "compassOut": "REIT",
    "defensive": true
+  },
+  {
+   "date": "2026-12-17",
+   "time": "13:22",
+   "next": null,
+   "in": [
+    "SEMI",
+    "TECH"
+   ],
+   "out": [
+    "HLTH",
+    "MAT",
+    "STPL"
+   ],
+   "compass": "SEMI",
+   "compassDay": "TECH",
+   "compassWave": "CYB",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "flow",
+    "money",
+    "accel"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "clock"
+   ],
+   "compassOut": "REIT",
+   "defensive": true
   }
  ],
  "summary": {
