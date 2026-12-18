@@ -2482,6 +2482,41 @@
    ],
    "compassOut": "HLTH",
    "defensive": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:10",
+   "next": "CYB",
+   "in": [
+    "CYB",
+    "ENGY",
+    "COMM"
+   ],
+   "out": [
+    "SEMI",
+    "UTIL",
+    "HLTH"
+   ],
+   "compass": "GOLD",
+   "compassDay": "GOLD",
+   "compassWave": "COMM",
+   "compassTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassDayTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "flow"
+   ],
+   "compassOut": "HLTH",
+   "defensive": true
   }
  ],
  "summary": {
