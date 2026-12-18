@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-17",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "08:50 CT",
+   "live_decision": "SPY 712C PDH first break @ ~0.81 est.",
+   "live_exit": "09:05 +15% floor, +13.7% est.",
+   "candidate_decision": "no trade (PDH never retested within 30 min)",
+   "candidate_exit": "-",
+   "counts_as_paper_trade": 10
+  }
+ ],
+ "day": {
+  "live_sim_pct": 13.7,
+  "candidate_sim_pct": 0.0
+ },
+ "note": "v1.8 WORSE than live by 13.7 pts (trend day, no retest). Estimates only; no orders."
+}

@@ -54,7 +54,8 @@ CANDIDATES = {   # one change per candidate vs LIVE
     "v1.9": variant(id="v1.9", entry_start="09:00"),  # Dec 9 2026: no entries before 09:00 CT (first decision on the 08:55-09:00 bar close)
     "v1.10": variant(id="v1.10", vwap_closes=2),  # Dec 11 2026: VWAP reclaim/reject needs 2 straight 5-min closes beyond VWAP
     "v1.11": variant(id="v1.11", vwap_skip_first=True),  # Dec 14 2026: ignore the FIRST VWAP cross of the session (after entry_start); later crosses trade as live
-    "v1.12": variant(id="v1.12", delta=0.50),  # Dec 16 2026: buy ~0.50-delta (ATM) 0DTE instead of ~0.35 so one noisy 5-min bar is less likely to hit the -40% stop
+    "v1.12": variant(id="v1.12", delta=0.50),
+    "v1.13": variant(id="v1.13", entry_end="11:00"),  # Dec 18 2026: no new 0DTE entries after 11:00 CT (last decision on the 10:55-11:00 bar close); exits unchanged  # Dec 16 2026: buy ~0.50-delta (ATM) 0DTE instead of ~0.35 so one noisy 5-min bar is less likely to hit the -40% stop
 }
 
 

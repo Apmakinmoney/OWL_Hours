@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-18",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "08:50 CT",
+   "live_decision": "QQQ 670C PDH first break @ ~1.16 est.",
+   "live_exit": "09:00 stop, gapped through -50% = -66.0% est.",
+   "candidate_decision": "skip first break; wait for retest",
+   "candidate_exit": "-",
+   "counts_as_paper_trade": 11
+  },
+  {
+   "time": "09:25 CT",
+   "live_decision": "(none: day already had its trade window used by the stop; live sim took no 2nd signal)",
+   "live_exit": "-",
+   "candidate_decision": "SPY 723C PDH retest @ ~0.65 est.",
+   "candidate_exit": "09:35 +50% TP est.",
+   "counts_as_paper_trade": 12
+  }
+ ],
+ "day": {
+  "live_sim_pct": -66.0,
+  "candidate_sim_pct": 50.0
+ },
+ "note": "v1.8 BETTER than live by 116 pts. Estimates only; no orders."
+}

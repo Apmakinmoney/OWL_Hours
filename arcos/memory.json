@@ -224,6 +224,24 @@
    "setup": "S0005 SPY 716C 12/14 08:50 OR-high retest; S0006 SPY 693P 12/15 08:54 OR-low retest; S0007 SPY 684P 12/16 09:01 OR-low retest",
    "result": "S0005 -35.9% stop in 7 min; S0006 -6.7% and S0007 -6.9% breakeven-floor exits after 5 min (Scalp book 1-6, value $347)",
    "lesson": "The floor ladder (+20% -> breakeven) is cutting the Scalp book's retest winners to small losses within 5 minutes; Dec 15's 693P was right on direction (SPY fell another 1.5%)."
+  },
+  {
+   "date": "2026-12-17",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No REAL orders on ••7123. Trend-up day: SPY 704.86 -> 719.09 (+3.3% vs 12/16 close), QQQ 650.67 -> 667.51 (+4.5%), closed on the highs. UW tide call-heavy all day (NCP +$77M at the open, +$433M close; NPP -$460M = put selling).",
+   "result": "v1.7 sim: SPY 712C PDH first break 08:50 CT, hit +20%/+35% floors, out on the +15% floor 09:05 (+13.7%). v1.8 (PDH retest) no retest within 30 min = no trade (0%).",
+   "lesson": "On a gap-and-go trend day with one-sided call tide, the first break is the only entry; a retest rule sits out. The +15% floor took +13.7% on a day SPY ran another 7 pts."
+  },
+  {
+   "date": "2026-12-18",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No REAL orders on ••7123 (quad-witching Friday). SPY 716.94 -> 728.45 high -> 727.32 (+1.1%); QQQ 664.94 -> 677.80 (+1.5%). UW tide put-side at 08:50 CT (NCP -$17M / NPP -$18M) and NCP negative all day (close -$150M) while price rallied.",
+   "result": "v1.7 sim: QQQ 670C PDH first break 08:50 CT stopped 09:00, traded through -50% = -66%. v1.8: SPY 723C PDH retest 09:25 -> +50% TP at 09:35.",
+   "lesson": "A first-bar PDH break at 08:50 with call premium being sold failed inside 10 minutes; the retest 35 min later paid +50% the same morning. The -40% stop cannot hold in a fast 0DTE bar: 136 backtest stops average -50.9%, so the real risk per trade is ~-50%, not -40%."
   }
  ],
  "coach_ran": "2026-12-07"
