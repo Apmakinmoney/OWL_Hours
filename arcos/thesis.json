@@ -1,8 +1,9 @@
 {
- "stance": "NEUTRAL",
- "score": -1,
- "why": "SPY below 20-day avg, 5-day -3.9%, VIX -5%, VIX9D over VIX (near-term stress), S&P futures overnight +1.7%",
- "date": "2026-12-17",
- "src": "overnight read",
- "asOf": "2026-12-17T13:42:45+00:00"
+ "date": "2026-12-18",
+ "stance": "BULL",
+ "score": 2,
+ "why": "Robot formula re-run +3 (6:45 read not published today): SPY above 20-day avg, 5-day +2.2%, VIX -15%, VIX9D under VIX, SPY pre-mkt -0.3%; -1 for Micron-led Nasdaq futures slide and SPY under its 718.6 gamma flip on quad-witching day. Calls only after SPY reclaims 718.6-719.",
+ "src": "morning brief",
+ "asOf": "2026-12-18T13:26:18+00:00",
+ "robot_score": null
 }
