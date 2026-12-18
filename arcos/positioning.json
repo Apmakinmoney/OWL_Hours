@@ -916,8 +916,8 @@
    "fill": 42.04,
    "status": "open",
    "mark": 42.97,
-   "ret": 2.22,
-   "vsSPY": -2.07
+   "ret": 2.21,
+   "vsSPY": -2.09
   },
   {
    "date": "2026-12-11",
@@ -1046,7 +1046,7 @@
    "status": "open",
    "mark": 712.46,
    "ret": 5.77,
-   "vsSPY": 0.14
+   "vsSPY": 0.13
   },
   {
    "date": "2026-12-14",
@@ -1069,7 +1069,7 @@
    "status": "open",
    "mark": 391.05,
    "ret": 11.1,
-   "vsSPY": 5.47
+   "vsSPY": 5.46
   },
   {
    "date": "2026-12-15",
@@ -1116,9 +1116,9 @@
    "why": "UTIL compass lead 99 high conviction; PCG top rotation stock +6.2% Mon on 1.55x vol; earnings Feb 11 (tentative)",
    "fill": 14.65,
    "status": "open",
-   "mark": 14.73,
-   "ret": 0.55,
-   "vsSPY": -3.93
+   "mark": 14.72,
+   "ret": 0.48,
+   "vsSPY": -4.01
   },
   {
    "date": "2026-12-15",
@@ -1139,9 +1139,9 @@
    "why": "Clock at Night/Dawn turn (contraction) favors hard assets; LEAPS call buying after 20d flush; ETF, no earnings",
    "fill": 333.76,
    "status": "open",
-   "mark": 334.08,
-   "ret": 0.1,
-   "vsSPY": -4.38
+   "mark": 333.99,
+   "ret": 0.07,
+   "vsSPY": -4.42
   },
   {
    "date": "2026-12-15",
@@ -1268,9 +1268,9 @@
    "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings",
    "fill": 335.74,
    "status": "open",
-   "mark": 334.08,
-   "ret": -0.49,
-   "vsSPY": -1.63
+   "mark": 333.99,
+   "ret": -0.52,
+   "vsSPY": -1.67
   },
   {
    "date": "2026-12-16",
@@ -1293,7 +1293,7 @@
    "status": "open",
    "mark": 487.45,
    "ret": 5.65,
-   "vsSPY": 4.51
+   "vsSPY": 4.5
   },
   {
    "date": "2026-12-17",
@@ -1556,5 +1556,5 @@
    "open": 7
   }
  },
- "scoredAt": "2026-12-18T21:14:24+00:00"
+ "scoredAt": "2026-12-18T22:13:10+00:00"
 }

@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 277.66,
-   "ret": 4.78
+   "mark": 276.58,
+   "ret": 4.37
   },
   {
    "id": "W261202-6",
@@ -1067,8 +1067,8 @@
    "option": "CRM 12/24 155P (~0.42 delta), reference only",
    "earnings": "none in next 31 days",
    "fill": 157.16000366210938,
-   "mark": 157.75,
-   "ret": -0.38
+   "mark": 157.66,
+   "ret": -0.32
   },
   {
    "id": "W261216-6",
@@ -1096,8 +1096,8 @@
    "option": null,
    "earnings": "2027-02-11 (tentative)",
    "fill": 211.0,
-   "mark": 226.32,
-   "ret": 7.26
+   "mark": 226.2,
+   "ret": 7.2
   }
  ],
  "summary": {
@@ -1123,5 +1123,5 @@
    "expired": 0
   }
  },
- "scoredAt": "2026-12-18T21:14:22+00:00"
+ "scoredAt": "2026-12-18T22:13:08+00:00"
 }
