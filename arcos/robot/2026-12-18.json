@@ -731,6 +731,39 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "12:11",
+   "sym": "CBOE",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 374.01,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 374.37
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "12:14",
+   "sym": "MRNA",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 247.13,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 245.63
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -744,29 +777,30 @@
   "Movers list (24): STLD, NUE, DDOG, CCL, TSLA, DRI, ACN, SWKS, MOS, CHTR, FTNT, CRWD…",
   "Movers list (24): SWKS, ERIE, FLEX, COHR, CIEN, MRNA, MU, MCHP, DVA, ON, FTNT, CRWD…",
   "Movers list (24): CRM, FDS, WDAY, AMD, AXON, ACN, NVR, ADBE, NOW, CRWD, DRI, CHTR…",
-  "Movers list (24): OKTA, FFIV, TWLO, PODD, GEN, CRWD, ERIE, FTNT, CBOE, LULU, DRI, CHTR…"
+  "Movers list (24): OKTA, FFIV, TWLO, PODD, GEN, CRWD, ERIE, FTNT, CBOE, LULU, DRI, CHTR…",
+  "Movers list (24): SNDK, MRNA, MU, DDOG, FIS, WDC, PNW, GNRC, BG, FFIV, RDDT, APP…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 14.44,
+   "price": 13.95,
    "prev": 22.95,
-   "pct": -37.08
+   "pct": -39.22
   },
   "VIX9D": {
-   "price": 15.78,
+   "price": 15.42,
    "prev": 19.48,
-   "pct": -18.99
+   "pct": -20.84
   },
   "VIX": {
-   "price": 18.19,
+   "price": 18.13,
    "prev": 20.38,
-   "pct": -10.75
+   "pct": -11.04
   },
   "VIX3M": {
-   "price": 20.82,
+   "price": 20.79,
    "prev": 22.01,
-   "pct": -5.41
+   "pct": -5.54
   },
   "VIX6M": {
    "price": 22.76,
@@ -781,7 +815,7 @@
   "pnl": 861.0,
   "big_win": 532.0,
   "fires": 0,
-  "checks": 67,
+  "checks": 78,
   "stale": 0
  }
 }
