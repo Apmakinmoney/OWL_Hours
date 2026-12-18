@@ -6430,7 +6430,367 @@
    ],
    "cause": "deal",
    "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "CNBC",
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "pub": "Fri, 18 Dec 2026 19:25:48 GMT",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "CNBC",
+   "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+   "url": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
+   "pub": "Fri, 18 Dec 2026 18:15:23 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "CNBC",
+   "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+   "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+   "pub": "Fri, 18 Dec 2026 19:31:31 GMT",
+   "tickers": [
+    "QQQ",
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Europe’s Central Banks Are Starting to Split",
+   "url": "https://app.moby.co/home/news/news-europes-central-banks-are-starting-to-split?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 19:18:19 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Apple (AAPL) Is Scaling Back Vision Pro Development",
+   "url": "https://finance.yahoo.com/technology/articles/apple-aapl-scaling-back-vision-191135981.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 19:11:35 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027",
+   "url": "https://wwd.com/sourcing-journal/industry-news/ai-agents-will-hand-the-power-back-to-bargain-hunters-1239505917/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 19:07:32 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "How you might qualify for Apple's iPhone settlement",
+   "url": "https://finance.yahoo.com/video/might-qualify-apples-iphone-settlement-185608924.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:56:08 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now",
+   "url": "https://www.fool.com/investing/2026/12/18/strategists-say-the-ai-sell-off-has-gone-too-far-these-are-the-stocks-they-favor-now/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:55:50 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Sector Update: Tech Stocks Rise Friday Afternoon",
+   "url": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-friday-183630134.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:36:30 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
+   "url": "https://www.trefis.com/stock/qqq/articles/635532/1-million-in-qqq-five-years-ago-what-is-it-worth-now-2/2026-12-18?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:31:51 +0000",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
+   "url": "https://firstformoney.com/nvidia-ai-and-other-tech-stocks-pop-as-dow-soars-1000-points/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:29:28 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-warns-5-000-jobs-182632453.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:26:32 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Nvidia Eyes $5-an-Hour Revenue Share Under GPU Leasing Plan",
+   "url": "https://finance.yahoo.com/technology/articles/nvidia-eyes-5-hour-revenue-182034546.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:20:34 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Is Anthropic PBC (ANT) Fully Priced After Its 42% Rally?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-pbc-ant-fully-priced-191042760.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 19:10:42 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "2 Reasons to Buy Alphabet Stock Heading Into 2027, and 1 Reason to Hesitate",
+   "url": "https://www.fool.com/investing/2026/12/18/2-reasons-to-buy-alphabet-stock-heading-into-2027-and-1-reason-to-hesitate/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:42:01 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Bitcoin developers unveil \"Waystone\" quantum defense plan",
+   "url": "http://videos.coindesk.com/previews/M8DWB3fl?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:24:09 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "How Could Marvell Technology (MRVL) New AEC Line Reshape AI Data Center Links?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/could-marvell-technology-mrvl-aec-191012751.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 19:10:12 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle’s Data Center",
+   "url": "https://247wallst.com/investing/2026/12/18/energy-transfer-stock-regulators-approve-its-pipeline-for-oracles-data-center/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 19:02:22 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Micron Faces Export Control Risks, Favorable Supply-Demand Dynamics, BofA Says",
+   "url": "https://finance.yahoo.com/technology/articles/micron-faces-export-control-risks-185914237.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:59:14 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy?",
+   "url": "https://www.fool.com/investing/2026/12/18/anthropic-vs-palantir-which-ai-software-stock-is-the-better-buy/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:56:01 +0000",
+   "tickers": [
+    "PLTR"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Why SanDisk Keeps Falling",
+   "url": "https://www.fool.com/investing/2026/12/18/why-sandisk-keeps-falling/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:44:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Oracle’s AI expansion gains momentum as UBS plays down delivery concerns",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103843/oracle-s-ai-expansion-gains-momentum-as-ubs-plays-down-delivery-concerns-1103843.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:06:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Disney Just Raised Its Dividend 33% and Finally Surpassed Its Pre-Pandemic Payout",
+   "url": "https://247wallst.com/investing/2026/12/18/disney-just-raised-its-dividend-33-and-finally-surpassed-its-pre-pandemic-payout/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:47:17 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Sector Update: Consumer Stocks Gain Friday Afternoon",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-gain-friday-183625327.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:36:25 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Sector Update: Financial Stocks Advance Friday Afternoon",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-friday-185708760.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:57:08 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "How Nike lost its edge — and its customers",
+   "url": "https://finance.yahoo.com/video/how-nike-lost-its-edge--and-its-customers-184644360.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:46:44 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Why Nike Stock Is Sinking Today",
+   "url": "https://www.fool.com/investing/2026/12/18/why-nike-stock-is-sinking-today/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 19:04:02 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Novo Nordisk Gets a Second Shot at Lilly",
+   "url": "https://app.moby.co/home/news/news-novo-nordisk-gets-a-second-shot-at-lilly?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 17:49:25 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Bidding war brewing for London-listed F-35 supplier",
+   "url": "https://uk.finance.yahoo.com/news/bidding-war-brewing-london-listed-185759811.html?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:57:59 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "Nike Earnings: China Sales Fell Off a Cliff in Its Fiscal Second Quarter",
+   "url": "https://247wallst.com/investing/2026/12/18/nike-earnings-china-sales-fell-off-a-cliff-in-its-fiscal-second-quarter/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:32:25 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "The 1 Big Reason Bloom Energy Will Skyrocket Again in 2027",
+   "url": "https://www.fool.com/investing/2026/12/18/the-1-big-reason-bloom-energy-will-skyrocket-again-in-2027/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:56:01 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:38",
+   "source": "Yahoo",
+   "title": "‘We Have More Work to Do,’ Says FuelCell Energy CEO Jason Few. The Stock Just Fell 7% on Price Target Cuts, but Plug Power Rose 3%",
+   "url": "https://247wallst.com/investing/2026/12/18/we-have-more-work-to-do-says-fuelcell-energy-ceo-jason-few-the-stock-just-fell-7-on-price-target-cuts-but-plug-power-rose-3/?.tsrc=rss",
+   "pub": "Fri, 18 Dec 2026 18:53:16 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
   }
  ],
- "asOf": "2026-12-18T18:43:59+00:00"
+ "asOf": "2026-12-18T19:38:12+00:00"
 }
