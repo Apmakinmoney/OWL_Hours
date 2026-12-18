@@ -1421,5 +1421,465 @@
   "cause": "product",
   "url": "https://finance.yahoo.com/technology/articles/sidus-spaces-lizziesat-4-completes-133100918.html?.tsrc=rss",
   "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Global AI Content Generation Market Opportunities and Strategies to 2035 | Capitalize on Cloud, Video and SME Growth with OpenAI, Google, Microsoft and Adobe",
+  "tickers": [
+   "MSFT",
+   "GOOGL",
+   "ADBE"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/global-ai-content-generation-market-142500513.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "AI in Aviation - Global Market Report 2026-2030 | Capitalize on 27.4% CAGR and $16.47B in Revenue by 2030 with AWS, Microsoft, NVIDIA, Boeing, and Airbus",
+  "tickers": [
+   "MSFT",
+   "NVDA",
+   "BA"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/technology/ai/articles/ai-aviation-global-market-report-142300666.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Up 12% in a Day but Still 42% Off Its High, Is Nvidia Stock a Buy?",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/18/up-12-in-a-day-but-still-42-off-its-high-is-nvidia-stock-a-buy/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Prediction: A $10,000 Investment in Amazon Made Now Will Be Worth This Much by the End of 2027",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/18/predict-usd10000-investment-amazon-made-now-worth-this-much-end-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Global Data Governance Software Market Report 2026-2030 Featuring Analysis of Microsoft, IBM, Oracle, Databricks, Collibra and Other Key Players",
+  "tickers": [
+   "MSFT",
+   "ORCL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/global-data-governance-software-market-141900566.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64288399/nvidia-huawei-china-ai-chips?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Meta’s 2027 AI Plan Leaks in a Chris Cox Memo",
+  "tickers": [
+   "META"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/18/metas-2027-ai-plan-leaks-in-a-chris-cox-memo/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "AWS Will Grow “40% Year-Over-Year” in Both 2027 and 2028, Says Amazon’s CEO. Bad News for Anyone Calling the AI Peak",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "product",
+  "url": "https://www.tikr.com/blog/aws-will-grow-40-year-over-year-in-both-2027-and-2028-says-amazons-ceo-bad-news-for-anyone-calling-the-ai-peak?ref=yahoofinance&tlnk=yf-261218-68fcfqr2&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "David Tepper’s Biggest Holding Was Micron as of September. Today It’s Sliding 7% Despite a Record Quarter and a $36 Billion Buyback",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://247wallst.com/investing/2026/12/18/david-teppers-biggest-holding-was-micron-as-of-september-today-its-sliding-7-despite-a-record-quarter-and-a-36-billion-buyback/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Custom AI Chips Could Give Marvell a Bigger Role in the Data Center Market",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/18/custom-ai-chips-could-give-marvell-a-bigger-role-in-the-data-center-market/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Are memory price agreements weighing down Micron in the long run?",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "deal",
+  "url": "https://finance.yahoo.com/video/are-memory-price-agreements-weighing-down-micron-in-the-long-run-135930946.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+  "tickers": [
+   "NVDA",
+   "MU"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq",
+  "tickers": [
+   "QQQ",
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://investorshub.advfn.com/market-news/article/42200/wall-street-futures-point-lower-as-micron-revenue-guidance-weighs-on-semiconductor-shares-dow-jones-sp-nasdaq?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?",
+  "tickers": [
+   "PLTR"
+  ],
+  "cause": "deal",
+  "url": "https://www.marketbeat.com/articles/is-palantirs-slowing-contract-growth-a-warning-sign-or-a-misleading-metric/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Is Micron’s post-earnings selloff justified or a buying opportunity?",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/micron-post-earnings-selloff-justified-141729734.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Stronger Operating Results and AI/Foundry Optimism Spark Intel (INTC) Share Rebound",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stronger-operating-results-ai-foundry-140838123.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Qualcomm (QCOM) Stock Trades Below Fair Value After Recent Caution",
+  "tickers": [
+   "QCOM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-qcom-stock-trades-below-140805181.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "U.S. Oracle Customers Target Measurable AI Business Gains",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/u-oracle-customers-target-measurable-140000600.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Wells Fargo Sends Stark Warning on Micron Stock",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-sends-stark-warning-135355828.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Stock Market Today: Dow Dips Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Darden Set To Extend Breakout On Q2 Results, Outlook, Uber Partnership",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/m/b7bbb007-c41c-3c20-a9fd-de343d99e97b/darden-set-to-extend-breakout.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Palo Alto Networks (PANW) Plans Clutch Security Acquisition For AI Identity Risks",
+  "tickers": [
+   "PANW"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-panw-plans-140757576.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "other",
+  "url": "https://www.cryptoprowl.com/releases/jpmorgan-warns-bitcoin-sentiment-looks-extremely-bearish-8443?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "AI Is Raising Fears Over The Encryption Protecting Bank Accounts. JPMorgan's Dimon Says It's Coming Soon.",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "product",
+  "url": "https://www.ibtimes.com/jpmorgan-post-quantum-encryption-2027-3811048?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Goldman Sachs Clears Major Elon Musk SpaceX Stock Move",
+  "tickers": [
+   "GS",
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-clears-major-elon-134900325.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "GE Vernova Has Tumbled Since June: Why Bank of America Still Sees 63% Upside",
+  "tickers": [
+   "BAC"
+  ],
+  "cause": "guidance",
+  "url": "https://www.tikr.com/blog/ge-vernova-stock-bank-of-america-1310-price-target?ref=yahoofinance&tlnk=yf-261218-x2xfhvv5&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Tesla’s $1 Billion FSD Run Rate Is “Not Going to Move the Needle,” per Gary Black",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/tesla-fsd-1-billion-run-rate-gary-black-eps?ref=yahoofinance&tlnk=yf-261218-7j7xhhfh&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Goldman Stock Kept Pace After 4 Past Deal Peaks",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "deal",
+  "url": "https://www.trefis.com/stock/gs/articles/635867/goldman-stock-is-down-31-in-a-boom-year-for-deals-from-the-last-4-peak-year-ends-it-kept-p/2026-12-18?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Nike earnings: Q2 revenue falls 11% as turnaround continues",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/video/nike-earnings-q2-revenue-falls-11-as-turnaround-continues-142150934.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX)",
+  "tickers": [
+   "CVX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/energy/articles/rising-crude-oil-prices-geopolitical-140602778.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Nike's Dividend Now Costs More Than Its Expected Profit",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "earnings",
+  "url": "https://www.trefis.com/stock/nke/articles/636335/nike-skipped-its-dividend-raise-after-24-straight-years-the-dividend-now-tops-its-expected/2026-12-18?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
+  "tickers": [
+   "AMZN",
+   "WMT",
+   "NKE"
+  ],
+  "cause": "macro",
+  "url": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Walmart, Target and Costco Bet on AI to Drive Retail Growth in 2027",
+  "tickers": [
+   "COST",
+   "WMT"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/walmart-target-costco-bet-ai-130400471.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "OPEC Sees “Absolutely Not” Any Sign of a 2027 Oil Glut. Exxon Holders Should Hope It’s Right",
+  "tickers": [
+   "XOM"
+  ],
+  "cause": "guidance",
+  "url": "https://www.tikr.com/blog/opec-2027-oil-glut-exxon-mobil-stock?ref=yahoofinance&tlnk=yf-261218-xh48fvhc&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Nike stock faces a brutal earnings test with one huge catch",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-faces-brutal-earnings-134921584.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "SpaceX’s $400 Billion Debt Mountain Would Rival GE at Its Peak",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/18/spacexs-400-billion-debt-mountain-would-rival-ge-at-its-peak/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "SpaceX’s One-Launch-A-Day Target For 2027 May Be Too Ambitious, But Rivals Remain Years Behind, Says TD Cowen",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://stocktwits.com/news-articles/markets/equity/spacex-one-launch-a-day-target-for-2027-may-be-too-ambitious-but-rivals-remain-years-behind-says-td-cowen/cNddYWgRa5J?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Bloom Energy (BE) Shares Just Moved, So What Is Going On?",
+  "tickers": [
+   "BE"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-shares-just-moved-140759230.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Nebius Group (NBIS) Jumped, But What Is Drawing Fresh Attention?",
+  "tickers": [
+   "NBIS"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-jumped-drawing-140707856.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Baird Slashed Nebius’s Target by 45% Yet Big Money Piling In at $103 Points Me To The ‘Buy’ Button",
+  "tickers": [
+   "NBIS"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/18/baird-slashed-nebiuss-target-by-45-yet-big-money-piling-in-at-103-points-me-to-the-buy-button/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "TSMC Stock Gains as Goldman Raises Price Target to $700",
+  "tickers": [
+   "GS",
+   "TSM"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stock-gains-goldman-raises-134909105.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Why FuelCell Energy Is Struggling to Keep Pace With Bloom Energy's AI Boom",
+  "tickers": [
+   "BE"
+  ],
+  "cause": "product",
+  "url": "https://www.marketbeat.com/articles/why-fuelcell-energy-is-struggling-to-keep-pace-with-bloom-energys-ai-boom/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+  "tickers": [
+   "TSM"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/articles/elon-musk-said-d-buy-133011439.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:39",
+  "headline": "How to Get Free SpaceX Stock for Christmas",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/m/25000ce2-b612-3db8-9df7-d7874f476545/how-to-get-free-spacex-stock.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
