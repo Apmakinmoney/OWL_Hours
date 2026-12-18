@@ -578,6 +578,58 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "10:26",
+   "sym": "DDOG",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 202.81,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 202.47
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "ACN",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 227.35,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 227.11
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:44",
+   "sym": "MU",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 786.8,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 785.45
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
   }
  ],
  "messages": [
@@ -588,34 +640,35 @@
   "Movers list (24): MRNA, NBIS, CAH, NOW, COHR, TWLO, DDOG, INTU, FFIV, COIN, FTNT, CRWD…",
   "ROBOT PAPER exit: SOLD 7 QQQ 12/18 672C (0DTE) @ 2.28 (+50.0%, $+532) · TP +50% · est. fill",
   "ROBOT PAPER exit: SOLD 7 QQQ 12/18 672C (0DTE) @ 1.99 (+30.9%, $+329) · Runner floor +35% · est. fill",
-  "Movers list (24): STLD, NUE, DDOG, CCL, TSLA, DRI, ACN, SWKS, MOS, CHTR, FTNT, CRWD…"
+  "Movers list (24): STLD, NUE, DDOG, CCL, TSLA, DRI, ACN, SWKS, MOS, CHTR, FTNT, CRWD…",
+  "Movers list (24): SWKS, ERIE, FLEX, COHR, CIEN, MRNA, MU, MCHP, DVA, ON, FTNT, CRWD…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 12.68,
+   "price": 12.98,
    "prev": 22.95,
-   "pct": -44.75
+   "pct": -43.44
   },
   "VIX9D": {
-   "price": 15.83,
+   "price": 15.63,
    "prev": 19.48,
-   "pct": -18.74
+   "pct": -19.76
   },
   "VIX": {
-   "price": 18.39,
+   "price": 18.0,
    "prev": 20.38,
-   "pct": -9.76
+   "pct": -11.68
   },
   "VIX3M": {
-   "price": 21.06,
+   "price": 20.82,
    "prev": 22.01,
-   "pct": -4.32
+   "pct": -5.41
   },
   "VIX6M": {
-   "price": 22.93,
+   "price": 22.79,
    "prev": 23.34,
-   "pct": -1.76
+   "pct": -2.36
   }
  },
  "day": {
@@ -625,7 +678,7 @@
   "pnl": 861.0,
   "big_win": 532.0,
   "fires": 0,
-  "checks": 34,
+  "checks": 45,
   "stale": 0
  }
 }
