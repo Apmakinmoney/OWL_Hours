@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 728.45,
+  "priorLow": 714.7,
+  "priorClose": 727.32,
+  "heavySupport": 727,
+  "heavyResistance": 728,
+  "gammaFlip": 726.22,
+  "callWall": 728,
+  "putWall": 727,
+  "notes": "Volume basis (12/18 21:15 UTC): flip 726.22 (next 725.06, 724.86, 723.12), magnet 728, call wall 728, put wall 727. OI basis: flip 723.13, magnet 727, call wall 728, put wall 727. Ex-dividend 12/18 (adj prior close 716.80). Opened 716.94, trended to 728.45 high by 11:00 CT, pinned 725-728 all afternoon, closed 727.32. Walls are stacked 727/728 (Friday opex pin); Monday's walls will reset after expiry. Over 728.45 opens 732; losing 726.2 then 723.1 opens 720."
+ },
+ "QQQ": {
+  "priorHigh": 677.88,
+  "priorLow": 663.34,
+  "priorClose": 677.8,
+  "heavySupport": 677,
+  "heavyResistance": 679,
+  "gammaFlip": 677.58,
+  "callWall": 679,
+  "putWall": 677,
+  "notes": "Volume basis: flip 677.58 (next 678.74, 679.96, 673.21), magnet 677, call wall 679, put wall 677. OI basis: flip 670.69, magnet 678, call wall 678, put wall 677. Closed 677.80 at the high of day. Over 679 opens 684; losing 677 then 673.2."
+ },
+ "asOf": "2026-12-18T22:50:18Z",
+ "src": "Morgan evening report (Robinhood 30-min bars + Unusual Whales get_gex_levels, 12/18)"
+}

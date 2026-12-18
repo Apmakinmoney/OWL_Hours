@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-18",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Shadow robot took the QQQ 672C prior-day-high retest at 9:41 CT: +50% half / +31% runner = +$861 est., 2/2 wins on a correct BULL +4 thesis",
+    "Robot screened 45 signals with logged reasons (arcos/robot/2026-12-18.json); only 1 passed"
+   ],
+   "weak": [
+    "virtual_robot_shadow.json value $9,818 despite +$861 pnl (should be ~$10,861): accounting bug",
+    "Shadow scalp SPY 723C -$16 (level stop 9:06 CT)",
+    "Strict/explore books idle since Dec 3 ($9,328 each) (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.8 (skip first break, retest only) +50% vs live -66% today; 12/30 paper trades, 9/10 days",
+    "v1.13 (no entries after 11:00) rejected on OOS: no thin passes"
+   ],
+   "weak": [
+    "Kronos direction hit rate 42.9% on 170 forecasts (still open)",
+    "arcos/patterns last written Dec 3 (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "256 Actions runs today, 0 failures; ARCOS robot 83 checks, 0 stale",
+    "Flow ring 11 GICS sectors written; 12/21 levels file written (SPY vol flip 726.22, OI flip 723.13)"
+   ],
+   "weak": [
+    "office.json not committed after the 4:30 run (asOf 13:43 UTC) (still open)",
+    "Sage backtest.json 506h old, limit 192h (still open)",
+    "Overnight read wrote thesis.json at 7:37 CT, after the 7:22 brief (still open)",
+    "Main quotes.json 2.9h old at 4:47 CT (quotes branch fresh 21:01 UTC)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Open arrow calls paying: CYB +3.34%, SEMI +4.38%, TECH +3.01% excess vs SPY",
+    "COMM: price, volume and flow (+$30M) agree"
+   ],
+   "weak": [
+    "1-day arrow 3/9 (still open)",
+    "No flow source for CYB, SEMI, GOLD: UW ETF tide returned null premiums (still open)",
+    "Tech flow -$134M while Tech rose: rotation.json still used Dec 17 flow (+$531M)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All Claude runs today succeeded on time (starter x2, executor, close-out, engine, fills), no usage-limit failures",
+    "Evening report, PDF and binder filed on time"
+   ],
+   "weak": [
+    "Executor ran 8:40-12:50 CT on a shadow day with a $0.54 account (still open; 12/07 pick 2A unbuilt)",
+    "12 review lists (Dec 1-17) still awaiting picks"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "ARCOS desk",
+   "change": "Fix shadow book accounting (value = start + P&L) before shadow days feed the 70% goal",
+   "why": "Shadow robot book shows $9,818 after a +$861 day",
+   "cost": "Small code fix, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Operations",
+   "change": "Executor skips shadow days and any day 7123 is under $100",
+   "why": "~4h Claude run today with zero possible trades (12/07 pick 2A unbuilt)",
+   "cost": "None",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Quant lab",
+   "change": "Run v1.8 (retest-only) as the robot's rule on shadow days to reach 30 paper trades faster",
+   "why": "12/30 trades, beating live; today +116 pts",
+   "cost": "Estimated fills; no real-money change; 30 paper trades before live",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Market & clock",
+   "change": "Build CYB/SEMI/GOLD flow by summing top-holding ticker flow",
+   "why": "UW ETF tide returns null premiums",
+   "cost": "~3 extra UW calls nightly, small usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Engineering",
+   "change": "Commit the 4:30 office.json and lock the thesis to the 7:22 brief",
+   "why": "Repeat miss: office.json asOf 13:43 UTC; thesis written 7:37 CT",
+   "cost": "Small fix, no usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Auto-expire review lists older than 5 days",
+   "why": "12 lists waiting",
+   "cost": "None",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

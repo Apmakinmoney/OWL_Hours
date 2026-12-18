@@ -129,6 +129,17 @@
    "scalp_value": 347.0,
    "creator_day": 0.0,
    "note": "Big rally (SPY +3.3%, QQQ +4.5%, NVDA +11.9%), vol NORMAL (VIX 20.3). Thesis NEUTRAL (brief +1, overwritten by late overnight robot -1) = no index trades; scalp 0 trades (NEUTRAL gate). Robot book 0 entries (28 signals, all failed, 26 on volume <1.2x). Real 7123 still $0.54. No CEO trades pulled."
+  },
+  {
+   "date": "2026-12-18",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "scalp_day": 0.0,
+   "scalp_value": 347.0,
+   "creator_day": 0.0,
+   "note": "SHADOW DAY (CEO Dec 14): no official paper trades, no real flags. Rally (SPY +1.1%, QQQ +1.6%), vol NORMAL (VIX 17.5, -14%). Thesis BULL +4. Robot SHADOW: QQQ 672C PDH retest 9:41 CT, scaled +50%/runner +31% = +$861 (est.). Scalp SHADOW: SPY 723C -$16 (est.). v1.8 sim +50% vs live sim -66%. Real 7123 still $0.54. No CEO trades pulled."
   }
  ]
 }
