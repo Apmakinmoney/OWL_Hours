@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 270.82,
-   "ret": 2.2
+   "mark": 277.66,
+   "ret": 4.78
   },
   {
    "id": "W261202-6",
@@ -594,8 +594,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 125.22,
-   "ret": 4.79
+   "mark": 130.97,
+   "ret": 9.6
   },
   {
    "id": "W261209-7",
@@ -880,8 +880,8 @@
    "option": null,
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 389.05,
-   "ret": 10.2
+   "mark": 391.05,
+   "ret": 10.76
   },
   {
    "id": "W261213-8",
@@ -909,8 +909,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 687.0800170898438,
-   "mark": 703.8,
-   "ret": 2.43
+   "mark": 712.46,
+   "ret": 3.69
   },
   {
    "id": "W261216-1",
@@ -1012,7 +1012,7 @@
    "id": "W261216-4",
    "made": "2026-12-16",
    "forDate": "2026-12-17",
-   "status": "open",
+   "status": "closed",
    "sym": "XOM",
    "sector": "ENGY",
    "side": "short",
@@ -1035,7 +1035,11 @@
    "earnings": "2027-01-29",
    "fill": 148.65499877929688,
    "mark": 150.13,
-   "ret": -0.99
+   "ret": -1.24,
+   "exit": 150.5,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-18"
   },
   {
    "id": "W261216-5",
@@ -1063,8 +1067,8 @@
    "option": "CRM 12/24 155P (~0.42 delta), reference only",
    "earnings": "none in next 31 days",
    "fill": 157.16000366210938,
-   "mark": 159.24,
-   "ret": -1.32
+   "mark": 157.75,
+   "ret": -0.38
   },
   {
    "id": "W261216-6",
@@ -1092,8 +1096,8 @@
    "option": null,
    "earnings": "2027-02-11 (tentative)",
    "fill": 211.0,
-   "mark": 219.67,
-   "ret": 4.11
+   "mark": 226.32,
+   "ret": 7.26
   }
  ],
  "summary": {
@@ -1105,10 +1109,10 @@
    "expired": 4
   },
   "swing": {
-   "closed": 10,
+   "closed": 11,
    "wins": 3,
-   "avgRet": -0.55,
-   "open": 2,
+   "avgRet": -0.61,
+   "open": 1,
    "expired": 0
   },
   "long": {
@@ -1119,5 +1123,5 @@
    "expired": 0
   }
  },
- "scoredAt": "2026-12-17T22:14:40+00:00"
+ "scoredAt": "2026-12-18T21:14:22+00:00"
 }
