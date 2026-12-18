@@ -293,49 +293,179 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "09:20",
+   "sym": "PANW",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 496.21,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 495.44
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:26",
+   "sym": "SPY",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 721.19,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 719.24
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:26",
+   "sym": "QQQ",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 669.45,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 666.65
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.3x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:26",
+   "sym": "ACN",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 222.91,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 222.34
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:26",
+   "sym": "AMD",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 497.93,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 498.32
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:26",
+   "sym": "CCL",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 31.31,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 31.22
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:29",
+   "sym": "P",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 130.75,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 130.5
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.4x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:41",
+   "sym": "QQQ",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 669.86,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 667.68
+   },
+   "pass": true,
+   "why_not": []
   }
  ],
  "messages": [
   "Movers list (24): AMD, ABT, ACN, ALL, A, GOOGL, MMM, ALLE, AOS, ARE, OKTA, RDDT…",
   "ARCOS thesis today: BULL (SPY above 20-day avg, 5-day +2.2%, VIX -15%, S&P futures overnight +3.6%)",
-  "Movers list (24): NCLH, ACN, RCL, CHTR, CDNS, AMD, P, FTNT, CRWD, HAS, APP, PANW…"
+  "Movers list (24): NCLH, ACN, RCL, CHTR, CDNS, AMD, P, FTNT, CRWD, HAS, APP, PANW…",
+  "ROBOT PAPER fill: BOUGHT 14 QQQ 12/18 672C (0DTE) @ 1.52 (est) · Prior-day high retest · level prior-day high (retest) 667.68 (0.33%) · regime NORMAL · eyes failed none · TP 2.28 · stop -35% · kills it: QQQ closes two 5-min bars in a row below 667.68"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 13.41,
+   "price": 12.73,
    "prev": 23.12,
-   "pct": -42.0
+   "pct": -44.94
   },
   "VIX9D": {
-   "price": 17.57,
+   "price": 16.85,
    "prev": 19.48,
-   "pct": -9.8
+   "pct": -13.5
   },
   "VIX": {
-   "price": 19.57,
+   "price": 19.13,
    "prev": 20.38,
-   "pct": -3.97
+   "pct": -6.13
   },
   "VIX3M": {
-   "price": 21.59,
+   "price": 21.32,
    "prev": 22.01,
-   "pct": -1.91
+   "pct": -3.13
   },
   "VIX6M": {
-   "price": 23.14,
+   "price": 22.99,
    "prev": 23.34,
-   "pct": -0.86
+   "pct": -1.5
   }
  },
  "day": {
-  "entries": 0,
+  "entries": 1,
   "trades": 0,
   "wins": 0,
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 11,
+  "checks": 20,
   "stale": 0
  }
 }
