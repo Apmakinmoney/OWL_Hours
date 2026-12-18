@@ -778,34 +778,35 @@
   "Movers list (24): SWKS, ERIE, FLEX, COHR, CIEN, MRNA, MU, MCHP, DVA, ON, FTNT, CRWD…",
   "Movers list (24): CRM, FDS, WDAY, AMD, AXON, ACN, NVR, ADBE, NOW, CRWD, DRI, CHTR…",
   "Movers list (24): OKTA, FFIV, TWLO, PODD, GEN, CRWD, ERIE, FTNT, CBOE, LULU, DRI, CHTR…",
-  "Movers list (24): SNDK, MRNA, MU, DDOG, FIS, WDC, PNW, GNRC, BG, FFIV, RDDT, APP…"
+  "Movers list (24): SNDK, MRNA, MU, DDOG, FIS, WDC, PNW, GNRC, BG, FFIV, RDDT, APP…",
+  "Movers list (24): FFIV, FLEX, CHRW, HPQ, RDDT, ECHO, PODD, P, TER, ARE, APP, CCL…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 13.95,
+   "price": 13.78,
    "prev": 22.95,
-   "pct": -39.22
+   "pct": -39.96
   },
   "VIX9D": {
-   "price": 15.42,
+   "price": 15.28,
    "prev": 19.48,
-   "pct": -20.84
+   "pct": -21.56
   },
   "VIX": {
-   "price": 18.13,
+   "price": 18.09,
    "prev": 20.38,
-   "pct": -11.04
+   "pct": -11.24
   },
   "VIX3M": {
-   "price": 20.79,
+   "price": 20.74,
    "prev": 22.01,
-   "pct": -5.54
+   "pct": -5.77
   },
   "VIX6M": {
-   "price": 22.76,
+   "price": 22.71,
    "prev": 23.34,
-   "pct": -2.49
+   "pct": -2.7
   }
  },
  "day": {
@@ -815,7 +816,7 @@
   "pnl": 861.0,
   "big_win": 532.0,
   "fires": 0,
-  "checks": 78,
+  "checks": 83,
   "stale": 0
  }
 }
