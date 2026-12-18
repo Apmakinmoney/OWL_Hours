@@ -422,50 +422,105 @@
    },
    "pass": true,
    "why_not": []
+  },
+  {
+   "t": "09:44",
+   "sym": "TWLO",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 175.04,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 176.02
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "DDOG",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 204.86,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 205.07
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "COIN",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 93.0,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 92.78
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
   "Movers list (24): AMD, ABT, ACN, ALL, A, GOOGL, MMM, ALLE, AOS, ARE, OKTA, RDDT…",
   "ARCOS thesis today: BULL (SPY above 20-day avg, 5-day +2.2%, VIX -15%, S&P futures overnight +3.6%)",
   "Movers list (24): NCLH, ACN, RCL, CHTR, CDNS, AMD, P, FTNT, CRWD, HAS, APP, PANW…",
-  "ROBOT PAPER fill: BOUGHT 14 QQQ 12/18 672C (0DTE) @ 1.52 (est) · Prior-day high retest · level prior-day high (retest) 667.68 (0.33%) · regime NORMAL · eyes failed none · TP 2.28 · stop -35% · kills it: QQQ closes two 5-min bars in a row below 667.68"
+  "ROBOT PAPER fill: BOUGHT 14 QQQ 12/18 672C (0DTE) @ 1.52 (est) · Prior-day high retest · level prior-day high (retest) 667.68 (0.33%) · regime NORMAL · eyes failed none · TP 2.28 · stop -35% · kills it: QQQ closes two 5-min bars in a row below 667.68",
+  "Movers list (24): MRNA, NBIS, CAH, NOW, COHR, TWLO, DDOG, INTU, FFIV, COIN, FTNT, CRWD…",
+  "ROBOT PAPER exit: SOLD 7 QQQ 12/18 672C (0DTE) @ 2.28 (+50.0%, $+532) · TP +50% · est. fill",
+  "ROBOT PAPER exit: SOLD 7 QQQ 12/18 672C (0DTE) @ 1.99 (+30.9%, $+329) · Runner floor +35% · est. fill"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 12.73,
+   "price": 12.34,
    "prev": 23.12,
-   "pct": -44.94
+   "pct": -46.63
   },
   "VIX9D": {
-   "price": 16.85,
+   "price": 16.45,
    "prev": 19.48,
-   "pct": -13.5
+   "pct": -15.55
   },
   "VIX": {
-   "price": 19.13,
+   "price": 18.91,
    "prev": 20.38,
-   "pct": -6.13
+   "pct": -7.21
   },
   "VIX3M": {
-   "price": 21.32,
+   "price": 21.23,
    "prev": 22.01,
-   "pct": -3.13
+   "pct": -3.54
   },
   "VIX6M": {
-   "price": 22.99,
+   "price": 22.93,
    "prev": 23.34,
-   "pct": -1.5
+   "pct": -1.76
   }
  },
  "day": {
   "entries": 1,
-  "trades": 0,
-  "wins": 0,
-  "pnl": 0.0,
-  "big_win": 0.0,
+  "trades": 2,
+  "wins": 2,
+  "pnl": 861.0,
+  "big_win": 532.0,
   "fires": 0,
-  "checks": 20,
+  "checks": 23,
   "stale": 0
  }
 }

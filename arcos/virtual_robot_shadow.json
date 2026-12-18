@@ -3,49 +3,26 @@
  "note": "CEO Dec 14 2026: shadow days log what the robot WOULD have traded (time, setup, result). Not part of the official paper record; never flags real trades.",
  "start": 10000.0,
  "started": "2026-12-18",
- "cash": 6829.0,
- "value": 8677.0,
- "high": 8957.0,
- "asOf": "2026-12-18T15:41:34+00:00",
- "open": [
+ "cash": 9818.0,
+ "value": 9818.0,
+ "high": 9818.0,
+ "asOf": "2026-12-18T15:50:33+00:00",
+ "open": [],
+ "closed": [
   {
    "id": "R001",
-   "opened": "2026-12-18 09:41 CT",
-   "opened_t": "09:41",
-   "opened_slot": "09:41",
    "security": "QQQ 12/18 672C (0DTE)",
    "underlying": "QQQ",
-   "kind": "C",
    "side": "call",
    "setup": "Prior-day high retest",
-   "strike": 672.0,
-   "expiration": "2026-12-18",
-   "iv": 0.159,
-   "qty": 14,
-   "qty_open": 14,
+   "qty": 7,
    "entry": 1.52,
-   "cost": 2128.0,
-   "peak": 1.52,
-   "floor": null,
-   "tp": 2.28,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "prior-day high (retest)",
-    "price": 667.68,
-    "distancePct": 0.33
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": []
-   },
+   "exit": 2.28,
+   "exit_reason": "TP +50%",
+   "opened": "2026-12-18 09:41 CT",
+   "closed": "2026-12-18 09:50 CT",
+   "pnl": 532.0,
+   "pnl_pct": 50.0,
    "vol": {
     "regime": "NORMAL",
     "vix": 19.13,
@@ -53,39 +30,84 @@
     "vix1d": 12.73,
     "curve": "upward (normal)"
    },
-   "news": "not checked (robot)",
-   "flow": "unconfirmed (robot)",
-   "news_line": "earnings: Wall Street Futures Point Lower as Micron Revenue Guidance Weighs on Semiconductor Shares: Dow Jones, S&P, Nasdaq",
-   "thesis": {
-    "why_now": "Prior-day high retest at prior-day high (retest) 667.68 (0.33% away), above VWAP 667.38, volume 22.8x",
-    "invalidation": "QQQ closes two 5-min bars in a row below 667.68",
-    "ceo_thesis": "supports"
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 667.68,
+    "distancePct": 0.33
    },
-   "est": true
+   "est": true,
+   "mode": "strict",
+   "failed": [],
+   "review": {
+    "entry_score": 3,
+    "exit_score": 5,
+    "note": "robot auto-score"
+   }
+  },
+  {
+   "id": "R001",
+   "security": "QQQ 12/18 672C (0DTE)",
+   "underlying": "QQQ",
+   "side": "call",
+   "setup": "Prior-day high retest",
+   "qty": 7,
+   "entry": 1.52,
+   "exit": 1.99,
+   "exit_reason": "Runner floor +35%",
+   "opened": "2026-12-18 09:41 CT",
+   "closed": "2026-12-18 09:50 CT",
+   "pnl": 329.0,
+   "pnl_pct": 30.9,
+   "vol": {
+    "regime": "NORMAL",
+    "vix": 19.13,
+    "vix9d": 16.85,
+    "vix1d": 12.73,
+    "curve": "upward (normal)"
+   },
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 667.68,
+    "distancePct": 0.33
+   },
+   "est": true,
+   "mode": "strict",
+   "failed": [],
+   "review": {
+    "entry_score": 3,
+    "exit_score": 3,
+    "note": "robot auto-score"
+   }
   }
  ],
- "closed": [],
  "days": {
   "2026-12-18": {
    "entries": 1,
-   "trades": 0,
-   "wins": 0,
-   "pnl": 0.0,
-   "big_win": 0.0,
+   "trades": 2,
+   "wins": 2,
+   "pnl": 861.0,
+   "big_win": 532.0,
    "fires": 0,
-   "checks": 20,
+   "checks": 23,
    "stale": 0
   }
  },
  "stats": {
-  "trades": 0,
-  "wins": 0,
+  "trades": 2,
+  "wins": 2,
   "losses": 0,
-  "win_rate": 0.0,
-  "pnl": 0.0,
-  "pnl_pct": 0.0,
-  "avg_win_pct": 0.0,
-  "avg_loss_pct": 0.0
+  "win_rate": 100.0,
+  "pnl": 861.0,
+  "pnl_pct": 8.61,
+  "avg_win_pct": 40.5,
+  "avg_loss_pct": 0.0,
+  "by_mode": {
+   "strict": {
+    "trades": 2,
+    "wins": 2,
+    "pnl": 861.0
+   }
+  }
  },
  "gate": null
 }
