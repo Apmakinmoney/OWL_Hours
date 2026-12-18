@@ -2517,6 +2517,41 @@
    ],
    "compassOut": "HLTH",
    "defensive": true
+  },
+  {
+   "date": "2026-12-18",
+   "time": "12:54",
+   "next": "CYB",
+   "in": [
+    "CYB",
+    "ENGY",
+    "TECH"
+   ],
+   "out": [
+    "SEMI",
+    "UTIL",
+    "REIT"
+   ],
+   "compass": "CYB",
+   "compassDay": "CYB",
+   "compassWave": "COMM",
+   "compassTop": [
+    "money",
+    "accel",
+    "trend"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "rvol"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "flow"
+   ],
+   "compassOut": "HLTH",
+   "defensive": false
   }
  ],
  "summary": {
