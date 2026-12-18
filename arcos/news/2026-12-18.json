@@ -984,5 +984,340 @@
   "cause": "deal",
   "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/",
   "source": "morning brief"
+ },
+ {
+  "time": "07:37",
+  "headline": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math.",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/18/prediction-broadcom-will-become-a-usd5-trillion-company-by-2029-here-s-the-math/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Tesla Halts Cybercab Service After Driverless Taxi Crashes Into Roadside Barrier",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/tesla-halts-cybercab-driverless-taxi-131925000.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
+  "tickers": [
+   "NVDA",
+   "AMD",
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Amazon Stock: Can AWS Reach $1 Trillion In Time?",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/amzn/articles/635994/amazon-stock-at-250-can-aws-reach-1-trillion/2026-12-18?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "legal",
+  "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-faces-lawsuit-four-131104783.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Meta loses High Court battle over Online Safety Act",
+  "tickers": [
+   "META"
+  ],
+  "cause": "legal",
+  "url": "https://uk.finance.yahoo.com/news/meta-loses-high-court-battle-130424889.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Qualcomm's Latest Layoffs Expose a Bigger AI Challenge",
+  "tickers": [
+   "QCOM"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/qualcomms-latest-layoffs-expose-bigger-132723689.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Micron's Record Quarter Wasn't Enough",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://www.fool.com/investing/2026/12/18/microns-record-quarter-wasn-t-enough/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Veteran Strategist Flags Rare S&P 500 Pattern for 2027",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/veteran-strategist-flags-rare-p-132554588.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
+  "tickers": [
+   "QQQ",
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "SPY Rose 3% Thursday. Most Second Rallies Have Failed",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/spy/articles/636170/stocks-jumped-3-thursday-after-one-failed-rally-the-next-failed-8-of-11-times/2026-12-18?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Micron's $27 Billion In Deposits Isn't A Stock Floor",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/mu/articles/636178/micron-is-holding-27-billion-of-its-customers-deposits-a-supplier-with-deposits-like-that/2026-12-18?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Micron's monster quarter came with a nasty surprise for AI investors",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/article/microns-monster-quarter-came-with-a-nasty-surprise-for-ai-investors-133516135.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "MU Stock Faces Wall Street Split After Q1 Beat – Wolfe Sees Long-Term Memory Deals With ‘Real Teeth’ Supporting Cash Flow",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-faces-wall-street-split-after-q1-beat-wolfe-sees-long-term-memory-deals-with-real-teeth-supporting-cash-flow/cNddFykRa5d?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Adobe Stock: Executive Chair Just Sold 41% of His Shares",
+  "tickers": [
+   "ADBE"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/18/adobe-stock-executive-chair-just-sold-41-of-his-shares/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "The Bull Case for Adobe Stock May Come Down to One Question: AI Monetization",
+  "tickers": [
+   "ADBE"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/18/the-bull-case-for-adobe-stock-may-come-down-to-one-question-ai-monetization/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Micron Warning Sends Dell and Super Micro Stocks Tumbling",
+  "tickers": [
+   "MU",
+   "SMCI"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/micron-warning-sends-dell-super-130824324.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "“Anyone That Claims They’re a System of Record Loses,” per Jason Lemkin. So Where Does That Leave Salesforce?",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/anyone-that-claims-theyre-a-system-of-record-loses-per-jason-lemkin-so-where-does-that-leave-salesforce?ref=yahoofinance&tlnk=yf-261218-qh48jrg8&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Micron's $63.6 Billion Earnings Beat Fails to Stop Brutal Selloff",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/microns-63-6-billion-earnings-130510810.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Wells Fargo Sees AMD Stock at $650, Names It a Top 2027 Pick",
+  "tickers": [
+   "AMD"
+  ],
+  "cause": "guidance",
+  "url": "https://247wallst.com/investing/2026/12/18/wells-fargo-sees-amd-stock-at-650-names-it-a-top-2027-pick/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://investorshub.advfn.com/market-news/article/42171/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Stock Futures Mostly Down as Micron Results Dent Enthusiasm for Semiconductor Stocks",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mostly-down-micron-125517196.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Canadian stocks extend gains amid hopes for year-end rally",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stocks-extend-gains-amid-124813472.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Stellantis falls 5% as JPMorgan slashes target amid factory cuts, inventory glut",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/stellantis-falls-5-jpmorgan-slashes-130951858.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Jamie Dimon Reportedly Says JPMorgan Chase Is Targeting Post-Quantum Encryption By July 2027",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "other",
+  "url": "https://stocktwits.com/news-articles/markets/equity/jamie-dimon-reportedly-says-jp-morgan-chase-is-targeting-post-quantum-encryption-by-july-2027/cNddFSKRa55?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Stellantis Shares Fall 5% as JPMorgan Downgrades Stock and Cuts Price Target to €2",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "guidance",
+  "url": "https://investorshub.advfn.com/market-news/article/42175/stellantis-shares-fall-5-as-jpmorgan-downgrades-stock-and-cuts-price-target-to-e2?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.",
+  "tickers": [
+   "NVDA",
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/investing/2026/12/18/spacex-is-buying-only-nvidia-chips-for-its-data-centers-here-s-what-that-means-for-nvidia-stock/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Nike Stock Sinks Near Yearly Low After Shocking Sales Miss",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nike-stock-sinks-near-yearly-130626028.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "Caterpillar vs. Eaton: Which Industrial Giant Is Enjoying the Better Revenue Trend?",
+  "tickers": [
+   "CAT"
+  ],
+  "cause": "earnings",
+  "url": "https://www.fool.com/coverage/charts/2026/12/18/caterpillar-vs-eaton-which-industrial-giant-is-enjoying-the-better-revenue-trend/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:37",
+  "headline": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "guidance",
+  "url": "https://beincrypto.com/td-cowen-spacex-target-starship-catch/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
