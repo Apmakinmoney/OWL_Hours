@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-17T13:42:45+00:00",
- "date": "2026-12-17",
- "es_pct": 1.66,
+ "asOf": "2026-12-18T13:37:45+00:00",
+ "date": "2026-12-18",
+ "es_pct": 3.57,
  "gap": "BIG GAP UP",
  "quotes": {
   "ES": {
-   "price": 7108.0,
+   "price": 7241.5,
    "prev": 6991.75,
-   "pct": 1.66,
+   "pct": 3.57,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 26928.25,
+   "price": 27507.75,
    "prev": 25987.25,
-   "pct": 3.62,
+   "pct": 5.85,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 48577.0,
+   "price": 49354.0,
    "prev": 48558.0,
-   "pct": 0.04,
+   "pct": 1.64,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2640.7,
+   "price": 2687.9,
    "prev": 2623.2,
-   "pct": 0.67,
+   "pct": 2.47,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 80.48,
+   "price": 80.41,
    "prev": 77.52,
-   "pct": 3.82,
+   "pct": 3.73,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3702.4,
+   "price": 3669.0,
    "prev": 3689.6,
-   "pct": 0.35,
+   "pct": -0.56,
    "name": "Gold"
   },
   "SI": {
-   "price": 43.75,
+   "price": 42.7,
    "prev": 41.73,
-   "pct": 4.84,
+   "pct": 2.31,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.16,
+   "price": 106.14,
    "prev": 105.92,
-   "pct": 0.23,
+   "pct": 0.21,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 45457.13,
-   "prev": 47585.77,
-   "pct": -4.47,
+   "price": 43917.51,
+   "prev": 45696.64,
+   "pct": -3.89,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 22.05,
-   "prev": 23.25,
-   "pct": -5.16,
+   "price": 20.81,
+   "prev": 24.61,
+   "pct": -15.44,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 23.25,
-   "prev": 21.69,
-   "pct": 7.19,
+   "price": 19.48,
+   "prev": 28.34,
+   "pct": -31.26,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
    "NVDA",
-   149
+   160
   ],
   [
    "MU",
-   78
-  ],
-  [
-   "ORCL",
-   73
+   133
   ],
   [
    "SPY",
-   63
+   69
   ],
   [
    "SPCX",
-   54
+   60
   ],
   [
    "AAPL",
-   48
+   41
+  ],
+  [
+   "ORCL",
+   40
   ]
  ],
  "headlines": [
-  "Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger?",
-  "Bill Ackman Calls SpaceX 'Most Differentiated' Among OpenAI, Anthropic, Says He 'Wouldn't Bet Against' Elon Musk",
-  "3 Monster Semiconductor Stocks to Buy Before the End of the Year -- Including ASML Holding",
-  "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk\u2019s Worst Fear With \u2018True Talent Is Treasure\u2019",
-  "Which 3 ETFs Change How Much UnitedHealth You Really Own?"
+  "Bernstein Says SpaceX Will Generate $792 Billion in Revenue by 2031. Here's What a $5,000 Investment Could Be Worth if That's Even Half Right.",
+  "Anthropic Expects to Pay SpaceX \u201c$3.1 Billion a Month\u201d at Full Capacity, per Jim Cramer. That\u2019s Great News for SpaceX",
+  "SpaceX \u201cCan\u2019t Compete Without a Terrestrial Network,\u201d Says Verizon\u2019s CEO. That\u2019s Still Good News for AST SpaceMobile",
+  "Wells Fargo issues clear message on SpaceX as shares hit kids\u2019 Trump Accounts \u2014 how high they could go",
+  "Is It Worth Investing in Boeing (BA) Based on Wall Street's Bullish Views?"
  ],
  "thesis": {
-  "stance": "NEUTRAL",
-  "score": -1,
-  "why": "SPY below 20-day avg, 5-day -3.9%, VIX -5%, VIX9D over VIX (near-term stress), S&P futures overnight +1.7%"
+  "stance": "BULL",
+  "score": 4,
+  "why": "SPY above 20-day avg, 5-day +2.2%, VIX -15%, S&P futures overnight +3.6%"
  }
 }
