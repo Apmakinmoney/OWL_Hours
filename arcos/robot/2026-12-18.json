@@ -743,34 +743,35 @@
   "ROBOT PAPER exit: SOLD 7 QQQ 12/18 672C (0DTE) @ 1.99 (+30.9%, $+329) · Runner floor +35% · est. fill",
   "Movers list (24): STLD, NUE, DDOG, CCL, TSLA, DRI, ACN, SWKS, MOS, CHTR, FTNT, CRWD…",
   "Movers list (24): SWKS, ERIE, FLEX, COHR, CIEN, MRNA, MU, MCHP, DVA, ON, FTNT, CRWD…",
-  "Movers list (24): CRM, FDS, WDAY, AMD, AXON, ACN, NVR, ADBE, NOW, CRWD, DRI, CHTR…"
+  "Movers list (24): CRM, FDS, WDAY, AMD, AXON, ACN, NVR, ADBE, NOW, CRWD, DRI, CHTR…",
+  "Movers list (24): OKTA, FFIV, TWLO, PODD, GEN, CRWD, ERIE, FTNT, CBOE, LULU, DRI, CHTR…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 13.3,
+   "price": 14.44,
    "prev": 22.95,
-   "pct": -42.05
+   "pct": -37.08
   },
   "VIX9D": {
-   "price": 15.52,
+   "price": 15.78,
    "prev": 19.48,
-   "pct": -20.33
+   "pct": -18.99
   },
   "VIX": {
-   "price": 17.99,
+   "price": 18.19,
    "prev": 20.38,
-   "pct": -11.73
+   "pct": -10.75
   },
   "VIX3M": {
-   "price": 20.73,
+   "price": 20.82,
    "prev": 22.01,
-   "pct": -5.82
+   "pct": -5.41
   },
   "VIX6M": {
-   "price": 22.7,
+   "price": 22.76,
    "prev": 23.34,
-   "pct": -2.74
+   "pct": -2.49
   }
  },
  "day": {
@@ -780,7 +781,7 @@
   "pnl": 861.0,
   "big_win": 532.0,
   "fires": 0,
-  "checks": 56,
+  "checks": 67,
   "stale": 0
  }
 }
