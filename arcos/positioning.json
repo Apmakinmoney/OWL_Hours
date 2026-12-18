@@ -1382,6 +1382,96 @@
    "flow": ">90d calls $17.5M vs puts $16.6M ask (balanced)",
    "news": "no headline",
    "why": "Cyber leader above all MAs; carried from Dec 16; review at earnings Feb 16 (est.)"
+  },
+  {
+   "date": "2026-12-18",
+   "horizon": "short",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "hold above 466.9 (prior-day high) after the open",
+   "stop": 459.0,
+   "target": 500.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 460,
+    "size": "gamma flip 452.6 below; call wall/magnet 500",
+    "distancePct": -3.2
+   },
+   "flow": "Dec-24 calls $4.2M vs puts $0.8M ask; Jan-15 calls $7.6M vs puts $2.6M ask (Dec 17)",
+   "news": "news: plans to buy Clutch Security; Wells Fargo raised cyber targets",
+   "why": "Cyber is the clock's strongest 20-day sector; +2% pre-market"
+  },
+  {
+   "date": "2026-12-18",
+   "horizon": "short",
+   "sym": "AMD",
+   "side": "long",
+   "entry": "holds 490 put wall then reclaims 500",
+   "stop": 484.0,
+   "target": 520.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 490,
+    "size": "gamma flip 462.4; call wall 520",
+    "distancePct": -1.9
+   },
+   "flow": "Dec-24 calls $25.0M vs puts $4.7M ask; 0-14d calls $90M+ ask on Dec 18 expiry",
+   "news": "headwind: Micron post-earnings slump hitting chips",
+   "why": "Semis lead rotation (score 87); pullback into wall after +11.6% day"
+  },
+  {
+   "date": "2026-12-18",
+   "horizon": "mid",
+   "sym": "AVGO",
+   "side": "long",
+   "entry": "380-386",
+   "stop": 367.0,
+   "target": 420.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 380,
+    "size": "200-day 368; call wall 400",
+    "distancePct": -1.0
+   },
+   "flow": "30-90d calls $77.7M vs puts $30.1M ask (Dec 17)",
+   "news": "no headline",
+   "why": "SEMI money-in leader; above 200-day; earnings Mar 3 (after window)"
+  },
+  {
+   "date": "2026-12-18",
+   "horizon": "mid",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "240-245",
+   "stop": 233.0,
+   "target": 265.0,
+   "level": {
+    "kind": "OI put wall (support)",
+    "price": 240,
+    "size": "gamma flip 233.4; call wall 250",
+    "distancePct": -1.9
+   },
+   "flow": "30-90d calls $4.7M vs puts $3.3M ask; LEAPS calls $21.8M vs $1.6M",
+   "news": "news: Wells Fargo raised target (cyber 2027 winners)",
+   "why": "Cyber leadership; reclaimed 50-day 239.6; earnings Mar 2"
+  },
+  {
+   "date": "2026-12-18",
+   "horizon": "long",
+   "sym": "AMD",
+   "side": "long",
+   "entry": "450-500",
+   "stop": 448.0,
+   "target": null,
+   "level": {
+    "kind": "200-day + gamma flip",
+    "price": 451,
+    "size": "200d 450.8, flip 462.4",
+    "distancePct": -9.8
+   },
+   "flow": "Jan-28 calls $40.0M vs puts $12.3M ask; Jun-28 calls $47.2M vs $7.9M ask",
+   "news": "no headline",
+   "why": "Clock in Expansion pointing at semis; review at earnings Feb 2 (est.)"
   }
  ],
  "summary": {

@@ -931,5 +931,58 @@
   "cause": "product",
   "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-enter-bull-market-crdo-lscc-cohr-mrvl-lead-year-end-rebound/cNddQcARaPh?.tsrc=rss",
   "source": "robot (Yahoo)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Micron beat and raised but shares fall ~6% pre-market; chip stocks slip with it",
+  "tickers": [
+   "MU",
+   "AMD",
+   "MRVL",
+   "NVDA"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Nasdaq-100 futures slide, led lower by Micron's post-earnings drop",
+  "tickers": [
+   "QQQ",
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Nike misses on sales and earnings, sales down in every key region; stock lower pre-market",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "earnings",
+  "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Fed's Goolsbee flags AI as an inflation risk; ECB hikes after the Fed",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "PANW up ~2% pre-market after plan to buy Clutch Security and cyber target raises",
+  "tickers": [
+   "PANW",
+   "CRWD"
+  ],
+  "cause": "deal",
+  "url": "https://www.verdict.co.uk/palo-alto-networks-to-buy-clutch-security/",
+  "source": "morning brief"
  }
 ]
