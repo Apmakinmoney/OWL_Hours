@@ -1,0 +1,35 @@
+{
+ "name": "ARCOS Robot SHADOW book (proposals only)",
+ "note": "CEO Dec 14 2026: shadow days log what the robot WOULD have traded (time, setup, result). Not part of the official paper record; never flags real trades.",
+ "start": 10000.0,
+ "started": "2026-12-18",
+ "cash": 8957.0,
+ "value": 8957.0,
+ "high": 8957.0,
+ "asOf": "2026-12-18T15:14:37+00:00",
+ "open": [],
+ "closed": [],
+ "days": {
+  "2026-12-18": {
+   "entries": 0,
+   "trades": 0,
+   "wins": 0,
+   "pnl": 0.0,
+   "big_win": 0.0,
+   "fires": 0,
+   "checks": 11,
+   "stale": 0
+  }
+ },
+ "stats": {
+  "trades": 0,
+  "wins": 0,
+  "losses": 0,
+  "win_rate": 0.0,
+  "pnl": 0.0,
+  "pnl_pct": 0.0,
+  "avg_win_pct": 0.0,
+  "avg_loss_pct": 0.0
+ },
+ "gate": null
+}
