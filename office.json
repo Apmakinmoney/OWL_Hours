@@ -1,41 +1,41 @@
 {
- "asOf": "2026-12-18T22:56:28+00:00",
+ "asOf": "2026-12-19T17:01:36+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
-   "ageH": 3.0,
+   "ageH": 21.1,
    "ok": false,
    "warn": 0,
-   "note": "3h old (limit 2.0h)"
+   "note": "21h old (limit 20.1h)"
   },
   {
    "n": "Dana",
    "job": "sector scores",
    "file": "latest.json",
-   "ageH": 0.2,
+   "ageH": 18.3,
    "ok": true,
    "warn": 3,
-   "note": "fresh, 0.2h old, 3 warnings"
+   "note": "fresh, 18.3h old, 3 warnings"
   },
   {
    "n": "Cal",
    "job": "calendar",
    "file": "calendar.json",
-   "ageH": 0.2,
+   "ageH": 18.3,
    "ok": true,
    "warn": 7,
-   "note": "fresh, 0.2h old, 7 warnings"
+   "note": "fresh, 18.3h old, 7 warnings"
   },
   {
    "n": "Penny",
    "job": "paper portfolios",
    "file": "paper.json",
-   "ageH": 0.2,
+   "ageH": 18.3,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.2h old"
+   "note": "fresh, 18.3h old"
   },
   {
    "n": "Coco",
@@ -50,37 +50,37 @@
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 0.1,
+   "ageH": 1.3,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.1h old"
+   "note": "fresh, 1.3h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": 9.5,
+   "ageH": 27.6,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 9.5h old"
+   "note": "fresh, 27.6h old"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 505.7,
+   "ageH": 523.7,
    "ok": false,
    "warn": 0,
-   "note": "506h old (limit 192h)"
+   "note": "524h old (limit 192h)"
   },
   {
    "n": "Rotation",
    "job": "S&P 500 money flow",
    "file": "rotation.json",
-   "ageH": 0.7,
+   "ageH": 18.8,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.7h old"
+   "note": "fresh, 18.8h old"
   }
  ],
  "clock": {
@@ -99,11 +99,11 @@
    "Materials",
    "Staples"
   ],
-  "moved": -6.7,
-  "movedTxt": "back 7\u00b0, now Dawn"
+  "moved": 0.0,
+  "movedTxt": "back 0\u00b0"
  },
  "watch": {
-  "asOf": "2026-12-18T22:56:28+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "line": "9 of 13 names up last session. Biggest move: TSLA +3.5%.",
   "rows": [
    {
@@ -197,7 +197,7 @@
   "near": []
  },
  "metals": {
-  "asOf": "2026-12-18T22:56:28+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "line": "Gold $3,654, -0.0% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
@@ -235,7 +235,7 @@
   ]
  },
  "risk": {
-  "asOf": "2026-12-18T22:56:28+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.18%, Owl B +1.75%, Conservative +1.27%, Moderate +3.16%, Aggressive +5.64%",
   "rows": [
    {
@@ -282,24 +282,24 @@
   "warn": []
  },
  "site": {
-  "asOf": "2026-12-18T22:56:28+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 238,
+    "ms": 263,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 122,
+    "ms": 308,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 76,
+    "ms": 151,
     "note": "loads"
    }
   ],
@@ -307,7 +307,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-12-18T22:56:28+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "ok": false,
   "checks": [
    {
@@ -339,7 +339,7 @@
   "line": "Data issues: robot warnings."
  },
  "eng": {
-  "asOf": "2026-12-18T22:56:28+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
@@ -350,13 +350,13 @@
   "line": "No requests waiting. Last shipped: 5.3.0 The Hunt: 5th tab (the Playbook + the Radar + the Script Meter)."
  },
  "cos": {
-  "asOf": "2026-12-18T22:56:28+00:00",
-  "slot": "pm",
-  "headline": "After the close, CEO. 3 thing(s) need your eyes.",
+  "asOf": "2026-12-19T17:01:36+00:00",
+  "slot": "weekly",
+  "headline": "Saturday review, CEO. 3 thing(s) need your eyes.",
   "lines": [
-   "Clock: Dawn (recovery), moderate signals, moved back 7\u00b0, now Dawn since last report.",
+   "Clock: Dawn (recovery), moderate signals, moved back 0\u00b0 since last report.",
    "Strongest: Cybersecurity, Communication, Gold miners. Weakest: Financials, Materials, Staples.",
-   "Robots: 7 of 9 on schedule. Late: Quinn (3h old (limit 2.0h)), Sage (506h old (limit 192h))",
+   "Robots: 7 of 9 on schedule. Late: Quinn (21h old (limit 20.1h)), Sage (524h old (limit 192h))",
    "9 of 13 names up last session. Biggest move: TSLA +3.5%.",
    "Gold $3,654, -0.0% over 20 days, below both its 50- and 200-day averages.",
    "Since 2026-11-27: SPY buy and hold (benchmark) -0.18%, Owl B +1.75%, Conservative +1.27%, Moderate +3.16%, Aggressive +5.64%",
@@ -371,22 +371,22 @@
   ]
  },
  "hr": {
-  "asOf": "2026-12-12T17:32:24+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "rows": [
    {
     "workflow": "ARCOS - Scalp book (8:45-9:30 CT paper scalps)",
     "person": "ARCOS - Scalp book (8:45-9:30 CT paper scalps)",
-    "runs": 10,
-    "ok": 6,
-    "fail": 4,
-    "rate": 60,
+    "runs": 5,
+    "ok": 2,
+    "fail": 3,
+    "rate": 40,
     "grade": "Needs help"
    },
    {
     "workflow": "ARCOS - portable rulebook",
     "person": "ARCOS - portable rulebook",
-    "runs": 4,
-    "ok": 4,
+    "runs": 1,
+    "ok": 1,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -403,17 +403,17 @@
    {
     "workflow": "ARCOS Robot (3-min rules engine, paper book + real-trade flags)",
     "person": "ARCOS Robot (3-min rules engine, paper book + real-trade flags)",
-    "runs": 13,
-    "ok": 5,
-    "fail": 8,
+    "runs": 8,
+    "ok": 3,
+    "fail": 5,
     "rate": 38,
     "grade": "Needs help"
    },
    {
     "workflow": "Crypto hourly",
     "person": "Crypto hourly",
-    "runs": 38,
-    "ok": 38,
+    "runs": 50,
+    "ok": 50,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -421,8 +421,8 @@
    {
     "workflow": "Daily data and draft",
     "person": "Daily data and draft",
-    "runs": 3,
-    "ok": 3,
+    "runs": 2,
+    "ok": 2,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -439,8 +439,8 @@
    {
     "workflow": "Intel robots (news, earnings, COT)",
     "person": "Intel robots (news, earnings, COT)",
-    "runs": 18,
-    "ok": 18,
+    "runs": 22,
+    "ok": 22,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -448,8 +448,17 @@
    {
     "workflow": "Kira - ARCOS forecast (Kronos)",
     "person": "Kira - ARCOS forecast (Kronos)",
-    "runs": 13,
-    "ok": 13,
+    "runs": 15,
+    "ok": 15,
+    "fail": 0,
+    "rate": 100,
+    "grade": "A"
+   },
+   {
+    "workflow": "Overnight read (Sunday night + weekday pre-market)",
+    "person": "Overnight read (Sunday night + weekday pre-market)",
+    "runs": 1,
+    "ok": 1,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -457,8 +466,8 @@
    {
     "workflow": "Owl HQ Discord bridge",
     "person": "Owl HQ Discord bridge",
-    "runs": 50,
-    "ok": 50,
+    "runs": 62,
+    "ok": 62,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -466,69 +475,6 @@
    {
     "workflow": "Owl daily read",
     "person": "Wren",
-    "runs": 4,
-    "ok": 4,
-    "fail": 0,
-    "rate": 100,
-    "grade": "A"
-   },
-   {
-    "workflow": "Owl office",
-    "person": "Morgan",
-    "runs": 10,
-    "ok": 10,
-    "fail": 0,
-    "rate": 100,
-    "grade": "A"
-   },
-   {
-    "workflow": "Owl office inbox",
-    "person": "Morgan",
-    "runs": 36,
-    "ok": 36,
-    "fail": 0,
-    "rate": 100,
-    "grade": "A"
-   },
-   {
-    "workflow": "Quinn Live (1-minute prices for ARCOS)",
-    "person": "Quinn Live (1-minute prices for ARCOS)",
-    "runs": 6,
-    "ok": 4,
-    "fail": 2,
-    "rate": 67,
-    "grade": "Needs help"
-   },
-   {
-    "workflow": "Refresh quotes",
-    "person": "Refresh quotes",
-    "runs": 10,
-    "ok": 8,
-    "fail": 2,
-    "rate": 80,
-    "grade": "C"
-   },
-   {
-    "workflow": "Report robots (plain-number reports that never miss)",
-    "person": "Report robots (plain-number reports that never miss)",
-    "runs": 7,
-    "ok": 7,
-    "fail": 0,
-    "rate": 100,
-    "grade": "A"
-   },
-   {
-    "workflow": "Rotation (S&P 500 money flow)",
-    "person": "Rotation (S&P 500 money flow)",
-    "runs": 16,
-    "ok": 16,
-    "fail": 0,
-    "rate": 100,
-    "grade": "A"
-   },
-   {
-    "workflow": "Tess - app robot tester",
-    "person": "Tess - app robot tester",
     "runs": 2,
     "ok": 2,
     "fail": 0,
@@ -536,10 +482,64 @@
     "grade": "A"
    },
    {
+    "workflow": "Owl office",
+    "person": "Morgan",
+    "runs": 6,
+    "ok": 6,
+    "fail": 0,
+    "rate": 100,
+    "grade": "A"
+   },
+   {
+    "workflow": "Owl office inbox",
+    "person": "Morgan",
+    "runs": 45,
+    "ok": 45,
+    "fail": 0,
+    "rate": 100,
+    "grade": "A"
+   },
+   {
+    "workflow": "Quinn Live (1-minute prices for ARCOS)",
+    "person": "Quinn Live (1-minute prices for ARCOS)",
+    "runs": 7,
+    "ok": 3,
+    "fail": 4,
+    "rate": 43,
+    "grade": "Needs help"
+   },
+   {
+    "workflow": "Refresh quotes",
+    "person": "Refresh quotes",
+    "runs": 9,
+    "ok": 3,
+    "fail": 6,
+    "rate": 33,
+    "grade": "Needs help"
+   },
+   {
+    "workflow": "Report robots (plain-number reports that never miss)",
+    "person": "Report robots (plain-number reports that never miss)",
+    "runs": 4,
+    "ok": 4,
+    "fail": 0,
+    "rate": 100,
+    "grade": "A"
+   },
+   {
+    "workflow": "Rotation (S&P 500 money flow)",
+    "person": "Rotation (S&P 500 money flow)",
+    "runs": 18,
+    "ok": 18,
+    "fail": 0,
+    "rate": 100,
+    "grade": "A"
+   },
+   {
     "workflow": "Top companies and deal news",
     "person": "Top companies and deal news",
-    "runs": 17,
-    "ok": 17,
+    "runs": 20,
+    "ok": 20,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -556,17 +556,17 @@
    {
     "workflow": "pages build and deployment",
     "person": "pages build and deployment",
-    "runs": 238,
-    "ok": 207,
-    "fail": 31,
-    "rate": 87,
+    "runs": 218,
+    "ok": 192,
+    "fail": 26,
+    "rate": 88,
     "grade": "C"
    }
   ],
-  "line": "499 robot runs this week, 47 failed. Needs a look: ARCOS - Scalp book (8:45-9:30 CT paper scalps) (60%), ARCOS Robot (3-min rules engine, paper book + real-trade flags) (38%), Quinn Live (1-minute prices for ARCOS) (67%), Refresh quotes (80%), pages build and deployment (87%)"
+  "line": "499 robot runs this week, 44 failed. Needs a look: ARCOS - Scalp book (8:45-9:30 CT paper scalps) (40%), ARCOS Robot (3-min rules engine, paper book + real-trade flags) (38%), Quinn Live (1-minute prices for ARCOS) (43%), Refresh quotes (33%), pages build and deployment (88%)"
  },
  "innovation": {
-  "asOf": "2026-12-12T17:32:24+00:00",
+  "asOf": "2026-12-19T17:01:36+00:00",
   "lines": [
    "Best tested model: Owl B: Needle's phase (trend, clarity filter). It beat SPY, equal-weight, momentum on risk-adjusted return and ranked in the top 17% vs 200 random pickers.",
    "The new 27-year backtest (luck test, confidence cone, direction study) hasn't run yet. Next test: run it.",
