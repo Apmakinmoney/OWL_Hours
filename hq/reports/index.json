@@ -1,6 +1,12 @@
 {
  "reports": [
   {
+   "file": "overnight-2026-12-20.json",
+   "mode": "overnight",
+   "date": "2026-12-20",
+   "name": "Overnight read"
+  },
+  {
    "file": "cio-2026-12-20.json",
    "mode": "cio",
    "date": "2026-12-20",

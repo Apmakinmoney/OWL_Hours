@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-18T13:37:45+00:00",
- "date": "2026-12-18",
- "es_pct": 3.57,
+ "asOf": "2026-12-21T02:27:38+00:00",
+ "date": "2026-12-20",
+ "es_pct": 6.9,
  "gap": "BIG GAP UP",
  "quotes": {
   "ES": {
-   "price": 7241.5,
-   "prev": 6991.75,
-   "pct": 3.57,
+   "price": 7375.0,
+   "prev": 6899.0,
+   "pct": 6.9,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 27507.75,
-   "prev": 25987.25,
-   "pct": 5.85,
+   "price": 28161.75,
+   "prev": 25748.5,
+   "pct": 9.37,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 49354.0,
-   "prev": 48558.0,
-   "pct": 1.64,
+   "price": 49964.0,
+   "prev": 47757.0,
+   "pct": 4.62,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2687.9,
-   "prev": 2623.2,
-   "pct": 2.47,
+   "price": 2706.0,
+   "prev": 2588.6,
+   "pct": 4.54,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 80.41,
-   "prev": 77.52,
-   "pct": 3.73,
+   "price": 81.41,
+   "prev": 76.08,
+   "pct": 7.01,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3669.0,
-   "prev": 3689.6,
-   "pct": -0.56,
+   "price": 3679.1,
+   "prev": 3738.1,
+   "pct": -1.58,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.7,
-   "prev": 41.73,
-   "pct": 2.31,
+   "price": 43.41,
+   "prev": 42.94,
+   "pct": 1.1,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.14,
-   "prev": 105.92,
-   "pct": 0.21,
+   "price": 106.28,
+   "prev": 105.72,
+   "pct": 0.53,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 43917.51,
-   "prev": 45696.64,
-   "pct": -3.89,
+   "price": 46007.57,
+   "prev": 44772.54,
+   "pct": 2.76,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 20.81,
+   "price": 17.39,
    "prev": 24.61,
-   "pct": -15.44,
+   "pct": -29.34,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 19.48,
-   "prev": 28.34,
-   "pct": -31.26,
+   "price": 14.29,
+   "prev": 23.29,
+   "pct": -38.64,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
-   "NVDA",
-   160
+   "MU",
+   91
   ],
   [
-   "MU",
-   133
+   "NVDA",
+   61
+  ],
+  [
+   "NKE",
+   54
   ],
   [
    "SPY",
-   69
+   47
   ],
   [
    "SPCX",
-   60
+   38
   ],
   [
-   "AAPL",
-   41
-  ],
-  [
-   "ORCL",
-   40
+   "JPM",
+   19
   ]
  ],
  "headlines": [
-  "Bernstein Says SpaceX Will Generate $792 Billion in Revenue by 2031. Here's What a $5,000 Investment Could Be Worth if That's Even Half Right.",
-  "Anthropic Expects to Pay SpaceX \u201c$3.1 Billion a Month\u201d at Full Capacity, per Jim Cramer. That\u2019s Great News for SpaceX",
-  "SpaceX \u201cCan\u2019t Compete Without a Terrestrial Network,\u201d Says Verizon\u2019s CEO. That\u2019s Still Good News for AST SpaceMobile",
-  "Wells Fargo issues clear message on SpaceX as shares hit kids\u2019 Trump Accounts \u2014 how high they could go",
-  "Is It Worth Investing in Boeing (BA) Based on Wall Street's Bullish Views?"
+  "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+  "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
+  "Nike Wants To Rebuild Brand Heat -- AND Cut Ad Spending",
+  "Middle East and Africa Robotics Lubricants Market Forecast to Grow from $368.0 Million (2024) to $673.6 Million by 2031, Profiling TotalEnergies, Shell, Chevron & 9 Other Key Players",
+  "Nike earnings analysis: questions answered and next catalysts"
  ],
  "thesis": {
   "stance": "BULL",
   "score": 4,
-  "why": "SPY above 20-day avg, 5-day +2.2%, VIX -15%, S&P futures overnight +3.6%"
+  "why": "SPY above 20-day avg, 5-day +3.1%, VIX -29%, S&P futures overnight +6.9%"
  }
 }
