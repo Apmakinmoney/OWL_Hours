@@ -915,9 +915,9 @@
    "why": "Rotation next = Utilities; defensive mode; falling 10y.",
    "fill": 42.04,
    "status": "open",
-   "mark": 42.97,
-   "ret": 2.21,
-   "vsSPY": -2.09
+   "mark": 42.84,
+   "ret": 1.9,
+   "vsSPY": -2.98
   },
   {
    "date": "2026-12-11",
@@ -1044,9 +1044,9 @@
    "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist.",
    "fill": 673.6,
    "status": "open",
-   "mark": 712.46,
-   "ret": 5.77,
-   "vsSPY": 0.13
+   "mark": 722.49,
+   "ret": 7.26,
+   "vsSPY": 1.03
   },
   {
    "date": "2026-12-14",
@@ -1067,9 +1067,9 @@
    "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist.",
    "fill": 351.97,
    "status": "open",
-   "mark": 391.05,
-   "ret": 11.1,
-   "vsSPY": 5.46
+   "mark": 399.79,
+   "ret": 13.59,
+   "vsSPY": 7.36
   },
   {
    "date": "2026-12-15",
@@ -1116,9 +1116,9 @@
    "why": "UTIL compass lead 99 high conviction; PCG top rotation stock +6.2% Mon on 1.55x vol; earnings Feb 11 (tentative)",
    "fill": 14.65,
    "status": "open",
-   "mark": 14.72,
-   "ret": 0.48,
-   "vsSPY": -4.01
+   "mark": 14.69,
+   "ret": 0.27,
+   "vsSPY": -4.81
   },
   {
    "date": "2026-12-15",
@@ -1139,9 +1139,9 @@
    "why": "Clock at Night/Dawn turn (contraction) favors hard assets; LEAPS call buying after 20d flush; ETF, no earnings",
    "fill": 333.76,
    "status": "open",
-   "mark": 333.99,
-   "ret": 0.07,
-   "vsSPY": -4.42
+   "mark": 331.29,
+   "ret": -0.74,
+   "vsSPY": -5.82
   },
   {
    "date": "2026-12-15",
@@ -1268,9 +1268,9 @@
    "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings",
    "fill": 335.74,
    "status": "open",
-   "mark": 333.99,
-   "ret": -0.52,
-   "vsSPY": -1.67
+   "mark": 331.29,
+   "ret": -1.33,
+   "vsSPY": -3.05
   },
   {
    "date": "2026-12-16",
@@ -1291,9 +1291,9 @@
    "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)",
    "fill": 461.37,
    "status": "open",
-   "mark": 487.45,
-   "ret": 5.65,
-   "vsSPY": 4.5
+   "mark": 493.26,
+   "ret": 6.91,
+   "vsSPY": 5.19
   },
   {
    "date": "2026-12-17",
@@ -1366,9 +1366,9 @@
    "why": "Rotation: Cyber wave lead 75; earnings Mar 2",
    "fill": 247.12,
    "status": "open",
-   "mark": 255.14,
-   "ret": 3.25,
-   "vsSPY": 3.25
+   "mark": 256.12,
+   "ret": 3.64,
+   "vsSPY": 3.08
   },
   {
    "date": "2026-12-17",
@@ -1415,9 +1415,9 @@
    "why": "Clock Dawn/Recovery favors early-cycle growth; review at earnings Feb 2",
    "fill": 502.21,
    "status": "open",
-   "mark": 512.84,
-   "ret": 2.12,
-   "vsSPY": 2.12
+   "mark": 504.94,
+   "ret": 0.54,
+   "vsSPY": -0.02
   },
   {
    "date": "2026-12-17",
@@ -1438,9 +1438,9 @@
    "why": "Cyber leader above all MAs; carried from Dec 16; review at earnings Feb 16 (est.)",
    "fill": 480.9,
    "status": "open",
-   "mark": 487.45,
-   "ret": 1.36,
-   "vsSPY": 1.36
+   "mark": 493.26,
+   "ret": 2.57,
+   "vsSPY": 2.01
   },
   {
    "date": "2026-12-18",
@@ -1458,7 +1458,15 @@
    },
    "flow": "Dec-24 calls $4.2M vs puts $0.8M ask; Jan-15 calls $7.6M vs puts $2.6M ask (Dec 17)",
    "news": "news: plans to buy Clutch Security; Wells Fargo raised cyber targets",
-   "why": "Cyber is the clock's strongest 20-day sector; +2% pre-market"
+   "why": "Cyber is the clock's strongest 20-day sector; +2% pre-market",
+   "fill": 498.0,
+   "status": "closed",
+   "exit": 500.0,
+   "exit_reason": "target",
+   "ret": 0.4,
+   "vsSPY": 0.4,
+   "win": true,
+   "closed": "2026-12-21"
   },
   {
    "date": "2026-12-18",
@@ -1476,7 +1484,12 @@
    },
    "flow": "Dec-24 calls $25.0M vs puts $4.7M ask; 0-14d calls $90M+ ask on Dec 18 expiry",
    "news": "headwind: Micron post-earnings slump hitting chips",
-   "why": "Semis lead rotation (score 87); pullback into wall after +11.6% day"
+   "why": "Semis lead rotation (score 87); pullback into wall after +11.6% day",
+   "fill": 506.38,
+   "status": "open",
+   "mark": 504.94,
+   "ret": -0.28,
+   "vsSPY": -0.28
   },
   {
    "date": "2026-12-18",
@@ -1494,7 +1507,12 @@
    },
    "flow": "30-90d calls $77.7M vs puts $30.1M ask (Dec 17)",
    "news": "no headline",
-   "why": "SEMI money-in leader; above 200-day; earnings Mar 3 (after window)"
+   "why": "SEMI money-in leader; above 200-day; earnings Mar 3 (after window)",
+   "fill": 393.8,
+   "status": "open",
+   "mark": 399.79,
+   "ret": 1.52,
+   "vsSPY": 1.52
   },
   {
    "date": "2026-12-18",
@@ -1512,7 +1530,12 @@
    },
    "flow": "30-90d calls $4.7M vs puts $3.3M ask; LEAPS calls $21.8M vs $1.6M",
    "news": "news: Wells Fargo raised target (cyber 2027 winners)",
-   "why": "Cyber leadership; reclaimed 50-day 239.6; earnings Mar 2"
+   "why": "Cyber leadership; reclaimed 50-day 239.6; earnings Mar 2",
+   "fill": 257.08,
+   "status": "open",
+   "mark": 256.12,
+   "ret": -0.37,
+   "vsSPY": -0.37
   },
   {
    "date": "2026-12-18",
@@ -1530,31 +1553,36 @@
    },
    "flow": "Jan-28 calls $40.0M vs puts $12.3M ask; Jun-28 calls $47.2M vs $7.9M ask",
    "news": "no headline",
-   "why": "Clock in Expansion pointing at semis; review at earnings Feb 2 (est.)"
+   "why": "Clock in Expansion pointing at semis; review at earnings Feb 2 (est.)",
+   "fill": 506.38,
+   "status": "open",
+   "mark": 504.94,
+   "ret": -0.28,
+   "vsSPY": -0.28
   }
  ],
  "summary": {
   "short": {
-   "closed": 20,
-   "wins": 6,
-   "avgRet": -0.78,
-   "avgVsSPY": -0.48,
-   "open": 0
+   "closed": 21,
+   "wins": 7,
+   "avgRet": -0.72,
+   "avgVsSPY": -0.44,
+   "open": 1
   },
   "mid": {
    "closed": 15,
    "wins": 4,
    "avgRet": -0.4,
    "avgVsSPY": 0.27,
-   "open": 3
+   "open": 5
   },
   "long": {
    "closed": 11,
    "wins": 1,
    "avgRet": -4.43,
    "avgVsSPY": -3.38,
-   "open": 7
+   "open": 8
   }
  },
- "scoredAt": "2026-12-18T22:13:10+00:00"
+ "scoredAt": "2026-12-21T22:20:24+00:00"
 }
