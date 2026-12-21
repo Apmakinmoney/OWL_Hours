@@ -1893,7 +1893,410 @@
    "tickers": [],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "CNBC",
+   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+   "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+   "pub": "Mon, 21 Dec 2026 13:15:01 GMT",
+   "tickers": [
+    "QQQ"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "CNBC",
+   "title": "Treasury yields hold steady as holiday-shortened week begins",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "pub": "Mon, 21 Dec 2026 08:41:15 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "CNBC",
+   "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+   "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+   "pub": "Mon, 21 Dec 2026 10:29:41 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "CNBC",
+   "title": "How wealthy investors use stock-market volatility to save on taxes",
+   "url": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "pub": "Mon, 21 Dec 2026 13:00:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+   "url": "https://finance.yahoo.com/markets/article/nvidias-952-billion-day-leads-the-year-that-rewrote-the-record-book-for-one-day-stock-swings-chart-of-the-day-133011498.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:30:11 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "RBC warns AI infrastructure spending could be a bubble that pops in 2027",
+   "url": "https://finance.yahoo.com/markets/article/rbc-warns-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027-125523250.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:55:23 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Exascale and SUNON Establish Partner-Owned Model With $8.2 Million NVIDIA B300 Cluster Contract",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exascale-sunon-establish-partner-owned-133000225.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:30:00 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Microsoft Backs OpenAI and Anthropic as Nadella Warns AI Could Cost Everyone More for Cybersecurity",
+   "url": "https://247wallst.com/investing/2026/12/21/microsoft-backs-openai-and-anthropic-as-nadella-warns-ai-could-cost-everyone-more-for-cybersecurity/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:18:10 +0000",
+   "tickers": [
+    "MSFT"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Every Big AI Lab but OpenAI Is “Now Public,” per Elad Gil. OpenAI’s Tougher Lenders Are Microsoft’s Problem",
+   "url": "https://www.tikr.com/blog/every-big-ai-lab-but-openai-is-now-public-per-elad-gil-openais-tougher-lenders-are-microsofts-problem?ref=yahoofinance&tlnk=yf-261221-rq6582hg&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:06:42 +0000",
+   "tickers": [
+    "MSFT"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Prediction: A $15,000 Investment Split Evenly Between Nvidia, SpaceX, and Anthropic Right Now Will Be Worth This Much by the End of 2027",
+   "url": "https://www.fool.com/investing/2026/12/21/prediction-a-usd15-000-investment-split-evenly-between-nvidia-spacex-and-anthropic-right-now-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:01:02 +0000",
+   "tickers": [
+    "NVDA",
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Amazon’s Retail Business Could Be Hiding a Much More Valuable Stock Story",
+   "url": "https://247wallst.com/investing/2026/12/21/amazons-retail-business-could-be-hiding-a-much-more-valuable-stock-story/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:47:21 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Nvidia Shareholders Reportedly Push For Easier Director Removal, Greater Lobbying Disclosure Amid Board Scrutiny",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-shareholders-reportedly-push-for-easier-director-removal-greater-lobbying-disclosure-amid-board-scrutiny/cNdQei6Ra3w?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:44:03 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine",
+   "url": "https://www.tikr.com/blog/china-imported-31-4-billion-more-ai-chips-than-taiwan-exported-probably-all-smuggled-chips-nvidia-could-face-a-fine?ref=yahoofinance&tlnk=yf-261221-q8ghp7xf&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:36:30 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "‘Fewer Jobs, Less Tax Revenue, Higher Cost Of Living’: Anthony Pompliano Slams NYC Delivery Bill As Mamdani Celebrates Win Over Amazon",
+   "url": "https://finance.yahoo.com/economy/policy/articles/fewer-jobs-less-tax-revenue-123005868.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:30:05 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Palantir Stock Is About $3 a Share From $500 Billion. Time to Take Profits?",
+   "url": "https://247wallst.com/investing/2026/12/21/palantir-stock-is-about-3-a-share-from-500-billion-time-to-take-profits/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:33:24 +0000",
+   "tickers": [
+    "PLTR"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "FCL-X Fire & Safety Now Selling Its Proprietary Lithium-ion Battery Fire Extinguisher Line on Walmart Marketplace",
+   "url": "https://finance.yahoo.com/small-business/articles/fcl-x-fire-safety-now-130000567.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "8 Losing Months and Still a Winning Year? It Would Be an S&P 500 First Since at Least 1928",
+   "url": "https://247wallst.com/investing/2026/12/21/8-losing-months-and-still-a-winning-year-it-would-be-an-sp-500-first-since-at-least-1928/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:47:06 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/holiday-week-market-watchlist-pce-124306440.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:43:06 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Nuclear stocks rally as AI funding fears ease, Wedbush says",
+   "url": "https://www.proactiveinvestors.com/companies/news/1103896/nuclear-stocks-rally-as-ai-funding-fears-ease-wedbush-says-1103896.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:30:00 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Cerence AI Adds Technology Industry Leader Christine Boles to its Board of Directors",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cerence-ai-adds-technology-industry-130000316.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:00:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Cognizant brings OpenAI to enterprise finance teams with the launch of Agentic Finance Transformation for Oracle",
+   "url": "https://finance.yahoo.com/technology/ai/articles/cognizant-brings-openai-enterprise-finance-130000799.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130756097.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:07:56 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "BlackBerry Bolsters FY2027 Outlook: Is QNX Driving the Upside?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/blackberry-bolsters-fy2027-outlook-qnx-122800998.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:28:00 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Ingersoll Rand to Present at the J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/ingersoll-rand-present-j-p-133000917.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:30:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Danaher to Present at J.P. Morgan Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/danaher-present-j-p-morgan-131500699.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:15:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Cybersecurity Could Be the Most Sought-After Space in 2027: 3 Picks",
+   "url": "https://finance.yahoo.com/technology/articles/cybersecurity-could-most-sought-space-122100858.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:21:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Digital Payment Today - Fintech Revolutionizing Lending With Embedded Credit Solutions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/digital-payment-today-fintech-revolutionizing-123735653.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:37:35 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "How Can BP's Upstream Operations Drive Stronger Cash Flow Into 2030?",
+   "url": "https://finance.yahoo.com/energy/articles/bps-upstream-operations-drive-stronger-121400645.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:14:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Visa vs. Mastercard dividends: which stock is the better compounder",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-dividends-stock-132003735.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:20:03 +0000",
+   "tickers": [
+    "V"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "SellCord Partners with Vibe.co to Bring Connected TV Advertising to Walmart Brands of All Sizes",
+   "url": "https://finance.yahoo.com/media-advertising/articles/sellcord-partners-vibe-co-bring-130000854.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "PriceSmart and Visa Renew Their Strategic Alliance in Latin America and the Caribbean",
+   "url": "https://finance.yahoo.com/markets/currencies/articles/pricesmart-visa-renew-strategic-alliance-130000380.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "V"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Daesang's Jongga Records Approximately 30% Growth in Canadian Kimchi Sales, Strengthening Its Mainstream Market Presence",
+   "url": "https://finance.yahoo.com/small-business/articles/daesangs-jongga-records-approximately-30-130000980.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:00:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "2 Dividend Stocks to Buy That Kept Paying Through Every Bear Market Since 2004",
+   "url": "https://www.fool.com/investing/2026/12/21/2-dividend-stocks-to-buy-that-kept-paying-through-every-bear-market-since-2004/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:50:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "BBY's Domestic Services Gain Ground on Marketplace & Warranty Expansion",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bbys-domestic-services-gain-ground-123300004.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:33:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "ASML reports transactions and completion of its current share buyback program",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-completion-current-130000860.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:45",
+   "source": "Yahoo",
+   "title": "Great Businesses Don’t “Stop at a Trillion,” per Todd Combs. At a $2 Trillion Market Cap, Anthropic Has to Prove It",
+   "url": "https://www.tikr.com/blog/great-businesses-dont-stop-at-a-trillion-per-todd-combs-at-a-2-trillion-market-cap-anthropic-has-to-prove-it?ref=yahoofinance&tlnk=yf-261221-p2m438v8&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 12:06:19 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
   }
  ],
- "asOf": "2026-12-21T12:48:20+00:00"
+ "asOf": "2026-12-21T13:45:23+00:00"
 }
