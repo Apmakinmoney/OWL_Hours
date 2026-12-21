@@ -1104,5 +1104,425 @@
   "cause": "other",
   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-completion-current-130000860.html?.tsrc=rss",
   "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "deal",
+  "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Oracle stock rises on AI trade optimism, US government data initiative",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/article/oracle-stock-extends-gains-as-ai-trade-rebounds-143718155.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Amazon Eyes 960 MW Nuclear Power Project With Vistra",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/energy/articles/amazon-eyes-960-mw-nuclear-143200545.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Microsoft CEO Warns of a 'Permanent Tax' From AI Cyberattacks",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-ceo-warns-permanent-tax-143048456.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Broadcom Is Reportedly Co-Signing OpenAI’s Chip Bill",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/21/broadcom-is-reportedly-co-signing-openais-chip-bill/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
+  "tickers": [
+   "QQQ"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/nasdaq-composite-today-what-investors-need-to-know-before-the-opening-bell-3/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Dan Ives Says Market Is Mispricing These 5 AI Tech Winners For 2027 — Names MSFT, PLTR, AAPL, CRWD, AMZN",
+  "tickers": [
+   "AAPL",
+   "MSFT",
+   "AMZN",
+   "PLTR",
+   "CRWD"
+  ],
+  "cause": "product",
+  "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-market-is-mispricing-these-5-ai-tech-winners-for-2027-names-msft-pltr-aapl-crwd-amzn/cNdQ9C6Ra36?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Cathie Wood Sells $48.9 Million in Nvidia Stock, Bets on Biotech",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-48-9-141627784.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Embodied AI Main Control SoC Report 2026: Robot Shipments to Exceed 50,000 Units as Full-Stack Chip Platforms Emerge, Profiling NVIDIA, Qualcomm, SemiDrive & 23 Other Key Players",
+  "tickers": [
+   "NVDA",
+   "QCOM"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/embodied-ai-main-control-soc-141300771.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Global Secondary Battery Fast Charging Market Report 2027-2037 Covers Next-Generation Chemistries and Megawatt Charging, Profiling CATL, BYD, Tesla & 81 Other Key Players",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/energy/articles/global-secondary-battery-fast-charging-141000903.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Humanoid Robot Market Forecast to Grow from $890 Million (2025) to $554 Billion by 2040, Profiling Figure AI, Tesla, Boston Dynamics & 27 Other Key Players",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/technology/ai/articles/humanoid-robot-market-forecast-grow-140900953.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "‘As NVIDIA Goes, Goes the Market,’ Says Suze Orman. NVDA Stock Surged 11% Last Week as Bernstein Touted Its Chip Rental Plan",
+  "tickers": [
+   "SPY",
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/21/as-nvidia-goes-goes-the-market-says-suze-orman-nvda-stock-surged-11-last-week-as-bernstein-touted-its-chip-rental-plan/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Futures up as Nvidia and Alphabet fuel rally, OpenAI stops training of experimental model",
+  "tickers": [
+   "NVDA",
+   "GOOGL"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/video/futures-up-as-nvidia-and-alphabet-fuel-rally-openai-stops-training-of-experimental-model-143949397.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Alphabet jumps as Google’s Gemini Helium wins praise for lower costs",
+  "tickers": [
+   "GOOGL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/21/here-s-the-price-where-i-d-buy-spacex-stock-now-that-its-usd104-billion-insider-unlock-is-behind-it/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "6G Communications Optics and Optronics Report 2027-2047 Maps Opportunities in Optical RIS, Terabit Links and Passive Cooling, Profiling Qualcomm, Samsung Electronics, ZTE & 32 Other Key Players",
+  "tickers": [
+   "QCOM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/6g-communications-optics-optronics-report-143800350.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Micron’s Revenue More Than Quadrupled. Here’s Where The Stock is Headed",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://247wallst.com/investing/2026/12/21/microns-revenue-more-than-quadrupled-heres-where-the-stock-is-headed/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Micron Stock (MU) Is Rebounding in Overnight Trading Following a 6% Drop. Here’s What Analysts Expect After Q1",
+  "tickers": [
+   "SPY",
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-mu-rebounding-overnight-141545970.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Micron Made More Than Apple and Google Last Quarter, and It Wasn’t Even Close",
+  "tickers": [
+   "AAPL",
+   "GOOGL",
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://247wallst.com/investing/2026/12/21/micron-made-more-than-apple-and-google-last-quarter-and-it-wasnt-even-close/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Marvell Technology: MRVL stock near and medium-term technical setup",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-technology-mrvl-stock-near-140314904.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Oracle's $70 Billion AI Spending Plan Faces a New Test",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/oracles-70-billion-ai-spending-140232876.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Oracle Co-CEO Says 500 People Could Run Its Cloud Business, 93% Fewer Than Oracle Listed in One Unit: Report",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "other",
+  "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64334936/oracle-cloud-unit-job-cuts?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "OpenAI’s Momentum Is “Distinctly Negative” After Losing No. 1 to Anthropic, per Scott Galloway. That’s Bad News for Microsoft",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/openais-momentum-is-distinctly-negative-after-losing-no-1-to-anthropic-per-scott-galloway-thats-bad-news-for-microsoft?ref=yahoofinance&tlnk=yf-261221-wxrpfxvv&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Forget Microsoft: Cloudflare Has More to Lose From OpenAI’s Tougher Lenders",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/forget-microsoft-cloudflare-has-more-to-lose-from-openais-tougher-lenders?ref=yahoofinance&tlnk=yf-261221-j3jwgf5v&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "What Does JPMorgan Chase (JPM) July 2027 Quantum Security Deadline Mean?",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/does-jpmorgan-chase-jpm-july-140818334.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Uber, Darden agree exclusive US delivery partnership",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "deal",
+  "url": "https://www.verdictfoodservice.com/news/uber-darden-agree-exclusive-us-delivery-partnership/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Bank of America Spots 5 Stock Plays as America Ages",
+  "tickers": [
+   "BAC"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-spots-5-stock-135326521.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "PANW to Acquire Clutch Security: Can It Secure AI Agent Identities?",
+  "tickers": [
+   "PANW"
+  ],
+  "cause": "deal",
+  "url": "https://finance.yahoo.com/technology/ai/articles/panw-acquire-clutch-security-secure-124900416.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Nike downgraded, Dollar General upgraded: Wall Street's top analyst calls",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-initiation-apple-downgrade-among-133025602.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "What Will Decide Visa Stock Over The Next Six Months?",
+  "tickers": [
+   "V"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/v/articles/637069/what-will-decide-visa-stock-over-the-next-six-months/2026-12-21?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Nike downgraded to Sell as analysts warn headwinds are intensifying",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nike-downgraded-sell-analysts-warn-140648546.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Costco takes big step to help members make better shopping decisions",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://www.thestreet.com/retail/costco-ai-customer-reviews-summaries-online-help-members-shopping-decisions?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Monday’s Biggest Dividend Stock Calls From Wall Street: Nike, Darden, Dollar General and More",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/mondays-biggest-dividend-stock-calls-from-wall-street-nike-darden-dollar-general-and-more/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Can Walmart's Grocery Market Share Gains Last Amid Price Pressures?",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/walmarts-grocery-market-share-gains-133800652.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "earnings",
+  "url": "https://www.fool.com/investing/2026/12/21/costco-reported-earnings-now-good-time-to-buy-stock/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "SpaceX eyes Starship launch retry after scrubbing over leak",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/video/spacex-eyes-starship-launch-retry-after-scrubbing-over-leak-143540167.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Wall Street Sees 72% Upside for SpaceX Stock Ahead of 2027",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "guidance",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-72-upside-141043391.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Musk Calls Starship’s Launch Push “Prudent” and Eyes Monday for the First Double Catch. SpaceX’s Reuse Math Rides on It",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://www.tikr.com/blog/musk-calls-starships-launch-push-prudent-and-eyes-monday-for-the-first-double-catch-spacexs-reuse-math-rides-on-it?ref=yahoofinance&tlnk=yf-261221-77q78jj3&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Chamath Palihapitiya Places 7-Figure Order With Elon Musk’s SpaceXAI: ‘I See This Bill Going Up’",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64334589/chamath-spacexai-seven-figure-order?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "08:45",
+  "headline": "Intel’s Volatility Tests Retirees Who Bought It for the Dividends",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/intels-volatility-tests-retirees-who-bought-it-for-the-dividends/?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
