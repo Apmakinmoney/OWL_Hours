@@ -2888,6 +2888,41 @@
    ],
    "compassOut": "STPL",
    "defensive": false
+  },
+  {
+   "date": "2026-12-21",
+   "time": "14:44",
+   "next": null,
+   "in": [
+    "COMM",
+    "ENGY",
+    "CYB"
+   ],
+   "out": [
+    "SEMI",
+    "DISC",
+    "STPL"
+   ],
+   "compass": "COMM",
+   "compassDay": "COMM",
+   "compassWave": "CYB",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "trend20",
+    "breadth"
+   ],
+   "compassOut": "STPL",
+   "defensive": false
   }
  ],
  "summary": {
