@@ -331,6 +331,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261221-0950-RDDT",
+   "date": "2026-12-21",
+   "created": "2026-12-21T09:50:30-06:00",
+   "expires": "2026-12-21T09:56:30-06:00",
+   "type": "entry",
+   "status": "too_expensive",
+   "note": "est $102 > real cash $79",
+   "sym": "RDDT",
+   "side": "C",
+   "setup": "ORB retest",
+   "security": "RDDT 12/25 115C (4DTE)",
+   "strike": 115.0,
+   "expiration": "2026-12-25",
+   "est_ask": 1.02,
+   "est_delta": 0.38,
+   "price": 113.78,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 113.38,
+    "distancePct": 0.35
+   },
+   "vwap": 112.36,
+   "volx": 1.9,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "NORMAL",
+    "vix": 17.39,
+    "vix9d": 15.56,
+    "vix1d": 10.02,
+    "curve": "upward (normal)"
+   },
+   "stop": -35.0,
+   "invalidation": "RDDT closes two 5-min bars in a row below 113.38",
+   "why_now": "ORB retest at opening-range high (retest) 113.38 (0.35% away), above VWAP 112.36, volume 1.9x",
+   "thesis_fit": "supports",
+   "news": "no headline (flow only)",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }
