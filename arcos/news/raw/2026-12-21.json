@@ -4,258 +4,6 @@
   {
    "seen": "06:48",
    "source": "CNBC",
-   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "pub": "Mon, 21 Dec 2026 12:26:24 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "pub": "Mon, 21 Dec 2026 10:55:35 GMT",
-   "tickers": [
-    "MSFT"
-   ],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "pub": "Mon, 21 Dec 2026 05:04:04 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-   "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-   "pub": "Sun, 20 Dec 2026 12:45:45 GMT",
-   "tickers": [
-    "SPY"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Annual defense bill fails for first time in over six decades",
-   "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
-   "pub": "Sun, 20 Dec 2026 20:07:09 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-   "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-   "pub": "Sat, 19 Dec 2026 14:30:01 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Anthropic to block Claude from being used to pretrain new AI models",
-   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-   "pub": "Sun, 20 Dec 2026 19:30:58 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "New Berkshire buys push its Delta stake above 10%",
-   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-   "pub": "Sun, 20 Dec 2026 12:30:21 GMT",
-   "tickers": [],
-   "cause": "deal",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "pub": "Sun, 20 Dec 2026 18:18:29 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Running shoes are booming. Wall Street isn't sold",
-   "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-   "pub": "Sun, 20 Dec 2026 13:00:01 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "pub": "Sun, 20 Dec 2026 22:39:30 GMT",
-   "tickers": [
-    "SPCX"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-   "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-   "pub": "Sat, 19 Dec 2026 13:00:01 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-   "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
-   "pub": "Sun, 20 Dec 2026 14:30:01 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-   "pub": "Sun, 20 Dec 2026 20:06:14 GMT",
-   "tickers": [
-    "NVDA"
-   ],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-   "pub": "Sat, 19 Dec 2026 06:00:01 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-   "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-   "pub": "Sat, 19 Dec 2026 14:59:19 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-   "url": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
-   "pub": "Mon, 21 Dec 2026 07:22:50 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-   "pub": "Sun, 20 Dec 2026 23:45:53 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Nvidia customer Megaspeed could face further action in Singapore",
-   "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "pub": "Mon, 21 Dec 2026 03:38:01 GMT",
-   "tickers": [
-    "NVDA"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
-   "pub": "Sun, 20 Dec 2026 13:00:01 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-   "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-   "pub": "Fri, 18 Dec 2026 21:26:06 GMT",
-   "tickers": [
-    "MU"
-   ],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
-   "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-   "pub": "Sun, 20 Dec 2026 16:30:02 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "pub": "Sat, 19 Dec 2026 12:00:01 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
-   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-   "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-   "pub": "Sun, 20 Dec 2026 13:08:38 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:48",
-   "source": "CNBC",
    "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
    "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
    "pub": "Sun, 20 Dec 2026 14:00:01 GMT",
@@ -6519,7 +6267,472 @@
    "tickers": [],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "CNBC",
+   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "pub": "Mon, 21 Dec 2026 20:09:14 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "CNBC",
+   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+   "pub": "Mon, 21 Dec 2026 21:13:10 GMT",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/article/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:16:24 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Stocks close higher to start the holiday week",
+   "url": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:09:43 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Jensen Huang Tells Nvidia ‘I Let You Down,’ But is Also “All In”",
+   "url": "https://app.moby.co/home/news/news-jensen-huang-tells-nvidia-i-let-you-down-but-is-also-all-in?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:05:05 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "$500 a Month in Tesla Stock Starting in January: Here's What It Could Grow to in 10 Years",
+   "url": "https://www.fool.com/investing/2026/12/21/500-a-month-in-tesla-stock-starting-in-january-heres-what-it-could-grow-to-in-10-years/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:05:01 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "UBER Stock Faces Concerns Over ‘Terminal Value’ As Waymo, Tesla Roll Out Robotaxis Faster; Analyst Slashes Price Target",
+   "url": "https://stocktwits.com/news-articles/markets/equity/uber-stock-faces-concerns-over-terminal-value-as-waymo-tesla-roll-out-robotaxis-faster-analyst-slashes-price-target/cNdQmMQRaES?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:03:57 +0000",
+   "tickers": [
+    "TSLA",
+    "UBER"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Why Did Nvidia Bring Back Jensen Huang? Its Board Just Told Congress",
+   "url": "https://247wallst.com/investing/2026/12/21/why-did-nvidia-bring-back-jensen-huang-its-board-just-told-congress/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:02:13 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Tesla lands $40M state grant for $8B chipmaking expansion at Austin Gigafactory",
+   "url": "https://finance.yahoo.com/technology/articles/tesla-lands-40m-state-grant-210000783.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:00:00 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "OpenAI Grew 1% in November, Bloomberg’s Singh Says: “Pressure Even on the Frontier Labs.” Micron and Nvidia Should Worry",
+   "url": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:50:23 +0000",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
+   "url": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:50:02 +0000",
+   "tickers": [
+    "AAPL",
+    "MU"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Sector Update: Tech Stocks Decline Late Afternoon",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-decline-afternoon-205002280.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:50:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "“Not Yet a Leading Model”: Musk Pours Cold Water on Grok 4.8 Before It Even Releases",
+   "url": "https://www.tikr.com/blog/not-yet-a-leading-model-musk-pours-cold-water-on-grok-4-8-before-it-even-releases?ref=yahoofinance&tlnk=yf-261221-qjf42685&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:06:29 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
+   "url": "https://www.trefis.com/stock/orcl/articles/636904/oracle-s-322-billion-promise-7-years-of-cash-off-the-books/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:40:16 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Why Applied Materials Stock Dropped Today",
+   "url": "https://www.fool.com/investing/2026/12/21/why-applied-materials-stock-dropped-today/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:37:39 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Why I’m Bearish on Anthropic (ANT) Despite Claude’s Growth",
+   "url": "https://finance.yahoo.com/technology/ai/articles/why-m-bearish-anthropic-ant-212100671.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:21:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "The Santa Claus Rally Arrived Early. What History Says Comes Next.",
+   "url": "https://www.fool.com/investing/2026/12/21/santa-claus-rally-arrived-early-what-history-says-comes-next/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:04:23 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "The S&P 500 Rose 1% Three Days Straight",
+   "url": "https://www.trefis.com/stock/spy/articles/636963/the-s-p-500-rose-1-three-days-straight-after-39-such-runs-since-1950-it-was-up-a-year-late/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:50:04 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Santa Skipped The S&P 500 Three Years Running",
+   "url": "https://www.trefis.com/stock/spy/articles/636957/santa-skipped-the-s-p-500-3-years-running-stocks-rose-the-next-year-after-12-of-17-misses/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:40:16 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Sector Update: Energy Stocks Gain Monday",
+   "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-210335088.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:03:35 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "3 Intel ETFs That Hold It Very Differently",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-intel-etfs-hold-very-211050784.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:10:50 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Here’s Why Micron's Profits Could Be Near Their Peak",
+   "url": "https://www.fool.com/investing/2026/12/21/here-s-why-micron-s-profits-could-be-near-their-peak/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:50:02 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Some Oracle executives want to shrink workforce below 100,000, report says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/oracle-executives-want-shrink-workforce-204227724.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:42:27 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Another Pipeline Delay Just Hit the AI Project Bloom Energy Is Counting On. Is BE Stock at Risk?",
+   "url": "https://www.fool.com/investing/2026/12/21/another-pipeline-delay-just-hit-the-ai-project-bloom-energy-is-counting-on-is-be-stock-at-risk/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:50:02 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "2 Tech Stocks to Buy in December and Hold for 10 Years",
+   "url": "https://www.fool.com/investing/2026/12/21/2-tech-stocks-buy-december-hold-for-10-years/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:47:18 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Disney Stock At $129: Parks Bet, Not Marvel?",
+   "url": "https://www.trefis.com/stock/dis/articles/637237/disney-stock-at-129-parks-bet-not-marvel/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:50:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
+   "url": "https://www.trefis.com/stock/amzn/articles/636900/can-fed-hikes-stop-the-ai-build-out-none-of-the-last-5-ended-that-way/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:30:04 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
+   "url": "https://www.trefis.com/stock/ant/articles/636985/3-things-to-watch-this-week-anthropic-s-155-inflation-s-0-3-and-santa-s-3-year-miss/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:30:04 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Coinbase CEO believes speculative phase for crypto, bitcoin, DeFi is finally over",
+   "url": "https://finance.yahoo.com/video/coinbase-ceo-believes-speculative-phase-210000712.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:00:00 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Bank of America (BAC) Just Gave Investors Something To Think About",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-bac-just-gave-211036994.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:10:36 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Jazz Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/jazz-pharmaceuticals-present-45th-annual-210500974.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:05:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Better Dividend Stock for Retirees: Bank of America vs. Amcor",
+   "url": "https://www.tikr.com/blog/better-dividend-stock-for-retirees-bank-of-america-vs-amcor?ref=yahoofinancedividend&tlnk=yf-261221-j59x272r&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:20:45 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Is Coinbase Giving Up on Altcoins? CEO Hints at Major Business Shift",
+   "url": "https://beincrypto.com/coinbase-brian-armstrong-altcoin-speculation/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:15:38 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Did Executive Hire Just Shift Woodside Energy's (ASX:WDS) Investment Narrative?",
+   "url": "https://finance.yahoo.com/energy/articles/did-executive-hire-just-shift-211031362.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:10:31 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "UnitedHealth Group Announces Earnings Release Date",
+   "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-group-announces-earnings-release-210500193.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:05:00 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Insulet crowns new medical chief as competitors close in",
+   "url": "https://www.medtechdive.com/news/insulet-crowns-new-medical-chief-as-competitors-close-in/886504/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:31:10 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Musk’s donated SpaceX shares distributed to US kids via Trump Accounts",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/musk-donated-spacex-shares-distributed-211107779.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:11:07 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "SpaceX shares hit Trump Accounts today",
+   "url": "https://www.axios.com/2026/12/21/spacex-musk-trump-accounts#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:59:44 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Propellant Market Forecast to Grow from $17.86 Billion (2026) to $23.78 Billion by 2031, Profiling Northrop Grumman, ArianeGroup, SpaceX & 11 Other Key Players",
+   "url": "https://finance.yahoo.com/energy/articles/propellant-market-forecast-grow-17-203300902.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:33:00 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cantor-fitzgerald-downgrades-four-ai-212100044.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 21:21:00 +0000",
+   "tickers": [],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "15:32",
+   "source": "Yahoo",
+   "title": "Is AST SpaceMobile Stock a Buy After AT&T, Verizon, and T-Mobile's Joint Venture Picked It as a Satellite Partner?",
+   "url": "https://www.fool.com/investing/2026/12/21/is-ast-spacemobile-stock-a-buy-after-at-and-t-verizon-and-t-mobile-s-joint-venture-picked-it-as-a-satellite-partner/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 20:57:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
   }
  ],
- "asOf": "2026-12-21T20:32:05+00:00"
+ "asOf": "2026-12-21T21:32:27+00:00"
 }
