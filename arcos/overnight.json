@@ -1,67 +1,67 @@
 {
- "asOf": "2026-12-21T02:27:38+00:00",
- "date": "2026-12-20",
- "es_pct": 6.9,
+ "asOf": "2026-12-21T13:45:28+00:00",
+ "date": "2026-12-21",
+ "es_pct": 6.32,
  "gap": "BIG GAP UP",
  "quotes": {
   "ES": {
-   "price": 7375.0,
-   "prev": 6899.0,
-   "pct": 6.9,
+   "price": 7413.0,
+   "prev": 6972.25,
+   "pct": 6.32,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 28161.75,
-   "prev": 25748.5,
-   "pct": 9.37,
+   "price": 28243.0,
+   "prev": 26249.0,
+   "pct": 7.6,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 49964.0,
-   "prev": 47757.0,
-   "pct": 4.62,
+   "price": 50239.0,
+   "prev": 47936.0,
+   "pct": 4.8,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2706.0,
-   "prev": 2588.6,
-   "pct": 4.54,
+   "price": 2717.7,
+   "prev": 2607.0,
+   "pct": 4.25,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 81.41,
-   "prev": 76.08,
-   "pct": 7.01,
+   "price": 81.36,
+   "prev": 78.34,
+   "pct": 3.85,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3679.1,
-   "prev": 3738.1,
-   "pct": -1.58,
+   "price": 3653.7,
+   "prev": 3638.8,
+   "pct": 0.41,
    "name": "Gold"
   },
   "SI": {
-   "price": 43.41,
-   "prev": 42.94,
-   "pct": 1.1,
+   "price": 42.8,
+   "prev": 41.38,
+   "pct": 3.43,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.28,
-   "prev": 105.72,
-   "pct": 0.53,
+   "price": 106.18,
+   "prev": 106.62,
+   "pct": -0.41,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 46007.57,
+   "price": 45004.56,
    "prev": 44772.54,
-   "pct": 2.76,
+   "pct": 0.52,
    "name": "Bitcoin"
   },
   "VIX": {
    "price": 17.39,
-   "prev": 24.61,
-   "pct": -29.34,
+   "prev": 25.4,
+   "pct": -31.54,
    "name": "VIX (last close)"
   },
   "VIX9D": {
@@ -73,40 +73,40 @@
  },
  "tickers": [
   [
-   "MU",
-   91
-  ],
-  [
    "NVDA",
-   61
-  ],
-  [
-   "NKE",
-   54
+   22
   ],
   [
    "SPY",
-   47
+   16
+  ],
+  [
+   "MU",
+   16
   ],
   [
    "SPCX",
-   38
+   12
   ],
   [
    "JPM",
-   19
+   11
+  ],
+  [
+   "NKE",
+   11
   ]
  ],
  "headlines": [
-  "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
-  "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
-  "Nike Wants To Rebuild Brand Heat -- AND Cut Ad Spending",
-  "Middle East and Africa Robotics Lubricants Market Forecast to Grow from $368.0 Million (2024) to $673.6 Million by 2031, Profiling TotalEnergies, Shell, Chevron & 9 Other Key Players",
-  "Nike earnings analysis: questions answered and next catalysts"
+  "Chip Stocks\u2019 Squeeze \u201cSmacks of a Bear Market Rally,\u201d per Goldman\u2019s Trading Desk. So Where Does That Leave Nvidia?",
+  "Trump Calls TSMC\u2019s Taiwan Chips \u201cMade in China\u201d",
+  "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
+  "Oracle\u2019s Jupiter Pipeline Is Three Months Late. Bloom Energy Has Up to 2.45 GW Waiting",
+  "5-star analyst puts SpaceX stock investors on 2027 alert"
  ],
  "thesis": {
   "stance": "BULL",
   "score": 4,
-  "why": "SPY above 20-day avg, 5-day +3.1%, VIX -29%, S&P futures overnight +6.9%"
+  "why": "SPY above 20-day avg, 5-day +3.1%, VIX -32%, S&P futures overnight +6.3%"
  }
 }
