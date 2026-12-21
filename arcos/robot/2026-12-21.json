@@ -882,6 +882,39 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "11:50",
+   "sym": "IP",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 28.76,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 28.85
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum"
+   ]
+  },
+  {
+   "t": "12:02",
+   "sym": "STZ",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 133.45,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 133.11
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -894,34 +927,35 @@
   "Movers list (24): MRNA, FDXF, CHRW, SKYD, NKE, EBAY, TPR, RCL, TT, JBL, VST, TWLO…",
   "🚩 FLAG F261221-1026-EBAY: PUT EBAY · VWAP rejection retest · ~EBAY 12/25 97P (4DTE) est 0.72 · VWAP rejection retest at VWAP (lost, retested) 97.95 (0.07% away), below VWAP 97.95, volume 3.8x",
   "Movers list (24): IP, AXON, CIEN, DELL, ZBRA, LDOS, LOW, F, NRG, ARE, VST, TWLO…",
-  "Movers list (24): ERIE, MRNA, FIX, FICO, LEN, APP, F, LUV, SWKS, CIEN, VST, COIN…"
+  "Movers list (24): ERIE, MRNA, FIX, FICO, LEN, APP, F, LUV, SWKS, CIEN, VST, COIN…",
+  "Movers list (24): IP, ARE, MOS, SNDK, FFIV, FIS, ODFL, STZ, CCI, DD, VST, GM…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 11.21,
+   "price": 10.76,
    "prev": 14.87,
-   "pct": -24.61
+   "pct": -27.64
   },
   "VIX9D": {
-   "price": 15.87,
+   "price": 15.25,
    "prev": 14.29,
-   "pct": 11.06
+   "pct": 6.72
   },
   "VIX": {
-   "price": 17.93,
+   "price": 17.44,
    "prev": 17.39,
-   "pct": 3.11
+   "pct": 0.29
   },
   "VIX3M": {
-   "price": 20.44,
+   "price": 20.13,
    "prev": 20.29,
-   "pct": 0.74
+   "pct": -0.79
   },
   "VIX6M": {
-   "price": 22.53,
+   "price": 22.32,
    "prev": 22.32,
-   "pct": 0.94
+   "pct": 0.0
   }
  },
  "day": {
@@ -931,7 +965,7 @@
   "pnl": -861.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 57,
+  "checks": 68,
   "stale": 0
  }
 }
