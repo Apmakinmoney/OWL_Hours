@@ -3685,7 +3685,609 @@
    "tickers": [],
    "cause": "deal",
    "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "CNBC",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "pub": "Mon, 21 Dec 2026 16:34:10 GMT",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "CNBC",
+   "title": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+   "url": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+   "pub": "Mon, 21 Dec 2026 16:08:43 GMT",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Anthropic's Expansion Runs Into Fresh Complications",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-expansion-runs-fresh-complications-162807863.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:28:07 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "NLRB: AMAZON IS EMPLOYER OF DSP DRIVERS, MUST BARGAIN WITH TEAMSTERS UNION",
+   "url": "https://finance.yahoo.com/economy/policy/articles/nlrb-amazon-employer-dsp-drivers-162700501.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:27:00 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
+   "url": "https://finance.yahoo.com/technology/articles/jpmorgan-names-top-7-semiconductor-162414023.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:24:14 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "President Donald Trump Is About to Enter the Third Year of His Presidency. History Has Fantastic News for Stock Market Investors",
+   "url": "https://www.fool.com/investing/2026/12/21/president-donald-trump-is-about-to-enter-the-third-year-of-his-presidency-history-has-fantastic-news-for-stock-market-investors/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:20:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Amazon opens storefront to AI assistant Instinct in notable strategic shift",
+   "url": "https://finance.yahoo.com/technology/ai/articles/amazon-opens-storefront-ai-assistant-161827088.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:18:27 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Why Energy Fuels Stock Popped Then Dropped Today",
+   "url": "https://www.fool.com/investing/2026/12/21/why-energy-fuels-stock-popped-then-dropped-today/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:16:48 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Amazon's $300 Billion Anthropic Stake Now Swings Its Profit",
+   "url": "https://www.trefis.com/stock/amzn/articles/637132/amazon-s-300-billion-anthropic-stake-now-swings-its-profit/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:10:04 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "NinjaTrader plans more single-stock perps as Nvidia leads early demand",
+   "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-plans-more-single-stock-161001065.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:10:01 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Elon Musk Says Cars Will Shrink to About 5% of Tesla's Revenue. Here's What the Other 95% Is Worth Today.",
+   "url": "https://www.fool.com/investing/2026/12/21/elon-musk-cars-will-shrink-to-5-percent-tesla-revenue-other-95-worth-today/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:09:01 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Happy Anniversary?!?",
+   "url": "https://www.fool.com/investing/2026/12/21/happy-anniversary/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:02:16 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "‘Tesla Is a Granny Shot,’ Says Tom Lee. TSLA Is Up 14% in a Week as Elon Musk Says Used Tesla Prices Are ‘Rising Fast’",
+   "url": "https://247wallst.com/investing/2026/12/21/tesla-is-a-granny-shot-says-tom-lee-tsla-is-up-14-in-a-week-as-elon-musk-says-used-tesla-prices-are-rising-fast/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:55:19 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Opinion: A “Massive CapEx Cut” Would Spark AI’s Biggest Rally, per Scott Galloway. So Where Does That Leave Meta?",
+   "url": "https://www.tikr.com/blog/opinion-a-massive-capex-cut-would-spark-ais-biggest-rally-per-scott-galloway-so-where-does-that-leave-meta?ref=yahoofinance&tlnk=yf-261221-m9w49w7v&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:54:19 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Is the “AI trade” now just the Anthropic trade?",
+   "url": "https://www.fool.com/investing/2026/12/21/is-the-ai-trade-now-just-the-anthropic-trade/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:54:02 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Micron Just Demolished Earnings, but the Stock Is Still Plunging. The Reason Is Obvious.",
+   "url": "https://www.fool.com/investing/2026/12/21/micron-just-demolished-earnings-but-the-stock-is-still-plunging-the-reason-is-obvious/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:20:01 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Top Midday Stories: OpenAI Reportedly to Let Select Customers Use Unreleased AI Models; Anthropic Shares Down Over 9%",
+   "url": "https://finance.yahoo.com/technology/ai/articles/top-midday-stories-openai-reportedly-161505904.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:15:05 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Booking Holdings Stock Is Having Its Worst Year Since 2008. Buy the Dip?",
+   "url": "https://247wallst.com/investing/2026/12/21/booking-holdings-stock-is-having-its-worst-year-since-2008-buy-the-dip/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:12:19 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Capital One Buys Itself Used Cars For Christmas",
+   "url": "https://app.moby.co/home/news/news-capital-one-buys-itself-used-cars-for-christmas?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:02:15 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Musk: Grok 3.6T Will Train With “Double the Context Length” of Grok 1.8T. That Raises the Bar for Anthropic’s Claude",
+   "url": "https://www.tikr.com/blog/musk-grok-3-6t-will-train-with-double-the-context-length-of-grok-1-8t-that-raises-the-bar-for-anthropics-claude?ref=yahoofinance&tlnk=yf-261221-gh8h92v7&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:59:17 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It",
+   "url": "https://247wallst.com/investing/etf/2026/12/21/everyone-knows-spy-the-second-etf-ever-launched-has-returned-more-than-1100-over-the-past-27-years-yet-few-investors-talk-about-it/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:03:52 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion",
+   "url": "https://finance.yahoo.com/technology/ai/articles/googles-cheaper-gemini-helium-lifts-160122311.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:01:22 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Jim Cramer’s Intel exit leaves $95 share buyers down 38%",
+   "url": "https://www.thestreet.com/investing/stocks/jim-cramers-intel-exit-leaves-95-share-buyers-down-38?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:07:00 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Michael Burry Says Oracle 'Could Fail.' Oracle Stock Rises 1.3% Anyway",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-oracle-could-155551000.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:55:51 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Salesforce Downgraded at KeyBanc on AI Concerns",
+   "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-downgraded-keybanc-ai-concerns-155313703.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:53:13 +0000",
+   "tickers": [
+    "CRM"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Is Palantir Stock Overvalued?",
+   "url": "https://www.trefis.com/stock/pltr/articles/637161/is-palantir-stock-overvalued/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:51:11 +0000",
+   "tickers": [
+    "PLTR"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "“I Don’t See Any Big Upside Catalysts” for Micron. A Record $68 Billion Guide Didn’t Change His Mind",
+   "url": "https://www.tikr.com/blog/micron-no-big-upside-catalysts-68-billion-guide-bloomberg?ref=yahoofinance&tlnk=yf-261221-f62wvc8c&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:36:28 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "‘Guilty Until Proven Innocent,’ Says Dan Ives of Memory Stocks. SanDisk Is Sliding 4% Today, Denting Its 199% Rally This Year",
+   "url": "https://247wallst.com/investing/2026/12/21/guilty-until-proven-innocent-says-dan-ives-of-memory-stocks-sandisk-is-sliding-4-today-denting-its-199-rally-this-year/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:08:19 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Lutnick Says Nvidia Could Face “Huge Amounts of Money” in Fines if Its Customer Vetting Failed. Now Senators Want Its Chairman and Top Lawyer to Testify",
+   "url": "https://247wallst.com/investing/2026/12/21/lutnick-says-nvidia-could-face-huge-amounts-of-money-in-fines-if-its-customer-vetting-failed-now-senators-want-its-chairman-and-top-lawyer-to-testify/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:51:54 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Own Nvidia? Watch The Investigations, Not China",
+   "url": "https://www.trefis.com/stock/nvda/articles/637126/own-nvidia-watch-the-investigations-not-china/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:50:11 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Goldman Sachs Sees 20% Profit Rise for Global Auto Stocks in 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sees-20-profit-155401533.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:54:01 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Bank of America Details Holiday Scams to Look Out For and the ‘Double Dip’ Method Fraudsters Are Using",
+   "url": "https://firstformoney.com/bank-of-america-details-holiday-scams-to-look-out-for-and-the-double-dip-method-fraudsters-are-using/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:49:28 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "This Company’s Growth Story Could Be Just Getting Started",
+   "url": "https://247wallst.com/investing/2026/12/21/this-companys-growth-story-could-be-just-getting-started/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:47:35 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Did You Miss Palo Alto Networks Stock's Run?",
+   "url": "https://www.trefis.com/stock/panw/articles/637120/did-you-miss-palo-alto-networks-stock-s-run/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:30:06 +0000",
+   "tickers": [
+    "PANW"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Coinbase CEO Says Crypto’s Speculative Token Era Is Over, Praises Bitcoin",
+   "url": "https://www.cryptoprowl.com/releases/coinbase-ceo-says-cryptos-speculative-token-era-is-over-praises-bitcoin-8469?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:29:00 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "5 Low Price-to-Book Value Stocks to Buy as 2026 Nears Close",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-low-price-book-value-143700790.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 14:37:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Two Years After Trump’s Election, Bitcoin Is Down 35% While XRP Is Up 47%.",
+   "url": "https://247wallst.com/investing/cryptocurrency/2026/12/21/two-years-after-trumps-election-bitcoin-is-down-35-while-xrp-is-up-47/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:26:21 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "What Sent Rubrik Stock Higher On Friday?",
+   "url": "https://www.trefis.com/stock/rbrk/articles/637129/what-sent-rubrik-stock-higher-on-friday/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:40:05 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Nike's 5% Yield Is Tempting—But Patience Has a Price",
+   "url": "https://www.dividendstocks.com/articles/nikes-5-yield-is-temptingbut-patience-has-a-price/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:30:00 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
+   "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:27:00 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Eli Lilly’s Next Growth Chapter Could Extend Well Beyond Weight-Loss Drugs",
+   "url": "https://247wallst.com/investing/2026/12/21/eli-lillys-next-growth-chapter-could-extend-well-beyond-weight-loss-drugs/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:17:23 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "How Much Eli Lilly Stock Should You Own Now?",
+   "url": "https://www.trefis.com/stock/lly/articles/637135/how-much-eli-lilly-stock-should-you-own-now/2026-12-21?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:00:06 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Nike Likely to Face Increasingly Challenging Operating Environment in Near Term, Oppenheimer Says",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-likely-face-increasingly-challenging-154753887.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:47:53 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:25:00 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:22:00 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Symbotic Stock Has Tumbled—Why Is a Director Buying $3.2 Million in Shares?",
+   "url": "https://www.marketbeat.com/articles/symbotic-stock-has-tumbledwhy-is-a-director-buying-32-million-in-shares/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:30:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "BAE Systems to support business growth through new Broomfield, Colorado facility",
+   "url": "https://finance.yahoo.com/small-business/articles/bae-systems-support-business-growth-160000195.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:00:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Will Target's Roundel Advertising Growth Drive Higher Margins in 2027?",
+   "url": "https://finance.yahoo.com/media-advertising/articles/targets-roundel-advertising-growth-drive-145400636.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 14:54:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "AstraZeneca Looks to Rekindle Pipeline Momentum in 2027",
+   "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-looks-rekindle-pipeline-momentum-144900998.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 14:49:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "SpaceX Paid $60 Billion for Cursor. Its Users Keep Picking Claude Over Grok",
+   "url": "https://247wallst.com/investing/2026/12/21/spacex-paid-60-billion-for-cursor-its-users-keep-picking-claude-over-grok/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:27:04 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Wall Street Just Cut ASML’s Target But I’m Buying at $1,400 Because They’re Missing the 58% Upside Call Still Buried Inside",
+   "url": "https://247wallst.com/investing/2026/12/21/wall-street-just-cut-asmls-target-but-im-buying-at-1400-because-theyre-missing-the-58-upside-call-still-buried-inside/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:47:55 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "$5,000 in Bloom Energy Stock: Here's What It Could Be Worth in 3 Years After More Than Doubling This Year",
+   "url": "https://www.fool.com/investing/2026/12/21/usd5-000-in-bloom-energy-stock-here-s-what-it-could-be-worth-in-3-years-after-more-than-doubling-this-year/?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 15:47:01 +0000",
+   "tickers": [
+    "BE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "AST SpaceMobile stock soars on deal with big 3 telecom giants",
+   "url": "https://finance.yahoo.com/markets/stocks/article/ast-spacemobile-stock-soars-on-deal-with-big-3-telecom-giants-163624682.html?.tsrc=rss",
+   "pub": "Mon, 21 Dec 2026 16:36:24 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
   }
  ],
- "asOf": "2026-12-21T15:42:31+00:00"
+ "asOf": "2026-12-21T16:40:03+00:00"
 }

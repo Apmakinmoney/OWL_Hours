@@ -1931,5 +1931,365 @@
   "cause": "product",
   "url": "https://finance.yahoo.com/technology/articles/tsms-texas-investment-boost-global-141600566.html?.tsrc=rss",
   "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "guidance",
+  "url": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "10:40",
+  "headline": "NLRB: AMAZON IS EMPLOYER OF DSP DRIVERS, MUST BARGAIN WITH TEAMSTERS UNION",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/economy/policy/articles/nlrb-amazon-employer-dsp-drivers-162700501.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
+  "tickers": [
+   "JPM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/jpmorgan-names-top-7-semiconductor-162414023.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Amazon opens storefront to AI assistant Instinct in notable strategic shift",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/amazon-opens-storefront-ai-assistant-161827088.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Why Energy Fuels Stock Popped Then Dropped Today",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/21/why-energy-fuels-stock-popped-then-dropped-today/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Amazon's $300 Billion Anthropic Stake Now Swings Its Profit",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "earnings",
+  "url": "https://www.trefis.com/stock/amzn/articles/637132/amazon-s-300-billion-anthropic-stake-now-swings-its-profit/2026-12-21?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "NinjaTrader plans more single-stock perps as Nvidia leads early demand",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/options/articles/ninjatrader-plans-more-single-stock-161001065.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Elon Musk Says Cars Will Shrink to About 5% of Tesla's Revenue. Here's What the Other 95% Is Worth Today.",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "earnings",
+  "url": "https://www.fool.com/investing/2026/12/21/elon-musk-cars-will-shrink-to-5-percent-tesla-revenue-other-95-worth-today/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "‘Tesla Is a Granny Shot,’ Says Tom Lee. TSLA Is Up 14% in a Week as Elon Musk Says Used Tesla Prices Are ‘Rising Fast’",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/tesla-is-a-granny-shot-says-tom-lee-tsla-is-up-14-in-a-week-as-elon-musk-says-used-tesla-prices-are-rising-fast/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Opinion: A “Massive CapEx Cut” Would Spark AI’s Biggest Rally, per Scott Galloway. So Where Does That Leave Meta?",
+  "tickers": [
+   "META"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/opinion-a-massive-capex-cut-would-spark-ais-biggest-rally-per-scott-galloway-so-where-does-that-leave-meta?ref=yahoofinance&tlnk=yf-261221-m9w49w7v&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Micron Just Demolished Earnings, but the Stock Is Still Plunging. The Reason Is Obvious.",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "earnings",
+  "url": "https://www.fool.com/investing/2026/12/21/micron-just-demolished-earnings-but-the-stock-is-still-plunging-the-reason-is-obvious/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Everyone Knows SPY. The Second ETF Ever Launched Has Returned More Than 1,100% Over the Past 27 Years, Yet Few Investors Talk About It",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/etf/2026/12/21/everyone-knows-spy-the-second-etf-ever-launched-has-returned-more-than-1100-over-the-past-27-years-yet-few-investors-talk-about-it/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion",
+  "tickers": [
+   "GOOGL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/googles-cheaper-gemini-helium-lifts-160122311.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Jim Cramer’s Intel exit leaves $95 share buyers down 38%",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "other",
+  "url": "https://www.thestreet.com/investing/stocks/jim-cramers-intel-exit-leaves-95-share-buyers-down-38?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Michael Burry Says Oracle 'Could Fail.' Oracle Stock Rises 1.3% Anyway",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-says-oracle-could-155551000.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Salesforce Downgraded at KeyBanc on AI Concerns",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/technology/ai/articles/salesforce-downgraded-keybanc-ai-concerns-155313703.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Is Palantir Stock Overvalued?",
+  "tickers": [
+   "PLTR"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/pltr/articles/637161/is-palantir-stock-overvalued/2026-12-21?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "“I Don’t See Any Big Upside Catalysts” for Micron. A Record $68 Billion Guide Didn’t Change His Mind",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/micron-no-big-upside-catalysts-68-billion-guide-bloomberg?ref=yahoofinance&tlnk=yf-261221-f62wvc8c&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "‘Guilty Until Proven Innocent,’ Says Dan Ives of Memory Stocks. SanDisk Is Sliding 4% Today, Denting Its 199% Rally This Year",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/guilty-until-proven-innocent-says-dan-ives-of-memory-stocks-sandisk-is-sliding-4-today-denting-its-199-rally-this-year/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Lutnick Says Nvidia Could Face “Huge Amounts of Money” in Fines if Its Customer Vetting Failed. Now Senators Want Its Chairman and Top Lawyer to Testify",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "legal",
+  "url": "https://247wallst.com/investing/2026/12/21/lutnick-says-nvidia-could-face-huge-amounts-of-money-in-fines-if-its-customer-vetting-failed-now-senators-want-its-chairman-and-top-lawyer-to-testify/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Own Nvidia? Watch The Investigations, Not China",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "legal",
+  "url": "https://www.trefis.com/stock/nvda/articles/637126/own-nvidia-watch-the-investigations-not-china/2026-12-21?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Goldman Sachs Sees 20% Profit Rise for Global Auto Stocks in 2027",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-sees-20-profit-155401533.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Bank of America Details Holiday Scams to Look Out For and the ‘Double Dip’ Method Fraudsters Are Using",
+  "tickers": [
+   "BAC"
+  ],
+  "cause": "other",
+  "url": "https://firstformoney.com/bank-of-america-details-holiday-scams-to-look-out-for-and-the-double-dip-method-fraudsters-are-using/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Did You Miss Palo Alto Networks Stock's Run?",
+  "tickers": [
+   "PANW"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/panw/articles/637120/did-you-miss-palo-alto-networks-stock-s-run/2026-12-21?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Coinbase CEO Says Crypto’s Speculative Token Era Is Over, Praises Bitcoin",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "other",
+  "url": "https://www.cryptoprowl.com/releases/coinbase-ceo-says-cryptos-speculative-token-era-is-over-praises-bitcoin-8469?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Nike's 5% Yield Is Tempting—But Patience Has a Price",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "macro",
+  "url": "https://www.dividendstocks.com/articles/nikes-5-yield-is-temptingbut-patience-has-a-price/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "guidance",
+  "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Eli Lilly’s Next Growth Chapter Could Extend Well Beyond Weight-Loss Drugs",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/eli-lillys-next-growth-chapter-could-extend-well-beyond-weight-loss-drugs/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "How Much Eli Lilly Stock Should You Own Now?",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/lly/articles/637135/how-much-eli-lilly-stock-should-you-own-now/2026-12-21?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Nike Likely to Face Increasingly Challenging Operating Environment in Near Term, Oppenheimer Says",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/nike-likely-face-increasingly-challenging-154753887.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/buy-walmart-digital-growth-despite-152500950.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Walmart Gains 12.8% in 3 Months: Can Digital Momentum Keep It Going?",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-gains-12-8-3-152200227.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "SpaceX Paid $60 Billion for Cursor. Its Users Keep Picking Claude Over Grok",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/spacex-paid-60-billion-for-cursor-its-users-keep-picking-claude-over-grok/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "Wall Street Just Cut ASML’s Target But I’m Buying at $1,400 Because They’re Missing the 58% Upside Call Still Buried Inside",
+  "tickers": [
+   "ASML"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/21/wall-street-just-cut-asmls-target-but-im-buying-at-1400-because-theyre-missing-the-58-upside-call-still-buried-inside/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "10:40",
+  "headline": "$5,000 in Bloom Energy Stock: Here's What It Could Be Worth in 3 Years After More Than Doubling This Year",
+  "tickers": [
+   "BE"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/21/usd5-000-in-bloom-energy-stock-here-s-what-it-could-be-worth-in-3-years-after-more-than-doubling-this-year/?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
