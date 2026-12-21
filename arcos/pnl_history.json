@@ -1,5 +1,5 @@
 {
- "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
  "days": [
   {
    "date": "2026-12-01",
@@ -140,6 +140,15 @@
    "scalp_value": 347.0,
    "creator_day": 0.0,
    "note": "SHADOW DAY (CEO Dec 14): no official paper trades, no real flags. Rally (SPY +1.1%, QQQ +1.6%), vol NORMAL (VIX 17.5, -14%). Thesis BULL +4. Robot SHADOW: QQQ 672C PDH retest 9:41 CT, scaled +50%/runner +31% = +$861 (est.). Scalp SHADOW: SPY 723C -$16 (est.). v1.8 sim +50% vs live sim -66%. Real 7123 still $0.54. No CEO trades pulled."
+  },
+  {
+   "date": "2026-12-21",
+   "real_value": 78.82,
+   "paper_value": 18656.0,
+   "robot_value": 8096.0,
+   "robot_day": -861.0,
+   "scalp_value": 347.0,
+   "source": "reports_job.py"
   }
  ]
 }
