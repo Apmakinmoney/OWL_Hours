@@ -277,6 +277,68 @@
    "setup": "open",
    "entry": "next open",
    "stop": 1113.76
+  },
+  {
+   "id": "RW261220-1",
+   "made": "2026-12-20",
+   "forDate": "2026-12-21",
+   "status": "new",
+   "sym": "TSLA",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 393.82,
+   "stop": 384.78,
+   "target": 411.89
+  },
+  {
+   "id": "RW261220-2",
+   "made": "2026-12-20",
+   "forDate": "2026-12-21",
+   "status": "new",
+   "sym": "V",
+   "type": "swing",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 412.98,
+   "target": 458.67
+  },
+  {
+   "id": "RW261220-3",
+   "made": "2026-12-20",
+   "forDate": "2026-12-21",
+   "status": "new",
+   "sym": "PANW",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 297.9
+  },
+  {
+   "id": "RW261220-4",
+   "made": "2026-12-20",
+   "forDate": "2026-12-21",
+   "status": "new",
+   "sym": "ABNB",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 150.96
+  },
+  {
+   "id": "RW261220-5",
+   "made": "2026-12-20",
+   "forDate": "2026-12-21",
+   "status": "new",
+   "sym": "V",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 348.57
   }
  ]
 }
