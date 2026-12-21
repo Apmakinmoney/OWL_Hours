@@ -441,6 +441,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261221-1059-AXON",
+   "date": "2026-12-21",
+   "created": "2026-12-21T10:59:30-06:00",
+   "expires": "2026-12-21T11:05:30-06:00",
+   "type": "entry",
+   "status": "too_expensive",
+   "note": "est $658 > real cash $79",
+   "sym": "AXON",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "security": "AXON 12/25 455C (4DTE)",
+   "strike": 455.0,
+   "expiration": "2026-12-25",
+   "est_ask": 6.58,
+   "est_delta": 0.42,
+   "price": 450.18,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 448.66,
+    "distancePct": 0.34
+   },
+   "vwap": 448.66,
+   "volx": 1.6,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "NORMAL",
+    "vix": 17.55,
+    "vix9d": 15.37,
+    "vix1d": 10.3,
+    "curve": "upward (normal)"
+   },
+   "stop": -35.0,
+   "invalidation": "AXON closes two 5-min bars in a row below 448.66",
+   "why_now": "VWAP reclaim retest at VWAP (reclaimed, retested) 448.66 (0.34% away), above VWAP 448.66, volume 1.6x",
+   "thesis_fit": "supports",
+   "news": "no headline (flow only)",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }
