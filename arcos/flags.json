@@ -386,6 +386,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261221-1026-EBAY",
+   "date": "2026-12-21",
+   "created": "2026-12-21T10:26:30-06:00",
+   "expires": "2026-12-21T10:32:30-06:00",
+   "type": "entry",
+   "status": "new (no wake-up: fire secrets not set; poll mode)",
+   "note": "",
+   "sym": "EBAY",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "security": "EBAY 12/25 97P (4DTE)",
+   "strike": 97.0,
+   "expiration": "2026-12-25",
+   "est_ask": 0.72,
+   "est_delta": 0.37,
+   "price": 97.89,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 97.95,
+    "distancePct": 0.07
+   },
+   "vwap": 97.95,
+   "volx": 3.8,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "NORMAL",
+    "vix": 17.22,
+    "vix9d": 15.22,
+    "vix1d": 9.69,
+    "curve": "upward (normal)"
+   },
+   "stop": -35.0,
+   "invalidation": "EBAY closes two 5-min bars in a row above 97.95",
+   "why_now": "VWAP rejection retest at VWAP (lost, retested) 97.95 (0.07% away), below VWAP 97.95, volume 3.8x",
+   "thesis_fit": "against",
+   "news": "no headline (flow only)",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }
