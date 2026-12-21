@@ -928,34 +928,35 @@
   "🚩 FLAG F261221-1026-EBAY: PUT EBAY · VWAP rejection retest · ~EBAY 12/25 97P (4DTE) est 0.72 · VWAP rejection retest at VWAP (lost, retested) 97.95 (0.07% away), below VWAP 97.95, volume 3.8x",
   "Movers list (24): IP, AXON, CIEN, DELL, ZBRA, LDOS, LOW, F, NRG, ARE, VST, TWLO…",
   "Movers list (24): ERIE, MRNA, FIX, FICO, LEN, APP, F, LUV, SWKS, CIEN, VST, COIN…",
-  "Movers list (24): IP, ARE, MOS, SNDK, FFIV, FIS, ODFL, STZ, CCI, DD, VST, GM…"
+  "Movers list (24): IP, ARE, MOS, SNDK, FFIV, FIS, ODFL, STZ, CCI, DD, VST, GM…",
+  "Movers list (24): FSLR, CHTR, AXON, ILMN, NRG, CSGP, RDDT, SMCI, DDOG, APP, VST, GM…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 10.76,
+   "price": 10.6,
    "prev": 14.87,
-   "pct": -27.64
+   "pct": -28.72
   },
   "VIX9D": {
-   "price": 15.25,
+   "price": 15.02,
    "prev": 14.29,
-   "pct": 6.72
+   "pct": 5.11
   },
   "VIX": {
-   "price": 17.44,
+   "price": 17.27,
    "prev": 17.39,
-   "pct": 0.29
+   "pct": -0.69
   },
   "VIX3M": {
-   "price": 20.13,
+   "price": 20.04,
    "prev": 20.29,
-   "pct": -0.79
+   "pct": -1.23
   },
   "VIX6M": {
-   "price": 22.32,
+   "price": 22.29,
    "prev": 22.32,
-   "pct": 0.0
+   "pct": -0.13
   }
  },
  "day": {
@@ -965,7 +966,7 @@
   "pnl": -861.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 68,
+  "checks": 79,
   "stale": 0
  }
 }
