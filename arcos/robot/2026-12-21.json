@@ -615,6 +615,59 @@
    "side": "C",
    "setup": "ORB retest",
    "flag": "too_expensive: est $102 > real cash $79"
+  },
+  {
+   "t": "10:05",
+   "sym": "SKYD",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 8.14,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 8.12
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.4x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:05",
+   "sym": "TGT",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 160.54,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 160.23
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:11",
+   "sym": "NRG",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 108.4,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 108.74
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -622,44 +675,45 @@
   "ARCOS thesis today: BULL (SPY above 20-day avg, 5-day +3.1%, VIX -32%, S&P futures overnight +6.3%)",
   "Movers list (24): TWLO, COIN, CVNA, TPR, SKYD, IP, ON, LRCX, ULTA, CLX, VST, RDDT…",
   "Movers list (24): SKYD, FTNT, AKAM, VST, GDDY, NRG, PANW, P, CLX, ERIE, RDDT, GOOGL…",
-  "ROBOT PAPER fill: BOUGHT 21 RDDT 12/25 115C (4DTE) @ 1.02 (est) · ORB retest · level opening-range high (retest) 113.38 (0.35%) · regime NORMAL · eyes failed none · TP 1.53 · stop -35% · kills it: RDDT closes two 5-min bars in a row below 113.38"
+  "ROBOT PAPER fill: BOUGHT 21 RDDT 12/25 115C (4DTE) @ 1.02 (est) · ORB retest · level opening-range high (retest) 113.38 (0.35%) · regime NORMAL · eyes failed none · TP 1.53 · stop -35% · kills it: RDDT closes two 5-min bars in a row below 113.38",
+  "ROBOT PAPER exit: SOLD 21 RDDT 12/25 115C (4DTE) @ 0.61 (-40.2%, $-861) · Stop -35% · est. fill"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 10.02,
+   "price": 9.6,
    "prev": 14.87,
-   "pct": -32.62
+   "pct": -35.44
   },
   "VIX9D": {
-   "price": 15.56,
+   "price": 15.09,
    "prev": 14.29,
-   "pct": 8.89
+   "pct": 5.6
   },
   "VIX": {
-   "price": 17.39,
+   "price": 17.13,
    "prev": 17.39,
-   "pct": 0.0
+   "pct": -1.5
   },
   "VIX3M": {
-   "price": 20.08,
+   "price": 19.96,
    "prev": 20.29,
-   "pct": -1.03
+   "pct": -1.63
   },
   "VIX6M": {
-   "price": 22.18,
+   "price": 22.09,
    "prev": 22.32,
-   "pct": -0.63
+   "pct": -1.03
   }
  },
  "day": {
   "entries": 1,
-  "trades": 0,
+  "trades": 1,
   "wins": 0,
-  "pnl": 0.0,
+  "pnl": -861.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 23,
+  "checks": 30,
   "stale": 0
  }
 }
