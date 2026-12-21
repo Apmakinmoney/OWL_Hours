@@ -800,6 +800,88 @@
    "side": "C",
    "setup": "VWAP reclaim retest",
    "flag": "too_expensive: est $658 > real cash $79"
+  },
+  {
+   "t": "11:11",
+   "sym": "LOW",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 215.68,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 215.79
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "NRG",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 108.73,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 108.69
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "RDDT",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 112.14,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 112.09
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.0x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "11:14",
+   "sym": "AMAT",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 310.86,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 310.86
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:29",
+   "sym": "LUV",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 42.43,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 42.41
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -811,34 +893,35 @@
   "ROBOT PAPER exit: SOLD 21 RDDT 12/25 115C (4DTE) @ 0.61 (-40.2%, $-861) · Stop -35% · est. fill",
   "Movers list (24): MRNA, FDXF, CHRW, SKYD, NKE, EBAY, TPR, RCL, TT, JBL, VST, TWLO…",
   "🚩 FLAG F261221-1026-EBAY: PUT EBAY · VWAP rejection retest · ~EBAY 12/25 97P (4DTE) est 0.72 · VWAP rejection retest at VWAP (lost, retested) 97.95 (0.07% away), below VWAP 97.95, volume 3.8x",
-  "Movers list (24): IP, AXON, CIEN, DELL, ZBRA, LDOS, LOW, F, NRG, ARE, VST, TWLO…"
+  "Movers list (24): IP, AXON, CIEN, DELL, ZBRA, LDOS, LOW, F, NRG, ARE, VST, TWLO…",
+  "Movers list (24): ERIE, MRNA, FIX, FICO, LEN, APP, F, LUV, SWKS, CIEN, VST, COIN…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 10.3,
+   "price": 11.21,
    "prev": 14.87,
-   "pct": -30.73
+   "pct": -24.61
   },
   "VIX9D": {
-   "price": 15.37,
+   "price": 15.87,
    "prev": 14.29,
-   "pct": 7.56
+   "pct": 11.06
   },
   "VIX": {
-   "price": 17.55,
+   "price": 17.93,
    "prev": 17.39,
-   "pct": 0.92
+   "pct": 3.11
   },
   "VIX3M": {
-   "price": 20.28,
+   "price": 20.44,
    "prev": 20.29,
-   "pct": -0.05
+   "pct": 0.74
   },
   "VIX6M": {
-   "price": 22.39,
+   "price": 22.53,
    "prev": 22.32,
-   "pct": 0.31
+   "pct": 0.94
   }
  },
  "day": {
@@ -848,7 +931,7 @@
   "pnl": -861.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 46,
+  "checks": 57,
   "stale": 0
  }
 }
