@@ -4,456 +4,6 @@
   {
    "seen": "06:45",
    "source": "CNBC",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "pub": "Tue, 22 Dec 2026 12:26:53 GMT",
-   "tickers": [
-    "SPY"
-   ],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-   "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-   "pub": "Tue, 22 Dec 2026 12:00:01 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-   "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-   "pub": "Tue, 22 Dec 2026 04:04:18 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "pub": "Tue, 22 Dec 2026 09:23:27 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "pub": "Tue, 22 Dec 2026 12:29:11 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Capital One to buy Cars.com for about $993 million",
-   "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-   "pub": "Mon, 21 Dec 2026 21:05:55 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-   "url": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-   "pub": "Mon, 21 Dec 2026 21:04:44 GMT",
-   "tickers": [
-    "SPCX"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-   "pub": "Mon, 21 Dec 2026 20:09:14 GMT",
-   "tickers": [
-    "NVDA"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-   "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "pub": "Tue, 22 Dec 2026 08:03:00 GMT",
-   "tickers": [],
-   "cause": "deal",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "pub": "Tue, 22 Dec 2026 03:10:35 GMT",
-   "tickers": [
-    "NKE"
-   ],
-   "cause": "deal",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "pub": "Mon, 21 Dec 2026 21:47:30 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "pub": "Mon, 21 Dec 2026 23:25:01 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "pub": "Tue, 22 Dec 2026 00:32:05 GMT",
-   "tickers": [
-    "AMZN"
-   ],
-   "cause": "deal",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "pub": "Tue, 22 Dec 2026 05:53:00 GMT",
-   "tickers": [],
-   "cause": "guidance",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-   "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-   "pub": "Tue, 22 Dec 2026 02:48:32 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "pub": "Tue, 22 Dec 2026 02:53:49 GMT",
-   "tickers": [],
-   "cause": "deal",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-   "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-   "pub": "Mon, 21 Dec 2026 20:03:45 GMT",
-   "tickers": [
-    "AMZN"
-   ],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-   "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
-   "pub": "Tue, 22 Dec 2026 12:36:52 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
-   "url": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
-   "pub": "Mon, 21 Dec 2026 17:51:04 GMT",
-   "tickers": [],
-   "cause": "earnings",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-   "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-   "pub": "Mon, 21 Dec 2026 14:37:49 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "pub": "Mon, 21 Dec 2026 12:26:24 GMT",
-   "tickers": [],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-   "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-   "pub": "Mon, 21 Dec 2026 15:09:00 GMT",
-   "tickers": [
-    "SPY"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-   "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-   "pub": "Sun, 20 Dec 2026 18:18:29 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-   "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-   "pub": "Mon, 21 Dec 2026 20:06:21 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-   "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-   "pub": "Mon, 21 Dec 2026 19:52:12 GMT",
-   "tickers": [],
-   "cause": "earnings",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-   "url": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-   "pub": "Mon, 21 Dec 2026 18:27:13 GMT",
-   "tickers": [
-    "GS"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-   "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-   "pub": "Mon, 21 Dec 2026 13:15:01 GMT",
-   "tickers": [
-    "QQQ"
-   ],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-   "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-   "pub": "Mon, 21 Dec 2026 15:16:25 GMT",
-   "tickers": [
-    "MSFT"
-   ],
-   "cause": "product",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "pub": "Mon, 21 Dec 2026 16:02:38 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Duke signs jersey patch deal with AI startup Serval",
-   "url": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-   "pub": "Mon, 21 Dec 2026 14:00:02 GMT",
-   "tickers": [],
-   "cause": "deal",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "pub": "Fri, 18 Dec 2026 03:58:03 GMT",
-   "tickers": [],
-   "cause": "guidance",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-   "pub": "Thu, 17 Dec 2026 15:09:51 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "pub": "Thu, 17 Dec 2026 08:56:23 GMT",
-   "tickers": [],
-   "cause": "deal",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "pub": "Thu, 17 Dec 2026 03:52:12 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "pub": "Thu, 17 Dec 2026 00:01:01 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-   "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-   "pub": "Wed, 16 Dec 2026 01:30:39 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "The economy isn't doing Main Street many favors",
-   "url": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-   "pub": "Tue, 15 Dec 2026 17:00:32 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "url": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "pub": "Tue, 15 Dec 2026 15:45:12 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "pub": "Tue, 15 Dec 2026 03:30:00 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "url": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
-   "pub": "Mon, 14 Dec 2026 11:07:32 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "pub": "Mon, 14 Dec 2026 14:21:00 GMT",
-   "tickers": [],
-   "cause": "legal",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "pub": "Mon, 14 Dec 2026 13:08:20 GMT",
-   "tickers": [],
-   "cause": "macro",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
-   "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-   "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-   "pub": "Fri, 11 Dec 2026 20:37:45 GMT",
-   "tickers": [],
-   "cause": "other",
-   "ai": null
-  },
-  {
-   "seen": "06:45",
-   "source": "CNBC",
    "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
    "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
    "pub": "Thu, 10 Dec 2026 19:51:51 GMT",
@@ -6759,7 +6309,522 @@
    "tickers": [],
    "cause": "product",
    "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "CNBC",
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "pub": "Tue, 22 Dec 2026 20:56:26 GMT",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Wall Street weighs the fallout from new AI chip restrictions",
+   "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:19:34 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212405222.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:24:05 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "My 3 Top Magnificent Seven Stocks to Buy Ahead of 2027",
+   "url": "https://www.fool.com/investing/2026/12/22/my-3-top-magnificent-seven-stocks-to-buy-ahead-of-2027/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:20:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Threat of renewed US-China chip war hits stocks",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:13:14 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Meta Platforms Bonds: Why Morgan Stanley Sees a Buying Opportunity",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-bonds-why-morgan-210342169.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:03:42 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-credit-downgrade-tightens-financing-205804421.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:58:04 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:57:01 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027?",
+   "url": "https://www.fool.com/investing/2026/12/22/nvidia-vs-broadcom-which-artificial-intelligence-ai-chip-stock-is-the-better-buy-into-2027/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:50:02 +0000",
+   "tickers": [
+    "NVDA",
+    "AVGO"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-meta-spending-big-ai-204700546.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:47:00 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "How major US stock indexes fared Tuesday 12/22/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:24:27 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Boost Run Appoints CME Group Director, Former Deloitte Partner Kathryn Benesh and Chief Financial Officer Erik Guckel to Board of Directors",
+   "url": "https://finance.yahoo.com/technology/ai/articles/boost-run-appoints-cme-group-210500395.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:05:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Michael Burry’s AI Shorts and Bear Case, Ionic Digital 2027 Price Target, Giga’s $465M Raise",
+   "url": "https://blockspace.media/podcast/michael-burrys-ai-shorts-and-bear-case-ionic-digital-2027-price-target-gigas-465m-raise/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:44:39 +0000",
+   "tickers": [],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:18:00 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Is $2 Million Enough To Retire At 65?",
+   "url": "https://www.trefis.com/stock/spy/articles/637751/is-2-million-enough-to-retire-at-65/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:50:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Three 401(k) Rollover Choices That Are Hard To Undo",
+   "url": "https://www.trefis.com/stock/qqq/articles/637754/moving-your-401-k-three-choices-that-are-hard-to-undo/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:40:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Is 65 Too Late For A Roth Conversion?",
+   "url": "https://www.trefis.com/stock/spy/articles/637732/is-65-too-late-for-a-roth-conversion/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:40:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
+   "url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:39:37 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Gemini Passes OpenAI and Anthropic in Daily Developer Spending on OpenRouter. Alphabet’s Price Cuts Are Working",
+   "url": "https://www.tikr.com/blog/gemini-passes-openai-and-anthropic-in-daily-developer-spending-on-openrouter-alphabets-price-cuts-are-working?ref=yahoofinance&tlnk=yf-261222-xvf94233&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:10:14 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205347248.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:53:47 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "If You Put $5,000 Into Intel Stock Today, Here's What It Could Be Worth in 3 Years",
+   "url": "https://www.fool.com/investing/2026/12/22/if-you-put-usd5-000-into-intel-stock-today-here-s-what-it-could-be-worth-in-3-years/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:44:02 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Jim Cramer: Selling Memory Is “a Real Bad Idea.” Micron’s Sold-Out 2027 HBM Says He Has a Point",
+   "url": "https://www.tikr.com/blog/jim-cramer-selling-memory-is-a-real-bad-idea-microns-sold-out-2027-hbm-says-he-has-a-point?ref=yahoofinance&tlnk=yf-261222-j8rr742x&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:06:20 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-sndk-looks-too-205300560.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:53:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Innovator ETFs® Announces Reorganization of Innovator S&P Investment Grade Preferred ETF Into Goldman Sachs Access U.S. Preferred Stock and Hybrid Securities ETF",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/innovator-etfs-announces-reorganization-innovator-211500503.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:15:00 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "First Tracks Biotherapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/first-tracks-biotherapeutics-present-45th-211500471.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:15:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Cybersecurity leads 2027 M&A consolidation as tech deal volume hits $1.09T",
+   "url": "https://finance.yahoo.com/technology/articles/cybersecurity-leads-2027-m-consolidation-210712529.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:07:12 +0000",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Azenta to Present at J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/azenta-present-j-p-morgan-210500911.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:05:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Gilead Sciences to Present at Upcoming J.P. Morgan 2027 Healthcare Conference",
+   "url": "https://finance.yahoo.com/healthcare/articles/gilead-sciences-present-upcoming-j-210500823.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:05:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Acadia Pharmaceuticals to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12, 2027",
+   "url": "https://finance.yahoo.com/healthcare/articles/acadia-pharmaceuticals-present-45th-annual-210500433.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:05:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Coinbase is down 58% this year and it's not even the worst crypto stock",
+   "url": "https://www.thestreet.com/crypto/markets/coinbase-is-down-58-this-year-and-its-not-even-the-worst-crypto-stock?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:00:00 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-43-9b-stock-acquisition-205103974.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:51:03 +0000",
+   "tickers": [
+    "CRWD"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Goldman Sachs sends strong signal to the oil market ahead of 2027",
+   "url": "https://www.thestreet.com/investing/goldman-sachs-sends-strong-signal-to-the-oil-market-ahead-of-2027?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:47:00 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Large-cap US bank stocks: valuations, NII outlook and sector signals",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-bank-stocks-205743879.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:57:43 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "What Next For Avis Budget Stock After The Jump?",
+   "url": "https://www.trefis.com/stock/car/articles/637667/what-next-for-avis-budget-stock-after-the-jump/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:54:49 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Has iShares DYNF Earned Its Higher Fee?",
+   "url": "https://www.trefis.com/stock/dynf/articles/637718/ishares-dynf-or-an-s-p-500-fund-worth-the-fee/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:38:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Vanguard VIG or iShares DGRO? Your Mix Matters More",
+   "url": "https://www.trefis.com/stock/vig/articles/637731/vanguard-vig-or-ishares-dgro-your-mix-matters-more/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:33:19 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "What You Really Own In The HACK Cybersecurity ETF",
+   "url": "https://www.trefis.com/stock/hack/articles/637680/what-you-really-own-in-the-hack-cybersecurity-etf/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:27:08 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Boeing makes troubling admission about its delayed 777X",
+   "url": "https://www.thestreet.com/investing/stocks/ba-boeing-says-ge-aerospace-ge9x-engine-durability-issue-critical-to-777x-certification-deliveries?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:23:00 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Nike's Dividend Is Under Pressure. Here Are 3 Dividend Stocks I'd Rather Own in 2027.",
+   "url": "https://www.fool.com/investing/2026/12/22/nike-s-dividend-is-under-pressure-here-are-3-dividend-stocks-i-d-rather-own-in-2027/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:01:02 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Nike weighed ending LeBron James lifetime deal over rival youth league - Bloomberg",
+   "url": "https://finance.yahoo.com/media-advertising/articles/nike-weighed-ending-lebron-james-204516384.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:45:16 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Trump Accounts get SpaceX shares. What Texas parents should know",
+   "url": "https://www.usatoday.com/story/news/state/texas/2026/12/22/trump-accounts-elon-musk-spacex-stocks-for-texas-kids/93348635007/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 21:14:44 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "ASML China export curbs outlook: scenarios, odds, and key triggers",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asml-china-export-curbs-outlook-205727274.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:57:27 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205328951.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:53:28 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Is it too late to get SpaceX shares in my kids' Trump Account?",
+   "url": "https://www.usatoday.com/story/news/politics/2026/12/22/trump-accounts-spacex-shares-eligibility/93345273007/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:53:04 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "SpaceX Recovers Entire Starship Rocket After Launch",
+   "url": "https://finance.yahoo.com/video/spacex-recovers-entire-starship-rocket-201945978.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:19:45 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-cornered-over-chip-curbs-201744135.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 20:17:44 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "15:28",
+   "source": "Yahoo",
+   "title": "'You Can't Run the Government Like a Business:' Scaramucci Says Musk's DOGE Was Destined to Fail",
+   "url": "https://finance.yahoo.com/economy/policy/articles/cant-run-government-business-scaramucci-193005135.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 19:30:05 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
   }
  ],
- "asOf": "2026-12-22T20:36:18+00:00"
+ "asOf": "2026-12-22T21:28:43+00:00"
 }
