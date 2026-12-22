@@ -915,9 +915,9 @@
    "why": "Rotation next = Utilities; defensive mode; falling 10y.",
    "fill": 42.04,
    "status": "open",
-   "mark": 42.84,
-   "ret": 1.9,
-   "vsSPY": -2.98
+   "mark": 43.09,
+   "ret": 2.5,
+   "vsSPY": -1.98
   },
   {
    "date": "2026-12-11",
@@ -1044,9 +1044,9 @@
    "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist.",
    "fill": 673.6,
    "status": "open",
-   "mark": 722.49,
-   "ret": 7.26,
-   "vsSPY": 1.03
+   "mark": 732.04,
+   "ret": 8.68,
+   "vsSPY": 2.85
   },
   {
    "date": "2026-12-14",
@@ -1067,9 +1067,9 @@
    "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist.",
    "fill": 351.97,
    "status": "open",
-   "mark": 399.79,
-   "ret": 13.59,
-   "vsSPY": 7.36
+   "mark": 388.94,
+   "ret": 10.5,
+   "vsSPY": 4.67
   },
   {
    "date": "2026-12-15",
@@ -1116,9 +1116,9 @@
    "why": "UTIL compass lead 99 high conviction; PCG top rotation stock +6.2% Mon on 1.55x vol; earnings Feb 11 (tentative)",
    "fill": 14.65,
    "status": "open",
-   "mark": 14.69,
-   "ret": 0.27,
-   "vsSPY": -4.81
+   "mark": 14.74,
+   "ret": 0.61,
+   "vsSPY": -4.07
   },
   {
    "date": "2026-12-15",
@@ -1139,9 +1139,9 @@
    "why": "Clock at Night/Dawn turn (contraction) favors hard assets; LEAPS call buying after 20d flush; ETF, no earnings",
    "fill": 333.76,
    "status": "open",
-   "mark": 331.29,
-   "ret": -0.74,
-   "vsSPY": -5.82
+   "mark": 329.68,
+   "ret": -1.22,
+   "vsSPY": -5.9
   },
   {
    "date": "2026-12-15",
@@ -1268,9 +1268,9 @@
    "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings",
    "fill": 335.74,
    "status": "open",
-   "mark": 331.29,
-   "ret": -1.33,
-   "vsSPY": -3.05
+   "mark": 329.68,
+   "ret": -1.8,
+   "vsSPY": -3.13
   },
   {
    "date": "2026-12-16",
@@ -1291,9 +1291,9 @@
    "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)",
    "fill": 461.37,
    "status": "open",
-   "mark": 493.26,
-   "ret": 6.91,
-   "vsSPY": 5.19
+   "mark": 492.88,
+   "ret": 6.83,
+   "vsSPY": 5.5
   },
   {
    "date": "2026-12-17",
@@ -1366,9 +1366,9 @@
    "why": "Rotation: Cyber wave lead 75; earnings Mar 2",
    "fill": 247.12,
    "status": "open",
-   "mark": 256.12,
-   "ret": 3.64,
-   "vsSPY": 3.08
+   "mark": 253.46,
+   "ret": 2.57,
+   "vsSPY": 2.39
   },
   {
    "date": "2026-12-17",
@@ -1415,9 +1415,9 @@
    "why": "Clock Dawn/Recovery favors early-cycle growth; review at earnings Feb 2",
    "fill": 502.21,
    "status": "open",
-   "mark": 504.94,
-   "ret": 0.54,
-   "vsSPY": -0.02
+   "mark": 475.64,
+   "ret": -5.29,
+   "vsSPY": -5.47
   },
   {
    "date": "2026-12-17",
@@ -1438,9 +1438,9 @@
    "why": "Cyber leader above all MAs; carried from Dec 16; review at earnings Feb 16 (est.)",
    "fill": 480.9,
    "status": "open",
-   "mark": 493.26,
-   "ret": 2.57,
-   "vsSPY": 2.01
+   "mark": 492.88,
+   "ret": 2.49,
+   "vsSPY": 2.31
   },
   {
    "date": "2026-12-18",
@@ -1486,10 +1486,14 @@
    "news": "headwind: Micron post-earnings slump hitting chips",
    "why": "Semis lead rotation (score 87); pullback into wall after +11.6% day",
    "fill": 506.38,
-   "status": "open",
+   "status": "closed",
    "mark": 504.94,
-   "ret": -0.28,
-   "vsSPY": -0.28
+   "ret": -4.42,
+   "vsSPY": -4.04,
+   "exit": 484.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-22"
   },
   {
    "date": "2026-12-18",
@@ -1510,9 +1514,9 @@
    "why": "SEMI money-in leader; above 200-day; earnings Mar 3 (after window)",
    "fill": 393.8,
    "status": "open",
-   "mark": 399.79,
-   "ret": 1.52,
-   "vsSPY": 1.52
+   "mark": 388.94,
+   "ret": -1.23,
+   "vsSPY": -0.85
   },
   {
    "date": "2026-12-18",
@@ -1533,9 +1537,9 @@
    "why": "Cyber leadership; reclaimed 50-day 239.6; earnings Mar 2",
    "fill": 257.08,
    "status": "open",
-   "mark": 256.12,
-   "ret": -0.37,
-   "vsSPY": -0.37
+   "mark": 253.46,
+   "ret": -1.41,
+   "vsSPY": -1.03
   },
   {
    "date": "2026-12-18",
@@ -1556,18 +1560,18 @@
    "why": "Clock in Expansion pointing at semis; review at earnings Feb 2 (est.)",
    "fill": 506.38,
    "status": "open",
-   "mark": 504.94,
-   "ret": -0.28,
-   "vsSPY": -0.28
+   "mark": 475.64,
+   "ret": -6.07,
+   "vsSPY": -5.69
   }
  ],
  "summary": {
   "short": {
-   "closed": 21,
+   "closed": 22,
    "wins": 7,
-   "avgRet": -0.72,
-   "avgVsSPY": -0.44,
-   "open": 1
+   "avgRet": -0.89,
+   "avgVsSPY": -0.6,
+   "open": 0
   },
   "mid": {
    "closed": 15,
@@ -1584,5 +1588,5 @@
    "open": 8
   }
  },
- "scoredAt": "2026-12-21T22:20:24+00:00"
+ "scoredAt": "2026-12-22T22:20:53+00:00"
 }
