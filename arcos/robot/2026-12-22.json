@@ -612,6 +612,88 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "10:26",
+   "sym": "FANG",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 174.35,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 175.13
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:29",
+   "sym": "EOG",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 147.39,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 147.43
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:41",
+   "sym": "WDC",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 346.54,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 347.28
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:41",
+   "sym": "EOG",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 147.53,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 147.44
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.1x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:50",
+   "sym": "MPWR",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 1414.93,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 1412.49
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 2: not beating SPY"
+   ]
   }
  ],
  "messages": [
@@ -619,34 +701,35 @@
   "ARCOS thesis today: BULL (SPY above 20-day avg, 5-day +4.9%, VIX -24%, S&P futures overnight +2.5%)",
   "Movers list (24): COHR, WDC, STX, LITE, EXE, VRT, MPWR, CDNS, RDDT, VRTX, EQT, GILD…",
   "Movers list (24): RDDT, SNPS, TPR, LITE, CDNS, MRVL, P, FFIV, CIEN, CTSH, EXE, EQT…",
-  "Movers list (24): STX, WDC, TRMB, JBHT, ERIE, COHR, FSLR, KEYS, FDS, ECHO, EXE, EQT…"
+  "Movers list (24): STX, WDC, TRMB, JBHT, ERIE, COHR, FSLR, KEYS, FDS, ECHO, EXE, EQT…",
+  "Movers list (24): MRNA, CDNS, PAYX, NVR, AKAM, MPWR, TWLO, TPR, LII, GM, EXE, GILD…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 9.55,
+   "price": 9.98,
    "prev": 14.87,
-   "pct": -35.78
+   "pct": -32.89
   },
   "VIX9D": {
-   "price": 15.28,
+   "price": 15.55,
    "prev": 14.29,
-   "pct": 6.93
+   "pct": 8.82
   },
   "VIX": {
-   "price": 17.55,
+   "price": 17.76,
    "prev": 17.39,
-   "pct": 0.92
+   "pct": 2.13
   },
   "VIX3M": {
-   "price": 20.32,
+   "price": 20.48,
    "prev": 20.29,
-   "pct": 0.15
+   "pct": 0.94
   },
   "VIX6M": {
-   "price": 22.3,
+   "price": 22.4,
    "prev": 22.32,
-   "pct": -0.09
+   "pct": 0.36
   }
  },
  "day": {
@@ -656,7 +739,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 33,
+  "checks": 44,
   "stale": 0
  }
 }
