@@ -821,34 +821,35 @@
   "Movers list (24): RDDT, SNPS, TPR, LITE, CDNS, MRVL, P, FFIV, CIEN, CTSH, EXE, EQT…",
   "Movers list (24): STX, WDC, TRMB, JBHT, ERIE, COHR, FSLR, KEYS, FDS, ECHO, EXE, EQT…",
   "Movers list (24): MRNA, CDNS, PAYX, NVR, AKAM, MPWR, TWLO, TPR, LII, GM, EXE, GILD…",
-  "Movers list (24): GNRC, SNPS, AMD, HPQ, ARES, BE, NBIS, CDNS, HAS, UHS, GILD, EXE…"
+  "Movers list (24): GNRC, SNPS, AMD, HPQ, ARES, BE, NBIS, CDNS, HAS, UHS, GILD, EXE…",
+  "Movers list (24): SMCI, OKTA, IBM, Q, MOS, DDOG, MRVL, MCHP, MRNA, SNPS, EXE, GILD…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 10.85,
+   "price": 10.93,
    "prev": 14.87,
-   "pct": -27.03
+   "pct": -26.5
   },
   "VIX9D": {
-   "price": 15.88,
+   "price": 15.71,
    "prev": 14.29,
-   "pct": 11.13
+   "pct": 9.94
   },
   "VIX": {
-   "price": 17.97,
+   "price": 17.91,
    "prev": 17.39,
-   "pct": 3.34
+   "pct": 2.99
   },
   "VIX3M": {
-   "price": 20.51,
+   "price": 20.46,
    "prev": 20.29,
-   "pct": 1.08
+   "pct": 0.84
   },
   "VIX6M": {
-   "price": 22.3,
+   "price": 22.36,
    "prev": 22.32,
-   "pct": -0.09
+   "pct": 0.18
   }
  },
  "day": {
@@ -858,7 +859,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 55,
+  "checks": 66,
   "stale": 0
  }
 }
