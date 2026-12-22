@@ -694,6 +694,124 @@
    "why_not": [
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "10:56",
+   "sym": "PAYX",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 110.47,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 110.54
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.4x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:56",
+   "sym": "OXY",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 52.21,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 52.21
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "11:05",
+   "sym": "PAYX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 110.98,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 110.55
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:05",
+   "sym": "MPWR",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 1407.25,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 1412.53
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "AKAM",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 119.08,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 119.24
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "TWLO",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 172.6,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 172.89
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:11",
+   "sym": "COP",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 135.88,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 136.02
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -702,34 +820,35 @@
   "Movers list (24): COHR, WDC, STX, LITE, EXE, VRT, MPWR, CDNS, RDDT, VRTX, EQT, GILD…",
   "Movers list (24): RDDT, SNPS, TPR, LITE, CDNS, MRVL, P, FFIV, CIEN, CTSH, EXE, EQT…",
   "Movers list (24): STX, WDC, TRMB, JBHT, ERIE, COHR, FSLR, KEYS, FDS, ECHO, EXE, EQT…",
-  "Movers list (24): MRNA, CDNS, PAYX, NVR, AKAM, MPWR, TWLO, TPR, LII, GM, EXE, GILD…"
+  "Movers list (24): MRNA, CDNS, PAYX, NVR, AKAM, MPWR, TWLO, TPR, LII, GM, EXE, GILD…",
+  "Movers list (24): GNRC, SNPS, AMD, HPQ, ARES, BE, NBIS, CDNS, HAS, UHS, GILD, EXE…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 9.98,
+   "price": 10.85,
    "prev": 14.87,
-   "pct": -32.89
+   "pct": -27.03
   },
   "VIX9D": {
-   "price": 15.55,
+   "price": 15.88,
    "prev": 14.29,
-   "pct": 8.82
+   "pct": 11.13
   },
   "VIX": {
-   "price": 17.76,
+   "price": 17.97,
    "prev": 17.39,
-   "pct": 2.13
+   "pct": 3.34
   },
   "VIX3M": {
-   "price": 20.48,
+   "price": 20.51,
    "prev": 20.29,
-   "pct": 0.94
+   "pct": 1.08
   },
   "VIX6M": {
-   "price": 22.4,
+   "price": 22.3,
    "prev": 22.32,
-   "pct": 0.36
+   "pct": -0.09
   }
  },
  "day": {
@@ -739,7 +858,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 44,
+  "checks": 55,
   "stale": 0
  }
 }
