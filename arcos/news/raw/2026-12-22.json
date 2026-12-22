@@ -5078,7 +5078,626 @@
    "tickers": [],
    "cause": "deal",
    "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "CNBC",
+   "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+   "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+   "pub": "Tue, 22 Dec 2026 17:30:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "CNBC",
+   "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+   "url": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
+   "pub": "Tue, 22 Dec 2026 17:52:32 GMT",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight",
+   "url": "https://finance.yahoo.com/markets/stocks/article/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:27:04 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Could AI spending peak earlier than investors expect by 2028?",
+   "url": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:16:27 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+   "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:52:34 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-us-181021631.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:10:21 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Jensen Huang ends Nvidia holiday email with 3 blunt words",
+   "url": "https://www.thestreet.com/investing/jensen-huang-ends-nvidia-holiday-email-with-3-blunt-words?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:07:00 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "A $93 Billion Hedge Fund Bought These 3 Stocks Last Quarter",
+   "url": "https://www.tikr.com/blog/a-93-billion-hedge-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-8x2gwfv6&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:05:39 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:02:42 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-iphone-wearables-mac-175729340.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:57:29 +0000",
+   "tickers": [
+    "AAPL"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:24:03 +0000",
+   "tickers": [
+    "SPY",
+    "NVDA",
+    "MRVL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "In 2026, Elon Musk Made More Than Anyone In The World",
+   "url": "https://247wallst.com/investing/2026/12/22/in-2026-elon-musk-made-more-than-anyone-in-the-world/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:13:52 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "CoreWeave Sinks 7% as 331-0 House Vote on Chip Export Bill Drags AI Stocks Lower",
+   "url": "https://www.tikr.com/blog/coreweave-sinks-7-as-331-0-house-vote-on-chip-export-bill-drags-ai-stocks-lower?ref=yahoofinance&tlnk=yf-261222-cxj53pwq&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:54:56 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Anthropic Makes Bold Move Amid Stock Selloff",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-makes-bold-move-amid-175353500.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:53:53 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Why Paychex Stock Jumped After Earnings Today",
+   "url": "https://www.fool.com/investing/2026/12/22/why-paychex-stock-jumped-after-earnings-today/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:53:51 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "3 AI Chip Stocks to Buy in December and Hold for 10 Years",
+   "url": "https://www.fool.com/investing/2026/12/22/artificial-intelligence-ai-chip-stocks-buy-december-hold-for-10-years/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:05:02 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "BofA Trails Rivals With $82 New York Times Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-trails-rivals-82-york-180418036.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:04:18 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Marvell Slides More Than 9% After Congress Passes Chip Export-Control Bill. FTXL Had 3.6% in the Stock",
+   "url": "https://247wallst.com/investing/etf/2026/12/22/marvell-slides-more-than-9-after-congress-passes-chip-export-control-bill-ftxl-had-3-6-in-the-stock/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:03:30 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Nebius Falls 7% Despite Landing a $778 Million AI Computing Deal With Israel as Chip Curbs Rattle AI Infrastructure Stocks",
+   "url": "https://247wallst.com/investing/2026/12/22/nebius-falls-7-despite-landing-a-778-million-ai-computing-deal-with-israel-as-chip-curbs-rattle-ai-infrastructure-stocks/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:57:25 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "AI investors are getting way too comfortable with a spending boom that could go wrong",
+   "url": "https://finance.yahoo.com/technology/article/ai-investors-are-getting-way-too-comfortable-with-a-spending-boom-that-could-go-wrong-175227642.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:52:27 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Marvell Sinks 9% as Congress Sends Trump the “Strongest Package of Export Controls”",
+   "url": "https://www.tikr.com/blog/marvell-sinks-9-as-congress-sends-trump-the-strongest-package-of-export-controls?ref=yahoofinance&tlnk=yf-261222-g27mr97r&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:23:08 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Marvell (MRVL) Stock May Trade At A Premium As Export Curbs Return",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/marvell-mrvl-stock-may-trade-181114518.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:11:14 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "OpenAI Faces Growing Pressure Ahead of Blockbuster IPO",
+   "url": "https://finance.yahoo.com/technology/ai/articles/openai-faces-growing-pressure-ahead-175610063.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:56:10 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Micron Stock Has One Thing Left To Prove",
+   "url": "https://www.trefis.com/stock/mu/articles/637557/micron-stock-has-one-thing-left-to-prove/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:53:17 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Opinion: AI Spending Could “Decelerate a Lot” in 2028, per BofA’s Vivek Arya. Micron’s Half-Booked 2028 Has to Carry It",
+   "url": "https://www.tikr.com/blog/opinion-ai-spending-could-decelerate-a-lot-in-2028-per-bofas-vivek-arya-microns-half-booked-2028-has-to-carry-it?ref=yahoofinance&tlnk=yf-261222-7hqgprgm&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:50:26 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History”",
+   "url": "https://www.tikr.com/blog/amd-sinks-8-as-chip-export-bill-clears-house-331-0-most-sweeping-export-control-legislation-in-history?ref=yahoofinance&tlnk=yf-261222-34v5qgcp&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:49:14 +0000",
+   "tickers": [
+    "AMD"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-slide-congress-tightens-174533321.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:45:33 +0000",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Mastercard, Adobe Bullish on Holiday Sales Trends",
+   "url": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:44:32 +0000",
+   "tickers": [
+    "ADBE"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "AI Lab Revenue “Accelerated Significantly in December,” per Gavin Baker. That’s Great News for Nvidia",
+   "url": "https://www.tikr.com/blog/ai-lab-revenue-accelerated-significantly-in-december-per-gavin-baker-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261222-xcpvpjcw&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:21:47 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "4 Megacaps Cathie Wood Just Sold, and Why She Might Be Wrong",
+   "url": "https://www.fool.com/investing/2026/12/22/4-megacaps-cathie-wood-just-sold-and-why-she-might-be-wrong/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:38:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "AXT Is Down 76% From Its May High, Even Though Demand Is “Outpacing Supply.” Time to Buy?",
+   "url": "https://www.tikr.com/blog/axt-is-down-73-from-its-may-high-even-though-demand-is-outpacing-supply-time-to-buy?ref=yahoofinance&tlnk=yf-261222-hrc58w2p&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:36:22 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Nvidia’s Hopper Rentals Are Renewing at “Up to Twice Their Original Price,” per Stifel. Glut Bears Have a Problem",
+   "url": "https://www.tikr.com/blog/nvidias-hopper-rentals-are-renewing-at-up-to-twice-their-original-price-per-stifel-glut-bears-have-a-problem?ref=yahoofinance&tlnk=yf-261222-c53fj3qq&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:21:40 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Uber Technologies (UBER) Darden Deal Puts Its Undervalued Narrative Back In Focus",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-darden-deal-181112674.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:11:12 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Coinbase Is Playing a Bigger Game as Crypto Enters a New Era",
+   "url": "https://247wallst.com/investing/2026/12/22/coinbase-is-playing-a-bigger-game-as-crypto-enters-a-new-era/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:03:35 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Goldman Sachs’ Top Branded Consumer Goods Picks for 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-top-branded-consumer-180142012.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:01:42 +0000",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Super Micro Falls 2% on “Most Comprehensive” Chip Export Curbs",
+   "url": "https://www.tikr.com/blog/super-micro-falls-2-on-most-comprehensive-chip-export-curbs?ref=yahoofinance&tlnk=yf-261222-xj76p36x&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:01:11 +0000",
+   "tickers": [
+    "SMCI"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "JPMorgan Asset Management (Canada) Inc. Exchange Traded Funds 2026 Estimated Annual Reinvested Capital Gain Distributions",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-asset-management-canada-inc-175200433.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:52:00 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "JPMorgan Announces Estimated Cash Distributions for the JPMorgan ETFs",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-announces-estimated-cash-distributions-175200224.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:52:00 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "BofA's Moynihan Expects Congress to Focus More on Banks",
+   "url": "https://finance.yahoo.com/video/bofas-moynihan-expects-congress-focus-172231245.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:22:31 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "BofA's Moynihan on Spending, AI, Fed Policy, Regulation",
+   "url": "https://finance.yahoo.com/video/bofas-moynihan-spending-ai-fed-172142861.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:21:42 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Xerox Stock Surges On Unexpected Twist",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/xerox-stock-surges-unexpected-twist-180143300.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:01:43 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?",
+   "url": "https://247wallst.com/investing/2026/12/22/target-stock-just-fell-4-6-with-no-news-is-the-big-run-over/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:32:17 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Caterpillar (CAT) Has The Market Asking A Bigger Question",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-market-asking-bigger-181152462.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:11:52 +0000",
+   "tickers": [
+    "CAT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?",
+   "url": "https://finance.yahoo.com/healthcare/articles/does-membership-cuts-change-bull-181118941.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:11:18 +0000",
+   "tickers": [
+    "UNH"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Nike Ended Kevin Durant’s Lifetime Deal Over His Stake in a Youth Basketball League. LeBron James Is Expected to Exit the Same League to Stay With Nike. The Stock Is Down 82% From Its 2021 Record",
+   "url": "https://247wallst.com/investing/2026/12/22/nike-ended-kevin-durants-lifetime-deal-over-his-stake-in-a-youth-basketball-league-lebron-james-is-expected-to-exit-the-same-league-to-stay-with-nike-the-stock-is-down-82-from-its-2021-record/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:53:44 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Nike Ends Kevin Durant Deal After Nearly 20 Years",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nike-ends-kevin-durant-deal-174751181.html?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:47:51 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
+   "url": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:36:16 +0000",
+   "tickers": [
+    "AMZN",
+    "COST",
+    "WMT"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Can Caterpillar Stock Jump 50% From Here?",
+   "url": "https://www.trefis.com/stock/cat/articles/637529/can-caterpillar-stock-jump-50-from-here/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:20:08 +0000",
+   "tickers": [
+    "CAT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Jim Cramer Names These 2 Healthcare Stocks He’d Own",
+   "url": "https://247wallst.com/investing/2026/12/22/jim-cramer-names-these-2-healthcare-stocks-hed-own/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:28:46 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Billionaire David Tepper Now Has $438 Million Riding on These 3 Companies Behind the AI Chip Boom",
+   "url": "https://247wallst.com/investing/2026/12/22/billionaire-david-tepper-now-has-438-million-riding-on-these-3-companies-behind-the-ai-chip-boom/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:33:07 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Lam Research Sinks 8% as House Sends China Chip Export Bill to Trump: “A Giant Stop Sign”",
+   "url": "https://www.tikr.com/blog/lam-research-sinks-8-as-house-sends-china-chip-export-bill-to-trump-a-giant-stop-sign?ref=yahoofinance&tlnk=yf-261222-9h8wv9cw&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 18:12:09 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Has SpaceX's Listing Hurt Rocket Lab Stock?",
+   "url": "https://www.trefis.com/stock/rklb/articles/637518/has-spacex-s-listing-hurt-rocket-lab-stock/2026-12-22?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:50:04 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: “Critical Milestone”",
+   "url": "https://www.tikr.com/blog/nebius-sinks-7-as-chip-export-curbs-overshadow-778-million-israel-deal-critical-milestone?ref=yahoofinance&tlnk=yf-261222-29g2j3mq&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:35:11 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "AST SpaceMobile Is Down 7% Today and 58% This Year Despite a Big Three Wireless Carrier Win. Can ASTS Hit $53 by 2028?",
+   "url": "https://247wallst.com/investing/2026/12/22/ast-spacemobile-is-down-7-today-and-58-this-year-despite-a-big-three-wireless-carrier-win-can-asts-hit-53-by-2028/?.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:57:11 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "12:39",
+   "source": "Yahoo",
+   "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself”",
+   "url": "https://www.tikr.com/blog/iren-sinks-10-as-chip-bill-targets-gpu-rentals-china-warns-u-s-is-hurting-itself?ref=yahoofinance&tlnk=yf-261222-276vg8w6&.tsrc=rss",
+   "pub": "Tue, 22 Dec 2026 17:48:35 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
   }
  ],
- "asOf": "2026-12-22T17:37:36+00:00"
+ "asOf": "2026-12-22T18:39:57+00:00"
 }
