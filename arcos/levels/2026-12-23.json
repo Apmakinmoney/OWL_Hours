@@ -1,0 +1,20 @@
+{
+ "asOf": "2026-12-22T23:18:22+00:00",
+ "source": "reports_job.py (price levels only; no gamma)",
+ "SPY": {
+  "priorHigh": 729.05,
+  "priorLow": 724.55,
+  "priorClose": 728.7,
+  "sma20": 720.49,
+  "sma50": 740.07,
+  "sma200": 736.43
+ },
+ "QQQ": {
+  "priorHigh": 670.27,
+  "priorLow": 663.36,
+  "priorClose": 669.19,
+  "sma20": 652.72,
+  "sma50": 675.13,
+  "sma200": 687.84
+ }
+}
