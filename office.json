@@ -1,86 +1,86 @@
 {
- "asOf": "2026-12-21T22:58:46+00:00",
+ "asOf": "2026-12-22T13:50:23+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
-   "ageH": 3.0,
+   "ageH": 17.9,
    "ok": false,
    "warn": 0,
-   "note": "3h old (limit 2.1h)"
+   "note": "18h old (limit 16.9h)"
   },
   {
    "n": "Dana",
    "job": "sector scores",
    "file": "latest.json",
-   "ageH": 0.2,
+   "ageH": 15.0,
    "ok": true,
    "warn": 3,
-   "note": "fresh, 0.2h old, 3 warnings"
+   "note": "fresh, 15.0h old, 3 warnings"
   },
   {
    "n": "Cal",
    "job": "calendar",
    "file": "calendar.json",
-   "ageH": 0.1,
+   "ageH": 15.0,
    "ok": true,
    "warn": 7,
-   "note": "fresh, 0.1h old, 7 warnings"
+   "note": "fresh, 15.0h old, 7 warnings"
   },
   {
    "n": "Penny",
    "job": "paper portfolios",
    "file": "paper.json",
-   "ageH": 0.1,
+   "ageH": 15.0,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.1h old"
+   "note": "fresh, 15.0h old"
   },
   {
    "n": "Coco",
    "job": "crypto",
    "file": "crypto.json",
+   "ageH": 0.9,
+   "ok": true,
+   "warn": 0,
+   "note": "fresh, 0.9h old"
+  },
+  {
+   "n": "Rex",
+   "job": "company research",
+   "file": "companies.json",
+   "ageH": 0.6,
+   "ok": true,
+   "warn": 0,
+   "note": "fresh, 0.6h old"
+  },
+  {
+   "n": "Wren",
+   "job": "daily read",
+   "file": "dailyread.json",
    "ageH": 0.3,
    "ok": true,
    "warn": 0,
    "note": "fresh, 0.3h old"
   },
   {
-   "n": "Rex",
-   "job": "company research",
-   "file": "companies.json",
-   "ageH": 0.1,
-   "ok": true,
-   "warn": 0,
-   "note": "fresh, 0.1h old"
-  },
-  {
-   "n": "Wren",
-   "job": "daily read",
-   "file": "dailyread.json",
-   "ageH": 9.5,
-   "ok": true,
-   "warn": 0,
-   "note": "fresh, 9.5h old"
-  },
-  {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 577.7,
+   "ageH": 592.6,
    "ok": false,
    "warn": 0,
-   "note": "578h old (limit 192h)"
+   "note": "593h old (limit 192h)"
   },
   {
    "n": "Rotation",
    "job": "S&P 500 money flow",
    "file": "rotation.json",
-   "ageH": 0.6,
+   "ageH": 15.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.6h old"
+   "note": "fresh, 15.5h old"
   }
  ],
  "clock": {
@@ -99,11 +99,11 @@
    "Utilities",
    "Healthcare"
   ],
-  "moved": 9.2,
-  "movedTxt": "forward 9\u00b0, now Midday"
+  "moved": 0.0,
+  "movedTxt": "back 0\u00b0"
  },
  "watch": {
-  "asOf": "2026-12-21T22:58:46+00:00",
+  "asOf": "2026-12-22T13:50:23+00:00",
   "line": "6 of 13 names up last session. Biggest move: UUP -2.6%.",
   "rows": [
    {
@@ -197,7 +197,7 @@
   "near": []
  },
  "metals": {
-  "asOf": "2026-12-21T22:58:46+00:00",
+  "asOf": "2026-12-22T13:50:23+00:00",
   "line": "Gold $3,618, -1.1% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
@@ -235,7 +235,7 @@
   ]
  },
  "risk": {
-  "asOf": "2026-12-21T22:58:46+00:00",
+  "asOf": "2026-12-22T13:50:23+00:00",
   "line": "Since 2026-11-27: SPY buy and hold (benchmark) +0.30%, Owl B +1.72%, Conservative +1.31%, Moderate +3.47%, Aggressive +6.45%",
   "rows": [
    {
@@ -282,24 +282,24 @@
   "warn": []
  },
  "site": {
-  "asOf": "2026-12-21T22:58:46+00:00",
+  "asOf": "2026-12-22T13:50:23+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 220,
+    "ms": 73,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 139,
+    "ms": 58,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 87,
+    "ms": 42,
     "note": "loads"
    }
   ],
@@ -307,7 +307,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2026-12-21T22:58:46+00:00",
+  "asOf": "2026-12-22T13:50:23+00:00",
   "ok": false,
   "checks": [
    {
@@ -339,7 +339,7 @@
   "line": "Data issues: robot warnings."
  },
  "eng": {
-  "asOf": "2026-12-21T22:58:46+00:00",
+  "asOf": "2026-12-22T13:50:23+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
@@ -350,13 +350,13 @@
   "line": "No requests waiting. Last shipped: 5.3.0 The Hunt: 5th tab (the Playbook + the Radar + the Script Meter)."
  },
  "cos": {
-  "asOf": "2026-12-21T22:58:46+00:00",
-  "slot": "pm",
-  "headline": "After the close, CEO. 3 thing(s) need your eyes.",
+  "asOf": "2026-12-22T13:50:23+00:00",
+  "slot": "am",
+  "headline": "Good morning, CEO. 3 thing(s) need your eyes.",
   "lines": [
-   "Clock: Midday (expansion), moderate signals, moved forward 9\u00b0, now Midday since last report.",
+   "Clock: Midday (expansion), moderate signals, moved back 0\u00b0 since last report.",
    "Strongest: Cybersecurity, Communication, Semiconductors. Weakest: Staples, Utilities, Healthcare.",
-   "Robots: 7 of 9 on schedule. Late: Quinn (3h old (limit 2.1h)), Sage (578h old (limit 192h))",
+   "Robots: 7 of 9 on schedule. Late: Quinn (18h old (limit 16.9h)), Sage (593h old (limit 192h))",
    "6 of 13 names up last session. Biggest move: UUP -2.6%.",
    "Gold $3,618, -1.1% over 20 days, below both its 50- and 200-day averages.",
    "Since 2026-11-27: SPY buy and hold (benchmark) +0.30%, Owl B +1.72%, Conservative +1.31%, Moderate +3.47%, Aggressive +6.45%",
