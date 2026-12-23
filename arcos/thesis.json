@@ -1,8 +1,9 @@
 {
- "stance": "BULL",
- "score": 4,
- "why": "SPY above 20-day avg, 5-day +4.9%, VIX -16%, S&P futures overnight +2.5%",
  "date": "2026-12-23",
- "src": "overnight read",
- "asOf": "2026-12-23T13:44:14+00:00"
+ "stance": "BULL",
+ "score": 3,
+ "why": "Robot +4 cut 1: SPY 5-day +5.8% and above 20-day avg, VIX9D<VIX, but futures flat (robot's +2.5% ES read looks stale), SPY under 50/200-day, tide put-heavy, dollar firmer",
+ "src": "morning brief",
+ "asOf": "2026-12-23T14:15:00+00:00",
+ "robot_score": 4
 }
