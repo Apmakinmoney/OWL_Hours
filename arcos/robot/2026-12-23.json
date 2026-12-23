@@ -474,40 +474,120 @@
    "why_not": [
     "eye rule 4 trap (Sal objection)"
    ]
+  },
+  {
+   "t": "09:41",
+   "sym": "PAYX",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 110.0,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 109.95
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:41",
+   "sym": "NTAP",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 202.57,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 202.6
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:44",
+   "sym": "QQQ",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 672.14,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 671.59
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "09:44",
+   "sym": "ECHO",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 102.78,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 102.71
+   },
+   "pass": true,
+   "why_not": []
+  },
+  {
+   "t": "09:44",
+   "sym": "ECHO",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "book": "skipped: first trade red: done for the day"
+  },
+  {
+   "t": "09:44",
+   "sym": "ECHO",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "flag": "too_expensive: est $122 > real cash $79"
   }
  ],
  "messages": [
   "Movers list (24): ABBV, A, ADBE, MMM, AMD, APD, ALB, ACN, AOS, ALGN, MOS, SPCX…",
   "ARCOS thesis today: BULL (SPY above 20-day avg, 5-day +4.9%, VIX -16%, S&P futures overnight +2.5%)",
   "ROBOT PAPER fill: BOUGHT 12 MMM 12/25 185P (2DTE) @ 1.67 (est) · VWAP rejection retest · level VWAP (lost, retested) 185.08 (0.28%) · regime NORMAL · eyes failed none · TP 2.50 · stop -35% · kills it: MMM closes two 5-min bars in a row above 185.08",
-  "Movers list (24): FSLR, WYNN, AXON, MOS, PNW, STLD, WDC, COHR, FIS, PAYX, SPCX, SMCI…"
+  "Movers list (24): FSLR, WYNN, AXON, MOS, PNW, STLD, WDC, COHR, FIS, PAYX, SPCX, SMCI…",
+  "Movers list (24): MRNA, MU, SPCX, SNDK, AMAT, CRWD, ECHO, CASY, DASH, MPC, MOS, SMCI…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 9.17,
+   "price": 9.27,
    "prev": 13.03,
-   "pct": -29.62
+   "pct": -28.86
   },
   "VIX9D": {
-   "price": 14.68,
+   "price": 14.52,
    "prev": 15.0,
-   "pct": -2.13
+   "pct": -3.2
   },
   "VIX": {
-   "price": 17.01,
+   "price": 17.0,
    "prev": 17.35,
-   "pct": -1.96
+   "pct": -2.02
   },
   "VIX3M": {
-   "price": 19.97,
+   "price": 20.0,
    "prev": 20.13,
-   "pct": -0.79
+   "pct": -0.65
   },
   "VIX6M": {
-   "price": 22.15,
+   "price": 22.18,
    "prev": 22.19,
-   "pct": -0.18
+   "pct": -0.05
   }
  },
  "day": {
@@ -517,7 +597,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 19,
+  "checks": 21,
   "stale": 0
  }
 }
