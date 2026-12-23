@@ -6,7 +6,7 @@
  "cash": 6092.0,
  "value": 8012.0,
  "high": 10094.0,
- "asOf": "2026-12-23T15:05:31+00:00",
+ "asOf": "2026-12-23T15:38:31+00:00",
  "open": [
   {
    "id": "R024",
@@ -25,7 +25,7 @@
    "qty_open": 12,
    "entry": 1.67,
    "cost": 2004.0,
-   "peak": 1.67,
+   "peak": 1.8,
    "floor": null,
    "tp": 2.5,
    "stop": -35.0,
@@ -61,7 +61,10 @@
     "invalidation": "MMM closes two 5-min bars in a row above 185.08",
     "ceo_thesis": "against"
    },
-   "est": true
+   "est": true,
+   "seen": "09:37",
+   "mark": 1.64,
+   "pct": -2.0
   }
  ],
  "closed": [
@@ -1046,7 +1049,7 @@
    "pnl": 0.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 8,
+   "checks": 19,
    "stale": 0
   }
  },
