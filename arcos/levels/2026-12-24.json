@@ -1,0 +1,25 @@
+{
+ "SPY": {
+  "priorHigh": 734.81,
+  "priorLow": 726.95,
+  "priorClose": 734.46,
+  "heavySupport": 725.0,
+  "heavyResistance": 750.0,
+  "gammaFlip": 721.0,
+  "callWall": 750.0,
+  "putWall": 725.0
+ },
+ "QQQ": {
+  "priorHigh": 677.74,
+  "priorLow": 666.4,
+  "priorClose": 677.23,
+  "heavySupport": 670.0,
+  "heavyResistance": 685.0,
+  "gammaFlip": 670.0,
+  "callWall": 685.0,
+  "putWall": 665.0
+ },
+ "asOf": "2026-12-23T22:56:19Z",
+ "source": "Robinhood quotes + option chain OI \u00d7 gamma (est., expiries 12/24-12/29, strikes within ~2% of spot)",
+ "note": "Dec 24 is a half day (1 pm ET close)."
+}

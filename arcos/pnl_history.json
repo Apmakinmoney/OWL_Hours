@@ -1,5 +1,5 @@
 {
- "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
  "days": [
   {
    "date": "2026-12-01",
@@ -158,6 +158,20 @@
    "robot_day": 0.0,
    "scalp_value": 347.0,
    "source": "reports_job.py"
+  },
+  {
+   "date": "2026-12-23",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "robot_day": -264.0,
+   "robot_value": 7832.0,
+   "scalp_day": -31.0,
+   "scalp_value": 316.0,
+   "creator_day": 0.0,
+   "note": "Up day (SPY +0.79%, QQQ +1.20%), vol CALM (VIX 15.87). Robot book 1 close: R024 MMM 185P time stop -$264 (est.). Strict/explore 0 trades. Scalp S0008 QQQ 676C stop -$31 (est.). Real 7123 $0.54 (Robinhood; executor off). No CEO trades pulled.",
+   "source": "Morgan evening report"
   }
  ]
 }

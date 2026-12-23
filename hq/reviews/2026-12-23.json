@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-23",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Time stop 45 min cut R024 MMM 185P at -13.2% instead of the -35% stop (~$430 saved, est.)",
+    "Robot and scalp trades both logged and closed same day (R024 09:50 CT, S0008 09:06 CT)"
+   ],
+   "weak": [
+    "Robot book -$264 today, -$1,125 week, $7,832 (-21.7%, 7W/17L) (still open)",
+    "Scalp 1/8 wins all-time, $316 (-36.8%); S0008 QQQ 676C stopped 2 min after entry",
+    "Robot has no options-flow check since the UW cut (R024 entered on price only)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.8 shadow skipped the 08:50 SPY PDH first break (live sim -41%); v1.8 +41 pts vs live today, 14/30 paper trades",
+    "v1.14 RVOL gate tested and rejected the same day (exp -7.33 -> -9.63)"
+   ],
+   "weak": [
+    "4 of the last 5 candidates failed (v1.10, v1.11, v1.13, v1.14)",
+    "Kronos cut at 45% hit rate over 202 forecasts"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "5.3.2 shipped: robot saves to main fixed, Kronos + Prime Suite removed",
+    "Late-report watchdog for Claude reports added"
+   ],
+   "weak": [
+    "arcos/pnl_history.json 12/21-22 (reports_job.py) real_value $78.82 from stale account.json (asOf 12/03); Robinhood shows $0.54",
+    "Office flags Quinn late after the close though quotes branch is fresh (21:01 UTC); calendar robot 8 fact-check warnings"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Clock moved +22.6 deg to Midday/Expansion, clarity 0.51 (from Dawn 0.20 this morning)",
+    "Robinhood flow ring fills all 14 sectors incl. CYB/SEMI/GOLD (closes 12/18 item 4 gap)"
+   ],
+   "weak": [
+    "Arrow: 1-day 4/10, 5-day 2/7; no next sector today",
+    "Holiday rel vol 0.37-0.67x; 0DTE ITM marks inflate call premium (SPY $1.70B calls vs $45M puts, est.)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "Evening run complete on the free data stack (flow ring, levels, P&L snapshot, binder)",
+    "All Claude runs checked today succeeded (robot starter, close-out, engine, fills pull)"
+   ],
+   "weak": [
+    "No HQ evening report/review, morning brief or fills pull committed Dec 21-22 (git log)",
+    "18 review lists awaiting picks since Dec 8 (still open)",
+    "Robinhood flow pull took ~30 tool calls (heavy usage)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Quant lab",
+   "change": "Free robot-side filter replacing the flow check: rel volume >=1.2x + 3-bar momentum at entry",
+   "why": "Robot 29% win rate, -$2,168; no flow check since UW cut",
+   "cost": "No extra usage; rule change, 30 paper trades before live",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Operations",
+   "change": "Find why Claude runs missed Dec 21-22 and confirm the watchdog posts LATE tomorrow",
+   "why": "2 days with no brief/review/fills",
+   "cost": "One-time check, small usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Engineering",
+   "change": "reports_job.py stops writing REAL from stale account.json; flag Dec 21-22 as wrong",
+   "why": "Vision tab shows $78.82 vs $0.54",
+   "cost": "Small fix, no usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Market & clock",
+   "change": "Exclude 0DTE from flow premium; use 1-30 DTE premium + contract ratio",
+   "why": "ITM 0DTE marks distort totals",
+   "cost": "None; lighter nightly pull",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "ARCOS desk",
+   "change": "Pause the scalp book until it uses the v1.8 retest-only rule",
+   "why": "1/8 wins, -36.8%",
+   "cost": "Fewer data points",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Auto-expire review lists older than 5 days",
+   "why": "18 lists waiting",
+   "cost": "None",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}
