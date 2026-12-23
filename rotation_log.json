@@ -3372,6 +3372,40 @@
    ],
    "compassOut": "DISC",
    "defensive": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "11:48",
+   "next": null,
+   "in": [
+    "ENGY",
+    "COMM",
+    "STPL"
+   ],
+   "out": [
+    "SEMI",
+    "TECH"
+   ],
+   "compass": "ENGY",
+   "compassDay": "ENGY",
+   "compassWave": "COMM",
+   "compassTop": [
+    "money",
+    "flow",
+    "accel"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "clock"
+   ],
+   "compassOut": "DISC",
+   "defensive": false
   }
  ],
  "summary": {
