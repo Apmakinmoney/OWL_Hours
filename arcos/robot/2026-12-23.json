@@ -815,34 +815,35 @@
   "Movers list (24): NBIS, TTWO, LRCX, AMAT, VST, FSLR, MPWR, BE, VMC, AXON, SPCX, MOS…",
   "Movers list (24): BE, SNDK, RDDT, SWKS, COIN, PAYX, TER, NBIS, TPL, MCHP, SPCX, MOS…",
   "Movers list (24): LITE, ABNB, WDC, NFLX, EXPE, TWLO, HPQ, META, RDDT, JKHY, SPCX, MOS…",
-  "Movers list (24): STZ, FSLR, SMCI, BE, LULU, UHS, HPE, ZBRA, FCX, KKR, SPCX, MOS…"
+  "Movers list (24): STZ, FSLR, SMCI, BE, LULU, UHS, HPE, ZBRA, FCX, KKR, SPCX, MOS…",
+  "Movers list (24): NVDA, BE, DE, MOS, MRNA, ULTA, VRT, ERIE, FLEX, HUBB, SPCX, SMCI…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 10.04,
+   "price": 10.37,
    "prev": 13.03,
-   "pct": -22.95
+   "pct": -20.41
   },
   "VIX9D": {
-   "price": 13.2,
+   "price": 13.16,
    "prev": 15.0,
-   "pct": -12.0
+   "pct": -12.27
   },
   "VIX": {
-   "price": 16.14,
+   "price": 16.1,
    "prev": 17.35,
-   "pct": -6.97
+   "pct": -7.2
   },
   "VIX3M": {
-   "price": 19.53,
+   "price": 19.49,
    "prev": 20.13,
-   "pct": -2.98
+   "pct": -3.18
   },
   "VIX6M": {
-   "price": 21.89,
+   "price": 21.85,
    "prev": 22.19,
-   "pct": -1.35
+   "pct": -1.53
   }
  },
  "day": {
@@ -852,7 +853,7 @@
   "pnl": -264.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 67,
+  "checks": 78,
   "stale": 0
  }
 }
