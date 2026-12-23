@@ -634,6 +634,38 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "10:26",
+   "sym": "ECHO",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 102.59,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 102.41
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum"
+   ]
+  },
+  {
+   "t": "10:41",
+   "sym": "SPY",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 729.79,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 729.74
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
   }
  ],
  "messages": [
@@ -643,34 +675,35 @@
   "Movers list (24): FSLR, WYNN, AXON, MOS, PNW, STLD, WDC, COHR, FIS, PAYX, SPCX, SMCI…",
   "Movers list (24): MRNA, MU, SPCX, SNDK, AMAT, CRWD, ECHO, CASY, DASH, MPC, MOS, SMCI…",
   "ROBOT PAPER exit: SOLD 12 MMM 12/25 185P (2DTE) @ 1.45 (-13.2%, $-264) · Time stop 45 min (still red) · est. fill",
-  "Movers list (24): NBIS, TTWO, LRCX, AMAT, VST, FSLR, MPWR, BE, VMC, AXON, SPCX, MOS…"
+  "Movers list (24): NBIS, TTWO, LRCX, AMAT, VST, FSLR, MPWR, BE, VMC, AXON, SPCX, MOS…",
+  "Movers list (24): BE, SNDK, RDDT, SWKS, COIN, PAYX, TER, NBIS, TPL, MCHP, SPCX, MOS…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 9.22,
+   "price": 9.24,
    "prev": 13.03,
-   "pct": -29.24
+   "pct": -29.09
   },
   "VIX9D": {
-   "price": 14.16,
+   "price": 13.43,
    "prev": 15.0,
-   "pct": -5.6
+   "pct": -10.47
   },
   "VIX": {
-   "price": 16.72,
+   "price": 16.34,
    "prev": 17.35,
-   "pct": -3.63
+   "pct": -5.82
   },
   "VIX3M": {
-   "price": 19.84,
+   "price": 19.61,
    "prev": 20.13,
-   "pct": -1.44
+   "pct": -2.58
   },
   "VIX6M": {
-   "price": 22.12,
+   "price": 21.95,
    "prev": 22.19,
-   "pct": -0.32
+   "pct": -1.08
   }
  },
  "day": {
@@ -680,7 +713,7 @@
   "pnl": -264.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 34,
+  "checks": 45,
   "stale": 0
  }
 }
