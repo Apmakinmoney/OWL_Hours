@@ -1588,5 +1588,85 @@
    "open": 8
   }
  },
- "scoredAt": "2026-12-22T22:20:53+00:00"
+ "scoredAt": "2026-12-22T22:20:53+00:00",
+ "items": [
+  {
+   "date": "2026-12-23",
+   "horizon": "short",
+   "sym": "META",
+   "side": "long",
+   "entry": "hold 732, break 735.9",
+   "stop": 715,
+   "target": 750,
+   "level": "gamma flip 715.2; put wall 700 (OI)",
+   "flow": "<=14d calls $111.7M vs puts $15.0M ask-side",
+   "news": "no headline",
+   "why": "Comm leads; above 50/200-day; also on the watchlist"
+  },
+  {
+   "date": "2026-12-23",
+   "horizon": "short",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "above 496.4",
+   "stop": 483,
+   "target": 500,
+   "level": "put wall 490 (OI), flip 486.9",
+   "flow": "<=14d calls $9.5M vs puts $0.9M",
+   "news": "no headline",
+   "why": "Cyber strongest sector"
+  },
+  {
+   "date": "2026-12-23",
+   "horizon": "mid",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "485-495",
+   "stop": 465,
+   "target": 530,
+   "level": "put wall 490",
+   "flow": "30-90d calls $14.8M vs puts $2.9M",
+   "news": "no headline",
+   "why": "Cyber leadership; exit before Feb 16 earnings"
+  },
+  {
+   "date": "2026-12-23",
+   "horizon": "mid",
+   "sym": "XLE",
+   "side": "long",
+   "entry": "60.5-61.5",
+   "stop": 59.4,
+   "target": 63.6,
+   "level": "put wall 59; 200-day 60.34",
+   "flow": "30-90d calls $0.6M vs puts $0.2M (light)",
+   "news": "no headline",
+   "why": "Energy #2 on rotation compass"
+  },
+  {
+   "date": "2026-12-23",
+   "horizon": "long",
+   "sym": "META",
+   "side": "long",
+   "entry": "current",
+   "stop": 700,
+   "target": null,
+   "level": "200-day 628.9",
+   "flow": "LEAPS calls $25.7M vs puts $9.3M",
+   "news": "no headline",
+   "why": "Comm lead, quality growth; review at earnings Jan 27"
+  },
+  {
+   "date": "2026-12-23",
+   "horizon": "long",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "current",
+   "stop": 465,
+   "target": null,
+   "level": "50-day 385",
+   "flow": "LEAPS calls $19.3M vs puts $4.3M",
+   "news": "no headline",
+   "why": "Cyber strongest; review at earnings Feb 16"
+  }
+ ]
 }
