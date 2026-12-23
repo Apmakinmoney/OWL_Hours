@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-22T13:44:36+00:00",
- "date": "2026-12-22",
- "es_pct": 2.52,
+ "asOf": "2026-12-23T13:44:14+00:00",
+ "date": "2026-12-23",
+ "es_pct": 2.49,
  "gap": "BIG GAP UP",
  "quotes": {
   "ES": {
-   "price": 7377.5,
-   "prev": 7196.25,
-   "pct": 2.52,
+   "price": 7394.5,
+   "prev": 7215.06,
+   "pct": 2.49,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 27780.5,
-   "prev": 27385.75,
-   "pct": 1.44,
+   "price": 27796.25,
+   "prev": 27370.68,
+   "pct": 1.55,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 50213.0,
-   "prev": 48970.0,
-   "pct": 2.54,
+   "price": 50351.0,
+   "prev": 49524.0,
+   "pct": 1.67,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2705.3,
-   "prev": 2670.6,
-   "pct": 1.3,
+   "price": 2701.1,
+   "prev": 2651.13,
+   "pct": 1.88,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 84.54,
-   "prev": 81.51,
-   "pct": 3.72,
+   "price": 81.95,
+   "prev": 81.25,
+   "pct": 0.86,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3593.7,
-   "prev": 3734.6,
-   "pct": -3.77,
+   "price": 3613.0,
+   "prev": 3677.9,
+   "pct": -1.76,
    "name": "Gold"
   },
   "SI": {
-   "price": 41.01,
-   "prev": 43.32,
-   "pct": -5.34,
+   "price": 41.34,
+   "prev": 42.75,
+   "pct": -3.28,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.11,
-   "prev": 106.05,
+   "price": 106.35,
+   "prev": 106.29,
    "pct": 0.06,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 45147.62,
-   "prev": 45702.83,
-   "pct": -1.21,
+   "price": 46876.0,
+   "prev": 47046.84,
+   "pct": -0.36,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 18.04,
-   "prev": 23.77,
-   "pct": -24.11,
+   "price": 17.07,
+   "prev": 20.38,
+   "pct": -16.24,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 14.83,
-   "prev": 25.27,
-   "pct": -41.31,
+   "price": 15.0,
+   "prev": 26.04,
+   "pct": -42.4,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
    "NVDA",
-   66
+   128
   ],
   [
    "SPY",
-   50
+   81
   ],
   [
    "SPCX",
-   42
+   80
   ],
   [
    "MU",
-   38
-  ],
-  [
-   "AMZN",
-   28
+   49
   ],
   [
    "NKE",
-   27
+   41
+  ],
+  [
+   "AMZN",
+   36
   ]
  ],
  "headlines": [
-  "Chip Stocks\u2019 Squeeze \u201cSmacks of a Bear Market Rally,\u201d per Goldman\u2019s Trading Desk. So Where Does That Leave Nvidia?",
-  "Trump Calls TSMC\u2019s Taiwan Chips \u201cMade in China\u201d",
-  "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
-  "Oracle\u2019s Jupiter Pipeline Is Three Months Late. Bloom Energy Has Up to 2.45 GW Waiting",
-  "5-star analyst puts SpaceX stock investors on 2027 alert"
+  "Propellant Market Forecast to Grow from $17.86 Billion (2026) to $23.78 Billion by 2031, Profiling Northrop Grumman, ArianeGroup, SpaceX & 11 Other Key Players",
+  "SpaceX shares hit Trump Accounts today",
+  "Musk\u2019s donated SpaceX shares distributed to US kids via Trump Accounts",
+  "UnitedHealth Group Announces Earnings Release Date",
+  "Is Coinbase Giving Up on Altcoins? CEO Hints at Major Business Shift"
  ],
  "thesis": {
   "stance": "BULL",
   "score": 4,
-  "why": "SPY above 20-day avg, 5-day +4.9%, VIX -24%, S&P futures overnight +2.5%"
+  "why": "SPY above 20-day avg, 5-day +4.9%, VIX -16%, S&P futures overnight +2.5%"
  }
 }
