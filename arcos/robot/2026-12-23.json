@@ -569,6 +569,71 @@
     "volume 0.1x (< 1.2x)",
     "eye rule 4 trap (Sal objection)"
    ]
+  },
+  {
+   "t": "09:59",
+   "sym": "CRWD",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 256.85,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 256.81
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:59",
+   "sym": "MPC",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 365.16,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 365.02
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:05",
+   "sym": "MPC",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 365.69,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 365.19
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:20",
+   "sym": "TER",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 219.76,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 219.45
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
   }
  ],
  "messages": [
@@ -577,34 +642,35 @@
   "ROBOT PAPER fill: BOUGHT 12 MMM 12/25 185P (2DTE) @ 1.67 (est) · VWAP rejection retest · level VWAP (lost, retested) 185.08 (0.28%) · regime NORMAL · eyes failed none · TP 2.50 · stop -35% · kills it: MMM closes two 5-min bars in a row above 185.08",
   "Movers list (24): FSLR, WYNN, AXON, MOS, PNW, STLD, WDC, COHR, FIS, PAYX, SPCX, SMCI…",
   "Movers list (24): MRNA, MU, SPCX, SNDK, AMAT, CRWD, ECHO, CASY, DASH, MPC, MOS, SMCI…",
-  "ROBOT PAPER exit: SOLD 12 MMM 12/25 185P (2DTE) @ 1.45 (-13.2%, $-264) · Time stop 45 min (still red) · est. fill"
+  "ROBOT PAPER exit: SOLD 12 MMM 12/25 185P (2DTE) @ 1.45 (-13.2%, $-264) · Time stop 45 min (still red) · est. fill",
+  "Movers list (24): NBIS, TTWO, LRCX, AMAT, VST, FSLR, MPWR, BE, VMC, AXON, SPCX, MOS…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 9.27,
+   "price": 9.22,
    "prev": 13.03,
-   "pct": -28.86
+   "pct": -29.24
   },
   "VIX9D": {
-   "price": 14.52,
+   "price": 14.16,
    "prev": 15.0,
-   "pct": -3.2
+   "pct": -5.6
   },
   "VIX": {
-   "price": 17.0,
+   "price": 16.72,
    "prev": 17.35,
-   "pct": -2.02
+   "pct": -3.63
   },
   "VIX3M": {
-   "price": 20.0,
+   "price": 19.84,
    "prev": 20.13,
-   "pct": -0.65
+   "pct": -1.44
   },
   "VIX6M": {
-   "price": 22.18,
+   "price": 22.12,
    "prev": 22.19,
-   "pct": -0.05
+   "pct": -0.32
   }
  },
  "day": {
@@ -614,7 +680,7 @@
   "pnl": -264.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 23,
+  "checks": 34,
   "stale": 0
  }
 }
