@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-22",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "09:05 CT",
+   "live_decision": "SPY P ORB retest",
+   "live_exit": "09:20 stop gapped -74.1% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "-74.1% est.",
+   "counts_as_paper_trade": 15
+  }
+ ],
+ "day": {
+  "live_sim_pct": -74.1,
+  "candidate_sim_pct": -74.1
+ },
+ "note": "Identical to live (no PDH/PDL signal). Estimates only; no orders."
+}

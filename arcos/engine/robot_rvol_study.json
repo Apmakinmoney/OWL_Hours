@@ -1,0 +1,277 @@
+{
+ "population": 1225,
+ "dates": [
+  "2026-12-07",
+  "2026-12-23",
+  13
+ ],
+ "all": {
+  "base": {
+   "n": 1225,
+   "win": 28.2,
+   "exp": 0.81,
+   "pf": 1.07
+  },
+  "rvol>=1.0": {
+   "n": 387,
+   "win": 31.8,
+   "exp": 2.42,
+   "pf": 1.2
+  },
+  "rvol<1.0": {
+   "n": 838,
+   "win": 26.5,
+   "exp": 0.07,
+   "pf": 1.01
+  },
+  "rvol>=1.5": {
+   "n": 109,
+   "win": 30.3,
+   "exp": -0.44,
+   "pf": 0.97
+  }
+ },
+ "first_60pct_days": {
+  "base": {
+   "n": 891,
+   "win": 29.5,
+   "exp": 1.86,
+   "pf": 1.17
+  },
+  "rvol>=1.0": {
+   "n": 236,
+   "win": 34.7,
+   "exp": 4.33,
+   "pf": 1.38
+  },
+  "rvol<1.0": {
+   "n": 655,
+   "win": 27.6,
+   "exp": 0.97,
+   "pf": 1.09
+  },
+  "rvol>=1.5": {
+   "n": 59,
+   "win": 28.8,
+   "exp": 0.05,
+   "pf": 1.0
+  }
+ },
+ "last_40pct_days": {
+  "base": {
+   "n": 334,
+   "win": 24.6,
+   "exp": -2.0,
+   "pf": 0.85
+  },
+  "rvol>=1.0": {
+   "n": 151,
+   "win": 27.2,
+   "exp": -0.58,
+   "pf": 0.96
+  },
+  "rvol<1.0": {
+   "n": 183,
+   "win": 22.4,
+   "exp": -3.17,
+   "pf": 0.75
+  },
+  "rvol>=1.5": {
+   "n": 50,
+   "win": 32.0,
+   "exp": -1.02,
+   "pf": 0.94
+  }
+ },
+ "robot_passed": {
+  "base": {
+   "n": 12,
+   "win": 25.0,
+   "exp": -0.95,
+   "pf": 0.93
+  },
+  "rvol>=1.0": {
+   "n": 6,
+   "win": 16.7,
+   "exp": -7.22,
+   "pf": 0.53
+  },
+  "rvol<1.0": {
+   "n": 6,
+   "win": 33.3,
+   "exp": 5.32,
+   "pf": 1.5
+  },
+  "rvol>=1.5": {
+   "n": 2,
+   "win": 0.0,
+   "exp": -8.4,
+   "pf": 0.0
+  }
+ },
+ "split": "2026-12-16",
+ "passed_trades": [
+  {
+   "date": "2026-12-11",
+   "t": "09:35",
+   "sym": "DIS",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "pass": true,
+   "rvol": 0.53,
+   "ret": -37.0
+  },
+  {
+   "date": "2026-12-14",
+   "t": "09:35",
+   "sym": "BAC",
+   "side": "P",
+   "setup": "ORB retest",
+   "pass": true,
+   "rvol": 1.56,
+   "ret": -9.4
+  },
+  {
+   "date": "2026-12-14",
+   "t": "09:35",
+   "sym": "XOM",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "pass": true,
+   "rvol": 1.08,
+   "ret": 48
+  },
+  {
+   "date": "2026-12-14",
+   "t": "10:50",
+   "sym": "NVDA",
+   "side": "P",
+   "setup": "ORB retest",
+   "pass": true,
+   "rvol": 0.52,
+   "ret": -4.7
+  },
+  {
+   "date": "2026-12-15",
+   "t": "09:44",
+   "sym": "ADBE",
+   "side": "P",
+   "setup": "ORB retest",
+   "pass": true,
+   "rvol": 1.38,
+   "ret": -25.9
+  },
+  {
+   "date": "2026-12-15",
+   "t": "10:26",
+   "sym": "PLTR",
+   "side": "C",
+   "setup": "ORB retest",
+   "pass": true,
+   "rvol": 0.55,
+   "ret": -13.3
+  },
+  {
+   "date": "2026-12-18",
+   "t": "09:41",
+   "sym": "QQQ",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "pass": true,
+   "rvol": 0.89,
+   "ret": 48
+  },
+  {
+   "date": "2026-12-21",
+   "t": "09:50",
+   "sym": "RDDT",
+   "side": "C",
+   "setup": "ORB retest",
+   "pass": true,
+   "rvol": 1.37,
+   "ret": -27.7
+  },
+  {
+   "date": "2026-12-21",
+   "t": "10:26",
+   "sym": "EBAY",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "pass": true,
+   "rvol": 1.94,
+   "ret": -7.4
+  },
+  {
+   "date": "2026-12-21",
+   "t": "10:59",
+   "sym": "AXON",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "pass": true,
+   "rvol": 0.98,
+   "ret": 48
+  },
+  {
+   "date": "2026-12-23",
+   "t": "09:05",
+   "sym": "MMM",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "pass": true,
+   "rvol": 0.36,
+   "ret": -9.1
+  },
+  {
+   "date": "2026-12-23",
+   "t": "09:44",
+   "sym": "ECHO",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "pass": true,
+   "rvol": 1.28,
+   "ret": -20.9
+  }
+ ],
+ "rvol_quintiles": [
+  {
+   "n": 245,
+   "win": 26.1,
+   "exp": 0.03,
+   "pf": 1.0,
+   "rvol_lo": 0.16,
+   "rvol_hi": 0.58
+  },
+  {
+   "n": 245,
+   "win": 25.7,
+   "exp": -0.13,
+   "pf": 0.99,
+   "rvol_lo": 0.58,
+   "rvol_hi": 0.7
+  },
+  {
+   "n": 245,
+   "win": 26.9,
+   "exp": 0.46,
+   "pf": 1.04,
+   "rvol_lo": 0.7,
+   "rvol_hi": 0.88
+  },
+  {
+   "n": 245,
+   "win": 31.8,
+   "exp": 2.65,
+   "pf": 1.22,
+   "rvol_lo": 0.88,
+   "rvol_hi": 1.17
+  },
+  {
+   "n": 245,
+   "win": 30.2,
+   "exp": 1.03,
+   "pf": 1.08,
+   "rvol_lo": 1.17,
+   "rvol_hi": 7.26
+  }
+ ]
+}

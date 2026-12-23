@@ -55,7 +55,8 @@ CANDIDATES = {   # one change per candidate vs LIVE
     "v1.10": variant(id="v1.10", vwap_closes=2),  # Dec 11 2026: VWAP reclaim/reject needs 2 straight 5-min closes beyond VWAP
     "v1.11": variant(id="v1.11", vwap_skip_first=True),  # Dec 14 2026: ignore the FIRST VWAP cross of the session (after entry_start); later crosses trade as live
     "v1.12": variant(id="v1.12", delta=0.50),
-    "v1.13": variant(id="v1.13", entry_end="11:00"),  # Dec 18 2026: no new 0DTE entries after 11:00 CT (last decision on the 10:55-11:00 bar close); exits unchanged  # Dec 16 2026: buy ~0.50-delta (ATM) 0DTE instead of ~0.35 so one noisy 5-min bar is less likely to hit the -40% stop
+    "v1.13": variant(id="v1.13", entry_end="11:00"),
+    "v1.14": variant(id="v1.14", rvol_min=1.0),  # Dec 23 2026: skip entries when session relative volume at the signal bar < 1.0x (cum. volume to that bar vs 20 prior sessions' avg to the same bar); free robot-side stand-in for the flow check  # Dec 18 2026: no new 0DTE entries after 11:00 CT (last decision on the 10:55-11:00 bar close); exits unchanged  # Dec 16 2026: buy ~0.50-delta (ATM) 0DTE instead of ~0.35 so one noisy 5-min bar is less likely to hit the -40% stop
 }
 
 
@@ -124,7 +125,21 @@ def pick_strike(S, T, iv, kind, target):
 
 
 # ---------------------------------------------------------------- signals
-def day_signals(bars, prev, cfg):
+def rvol_profile(intraday_sym, date, n=20):
+    """Avg cumulative volume by bar index over the n prior FULL sessions (prior days only: no look-ahead)."""
+    prior = [d for d in sorted(intraday_sym) if d < date and len(intraday_sym[d]) >= 70][-n:]
+    if len(prior) < 10:
+        return None
+    m = min(len(intraday_sym[d]) for d in prior)
+    prof = [0.0] * m
+    for d in prior:
+        cv = 0.0
+        for k in range(m):
+            cv += intraday_sym[d][k]["v"]; prof[k] += cv / len(prior)
+    return prof
+
+
+def day_signals(bars, prev, cfg, prof=None):
     """Yield (bar_index, kind, trigger) using ONLY bars[0..i] and prior-day data.
     Entry happens at bars[i+1].open (decision on the close of bar i)."""
     n_or = cfg["or_minutes"] // 5
@@ -201,6 +216,9 @@ def day_signals(bars, prev, cfg):
             ppc = bars[i - 2]["c"]; ppvw = vwaps[i - 2]
             if c > vw and pc > pvw and ppc <= ppvw: cands.append(("C", "vwap_reclaim2"))
             if c < vw and pc < pvw and ppc >= ppvw: cands.append(("P", "vwap_reject2"))
+        if cfg.get("rvol_min") and prof and i < len(prof) and prof[i] > 0:   # v1.14: relative-volume gate (bars <= i only)
+            if sum(x["v"] for x in bars[:i + 1]) / prof[i] < cfg["rvol_min"]:
+                cands = []
         for kind, trig in cands:
             trend_ok = (c > vw) if kind == "C" else (c < vw)
             if trend_ok and vol_ok:
@@ -294,7 +312,8 @@ def run(cfg, intraday, daily, dates):
             prev = prev_hl(daily[sym], d)
             if not prev:
                 continue
-            for (i, kind, trig) in day_signals(bars, prev, cfg):
+            prof = rvol_profile(intraday[sym], d) if cfg.get("rvol_min") else None
+            for (i, kind, trig) in day_signals(bars, prev, cfg, prof):
                 day_cands.append((bars[i]["hm"], sym, i, kind, trig))
         day_cands.sort()
         n = 0; day_ret = 0.0; busy_until = "00:00"; big_win = False

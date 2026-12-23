@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-21",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "09:05 CT",
+   "live_decision": "SPY P ORB retest",
+   "live_exit": "09:15 floor exit -1.3% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "-1.3% est.",
+   "counts_as_paper_trade": 13
+  },
+  {
+   "time": "11:40 CT",
+   "live_decision": "QQQ C VWAP reclaim",
+   "live_exit": "11:55 -1.5% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "-1.5% est.",
+   "counts_as_paper_trade": 14
+  }
+ ],
+ "day": {
+  "live_sim_pct": -2.8,
+  "candidate_sim_pct": -2.8
+ },
+ "note": "Identical to live (no PDH/PDL signal). Estimates only; no orders."
+}

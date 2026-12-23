@@ -752,56 +752,56 @@
    "source": "Quant lab (Felix/Noor), Dec 7 2026",
    "metrics": {
     "live": {
-     "trades": 305,
-     "win_rate": 39.7,
+     "trades": 310,
+     "win_rate": 39.0,
      "avg_win_pct": 40.4,
-     "avg_loss_pct": -38.0,
-     "expectancy_pct": -6.9,
-     "expectancy_usd_per_100": -6.9,
-     "profit_factor": 0.7,
-     "sharpe_daily_ann": -3.18,
-     "max_dd_pct": -222.2,
-     "total_usd_per_100": -2103.2
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -7.33,
+     "expectancy_usd_per_100": -7.33,
+     "profit_factor": 0.68,
+     "sharpe_daily_ann": -3.38,
+     "max_dd_pct": -239.1,
+     "total_usd_per_100": -2271.5
     },
     "candidate": {
-     "trades": 285,
-     "win_rate": 42.8,
+     "trades": 289,
+     "win_rate": 42.2,
      "avg_win_pct": 41.6,
-     "avg_loss_pct": -36.6,
-     "expectancy_pct": -3.14,
-     "expectancy_usd_per_100": -3.14,
-     "profit_factor": 0.85,
-     "sharpe_daily_ann": -1.37,
-     "max_dd_pct": -125.4,
-     "total_usd_per_100": -894.3
+     "avg_loss_pct": -36.5,
+     "expectancy_pct": -3.53,
+     "expectancy_usd_per_100": -3.53,
+     "profit_factor": 0.83,
+     "sharpe_daily_ann": -1.54,
+     "max_dd_pct": -133.1,
+     "total_usd_per_100": -1021.2
     }
    },
    "validation": {
     "oos": {
-     "split": "2026-09-22",
+     "split": "2026-09-24",
      "live": {
-      "trades": 92,
-      "win_rate": 32.6,
-      "avg_win_pct": 39.0,
-      "avg_loss_pct": -34.6,
-      "expectancy_pct": -10.64,
-      "expectancy_usd_per_100": -10.64,
-      "profit_factor": 0.54,
-      "sharpe_daily_ann": -4.98,
-      "max_dd_pct": -100.0,
-      "total_usd_per_100": -978.9
+      "trades": 93,
+      "win_rate": 31.2,
+      "avg_win_pct": 38.6,
+      "avg_loss_pct": -34.7,
+      "expectancy_pct": -11.84,
+      "expectancy_usd_per_100": -11.84,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -5.58,
+      "max_dd_pct": -116.9,
+      "total_usd_per_100": -1101.0
      },
      "candidate": {
-      "trades": 84,
-      "win_rate": 34.5,
+      "trades": 85,
+      "win_rate": 34.1,
       "avg_win_pct": 42.3,
-      "avg_loss_pct": -32.8,
-      "expectancy_pct": -6.84,
-      "expectancy_usd_per_100": -6.84,
+      "avg_loss_pct": -32.0,
+      "expectancy_pct": -6.66,
+      "expectancy_usd_per_100": -6.66,
       "profit_factor": 0.68,
-      "sharpe_daily_ann": -3.03,
-      "max_dd_pct": -62.5,
-      "total_usd_per_100": -574.9
+      "sharpe_daily_ann": -2.99,
+      "max_dd_pct": -63.5,
+      "total_usd_per_100": -565.8
      },
      "pass": true
     },
@@ -809,37 +809,37 @@
      "windows": [
       {
        "from": "2026-02-24",
-       "to": "2026-04-22",
-       "live_exp": 0.37,
-       "cand_exp": 3.62,
+       "to": "2026-04-23",
+       "live_exp": -0.71,
+       "cand_exp": 2.43,
        "beat": true
       },
       {
-       "from": "2026-04-23",
-       "to": "2026-06-22",
-       "live_exp": -8.32,
-       "cand_exp": -3.09,
+       "from": "2026-04-24",
+       "to": "2026-06-24",
+       "live_exp": -6.33,
+       "cand_exp": -1.12,
        "beat": true
       },
       {
-       "from": "2026-06-23",
-       "to": "2026-08-19",
-       "live_exp": -4.46,
-       "cand_exp": -2.61,
+       "from": "2026-06-25",
+       "to": "2026-08-24",
+       "live_exp": -7.83,
+       "cand_exp": -3.58,
        "beat": true
       },
       {
-       "from": "2026-08-20",
-       "to": "2026-10-16",
-       "live_exp": -11.79,
-       "cand_exp": -12.57,
+       "from": "2026-08-25",
+       "to": "2026-10-22",
+       "live_exp": -8.66,
+       "cand_exp": -10.46,
        "beat": false
       },
       {
-       "from": "2026-10-19",
-       "to": "2026-12-18",
-       "live_exp": -10.53,
-       "cand_exp": -1.19,
+       "from": "2026-10-23",
+       "to": "2026-12-23",
+       "live_exp": -13.56,
+       "cand_exp": -5.15,
        "beat": true
       }
      ],
@@ -848,16 +848,16 @@
     },
     "monte_carlo": {
      "shuffles": 1000,
-     "live_dd_p5": -260.8,
-     "cand_dd_p5": -167.9,
+     "live_dd_p5": -274.7,
+     "cand_dd_p5": -175.6,
      "pass": true
     }
    },
    "paper_start": "2026-12-08",
-   "paper_days_done": 9,
-   "paper_trades_done": 4,
-   "notes": "PASS on every backtest gate vs live v1.7 (exp -6.0% -> -2.8%, PF 0.73 -> 0.86, max DD -189 -> -119 pts, OOS exp -7.4 -> -5.9, WF 4/5, MC p5 DD -230 -> -157). Both versions are still NEGATIVE expectancy in the price-only proxy (no flow/Owl/thesis filters modelled). Tara: hypothesis was picked after seeing the full-sample trigger table (selection risk); mitigated because the weakness holds in both the first 70% and the hold-out. PDH/PDL retest trades are few (21), so paper must confirm. Shadow-traded from Dec 8; needs 10 trading days AND 30 paper trades. | Dec 9 re-run (201 days): still PASS (exp -6.26% -> -2.65%, PF 0.72 -> 0.87, DD -197 -> -119, OOS -8.4 -> -5.2, WF 4/5, MC p5 -239 -> -157). Paper 2/10 days, 2/30 trades (engine shadow; no live book took a PDH/PDL first break). | Dec 11 re-run (203 days): still PASS (exp -6.58% -> -3.02%, PF 0.71 -> 0.86, DD -208 -> -119, OOS -9.5 -> -6.5, WF 4/5, MC p5 -248 -> -164). Paper 4/10 days, 4/30 trades; paper so far (sum of trade %, est.): v1.8 -62 vs live sim -192; Dec 8 the only diverging day. | Dec 14 re-run (204 days): still PASS all gates (exp -6.75 -> -3.21, PF 0.70 -> 0.85, DD -214 -> -121, WF 4/5, MC p5 -251 -> -171). Paper 5/10 days, 5/30 trades (no PDH/PDL signal today; identical to live). | Dec 16 run: backtest re-run through Dec 16 still PASS (exp -3.32% vs live -6.77%, PF 0.84 vs 0.70). Paper 7/10 days, 9/30 trades. Dec 15 paper: v1.8 WORSE than live (SPY 693P PDL retest -53% vs live QQQ 630P PDL break -41%; day +9.2% live vs -3.5% v1.8). Dec 16 identical to live. | Dec 18 run (208 days, data through Dec 18): still PASS (exp -6.90 -> -3.14, PF 0.70 -> 0.85, DD -222 -> -125, OOS -10.6 -> -6.8, WF 4/5, MC p5 -261 -> -168). Paper 9/10 days, 12/30 trades. Dec 17 v1.8 worse (no retest on a trend day: 0% vs live +13.7%); Dec 18 v1.8 better (SPY 723C PDH retest +50% vs live QQQ 670C first break -66%). 9-day paper sum (est.): v1.8 ahead of live sim. Dec 17 had no engine run (missed); both days logged today.",
-   "paper_log": "Dec 8: live sim QQQ 653C PDH first break -82% est.; v1.8 skipped it, took QQQ 646P -1% and SPY 720P +50% (est.). Dec 9: FOMC sit-out, 0 trades both. Dec 10 (CPI): live sim SPY 712P PDL break 09:35 stopped -52% at 09:40; v1.8 took the same bar as a PDL retest (-52%), same result. Dec 11: no PDH/PDL signal; both took SPY 705C VWAP reclaim 08:55, stopped -58% at 09:00."
+   "paper_days_done": 12,
+   "paper_trades_done": 14,
+   "notes": "PASS on every backtest gate vs live v1.7 (exp -6.0% -> -2.8%, PF 0.73 -> 0.86, max DD -189 -> -119 pts, OOS exp -7.4 -> -5.9, WF 4/5, MC p5 DD -230 -> -157). Both versions are still NEGATIVE expectancy in the price-only proxy (no flow/Owl/thesis filters modelled). Tara: hypothesis was picked after seeing the full-sample trigger table (selection risk); mitigated because the weakness holds in both the first 70% and the hold-out. PDH/PDL retest trades are few (21), so paper must confirm. Shadow-traded from Dec 8; needs 10 trading days AND 30 paper trades. | Dec 9 re-run (201 days): still PASS (exp -6.26% -> -2.65%, PF 0.72 -> 0.87, DD -197 -> -119, OOS -8.4 -> -5.2, WF 4/5, MC p5 -239 -> -157). Paper 2/10 days, 2/30 trades (engine shadow; no live book took a PDH/PDL first break). | Dec 11 re-run (203 days): still PASS (exp -6.58% -> -3.02%, PF 0.71 -> 0.86, DD -208 -> -119, OOS -9.5 -> -6.5, WF 4/5, MC p5 -248 -> -164). Paper 4/10 days, 4/30 trades; paper so far (sum of trade %, est.): v1.8 -62 vs live sim -192; Dec 8 the only diverging day. | Dec 14 re-run (204 days): still PASS all gates (exp -6.75 -> -3.21, PF 0.70 -> 0.85, DD -214 -> -121, WF 4/5, MC p5 -251 -> -171). Paper 5/10 days, 5/30 trades (no PDH/PDL signal today; identical to live). | Dec 16 run: backtest re-run through Dec 16 still PASS (exp -3.32% vs live -6.77%, PF 0.84 vs 0.70). Paper 7/10 days, 9/30 trades. Dec 15 paper: v1.8 WORSE than live (SPY 693P PDL retest -53% vs live QQQ 630P PDL break -41%; day +9.2% live vs -3.5% v1.8). Dec 16 identical to live. | Dec 18 run (208 days, data through Dec 18): still PASS (exp -6.90 -> -3.14, PF 0.70 -> 0.85, DD -222 -> -125, OOS -10.6 -> -6.8, WF 4/5, MC p5 -261 -> -168). Paper 9/10 days, 12/30 trades. Dec 17 v1.8 worse (no retest on a trend day: 0% vs live +13.7%); Dec 18 v1.8 better (SPY 723C PDH retest +50% vs live QQQ 670C first break -66%). 9-day paper sum (est.): v1.8 ahead of live sim. Dec 17 had no engine run (missed); both days logged today. | Dec 23 run (211 days, data through Dec 23): still PASS all gates (exp -7.33 -> -3.53, PF 0.68 -> 0.83, OOS/WF/MC pass). Paper 12/10 days DONE, 14/30 trades (paper rule needs 30, so NOT ready-for-CEO yet). Dec 21-22 identical to live; Dec 23 v1.8 better by 41 pts (skipped the 08:50 SPY PDH first break, -41%). Paper window Dec 8-23 sim: v1.8 14 trades -239 pts vs live 15 trades -501 pts. Both still negative in the price-only proxy. Dec 19-22 engine runs missed; days logged today.",
+   "paper_log": "Dec 8: live sim QQQ 653C PDH first break -82% est.; v1.8 skipped it, took QQQ 646P -1% and SPY 720P +50% (est.). Dec 9: FOMC sit-out, 0 trades both. Dec 10 (CPI): live sim SPY 712P PDL break 09:35 stopped -52% at 09:40; v1.8 took the same bar as a PDL retest (-52%), same result. Dec 11: no PDH/PDL signal; both took SPY 705C VWAP reclaim 08:55, stopped -58% at 09:00. Dec 21: identical (SPY P ORB retest -1.3, QQQ C VWAP -1.5). Dec 22: identical (SPY P ORB retest -74). Dec 23: live SPY 732C PDH break -41 then QQQ 669P -50; v1.8 only the QQQ put -50."
   },
   {
    "id": "v1.9",
@@ -868,56 +868,56 @@
    "source": "Quant lab (Felix/Noor), Dec 9 2026",
    "metrics": {
     "live": {
-     "trades": 305,
-     "win_rate": 39.7,
+     "trades": 310,
+     "win_rate": 39.0,
      "avg_win_pct": 40.4,
-     "avg_loss_pct": -38.0,
-     "expectancy_pct": -6.9,
-     "expectancy_usd_per_100": -6.9,
-     "profit_factor": 0.7,
-     "sharpe_daily_ann": -3.18,
-     "max_dd_pct": -222.2,
-     "total_usd_per_100": -2103.2
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -7.33,
+     "expectancy_usd_per_100": -7.33,
+     "profit_factor": 0.68,
+     "sharpe_daily_ann": -3.38,
+     "max_dd_pct": -239.1,
+     "total_usd_per_100": -2271.5
     },
     "candidate": {
-     "trades": 298,
-     "win_rate": 40.6,
+     "trades": 302,
+     "win_rate": 40.1,
      "avg_win_pct": 42.2,
-     "avg_loss_pct": -37.6,
-     "expectancy_pct": -5.21,
-     "expectancy_usd_per_100": -5.21,
-     "profit_factor": 0.77,
-     "sharpe_daily_ann": -2.34,
-     "max_dd_pct": -174.4,
-     "total_usd_per_100": -1551.8
+     "avg_loss_pct": -37.4,
+     "expectancy_pct": -5.51,
+     "expectancy_usd_per_100": -5.51,
+     "profit_factor": 0.75,
+     "sharpe_daily_ann": -2.47,
+     "max_dd_pct": -185.4,
+     "total_usd_per_100": -1662.5
     }
    },
    "validation": {
     "oos": {
-     "split": "2026-09-22",
+     "split": "2026-09-24",
      "live": {
-      "trades": 92,
-      "win_rate": 32.6,
-      "avg_win_pct": 39.0,
-      "avg_loss_pct": -34.6,
-      "expectancy_pct": -10.64,
-      "expectancy_usd_per_100": -10.64,
-      "profit_factor": 0.54,
-      "sharpe_daily_ann": -4.98,
-      "max_dd_pct": -100.0,
-      "total_usd_per_100": -978.9
+      "trades": 93,
+      "win_rate": 31.2,
+      "avg_win_pct": 38.6,
+      "avg_loss_pct": -34.7,
+      "expectancy_pct": -11.84,
+      "expectancy_usd_per_100": -11.84,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -5.58,
+      "max_dd_pct": -116.9,
+      "total_usd_per_100": -1101.0
      },
      "candidate": {
       "trades": 92,
-      "win_rate": 37.0,
-      "avg_win_pct": 41.3,
-      "avg_loss_pct": -32.6,
-      "expectancy_pct": -5.3,
-      "expectancy_usd_per_100": -5.3,
-      "profit_factor": 0.74,
-      "sharpe_daily_ann": -2.34,
-      "max_dd_pct": -52.1,
-      "total_usd_per_100": -487.8
+      "win_rate": 35.9,
+      "avg_win_pct": 41.0,
+      "avg_loss_pct": -31.6,
+      "expectancy_pct": -5.57,
+      "expectancy_usd_per_100": -5.57,
+      "profit_factor": 0.73,
+      "sharpe_daily_ann": -2.47,
+      "max_dd_pct": -63.2,
+      "total_usd_per_100": -512.5
      },
      "pass": true
     },
@@ -925,53 +925,53 @@
      "windows": [
       {
        "from": "2026-02-24",
-       "to": "2026-04-22",
-       "live_exp": 0.37,
-       "cand_exp": 0.34,
-       "beat": false
-      },
-      {
-       "from": "2026-04-23",
-       "to": "2026-06-22",
-       "live_exp": -8.32,
-       "cand_exp": -5.86,
+       "to": "2026-04-23",
+       "live_exp": -0.71,
+       "cand_exp": -0.41,
        "beat": true
       },
       {
-       "from": "2026-06-23",
-       "to": "2026-08-19",
-       "live_exp": -4.46,
-       "cand_exp": -7.27,
-       "beat": false
-      },
-      {
-       "from": "2026-08-20",
-       "to": "2026-10-16",
-       "live_exp": -11.79,
-       "cand_exp": -9.63,
+       "from": "2026-04-24",
+       "to": "2026-06-24",
+       "live_exp": -6.33,
+       "cand_exp": -3.59,
        "beat": true
       },
       {
-       "from": "2026-10-19",
-       "to": "2026-12-18",
-       "live_exp": -10.53,
-       "cand_exp": -3.28,
+       "from": "2026-06-25",
+       "to": "2026-08-24",
+       "live_exp": -7.83,
+       "cand_exp": -10.23,
+       "beat": false
+      },
+      {
+       "from": "2026-08-25",
+       "to": "2026-10-22",
+       "live_exp": -8.66,
+       "cand_exp": -5.99,
+       "beat": true
+      },
+      {
+       "from": "2026-10-23",
+       "to": "2026-12-23",
+       "live_exp": -13.56,
+       "cand_exp": -7.43,
        "beat": true
       }
      ],
-     "candidate_wins": 3,
+     "candidate_wins": 4,
      "pass": true
     },
     "monte_carlo": {
      "shuffles": 1000,
-     "live_dd_p5": -260.8,
-     "cand_dd_p5": -221.1,
+     "live_dd_p5": -274.7,
+     "cand_dd_p5": -224.0,
      "pass": true
     }
    },
    "paper_start": null,
    "paper_days_done": 0,
-   "notes": "PASS on every backtest gate vs live v1.7 (exp -6.26% -> -4.90%, PF 0.72 -> 0.78, DD -197 -> -167, OOS exp -8.4 -> -4.1 / PF 0.62 -> 0.80, WF 4/5 (window 1 a tie: 0.86 vs 0.87), MC p5 -239 -> -205). Queued: v1.8 holds the only paper slot. Tara: hypothesis came from recent losses (recency/selection risk) but holds in the hold-out; edge smaller than v1.8; both still negative in the price-only proxy. Conflicts with the CEO's 08:45-09:30 momentum window (CEO Dec 2) and his own 08:39/08:48 teaching entries, so it would need his explicit call. | Dec 11 re-run: still PASS (exp -6.58 -> -4.87, PF 0.71 -> 0.78, OOS -9.5 -> -4.0, WF 4/5, MC p5 -248 -> -208). Dec 11 v1.9 skipped the 08:55 SPY 705C stop (-58%) and took QQQ 639C VWAP reclaim 09:25 -> +50%. Still queued behind v1.8; needs the CEO's call on his 08:45 momentum window. | Dec 18 re-run: still PASS (exp -6.90 -> -5.21, PF 0.70 -> 0.77, OOS -10.6 -> -5.3, WF 3/5, MC p5 -261 -> -221). 08:50-08:55 entries are the worst 5-min bucket in the live sim (54 trades, -16.4% avg); Dec 18 08:50 QQQ call -66% would have been skipped."
+   "notes": "PASS on every backtest gate vs live v1.7 (exp -6.26% -> -4.90%, PF 0.72 -> 0.78, DD -197 -> -167, OOS exp -8.4 -> -4.1 / PF 0.62 -> 0.80, WF 4/5 (window 1 a tie: 0.86 vs 0.87), MC p5 -239 -> -205). Queued: v1.8 holds the only paper slot. Tara: hypothesis came from recent losses (recency/selection risk) but holds in the hold-out; edge smaller than v1.8; both still negative in the price-only proxy. Conflicts with the CEO's 08:45-09:30 momentum window (CEO Dec 2) and his own 08:39/08:48 teaching entries, so it would need his explicit call. | Dec 11 re-run: still PASS (exp -6.58 -> -4.87, PF 0.71 -> 0.78, OOS -9.5 -> -4.0, WF 4/5, MC p5 -248 -> -208). Dec 11 v1.9 skipped the 08:55 SPY 705C stop (-58%) and took QQQ 639C VWAP reclaim 09:25 -> +50%. Still queued behind v1.8; needs the CEO's call on his 08:45 momentum window. | Dec 18 re-run: still PASS (exp -6.90 -> -5.21, PF 0.70 -> 0.77, OOS -10.6 -> -5.3, WF 3/5, MC p5 -261 -> -221). 08:50-08:55 entries are the worst 5-min bucket in the live sim (54 trades, -16.4% avg); Dec 18 08:50 QQQ call -66% would have been skipped. | Dec 23 re-run: still PASS (exp -7.33 -> -5.51, PF 0.68 -> 0.75). Queued behind v1.8."
   },
   {
    "id": "v1.10",
@@ -982,56 +982,56 @@
    "source": "Quant lab (Felix/Noor), Dec 11 2026",
    "metrics": {
     "live": {
-     "trades": 303,
-     "win_rate": 39.6,
-     "avg_win_pct": 40.6,
-     "avg_loss_pct": -37.8,
-     "expectancy_pct": -6.77,
-     "expectancy_usd_per_100": -6.77,
-     "profit_factor": 0.7,
-     "sharpe_daily_ann": -3.13,
-     "max_dd_pct": -217.0,
-     "total_usd_per_100": -2050.9
+     "trades": 310,
+     "win_rate": 39.0,
+     "avg_win_pct": 40.4,
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -7.33,
+     "expectancy_usd_per_100": -7.33,
+     "profit_factor": 0.68,
+     "sharpe_daily_ann": -3.38,
+     "max_dd_pct": -239.1,
+     "total_usd_per_100": -2271.5
     },
     "candidate": {
-     "trades": 294,
-     "win_rate": 39.5,
-     "avg_win_pct": 40.4,
-     "avg_loss_pct": -40.6,
-     "expectancy_pct": -8.62,
-     "expectancy_usd_per_100": -8.62,
-     "profit_factor": 0.65,
-     "sharpe_daily_ann": -3.72,
-     "max_dd_pct": -266.3,
-     "total_usd_per_100": -2535.1
+     "trades": 301,
+     "win_rate": 38.9,
+     "avg_win_pct": 40.2,
+     "avg_loss_pct": -40.5,
+     "expectancy_pct": -9.12,
+     "expectancy_usd_per_100": -9.12,
+     "profit_factor": 0.63,
+     "sharpe_daily_ann": -3.94,
+     "max_dd_pct": -280.7,
+     "total_usd_per_100": -2746.5
     }
    },
    "validation": {
     "oos": {
-     "split": "2026-09-21",
+     "split": "2026-09-24",
      "live": {
-      "trades": 90,
-      "win_rate": 32.2,
-      "avg_win_pct": 39.8,
-      "avg_loss_pct": -34.1,
-      "expectancy_pct": -10.3,
-      "expectancy_usd_per_100": -10.3,
-      "profit_factor": 0.55,
-      "sharpe_daily_ann": -4.8,
-      "max_dd_pct": -94.8,
-      "total_usd_per_100": -926.6
+      "trades": 93,
+      "win_rate": 31.2,
+      "avg_win_pct": 38.6,
+      "avg_loss_pct": -34.7,
+      "expectancy_pct": -11.84,
+      "expectancy_usd_per_100": -11.84,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -5.58,
+      "max_dd_pct": -116.9,
+      "total_usd_per_100": -1101.0
      },
      "candidate": {
-      "trades": 89,
-      "win_rate": 31.5,
-      "avg_win_pct": 43.4,
-      "avg_loss_pct": -37.9,
-      "expectancy_pct": -12.35,
-      "expectancy_usd_per_100": -12.35,
-      "profit_factor": 0.53,
-      "sharpe_daily_ann": -5.19,
-      "max_dd_pct": -119.5,
-      "total_usd_per_100": -1099.0
+      "trades": 92,
+      "win_rate": 30.4,
+      "avg_win_pct": 42.1,
+      "avg_loss_pct": -38.3,
+      "expectancy_pct": -13.85,
+      "expectancy_usd_per_100": -13.85,
+      "profit_factor": 0.48,
+      "sharpe_daily_ann": -5.9,
+      "max_dd_pct": -133.9,
+      "total_usd_per_100": -1274.5
      },
      "pass": false
     },
@@ -1039,37 +1039,37 @@
      "windows": [
       {
        "from": "2026-02-24",
-       "to": "2026-04-22",
-       "live_exp": 0.37,
-       "cand_exp": -5.8,
+       "to": "2026-04-23",
+       "live_exp": -0.71,
+       "cand_exp": -6.8,
        "beat": false
       },
       {
-       "from": "2026-04-23",
-       "to": "2026-06-22",
-       "live_exp": -8.32,
-       "cand_exp": -11.36,
+       "from": "2026-04-24",
+       "to": "2026-06-24",
+       "live_exp": -6.33,
+       "cand_exp": -10.22,
        "beat": false
       },
       {
-       "from": "2026-06-23",
-       "to": "2026-08-19",
-       "live_exp": -4.46,
-       "cand_exp": -2.74,
+       "from": "2026-06-25",
+       "to": "2026-08-24",
+       "live_exp": -7.83,
+       "cand_exp": -6.15,
        "beat": true
       },
       {
-       "from": "2026-08-20",
-       "to": "2026-10-16",
-       "live_exp": -11.79,
-       "cand_exp": -12.43,
+       "from": "2026-08-25",
+       "to": "2026-10-22",
+       "live_exp": -8.66,
+       "cand_exp": -8.95,
        "beat": false
       },
       {
-       "from": "2026-10-19",
-       "to": "2026-12-16",
-       "live_exp": -9.99,
-       "cand_exp": -11.04,
+       "from": "2026-10-23",
+       "to": "2026-12-23",
+       "live_exp": -13.56,
+       "cand_exp": -13.66,
        "beat": false
       }
      ],
@@ -1078,18 +1078,10 @@
     },
     "monte_carlo": {
      "shuffles": 1000,
-     "live_dd_p5": -256.6,
-     "cand_dd_p5": -294.8,
+     "live_dd_p5": -274.7,
+     "cand_dd_p5": -314.4,
      "pass": false
-    },
-    "gates_all_pass": false,
-    "run": "2026-12-16",
-    "sample": {
-     "from": "2026-02-24",
-     "to": "2026-12-16",
-     "days": 206
-    },
-    "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)"
+    }
    },
    "paper_start": null,
    "paper_days_done": 0,
@@ -1104,56 +1096,56 @@
    "source": "Quant lab (Felix/Noor), Dec 14 2026",
    "metrics": {
     "live": {
-     "trades": 303,
-     "win_rate": 39.6,
-     "avg_win_pct": 40.6,
-     "avg_loss_pct": -37.8,
-     "expectancy_pct": -6.77,
-     "expectancy_usd_per_100": -6.77,
-     "profit_factor": 0.7,
-     "sharpe_daily_ann": -3.13,
-     "max_dd_pct": -217.0,
-     "total_usd_per_100": -2050.9
+     "trades": 310,
+     "win_rate": 39.0,
+     "avg_win_pct": 40.4,
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -7.33,
+     "expectancy_usd_per_100": -7.33,
+     "profit_factor": 0.68,
+     "sharpe_daily_ann": -3.38,
+     "max_dd_pct": -239.1,
+     "total_usd_per_100": -2271.5
     },
     "candidate": {
-     "trades": 283,
-     "win_rate": 37.5,
-     "avg_win_pct": 42.8,
+     "trades": 290,
+     "win_rate": 36.9,
+     "avg_win_pct": 42.5,
      "avg_loss_pct": -37.7,
-     "expectancy_pct": -7.55,
-     "expectancy_usd_per_100": -7.55,
-     "profit_factor": 0.68,
-     "sharpe_daily_ann": -3.27,
-     "max_dd_pct": -232.8,
-     "total_usd_per_100": -2136.2
+     "expectancy_pct": -8.1,
+     "expectancy_usd_per_100": -8.1,
+     "profit_factor": 0.66,
+     "sharpe_daily_ann": -3.51,
+     "max_dd_pct": -247.3,
+     "total_usd_per_100": -2348.4
     }
    },
    "validation": {
     "oos": {
-     "split": "2026-09-21",
+     "split": "2026-09-24",
      "live": {
-      "trades": 90,
-      "win_rate": 32.2,
-      "avg_win_pct": 39.8,
-      "avg_loss_pct": -34.1,
-      "expectancy_pct": -10.3,
-      "expectancy_usd_per_100": -10.3,
-      "profit_factor": 0.55,
-      "sharpe_daily_ann": -4.8,
-      "max_dd_pct": -94.8,
-      "total_usd_per_100": -926.6
+      "trades": 93,
+      "win_rate": 31.2,
+      "avg_win_pct": 38.6,
+      "avg_loss_pct": -34.7,
+      "expectancy_pct": -11.84,
+      "expectancy_usd_per_100": -11.84,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -5.58,
+      "max_dd_pct": -116.9,
+      "total_usd_per_100": -1101.0
      },
      "candidate": {
-      "trades": 84,
-      "win_rate": 34.5,
-      "avg_win_pct": 45.0,
-      "avg_loss_pct": -32.0,
-      "expectancy_pct": -5.41,
-      "expectancy_usd_per_100": -5.41,
-      "profit_factor": 0.74,
-      "sharpe_daily_ann": -2.21,
-      "max_dd_pct": -57.9,
-      "total_usd_per_100": -454.2
+      "trades": 87,
+      "win_rate": 33.3,
+      "avg_win_pct": 43.7,
+      "avg_loss_pct": -32.5,
+      "expectancy_pct": -7.13,
+      "expectancy_usd_per_100": -7.13,
+      "profit_factor": 0.67,
+      "sharpe_daily_ann": -2.94,
+      "max_dd_pct": -72.4,
+      "total_usd_per_100": -620.1
      },
      "pass": true
     },
@@ -1161,37 +1153,37 @@
      "windows": [
       {
        "from": "2026-02-24",
-       "to": "2026-04-22",
-       "live_exp": 0.37,
-       "cand_exp": -0.15,
+       "to": "2026-04-23",
+       "live_exp": -0.71,
+       "cand_exp": -1.28,
        "beat": false
       },
       {
-       "from": "2026-04-23",
-       "to": "2026-06-22",
-       "live_exp": -8.32,
-       "cand_exp": -13.7,
+       "from": "2026-04-24",
+       "to": "2026-06-24",
+       "live_exp": -6.33,
+       "cand_exp": -12.49,
        "beat": false
       },
       {
-       "from": "2026-06-23",
-       "to": "2026-08-19",
-       "live_exp": -4.46,
-       "cand_exp": -9.24,
+       "from": "2026-06-25",
+       "to": "2026-08-24",
+       "live_exp": -7.83,
+       "cand_exp": -11.76,
        "beat": false
       },
       {
-       "from": "2026-08-20",
-       "to": "2026-10-16",
-       "live_exp": -11.79,
-       "cand_exp": -9.43,
+       "from": "2026-08-25",
+       "to": "2026-10-22",
+       "live_exp": -8.66,
+       "cand_exp": -6.08,
        "beat": true
       },
       {
-       "from": "2026-10-19",
-       "to": "2026-12-16",
-       "live_exp": -9.99,
-       "cand_exp": -5.55,
+       "from": "2026-10-23",
+       "to": "2026-12-23",
+       "live_exp": -13.56,
+       "cand_exp": -9.0,
        "beat": true
       }
      ],
@@ -1200,18 +1192,10 @@
     },
     "monte_carlo": {
      "shuffles": 1000,
-     "live_dd_p5": -256.6,
-     "cand_dd_p5": -260.7,
+     "live_dd_p5": -274.7,
+     "cand_dd_p5": -277.5,
      "pass": true
-    },
-    "gates_all_pass": false,
-    "run": "2026-12-16",
-    "sample": {
-     "from": "2026-02-24",
-     "to": "2026-12-16",
-     "days": 206
-    },
-    "pricing": "Black-Scholes from underlying 5-min bars (no real option history); delta 0.35 strike, IV = 0.58x trailing 5-day intraday RV (calibrated to 2 real fills)"
+    }
    },
    "paper_start": null,
    "paper_days_done": 0,
@@ -1226,56 +1210,56 @@
    "source": "Quant lab (Felix/Noor), Dec 16 2026",
    "metrics": {
     "live": {
-     "trades": 305,
-     "win_rate": 39.7,
+     "trades": 310,
+     "win_rate": 39.0,
      "avg_win_pct": 40.4,
-     "avg_loss_pct": -38.0,
-     "expectancy_pct": -6.9,
-     "expectancy_usd_per_100": -6.9,
-     "profit_factor": 0.7,
-     "sharpe_daily_ann": -3.18,
-     "max_dd_pct": -222.2,
-     "total_usd_per_100": -2103.2
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -7.33,
+     "expectancy_usd_per_100": -7.33,
+     "profit_factor": 0.68,
+     "sharpe_daily_ann": -3.38,
+     "max_dd_pct": -239.1,
+     "total_usd_per_100": -2271.5
     },
     "candidate": {
-     "trades": 309,
-     "win_rate": 43.0,
+     "trades": 314,
+     "win_rate": 42.4,
      "avg_win_pct": 37.7,
-     "avg_loss_pct": -34.5,
-     "expectancy_pct": -3.44,
-     "expectancy_usd_per_100": -3.44,
-     "profit_factor": 0.82,
-     "sharpe_daily_ann": -1.6,
-     "max_dd_pct": -138.6,
-     "total_usd_per_100": -1064.2
+     "avg_loss_pct": -34.4,
+     "expectancy_pct": -3.87,
+     "expectancy_usd_per_100": -3.87,
+     "profit_factor": 0.8,
+     "sharpe_daily_ann": -1.8,
+     "max_dd_pct": -153.7,
+     "total_usd_per_100": -1215.7
     }
    },
    "validation": {
     "oos": {
-     "split": "2026-09-22",
+     "split": "2026-09-24",
      "live": {
-      "trades": 92,
-      "win_rate": 32.6,
-      "avg_win_pct": 39.0,
-      "avg_loss_pct": -34.6,
-      "expectancy_pct": -10.64,
-      "expectancy_usd_per_100": -10.64,
-      "profit_factor": 0.54,
-      "sharpe_daily_ann": -4.98,
-      "max_dd_pct": -100.0,
-      "total_usd_per_100": -978.9
+      "trades": 93,
+      "win_rate": 31.2,
+      "avg_win_pct": 38.6,
+      "avg_loss_pct": -34.7,
+      "expectancy_pct": -11.84,
+      "expectancy_usd_per_100": -11.84,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -5.58,
+      "max_dd_pct": -116.9,
+      "total_usd_per_100": -1101.0
      },
      "candidate": {
-      "trades": 88,
-      "win_rate": 40.9,
-      "avg_win_pct": 35.7,
-      "avg_loss_pct": -36.0,
-      "expectancy_pct": -6.65,
-      "expectancy_usd_per_100": -6.65,
-      "profit_factor": 0.69,
-      "sharpe_daily_ann": -2.91,
-      "max_dd_pct": -74.0,
-      "total_usd_per_100": -585.0
+      "trades": 90,
+      "win_rate": 38.9,
+      "avg_win_pct": 35.3,
+      "avg_loss_pct": -35.8,
+      "expectancy_pct": -8.14,
+      "expectancy_usd_per_100": -8.14,
+      "profit_factor": 0.63,
+      "sharpe_daily_ann": -3.58,
+      "max_dd_pct": -89.1,
+      "total_usd_per_100": -732.7
      },
      "pass": true
     },
@@ -1283,37 +1267,37 @@
      "windows": [
       {
        "from": "2026-02-24",
-       "to": "2026-04-22",
-       "live_exp": 0.37,
-       "cand_exp": 2.47,
+       "to": "2026-04-23",
+       "live_exp": -0.71,
+       "cand_exp": 1.52,
        "beat": true
       },
       {
-       "from": "2026-04-23",
-       "to": "2026-06-22",
-       "live_exp": -8.32,
-       "cand_exp": -2.25,
+       "from": "2026-04-24",
+       "to": "2026-06-24",
+       "live_exp": -6.33,
+       "cand_exp": -1.11,
        "beat": true
       },
       {
-       "from": "2026-06-23",
-       "to": "2026-08-19",
-       "live_exp": -4.46,
-       "cand_exp": -2.03,
+       "from": "2026-06-25",
+       "to": "2026-08-24",
+       "live_exp": -7.83,
+       "cand_exp": -4.06,
        "beat": true
       },
       {
-       "from": "2026-08-20",
-       "to": "2026-10-16",
-       "live_exp": -11.79,
-       "cand_exp": -7.72,
+       "from": "2026-08-25",
+       "to": "2026-10-22",
+       "live_exp": -8.66,
+       "cand_exp": -3.97,
        "beat": true
       },
       {
-       "from": "2026-10-19",
-       "to": "2026-12-18",
-       "live_exp": -10.53,
-       "cand_exp": -8.34,
+       "from": "2026-10-23",
+       "to": "2026-12-23",
+       "live_exp": -13.56,
+       "cand_exp": -12.64,
        "beat": true
       }
      ],
@@ -1322,14 +1306,14 @@
     },
     "monte_carlo": {
      "shuffles": 1000,
-     "live_dd_p5": -260.8,
-     "cand_dd_p5": -173.5,
+     "live_dd_p5": -274.7,
+     "cand_dd_p5": -186.7,
      "pass": true
     }
    },
    "paper_start": null,
    "paper_days_done": 0,
-   "notes": "PASS on every backtest gate (WF 5/5, OOS exp -6.11% vs -10.30%, PF 0.71 vs 0.55, MC p5 DD -171 vs -257). Fast 5-min stops 73 -> 49. Tara: (1) Black-Scholes with flat IV across strikes, no skew, no real option history - the delta effect is partly model mechanics; (2) fixed $ spread favours pricier ATM contracts - re-run with 2x spread still beats live (exp -4.33%, PF 0.78); (3) Noor also looked at 0.45 (exp -3.65%, PF 0.82) - same direction, 0.50 registered as the pre-stated hypothesis. Still NEGATIVE expectancy: it loses less, it does not make money. Queued behind v1.8 (max 1 in paper); needs real ATM vs 0.35-delta fill quotes before paper. Rulebook delta is a CEO param. | Dec 18 re-run: still PASS (exp -3.44 vs -6.90, PF 0.82 vs 0.70, WF 5/5, MC p5 -174 vs -261)."
+   "notes": "PASS on every backtest gate (WF 5/5, OOS exp -6.11% vs -10.30%, PF 0.71 vs 0.55, MC p5 DD -171 vs -257). Fast 5-min stops 73 -> 49. Tara: (1) Black-Scholes with flat IV across strikes, no skew, no real option history - the delta effect is partly model mechanics; (2) fixed $ spread favours pricier ATM contracts - re-run with 2x spread still beats live (exp -4.33%, PF 0.78); (3) Noor also looked at 0.45 (exp -3.65%, PF 0.82) - same direction, 0.50 registered as the pre-stated hypothesis. Still NEGATIVE expectancy: it loses less, it does not make money. Queued behind v1.8 (max 1 in paper); needs real ATM vs 0.35-delta fill quotes before paper. Rulebook delta is a CEO param. | Dec 18 re-run: still PASS (exp -3.44 vs -6.90, PF 0.82 vs 0.70, WF 5/5, MC p5 -174 vs -261). | Dec 23 re-run: still PASS (exp -7.33 -> -3.87, PF 0.68 -> 0.80). Dec 23 scalp S0008 stopped in 2 min (same weakness). Queued behind v1.8."
   },
   {
    "id": "v1.13",
@@ -1339,56 +1323,56 @@
    "status": "failed",
    "metrics": {
     "live": {
-     "trades": 305,
-     "win_rate": 39.7,
+     "trades": 310,
+     "win_rate": 39.0,
      "avg_win_pct": 40.4,
-     "avg_loss_pct": -38.0,
-     "expectancy_pct": -6.9,
-     "expectancy_usd_per_100": -6.9,
-     "profit_factor": 0.7,
-     "sharpe_daily_ann": -3.18,
-     "max_dd_pct": -222.2,
-     "total_usd_per_100": -2103.2
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -7.33,
+     "expectancy_usd_per_100": -7.33,
+     "profit_factor": 0.68,
+     "sharpe_daily_ann": -3.38,
+     "max_dd_pct": -239.1,
+     "total_usd_per_100": -2271.5
     },
     "candidate": {
-     "trades": 275,
-     "win_rate": 40.7,
+     "trades": 279,
+     "win_rate": 40.1,
      "avg_win_pct": 40.9,
-     "avg_loss_pct": -37.8,
-     "expectancy_pct": -5.75,
-     "expectancy_usd_per_100": -5.75,
-     "profit_factor": 0.74,
-     "sharpe_daily_ann": -2.41,
-     "max_dd_pct": -197.1,
-     "total_usd_per_100": -1580.7
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -6.26,
+     "expectancy_usd_per_100": -6.26,
+     "profit_factor": 0.72,
+     "sharpe_daily_ann": -2.61,
+     "max_dd_pct": -213.8,
+     "total_usd_per_100": -1747.6
     }
    },
    "validation": {
     "oos": {
-     "split": "2026-09-22",
+     "split": "2026-09-24",
      "live": {
-      "trades": 92,
-      "win_rate": 32.6,
-      "avg_win_pct": 39.0,
-      "avg_loss_pct": -34.6,
-      "expectancy_pct": -10.64,
-      "expectancy_usd_per_100": -10.64,
-      "profit_factor": 0.54,
-      "sharpe_daily_ann": -4.98,
-      "max_dd_pct": -100.0,
-      "total_usd_per_100": -978.9
+      "trades": 93,
+      "win_rate": 31.2,
+      "avg_win_pct": 38.6,
+      "avg_loss_pct": -34.7,
+      "expectancy_pct": -11.84,
+      "expectancy_usd_per_100": -11.84,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -5.58,
+      "max_dd_pct": -116.9,
+      "total_usd_per_100": -1101.0
      },
      "candidate": {
-      "trades": 83,
-      "win_rate": 31.3,
-      "avg_win_pct": 40.2,
-      "avg_loss_pct": -35.0,
-      "expectancy_pct": -11.43,
-      "expectancy_usd_per_100": -11.43,
-      "profit_factor": 0.52,
-      "sharpe_daily_ann": -4.95,
-      "max_dd_pct": -102.2,
-      "total_usd_per_100": -948.4
+      "trades": 84,
+      "win_rate": 29.8,
+      "avg_win_pct": 39.9,
+      "avg_loss_pct": -35.9,
+      "expectancy_pct": -13.35,
+      "expectancy_usd_per_100": -13.35,
+      "profit_factor": 0.47,
+      "sharpe_daily_ann": -5.73,
+      "max_dd_pct": -118.9,
+      "total_usd_per_100": -1121.4
      },
      "pass": false
     },
@@ -1396,53 +1380,169 @@
      "windows": [
       {
        "from": "2026-02-24",
-       "to": "2026-04-22",
-       "live_exp": 0.37,
-       "cand_exp": 5.34,
+       "to": "2026-04-23",
+       "live_exp": -0.71,
+       "cand_exp": 4.04,
        "beat": true
       },
       {
-       "from": "2026-04-23",
-       "to": "2026-06-22",
-       "live_exp": -8.32,
-       "cand_exp": -7.15,
+       "from": "2026-04-24",
+       "to": "2026-06-24",
+       "live_exp": -6.33,
+       "cand_exp": -6.08,
        "beat": true
       },
       {
-       "from": "2026-06-23",
-       "to": "2026-08-19",
-       "live_exp": -4.46,
-       "cand_exp": -7.28,
+       "from": "2026-06-25",
+       "to": "2026-08-24",
+       "live_exp": -7.83,
+       "cand_exp": -9.96,
        "beat": false
       },
       {
-       "from": "2026-08-20",
-       "to": "2026-10-16",
-       "live_exp": -11.79,
-       "cand_exp": -8.32,
+       "from": "2026-08-25",
+       "to": "2026-10-22",
+       "live_exp": -8.66,
+       "cand_exp": -6.13,
        "beat": true
       },
       {
-       "from": "2026-10-19",
-       "to": "2026-12-18",
-       "live_exp": -10.53,
-       "cand_exp": -11.34,
-       "beat": false
+       "from": "2026-10-23",
+       "to": "2026-12-23",
+       "live_exp": -13.56,
+       "cand_exp": -13.25,
+       "beat": true
       }
      ],
-     "candidate_wins": 3,
+     "candidate_wins": 4,
      "pass": true
     },
     "monte_carlo": {
      "shuffles": 1000,
-     "live_dd_p5": -260.8,
-     "cand_dd_p5": -212.0,
+     "live_dd_p5": -274.7,
+     "cand_dd_p5": -226.9,
      "pass": true
     }
    },
    "paper_start": null,
    "paper_days_done": 0,
    "notes": "FAIL on OOS: full sample better (exp -6.90 -> -5.75, PF 0.70 -> 0.74, DD -222 -> -197, WF 3/5, MC p5 -261 -> -212) but the hold-out is WORSE (OOS exp -10.6 -> -11.4, PF 0.54 -> 0.52) and it lost the two most recent WF windows. Live sim 11:00-12:00 entries: 33 trades, ~-15% avg, but the gain is concentrated in Feb-Apr. Tara: no look-ahead (cutoff only stops new signals; bar i closes at or before 11:00, entry at i+1 open); selection risk flagged because Felix found the weakness in the full-sample hour table; the OOS fail is the honest verdict. Closed; do not paper."
+  },
+  {
+   "id": "v1.14",
+   "parent": "v1.7",
+   "change": "Skip entries when session relative volume at the signal bar is < 1.0x (cumulative volume to that 5-min bar vs the 20 prior sessions' average to the same bar)",
+   "hypothesis": "CEO Dec 23 priority: the paper robot has no options-flow check; a free robot-side relative-volume gate (institutions show up as volume) should filter weak entries like RDDT Dec 21 and raise expectancy/PF vs v1.7.",
+   "status": "failed",
+   "source": "Quant lab (Felix/Noor), Dec 23 2026",
+   "metrics": {
+    "live": {
+     "trades": 310,
+     "win_rate": 39.0,
+     "avg_win_pct": 40.4,
+     "avg_loss_pct": -37.9,
+     "expectancy_pct": -7.33,
+     "expectancy_usd_per_100": -7.33,
+     "profit_factor": 0.68,
+     "sharpe_daily_ann": -3.38,
+     "max_dd_pct": -239.1,
+     "total_usd_per_100": -2271.5
+    },
+    "candidate": {
+     "trades": 138,
+     "win_rate": 38.4,
+     "avg_win_pct": 40.2,
+     "avg_loss_pct": -40.7,
+     "expectancy_pct": -9.63,
+     "expectancy_usd_per_100": -9.63,
+     "profit_factor": 0.62,
+     "sharpe_daily_ann": -2.91,
+     "max_dd_pct": -143.2,
+     "total_usd_per_100": -1329.4
+    }
+   },
+   "validation": {
+    "oos": {
+     "split": "2026-09-24",
+     "live": {
+      "trades": 93,
+      "win_rate": 31.2,
+      "avg_win_pct": 38.6,
+      "avg_loss_pct": -34.7,
+      "expectancy_pct": -11.84,
+      "expectancy_usd_per_100": -11.84,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -5.58,
+      "max_dd_pct": -116.9,
+      "total_usd_per_100": -1101.0
+     },
+     "candidate": {
+      "trades": 42,
+      "win_rate": 35.7,
+      "avg_win_pct": 35.1,
+      "avg_loss_pct": -39.2,
+      "expectancy_pct": -12.64,
+      "expectancy_usd_per_100": -12.64,
+      "profit_factor": 0.5,
+      "sharpe_daily_ann": -4.39,
+      "max_dd_pct": -70.8,
+      "total_usd_per_100": -530.9
+     },
+     "pass": false
+    },
+    "walk_forward": {
+     "windows": [
+      {
+       "from": "2026-02-24",
+       "to": "2026-04-23",
+       "live_exp": -0.71,
+       "cand_exp": -3.55,
+       "beat": false
+      },
+      {
+       "from": "2026-04-24",
+       "to": "2026-06-24",
+       "live_exp": -6.33,
+       "cand_exp": -11.92,
+       "beat": false
+      },
+      {
+       "from": "2026-06-25",
+       "to": "2026-08-24",
+       "live_exp": -7.83,
+       "cand_exp": -17.14,
+       "beat": false
+      },
+      {
+       "from": "2026-08-25",
+       "to": "2026-10-22",
+       "live_exp": -8.66,
+       "cand_exp": -2.05,
+       "beat": true
+      },
+      {
+       "from": "2026-10-23",
+       "to": "2026-12-23",
+       "live_exp": -13.56,
+       "cand_exp": -17.8,
+       "beat": false
+      }
+     ],
+     "candidate_wins": 1,
+     "pass": false
+    },
+    "monte_carlo": {
+     "shuffles": 1000,
+     "live_dd_p5": -274.7,
+     "cand_dd_p5": -169.5,
+     "pass": true
+    }
+   },
+   "paper_start": null,
+   "paper_days_done": 0,
+   "robot_crosscheck": "arcos/engine/robot_rvol_study.py -> robot_rvol_study.json",
+   "notes": "FAIL. SPY/QQQ 211-day backtest: trades 310 -> 138, exp -7.33% -> -9.63%, PF 0.68 -> 0.62, OOS and WF fail (high-RVOL index days are the WORST for the 0DTE rules). Robot cross-check on all 1,225 logged robot signals Dec 7-23 (single names, Robinhood 5-min, BS proxy 4DTE): RVOL>=1.0 exp +2.4% vs <1.0 +0.1% (PF 1.20 vs 1.01), but the 12 actual robot passes went the other way (RVOL>=1 -7.2% vs <1 +5.3%), and RDDT Dec 21 had RVOL 1.37x, so the gate would NOT have filtered it. Trend checks (vs prior close, 20DMA, open, SPY) flip sign between the first and last weeks and every robot pass was already trend-aligned. Tara: no look-ahead (profile uses prior sessions; today's volume only through the signal bar); holiday-week volume makes recent RVOL low. Not a flow substitute. Next: opening-range quality (OR width vs ATR) as a pre-stated hypothesis; UW free check of RDDT Dec 21 flow once it is older than two sessions.",
+   "run": "2026-12-23"
   }
  ],
  "gates": {
@@ -1462,26 +1562,27 @@
   "paper_rule": "A candidate needs at least 30 paper trades (and gates.paper_days trading days) before it can be ready-for-CEO (CEO Dec 2 2026). No rule freeze."
  },
  "engine": {
-  "last_run": "2026-12-16T21:45:00+00:00",
+  "last_run": "2026-12-23T21:30:00+00:00",
   "code": "arcos/engine/backtest.py",
   "results": "arcos/engine/results.json",
-  "data": "arcos/data/ (SPY/QQQ 5-min since 2026-02-23 + daily, through 2026-12-16)",
+  "data": "arcos/data/ (SPY/QQQ 5-min since 2026-02-23 + daily, through 2026-12-23); robot names 5-min from Robinhood (cached outside the repo)",
   "live_baseline": {
    "version": "v1.7",
-   "run": "2026-12-16",
+   "run": "2026-12-23",
    "metrics": {
-    "trades": 303,
-    "win_rate": 39.6,
-    "avg_win_pct": 40.6,
-    "avg_loss_pct": -37.8,
-    "expectancy_pct": -6.77,
-    "expectancy_usd_per_100": -6.77,
-    "profit_factor": 0.7,
-    "sharpe_daily_ann": -3.13,
-    "max_dd_pct": -217.0,
-    "total_usd_per_100": -2050.9
+    "trades": 310,
+    "win_rate": 39.0,
+    "avg_win_pct": 40.4,
+    "avg_loss_pct": -37.9,
+    "expectancy_pct": -7.33,
+    "expectancy_usd_per_100": -7.33,
+    "profit_factor": 0.68,
+    "sharpe_daily_ann": -3.38,
+    "max_dd_pct": -239.1,
+    "total_usd_per_100": -2271.5
    },
    "note": "backtest LIVE now models v1.7: TP +50, stop -40 (gap through -50 = market), floors +20->BE / +35->+15, green 0DTE out at 12:00, retest-only ORB, -20% stop after a +50% winner"
-  }
+  },
+  "data_sources": "CEO Dec 23: Unusual Whales FREE (2-session delay, historical only); recent options = Robinhood volume/OI/greeks; Kronos cut; executor off, paper only."
  }
 }

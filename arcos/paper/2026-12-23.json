@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-23",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "08:50 CT",
+   "live_decision": "SPY 732C PDH first break",
+   "live_exit": "08:55 stop -41.4% est.",
+   "candidate_decision": "skip first break; no retest came",
+   "candidate_exit": "-",
+   "counts_as_paper_trade": null
+  },
+  {
+   "time": "09:20 CT",
+   "live_decision": "QQQ 669P VWAP reject",
+   "live_exit": "09:30 stop -50.0% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "-50.0% est.",
+   "counts_as_paper_trade": 16
+  }
+ ],
+ "day": {
+  "live_sim_pct": -91.4,
+  "candidate_sim_pct": -50.0
+ },
+ "note": "v1.8 BETTER than live by 41 pts (skipped the PDH first break). Estimates only; no orders."
+}

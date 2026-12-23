@@ -242,6 +242,60 @@
    "setup": "No REAL orders on ••7123 (quad-witching Friday). SPY 716.94 -> 728.45 high -> 727.32 (+1.1%); QQQ 664.94 -> 677.80 (+1.5%). UW tide put-side at 08:50 CT (NCP -$17M / NPP -$18M) and NCP negative all day (close -$150M) while price rallied.",
    "result": "v1.7 sim: QQQ 670C PDH first break 08:50 CT stopped 09:00, traded through -50% = -66%. v1.8: SPY 723C PDH retest 09:25 -> +50% TP at 09:35.",
    "lesson": "A first-bar PDH break at 08:50 with call premium being sold failed inside 10 minutes; the retest 35 min later paid +50% the same morning. The -40% stop cannot hold in a fast 0DTE bar: 136 backtest stops average -50.9%, so the real risk per trade is ~-50%, not -40%."
+  },
+  {
+   "date": "2026-12-21",
+   "trade_id": "R023",
+   "version": "v1.7 (robot paper)",
+   "source": "Quant lab",
+   "setup": "RDDT 12/25 115C (4DTE) x21 @1.02 est, ORB retest of OR high 113.38 at 09:50 CT; robot eyes failed none; thesis BULL day (SPY > 20DMA).",
+   "result": "Stop -35% filled -40.2% at 10:11 CT, -$861 (robot book now $7,832, 7-17).",
+   "lesson": "RDDT passed every robot gate and was NOT a low-volume or counter-trend entry: session RVOL 1.37x at the signal, price above prior close, 20DMA and the open, SPY green. RVOL and trend filters would not have stopped it; what was missing is the flow read the robot cannot do. Also: 21 contracts = ~22% of the book on one 4DTE single name, and the -35% stop gapped to -40%."
+  },
+  {
+   "date": "2026-12-21",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No real orders (executor off, paper only). SPY 731.34 -> 731.57 (flat); QQQ 679.90 -> 678.00 (-0.3%), holiday-week volume (~0.6-0.8x).",
+   "result": "v1.7 index sim: SPY P ORB retest 09:05 CT -1.3% (floor exit), QQQ C VWAP reclaim 11:40 -1.5%. v1.8 identical.",
+   "lesson": "Flat, low-volume holiday tape: the index rules churned two scratch trades. Nothing gained, little lost."
+  },
+  {
+   "date": "2026-12-22",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No real orders. SPY 728.89 -> 724.55 low -> 728.69; QQQ 670.20 (gap down -1.2%) -> 663.36 low -> 669.23. Robot: 0 passes (50 signals, mostly volume < 1.2x).",
+   "result": "v1.7 index sim: SPY P ORB retest 09:05 CT, gapped through the stop -74% at 09:20 as SPY reversed off the low. v1.8 identical.",
+   "lesson": "A gap-down that reverses inside the first hour punishes the OR-low retest put; the -40% stop cannot protect a 0DTE 0.35-delta contract against a fast 5-min reversal (gap to -74%)."
+  },
+  {
+   "date": "2026-12-23",
+   "trade_id": "R024",
+   "version": "v1.7 (robot paper)",
+   "source": "Quant lab",
+   "setup": "MMM 12/25 185P (2DTE) x12 @1.67 est, VWAP rejection retest 185.08 at 09:05 CT on a broad up day (SPY +0.8%, QQQ +1.2%).",
+   "result": "Time stop 45 min still red: -13.2%, -$264.",
+   "lesson": "Put against a rising tape with session RVOL only 0.36x: the 45-min time stop limited the damage. Low-RVOL counter-market puts are the robot's weakest look, but the sample is 12 passes: not a rule yet."
+  },
+  {
+   "date": "2026-12-23",
+   "trade_id": "S0008",
+   "version": "v1.7 (Scalp paper)",
+   "source": "ARCOS Scalp book",
+   "setup": "QQQ 676C 0DTE @0.85 est 09:04 CT, OR-high retest 672.95 above VWAP.",
+   "result": "Stop -35% at 09:06 (2 min), -$31 (-36.5%). Scalp book 1-7, value $316.",
+   "lesson": "Fourth scalp stop inside 7 minutes of entry: 0.35-delta 0DTE OR retests keep dying on the first counter bar (the v1.12 ATM-delta weakness)."
+  },
+  {
+   "date": "2026-12-23",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No real orders. Trend-up day: SPY 728.48 -> 734.46 (+0.8%), QQQ 668.00 -> 677.23 (+1.2%) on light volume.",
+   "result": "v1.7 index sim: SPY 732C PDH first break 08:50 CT stopped -41% at 08:55, then QQQ 669P VWAP reject 09:20 stopped -50% (day -91). v1.8 skipped the PDH first break (day -50).",
+   "lesson": "PDH first breaks failed again at 08:50 (third time in paper: Dec 8, Dec 18, Dec 23); v1.8's retest rule saved 41 pts. The 2nd trade was a counter-trend put on an up day."
   }
  ],
  "coach_ran": "2026-12-07"
