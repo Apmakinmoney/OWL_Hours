@@ -3605,7 +3605,613 @@
    ],
    "cause": "analyst",
    "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "CNBC",
+   "title": "U.S. new home sales drop to more than four-year low in November",
+   "url": "https://www.cnbc.com/2026/12/23/us-new-home-sales-drop-to-more-than-four-year-low-in-november.html",
+   "pub": "Wed, 23 Dec 2026 16:29:03 GMT",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "CNBC",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "pub": "Wed, 23 Dec 2026 16:24:32 GMT",
+   "tickers": [
+    "NVDA",
+    "ASML"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Citi calls 2027 'the year of personal agents' — and Google, Meta, and Amazon could cash in",
+   "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:39:38 +0000",
+   "tickers": [
+    "AMZN",
+    "GOOGL",
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Natural Language Processing Market Forecast to Grow from $47.37 Billion (2026) to $117.57 Billion by 2031, Profiling Microsoft, Google, IBM & 18 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/ai/articles/natural-language-processing-market-forecast-161400951.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:14:00 +0000",
+   "tickers": [
+    "MSFT",
+    "GOOGL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Generative AI in Autonomous Vehicle Training Data Generation Market Forecast to Grow from $2.17 Billion (2026) to $9.56 Billion by 2031, Profiling NVIDIA, Applied Intuition, Foretellix & 16 Other Key ",
+   "url": "https://finance.yahoo.com/technology/ai/articles/generative-ai-autonomous-vehicle-training-161000326.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:10:00 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "‘Tesla Went From Zero to 2M Cars/Year,’ Says Elon Musk. TSLA Has Jumped 12% in a Month but Is Still Down 14% This Year",
+   "url": "https://247wallst.com/investing/2026/12/23/tesla-went-from-zero-to-2m-cars-year-says-elon-musk-tsla-has-jumped-12-in-a-month-but-is-still-down-14-this-year/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:04:23 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Cathie Wood’s ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch",
+   "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-boosted-its-taiwan-semiconductor-stake-20-in-a-week-while-nearly-halving-nvidia-tsm-has-climbed-8-over-that-stretch/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:03:08 +0000",
+   "tickers": [
+    "NVDA",
+    "TSM"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Qualcomm Stock Faces A 2027 Test Between Cars And Phones",
+   "url": "https://www.trefis.com/stock/qcom/articles/637958/is-qcom-stock-s-drop-a-chance-to-buy/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:52:13 +0000",
+   "tickers": [
+    "QCOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Is Now a Good Time to Buy Amazon Stock?",
+   "url": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:50:01 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "IonQ Is Down 32% This Year and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get IONQ Stock Back to $40?",
+   "url": "https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:05:58 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Bitcoin Has Plunged 47% in 2026. Here Are 3 Reasons It Can Rebound in 2027.",
+   "url": "https://www.fool.com/investing/2026/12/23/bitcoin-has-plunged-47-in-2026-here-are-3-reasons-it-can-rebound-in-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:57:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Why USA Rare Earth Stock Popped on Wednesday",
+   "url": "https://www.fool.com/investing/2026/12/23/why-usa-rare-earth-stock-popped-on-wednesday/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:49:27 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "One Reason To Buy MP Materials Stock Now",
+   "url": "https://www.trefis.com/stock/mp/articles/637913/one-reason-to-buy-mp-materials-stock-now/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:00:06 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Robotic arms play piano soon after GPT Ada model is plugged in",
+   "url": "https://finance.yahoo.com/video/robotic-arms-play-piano-soon-after-gpt-ada-model-is-plugged-in-155806250.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:58:06 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics—I’m Buying Anyway",
+   "url": "https://247wallst.com/investing/2026/12/23/iren-has-ugly-balance-sheet-headlines-and-loud-critics-im-buying-anyway/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:40:42 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Anthropic Soars 9% on Dan Ives’ $200 Bull Case as It Ships Models “Without Cutting Price”",
+   "url": "https://www.tikr.com/blog/anthropic-soars-9-on-dan-ives-200-bull-case-as-it-ships-models-without-cutting-price?ref=yahoofinance&tlnk=yf-261223-pfg6568j&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:39:09 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "North America AI Model Risk Management Market Forecast to Reach $5.5 Billion by 2032 as BFSI and Cloud Deployments Lead Adoption, Profiling SAS, IBM, Microsoft & 7 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/ai/articles/north-america-ai-model-risk-163500015.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:35:00 +0000",
+   "tickers": [
+    "MSFT"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "NextEra Energy and Xcel Energy Both Yield 3% but One Has Grown Its Dividend Nearly Twice as Fast",
+   "url": "https://247wallst.com/investing/2026/12/23/nextera-energy-and-xcel-energy-both-yield-3-but-one-has-grown-its-dividend-nearly-twice-as-fast/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:47:48 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security",
+   "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-receives-nist-160811660.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:08:11 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "The Potential 2027 Market Superstar Nobody Is Talking About",
+   "url": "https://247wallst.com/investing/2026/12/23/the-potential-2027-market-superstar-nobody-is-talking-about/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:04:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Hospital Bed Management Systems Market Forecast to Grow from $2.52 Billion (2026) to $4.30 Billion by 2031, Profiling Epic Systems, Oracle, GE HealthCare & 16 Other Key Players",
+   "url": "https://finance.yahoo.com/healthcare/articles/hospital-bed-management-systems-market-160000298.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:00:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "AMD Could Win Big Even if It Never Becomes the Next Nvidia",
+   "url": "https://247wallst.com/investing/2026/12/23/amd-could-win-big-even-if-it-never-becomes-the-next-nvidia/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:33:00 +0000",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "“Absolutely No Slowdown” in Micron’s HBM Pricing, per BofA’s Vivek Arya. NAND’s Cracks Haven’t Reached Micron’s Core",
+   "url": "https://www.tikr.com/blog/absolutely-no-slowdown-in-microns-hbm-pricing-per-bofas-vivek-arya-nands-cracks-havent-reached-microns-core?ref=yahoofinance&tlnk=yf-261223-8x7fj98r&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:20:33 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Why Tencent Fans Might Look At ETFs After Intel Chip News",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-tencent-fans-might-look-160904986.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:09:04 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Figma Stock Went From $122 to $14 in Under 17 Months",
+   "url": "https://247wallst.com/investing/2026/12/23/figma-stock-went-from-122-to-14-in-under-17-months/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:38:47 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "This Magnificent Cybersecurity Stock Might Be a Better Value Than CrowdStrike and Palo Alto Networks Heading Into 2027",
+   "url": "https://www.fool.com/investing/2026/12/23/this-magnificent-cybersecurity-stock-better-value-crowdstrike-palo-alto-networks-heading-into-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:25:02 +0000",
+   "tickers": [
+    "CRWD",
+    "PANW"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Online Food Delivery Market Forecast to Grow from $284.73 Billion (2026) to $468.51 Billion by 2031, Profiling DoorDash, Uber, Meituan & 17 Other Key Players",
+   "url": "https://finance.yahoo.com/small-business/articles/online-food-delivery-market-forecast-161500472.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:15:00 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Palo Alto Networks to buy Terra Security as AI cyber threats accelerate",
+   "url": "https://www.proactiveinvestors.com/companies/news/1104048/palo-alto-networks-to-buy-terra-security-as-ai-cyber-threats-accelerate-1104048.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:58:00 +0000",
+   "tickers": [
+    "PANW"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate",
+   "url": "https://stocktwits.com/news-articles/markets/equity/palo-alto-networks-to-acquire-terra-security-to-strengthen-ai-cybersecurity-push-as-ai-attacks-accelerate/cNdKqiURaeA?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:40:31 +0000",
+   "tickers": [
+    "PANW"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Bank of America’s CEO Targets “$250 Billion” of Data Center and Power Financing. Its Growth Now Rides on AI",
+   "url": "https://www.tikr.com/blog/bank-of-americas-ceo-targets-250-billion-of-data-center-and-power-financing-its-growth-now-rides-on-ai?ref=yahoofinance&tlnk=yf-261223-mv9fg6f2&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:37:46 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Amazon, Uber score legal victory as judge blocks Adams-era NYC law protecting delivery workers",
+   "url": "https://nypost.com/2026/12/23/business/amazon-uber-score-legal-victory-as-judge-blocks-adams-era-nyc-law-protecting-delivery-workers/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:35:35 +0000",
+   "tickers": [
+    "AMZN",
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "CrowdStrike (CRWD) Up 20.2% Since Last Earnings Report: Can It Continue?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/crowdstrike-crwd-20-2-since-153002487.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:30:02 +0000",
+   "tickers": [
+    "CRWD"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "BAC Ramps Up AI Investments: Should You Buy the Stock for 2027?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/bac-ramps-ai-investments-buy-152800806.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:28:00 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Is Uber Stock Worth Betting on Following the Darden Partnership?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/uber-stock-worth-betting-following-151200570.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:12:00 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise?",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:55:00 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Are You Overpaying For ExxonMobil Stock Versus Its Rivals?",
+   "url": "https://www.trefis.com/stock/xom/articles/637899/are-you-overpaying-for-exxonmobil-stock-versus-its-rivals/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:20:09 +0000",
+   "tickers": [
+    "XOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Nike 'will have to answer' as discarded superstar fights back",
+   "url": "https://www.thestreet.com/latest-news/nike-stock-kevin-durant-lawyer-fights-back?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:17:00 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Military Vertical Take-Off and Landing Aircraft Market Forecast to Grow from $51.0 Billion (2025) to $89.1 Billion by 2034, Profiling Boeing, Lockheed Martin, Airbus & 7 Other Key Players",
+   "url": "https://finance.yahoo.com/technology/articles/military-vertical-off-landing-aircraft-155500899.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:55:00 +0000",
+   "tickers": [
+    "BA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Walmart vs. Amazon: Which Retail Stock Offers Better Value for 2027?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/walmart-vs-amazon-retail-stock-152400815.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:24:00 +0000",
+   "tickers": [
+    "AMZN",
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "COST Sees 90% Global Renewal Rate as Member Loyalty Holds Firm",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cost-sees-90-global-renewal-145100353.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:51:00 +0000",
+   "tickers": [
+    "COST"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "3 Health Care Dividend Stocks That Could Pay Investors to Wait for a Recovery",
+   "url": "https://247wallst.com/investing/2026/12/23/3-health-care-dividend-stocks-that-could-pay-investors-to-wait-for-a-recovery/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:18:07 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Musk: Both Starship Stages Are “in Good Shape and Will Be Reflown.” Now the Clock Starts on SpaceX’s Flight Rate",
+   "url": "https://www.tikr.com/blog/musk-both-starship-stages-are-in-good-shape-and-will-be-reflown-now-the-clock-starts-on-spacexs-flight-rate?ref=yahoofinance&tlnk=yf-261223-4mjmfhjp&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:44:32 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "How Much Does Blade Matter For Joby Stock In 2027?",
+   "url": "https://www.trefis.com/stock/joby/articles/637956/one-reason-joby-stock-looks-better-than-its-price/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:34:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Morgan Stanley reveals what could reshape SpaceX in 2027",
+   "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-reveals-what-could-reshape-spacex-in-2027?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 16:33:00 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "ASML Bears Have Cramer’s Ear, Yet I’m Still Buying the Pullback",
+   "url": "https://247wallst.com/investing/2026/12/23/asml-bears-have-cramers-ear-yet-im-still-buying-the-pullback/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:56:02 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "SpaceX IPO (SPCX) Equity Research: $2 Trillion Valuation, Starlink, Starship, and xAI | Satellite Broadband and Reusable Launch Growth Create Historic Opportunity Through 2035",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-ipo-spcx-equity-research-154100232.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:41:00 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "SPCX: The $2 Trillion Question - 2026 SpaceX IPO Equity Research and Valuation Report | Starlink Growth, Starship Scale, and xAI Synergies Drive Strategic Investor Opportunity",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-2-trillion-2026-spacex-154000080.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:40:00 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "1 Million Trump Accounts Claimed in 1 Day as SpaceX Shares Were Deposited, Program Architect Says",
+   "url": "https://firstformoney.com/1-million-trump-accounts-claimed-in-1-day-as-spacex-shares-were-deposited-program-architect-says/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:38:12 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "ASML sends blunt warning as Congress targets its China business",
+   "url": "https://www.thestreet.com/technology/asml-blunt-warning-congress-china-business?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:37:00 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "Musk: Adding Grok Bot to iMessage Is “Super Easy.” SpaceX’s AI Agent Now Rides on Apple’s iPhone",
+   "url": "https://www.tikr.com/blog/musk-adding-grok-bot-to-imessage-is-super-easy-spacexs-ai-agent-now-rides-on-apples-iphone?ref=yahoofinance&tlnk=yf-261223-5242xm78&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:33:54 +0000",
+   "tickers": [
+    "AAPL",
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "S&P Cuts Nvidia’s Credit Rating Over Its Leadership. That’s Bad Timing for Nvidia’s Plan to Own and Rent Its GPUs",
+   "url": "https://www.tikr.com/blog/sp-cuts-nvidias-credit-rating-over-its-leadership-thats-bad-timing-for-nvidias-plan-to-own-and-rent-its-gpus?ref=yahoofinance&tlnk=yf-261223-xr29xv4p&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:23:09 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "10:40",
+   "source": "Yahoo",
+   "title": "How to stay dangerous in the AI era",
+   "url": "https://myfirstmillion.videonest.co/videos/2710149/how-to-stay-dangerous-in-the-ai-era-KHqzy8Pkj1?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 15:34:18 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
   }
  ],
- "asOf": "2026-12-23T15:40:59+00:00"
+ "asOf": "2026-12-23T16:40:51+00:00"
 }
