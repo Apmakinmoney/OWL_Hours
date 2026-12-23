@@ -5800,7 +5800,534 @@
    "tickers": [],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "CNBC",
+   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "pub": "Wed, 23 Dec 2026 20:04:52 GMT",
+   "tickers": [],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "CNBC",
+   "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+   "pub": "Wed, 23 Dec 2026 20:23:56 GMT",
+   "tickers": [
+    "GS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-questions-chip-bill-nvidias-202144363.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:21:44 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Musk: Tesla’s First Customer Cybercab “Delivered Itself, Naturally.” Now Tesla Has to Sell Thousands More",
+   "url": "https://www.tikr.com/blog/musk-teslas-first-customer-cybercab-delivered-itself-naturally-now-tesla-has-to-sell-thousands-more?ref=yahoofinance&tlnk=yf-261223-v3cwwfx7&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:02:52 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record",
+   "url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-welltower-the-stock-that-rents-to-grandma-just-closed-at-another-record/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:02:37 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Oppenheimer Warns Chip Investors Are Overlooking Big Risk",
+   "url": "https://finance.yahoo.com/technology/articles/oppenheimer-warns-chip-investors-overlooking-195812044.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:58:12 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.",
+   "url": "https://www.fool.com/investing/2026/12/23/jensen-huang-will-start-2027-back-in-charge-of-nvidia-heres-the-1-industrial-stock-id-buy-before-the-year-begins/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:50:02 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
+   "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:47:00 +0000",
+   "tickers": [
+    "AVGO"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Better AI Stock: Nvidia vs. Anthropic",
+   "url": "https://www.fool.com/investing/2026/12/23/better-ai-stock-nvidia-vs-anthropic/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:45:02 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Morgan Stanley ties Meta stock’s 2027 test to an AT&T bond gap",
+   "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-meta-stock-2027-test-att-bond-gap?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:33:00 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "CoreWeave Soars 7% as Altimeter’s Brad Gerstner Buys Back In: “Too Cheap to Ignore”",
+   "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:09:31 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Should You Buy IonQ Stock Before 2027?",
+   "url": "https://www.fool.com/investing/2026/12/23/should-you-buy-ionq-stock-before-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:40:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+   "url": "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:57:13 +0000",
+   "tickers": [
+    "SMCI"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Is A 60/40 Portfolio Still Right For Retirees?",
+   "url": "https://www.trefis.com/stock/aor/articles/638137/is-a-60-40-portfolio-still-right-for-retirees/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:50:07 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Does iShares AOA Really Make Your Money Safer?",
+   "url": "https://www.trefis.com/stock/aoa/articles/638122/ishares-80-20-aoa-or-s-p-500-fund-which-is-safer/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:50:07 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "How Would You Fix Take-Two's Profit Margin?",
+   "url": "https://www.trefis.com/stock/ttwo/articles/638018/take-two-loses-money-how-would-you-fix-it/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:48:39 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Does AOM ETF Protect Your Savings In A Crash?",
+   "url": "https://www.trefis.com/stock/aom/articles/638119/does-ishares-aom-etf-protect-your-savings-in-a-crash/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:40:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Netflix Stock Gets a Fresh Revenue Play Beyond Streaming",
+   "url": "https://finance.yahoo.com/media-advertising/articles/netflix-stock-gets-fresh-revenue-201700555.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:17:00 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Jim Cramer sends blunt warning to Oracle stock bears",
+   "url": "https://www.thestreet.com/investing/stocks/jim-cramer-blunt-warning-oracle-stock-bears?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:13:00 +0000",
+   "tickers": [
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-rebounds-market-200607727.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:06:07 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+   "url": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:03:47 +0000",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Is Too Much Of Your Money In Intel Stock?",
+   "url": "https://www.trefis.com/stock/intc/articles/638152/is-too-much-of-your-money-in-intel-stock/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:00:06 +0000",
+   "tickers": [
+    "INTC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "The China Chip Bill Could Make Micron a “Major Beneficiary.” Slower Chinese Fabs Weaken the Memory Bears’ Best Argument",
+   "url": "https://www.tikr.com/blog/the-china-chip-bill-could-make-micron-a-major-beneficiary-slower-chinese-fabs-weaken-the-memory-bears-best-argument?ref=yahoofinance&tlnk=yf-261223-rq836f48&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:06:40 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Micron vs. NVIDIA: Which Is the Best AI Investment for 2027?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-nvidia-best-ai-190500909.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:05:00 +0000",
+   "tickers": [
+    "NVDA",
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off — Here’s Why",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-sk-hynix-rebounding-185410378.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 18:54:10 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market",
+   "url": "https://finance.yahoo.com/media-advertising/articles/netflix-eyes-bigger-share-99-184618216.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 18:46:18 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
+   "url": "https://247wallst.com/investing/2026/12/23/prediction-netflix-could-be-the-next-big-stock-market-winner-in-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 18:33:43 +0000",
+   "tickers": [
+    "NFLX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Docusign vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/23/docusign-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:20:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Why Bank of America Calls Quantinuum (QNT) “Current Performance Leader”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-bank-america-calls-quantinuum-201546931.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:15:46 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Bank of America Cut Oklo (OKLO) but Kept Its Buy. Why?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-cut-oklo-oklo-201544178.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:15:44 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-joins-post-200605410.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:06:05 +0000",
+   "tickers": [
+    "COIN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Anthropic Turns One of Bitcoin's Biggest Fears on Its Head",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/anthropic-turns-one-bitcoins-biggest-200404206.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:04:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Is Too Much Of Your Money In Caterpillar Stock?",
+   "url": "https://www.trefis.com/stock/cat/articles/638162/is-too-much-of-your-money-in-caterpillar-stock/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:10:04 +0000",
+   "tickers": [
+    "CAT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Boeing (BA) Stock Looks Undervalued After A 39% Three Year Fall",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-stock-looks-undervalued-200742389.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:07:42 +0000",
+   "tickers": [
+    "SPY",
+    "BA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Is Nike Stock Still Worth Holding?",
+   "url": "https://www.trefis.com/stock/nke/articles/638141/is-nike-stock-still-worth-holding/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:00:06 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "After a 28% Sell-Off, Viking Therapeutics Faces a Make-or-Break Year",
+   "url": "https://www.marketbeat.com/articles/after-a-28-sell-off-viking-therapeutics-faces-a-make-or-break-year/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:10:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Erste Upgrades SpaceX Stock, Pointing to a $100 Billion Revenue Target",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-spacex-stock-pointing-202034097.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:20:34 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Musk: New Kids Each Month “Will Each Receive Two SpaceX Shares.” Gerstner’s Million Claims in a Day Grows the Tab",
+   "url": "https://www.tikr.com/blog/musk-new-kids-each-month-will-each-receive-two-spacex-shares-gerstners-million-claims-in-a-day-grows-the-tab?ref=yahoofinance&tlnk=yf-261223-96w3hwm2&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:12:56 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-nbis-buy-billions-200700083.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:07:00 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "SpaceX’s Musk on Anthropic: “Doesn’t Sound Like the Humans Are Fully in Control.” It Pays SpaceX $1.25 Billion a Month",
+   "url": "https://www.tikr.com/blog/spacexs-musk-on-anthropic-doesnt-sound-like-the-humans-are-fully-in-control-it-pays-spacex-1-25-billion-a-month?ref=yahoofinance&tlnk=yf-261223-v2x8jrhv&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:02:17 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "GE Aerospace vs. SpaceX: Is the Space Industry's Biggest Growth Story Worth Its Sky-High Valuation?",
+   "url": "https://www.fool.com/coverage/better-buy/2026/12/23/ge-aerospace-vs-spacex-is-the-space-industry-s-biggest-growth-story-worth-its-sky-high-valuation/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:50:02 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "FTAI Stock Gains: Jefferies Flags SpaceX As Anchor Customer For Emerging Power Business",
+   "url": "https://stocktwits.com/news-articles/markets/equity/ftai-stock-gains-jefferies-flags-space-x-as-anchor-customer-for-emerging-power-business/cNdKDweRa7b?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:41:01 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Should You Ignore the AI Power Hype? Why Brookfield Renewable May Be the Better Way to Play It.",
+   "url": "https://www.fool.com/investing/2026/12/23/should-you-ignore-the-ai-power-hype-why-brookfield-renewable-may-be-the-better-way-to-play-it/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 19:50:02 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "5 Next Generation Stocks to Buy According to Hedge Funds",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-next-generation-stocks-buy-201550816.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:15:50 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside",
+   "url": "https://www.tikr.com/blog/mizuho-cut-its-lam-research-target-to-275-from-360-it-still-sees-53-upside?ref=yahoofinance&tlnk=yf-261223-qm4rg67g&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:08:51 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "14:31",
+   "source": "Yahoo",
+   "title": "SpaceX (SPCX) Could Miss Musk’s AI Target and Still Beat Estimates",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-spcx-could-miss-musk-202700231.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 20:27:00 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
   }
  ],
- "asOf": "2026-12-23T19:41:07+00:00"
+ "asOf": "2026-12-23T20:31:37+00:00"
 }
