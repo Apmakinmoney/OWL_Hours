@@ -2,6 +2,16 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.3.1",
+   "date": "2026-12-23",
+   "status": "shipped",
+   "title": "Golden Compass: the leader ring shows again",
+   "what": [
+    "Fixed a hidden bug: the pulsing gold ring on the Golden Compass leader's bubble was drawn at an invalid spot (a name clash in the code), so it never appeared.",
+    "No change to the compass math or the arrow."
+   ]
+  },
+  {
    "id": "5.3.0",
    "date": "2026-12-16",
    "status": "shipped",
