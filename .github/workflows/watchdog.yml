@@ -1,0 +1,27 @@
+name: Watchdog (Claude reports landed?)
+
+on:
+  schedule:
+    # Winter CT = UTC-6: 8:40 am, 4:45 pm, 5:20 pm CT on weekdays (summer runs an hour early; the deadlines still hold).
+    - cron: "40 14 * * 1-5"
+    - cron: "45 22 * * 1-5"
+    - cron: "20 23 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: watchdog, cancel-in-progress: false }
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
+      - name: Check the Claude reports
+        if: steps.ctl.outputs.off != '1'
+        run: python3 watchdog.py

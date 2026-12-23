@@ -9,7 +9,8 @@ for p in "$@"; do [ -e "$p" ] && git add -A -- "$p"; done
 if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
 git commit -q -m "$msg"
 for i in 1 2 3 4 5; do
-  if git pull --rebase -q && git push -q; then echo "Saved: $msg"; exit 0; fi
+  br="${PUSH_BRANCH:-main}"
+  if git pull --rebase -q origin "$br" && git push -q origin "HEAD:$br"; then echo "Saved: $msg"; exit 0; fi
   echo "Push attempt $i failed, retrying..."; sleep $((i * 7))
 done
 echo "Could not push after 5 attempts."; exit 1

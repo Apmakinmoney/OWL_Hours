@@ -2,6 +2,18 @@
  "note": "Atlas (lead engineer) logs every change here. pending = waiting for the CEO. shipped = the CEO approved and uploaded it.",
  "changes": [
   {
+   "id": "5.3.2",
+   "date": "2026-12-23",
+   "status": "shipped",
+   "title": "Cut Kronos and the Prime Suite; robot save fix",
+   "what": [
+    "Kronos forecasts turned off (45% direction hit rate over 202 forecasts). The Golden Compass defensive mode now uses SPY's move only.",
+    "Prime Suite (Command view, ARCOS Desk, Forecast pages) removed, with its button in the mode menu.",
+    "Robots now save to main reliably (the price robot's end-of-day saves were failing).",
+    "New watchdog: posts a LATE alert to #ceo-desk when a Claude report (morning brief, fills pull, Morgan) doesn't land on time."
+   ]
+  },
+  {
    "id": "5.3.1",
    "date": "2026-12-23",
    "status": "shipped",

@@ -112,11 +112,10 @@ def compass_weights():
 
 def market_state():
     q = ((load("quotes.json", {}) or {}).get("quotes") or {}).get("SPY") or {}
-    k = ((load("prime/forecast.json", {}) or {}).get("symbols") or {}).get("SPY") or {}
-    spy = q.get("pct"); up, dn = k.get("up_paths") or 0, k.get("down_paths") or 0
-    kron = "down" if dn >= up + 6 else "up" if up >= dn + 6 else "flat"
-    sell = (spy is not None and spy <= -1.0) or kron == "down"
-    return {"spy": spy, "kronos": kron, "kronosRegime": k.get("regime"), "defensive": bool(sell)}
+    # CEO Dec 23 2026: Kronos cut (45% direction hit rate over 202 forecasts). Defensive mode = SPY selling off only.
+    spy = q.get("pct")
+    sell = spy is not None and spy <= -1.0
+    return {"spy": spy, "defensive": bool(sell)}
 
 
 def catalysts(stocks, today, days=5):
