@@ -3,70 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 6092.0,
- "value": 7964.0,
+ "cash": 7832.0,
+ "value": 7832.0,
  "high": 10094.0,
- "asOf": "2026-12-23T15:44:33+00:00",
- "open": [
-  {
-   "id": "R024",
-   "opened": "2026-12-23 09:05 CT",
-   "opened_t": "09:05",
-   "opened_slot": "09:05",
-   "security": "MMM 12/25 185P (2DTE)",
-   "underlying": "MMM",
-   "kind": "P",
-   "side": "put",
-   "setup": "VWAP rejection retest",
-   "strike": 185.0,
-   "expiration": "2026-12-25",
-   "iv": 0.177,
-   "qty": 12,
-   "qty_open": 12,
-   "entry": 1.67,
-   "cost": 2004.0,
-   "peak": 1.8,
-   "floor": null,
-   "tp": 2.5,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "VWAP (lost, retested)",
-    "price": 185.08,
-    "distancePct": 0.28
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": []
-   },
-   "vol": {
-    "regime": "NORMAL",
-    "vix": 16.91,
-    "vix9d": 14.8,
-    "vix1d": 10.02,
-    "curve": "upward (normal)"
-   },
-   "news": "not checked (robot)",
-   "flow": "unconfirmed (robot)",
-   "news_line": "no headline (flow only)",
-   "thesis": {
-    "why_now": "VWAP rejection retest at VWAP (lost, retested) 185.08 (0.28% away), below VWAP 185.08, volume 1.3x",
-    "invalidation": "MMM closes two 5-min bars in a row above 185.08",
-    "ceo_thesis": "against"
-   },
-   "est": true,
-   "seen": "09:43",
-   "mark": 1.59,
-   "pct": -5.0
-  }
- ],
+ "asOf": "2026-12-23T15:50:31+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -926,6 +867,41 @@
     "exit_score": 2,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "R024",
+   "security": "MMM 12/25 185P (2DTE)",
+   "underlying": "MMM",
+   "side": "put",
+   "setup": "VWAP rejection retest",
+   "qty": 12,
+   "entry": 1.67,
+   "exit": 1.45,
+   "exit_reason": "Time stop 45 min (still red)",
+   "opened": "2026-12-23 09:05 CT",
+   "closed": "2026-12-23 09:50 CT",
+   "pnl": -264.0,
+   "pnl_pct": -13.2,
+   "vol": {
+    "regime": "NORMAL",
+    "vix": 16.91,
+    "vix9d": 14.8,
+    "vix1d": 10.02,
+    "curve": "upward (normal)"
+   },
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 185.08,
+    "distancePct": 0.28
+   },
+   "est": true,
+   "mode": "strict",
+   "failed": [],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 2,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -1044,24 +1020,24 @@
   },
   "2026-12-23": {
    "entries": 1,
-   "trades": 0,
+   "trades": 1,
    "wins": 0,
-   "pnl": 0.0,
+   "pnl": -264.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 21,
+   "checks": 23,
    "stale": 0
   }
  },
  "stats": {
-  "trades": 23,
+  "trades": 24,
   "wins": 7,
-  "losses": 16,
-  "win_rate": 30.4,
-  "pnl": -1904.0,
-  "pnl_pct": -19.04,
+  "losses": 17,
+  "win_rate": 29.2,
+  "pnl": -2168.0,
+  "pnl_pct": -21.68,
   "avg_win_pct": 34.1,
-  "avg_loss_pct": -23.3,
+  "avg_loss_pct": -22.7,
   "by_mode": {
    "data": {
     "trades": 16,
@@ -1069,9 +1045,9 @@
     "pnl": -448.0
    },
    "strict": {
-    "trades": 7,
+    "trades": 8,
     "wins": 3,
-    "pnl": -1456.0
+    "pnl": -1720.0
    }
   },
   "by_failed_test": {
