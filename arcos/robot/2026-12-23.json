@@ -769,6 +769,40 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "11:50",
+   "sym": "SPY",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 731.77,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 731.57
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "11:56",
+   "sym": "STZ",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 134.75,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 134.61
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -780,34 +814,35 @@
   "ROBOT PAPER exit: SOLD 12 MMM 12/25 185P (2DTE) @ 1.45 (-13.2%, $-264) · Time stop 45 min (still red) · est. fill",
   "Movers list (24): NBIS, TTWO, LRCX, AMAT, VST, FSLR, MPWR, BE, VMC, AXON, SPCX, MOS…",
   "Movers list (24): BE, SNDK, RDDT, SWKS, COIN, PAYX, TER, NBIS, TPL, MCHP, SPCX, MOS…",
-  "Movers list (24): LITE, ABNB, WDC, NFLX, EXPE, TWLO, HPQ, META, RDDT, JKHY, SPCX, MOS…"
+  "Movers list (24): LITE, ABNB, WDC, NFLX, EXPE, TWLO, HPQ, META, RDDT, JKHY, SPCX, MOS…",
+  "Movers list (24): STZ, FSLR, SMCI, BE, LULU, UHS, HPE, ZBRA, FCX, KKR, SPCX, MOS…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 9.64,
+   "price": 10.04,
    "prev": 13.03,
-   "pct": -26.02
+   "pct": -22.95
   },
   "VIX9D": {
-   "price": 13.43,
+   "price": 13.2,
    "prev": 15.0,
-   "pct": -10.47
+   "pct": -12.0
   },
   "VIX": {
-   "price": 16.31,
+   "price": 16.14,
    "prev": 17.35,
-   "pct": -5.99
+   "pct": -6.97
   },
   "VIX3M": {
-   "price": 19.59,
+   "price": 19.53,
    "prev": 20.13,
-   "pct": -2.68
+   "pct": -2.98
   },
   "VIX6M": {
-   "price": 21.91,
+   "price": 21.89,
    "prev": 22.19,
-   "pct": -1.26
+   "pct": -1.35
   }
  },
  "day": {
@@ -817,7 +852,7 @@
   "pnl": -264.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 56,
+  "checks": 67,
   "stale": 0
  }
 }
