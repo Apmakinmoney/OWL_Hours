@@ -3271,6 +3271,39 @@
    ],
    "compassOut": "TECH",
    "defensive": false
+  },
+  {
+   "date": "2026-12-23",
+   "time": "08:55",
+   "next": null,
+   "in": [
+    "COMM",
+    "ENGY",
+    "REIT"
+   ],
+   "out": [
+    "SEMI"
+   ],
+   "compass": "STPL",
+   "compassDay": "STPL",
+   "compassWave": "GOLD",
+   "compassTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassDayTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "breadth",
+    "trend"
+   ],
+   "compassOut": "SEMI",
+   "defensive": true
   }
  ],
  "summary": {
@@ -3311,26 +3344,6 @@
   },
   "since": "2026-11-30",
   "pending": 5,
-  "trust": {
-   "day": {
-    "n": 11,
-    "wins": 4,
-    "rate": 0.364,
-    "ready": false
-   },
-   "swing": {
-    "n": 7,
-    "wins": 2,
-    "rate": 0.286,
-    "ready": false
-   },
-   "wave": {
-    "n": 0,
-    "wins": 0,
-    "rate": null,
-    "ready": false
-   }
-  },
   "rotation": {
    "closed": 25,
    "wins": 10,
