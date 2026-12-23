@@ -2243,7 +2243,686 @@
    ],
    "cause": "other",
    "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "CNBC",
+   "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+   "url": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+   "pub": "Wed, 23 Dec 2026 14:34:02 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "CNBC",
+   "title": "Our top 10 things to watch in the stock market Wednesday",
+   "url": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+   "pub": "Wed, 23 Dec 2026 14:05:59 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "The US-China battle for AI dominance - beyond the chips",
+   "url": "https://finance.yahoo.com/video/the-us-china-battle-for-ai-dominance---beyond-the-chips-141329088.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:13:29 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Cosmos Health Granted Amazon U.K. Reseller Role for Leading Blood Glucose Monitoring Brands, Including Roche's Accu-Chek, Menarini's GlucoMen and Ascensia's Contour",
+   "url": "https://finance.yahoo.com/healthcare/articles/cosmos-health-granted-amazon-u-142500076.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:25:00 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "SpaceX reportedly plans $250 billion Nvidia chip purchase in 2027",
+   "url": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:20:00 +0000",
+   "tickers": [
+    "NVDA",
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "‘For Our Shareholders, It’s Gonna Turn Out Fantastic,’ Says Jensen Huang. NVDA Has Jumped 13% in a Week but Is Still Down 27% This Year",
+   "url": "https://247wallst.com/investing/2026/12/23/for-our-shareholders-its-gonna-turn-out-fantastic-says-jensen-huang-nvda-has-jumped-13-in-a-week-but-is-still-down-27-this-year/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:17:59 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Forget Nvidia: Anthropic Has More to Lose From S&P’s Credit Rating Cut",
+   "url": "https://www.tikr.com/blog/forget-nvidia-anthropic-has-more-to-lose-from-sps-credit-rating-cut?ref=yahoofinance&tlnk=yf-261223-932wj4m6&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:15:30 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "analyst",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Meta Is Near Its High. KeyBanc Sees Another 20%",
+   "url": "https://www.tikr.com/blog/meta-is-near-its-high-keybanc-sees-another-22?ref=yahoofinance&tlnk=yf-261223-fjr67c3m&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:07:20 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "After Selling Amazon Stock, This Congressman Bought Anthropic and SpaceX",
+   "url": "https://247wallst.com/investing/2026/12/23/after-selling-amazon-stock-this-congressman-bought-anthropic-and-spacex/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:07:03 +0000",
+   "tickers": [
+    "AMZN",
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:06:53 +0000",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Citi bets on AI-driven growth in naming top internet stock picks for 2027",
+   "url": "https://finance.yahoo.com/technology/ai/articles/citi-bets-ai-driven-growth-140152352.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:01:52 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "1 Dividend Stock Up 16% This Year That Still Looks Reasonable",
+   "url": "https://www.fool.com/investing/2026/12/23/1-dividend-stock-up-16-this-year-that-still-looks-reasonable/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:59:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Broadcom vs. Intel: At What Multiple Does the AI Hardware Trade Flip?",
+   "url": "https://247wallst.com/investing/2026/12/23/broadcom-vs-intel-at-what-multiple-does-the-ai-hardware-trade-flip/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:58:33 +0000",
+   "tickers": [
+    "AVGO",
+    "INTC"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027",
+   "url": "https://247wallst.com/investing/2026/12/23/dan-ives-raises-his-spacex-stock-price-target-to-250-and-still-expects-a-tesla-merger-in-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:52:39 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Musk Says SpaceX Launches About 90% of “Total Earth Payload to Orbit.” Rocket Lab Is Fighting for the Rest",
+   "url": "https://www.tikr.com/blog/musk-says-spacex-launches-about-90-of-total-earth-payload-to-orbit-rocket-lab-is-fighting-for-the-rest?ref=yahoofinance&tlnk=yf-261223-rv6m9qr2&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:21:18 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "How Much Could You Lose In Synopsys Stock?",
+   "url": "https://www.trefis.com/stock/snps/articles/637881/how-much-could-you-lose-in-synopsys-stock/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:21:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "CEO Elliott Hill Just Delivered Bad News for Nike Shareholders Heading Into 2027",
+   "url": "https://www.fool.com/investing/2026/12/23/ceo-elliott-hill-just-delivered-bad-news-for-nike-shareholders-heading-into-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:20:02 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "‘I’d Still Rather Own Micron,’ Says Jim Cramer. MU Stock Has Soared 168% This Year, and Its AI Memory Is Already Sold Out for 2027",
+   "url": "https://247wallst.com/investing/2026/12/23/id-still-rather-own-micron-says-jim-cramer-mu-stock-has-soared-168-this-year-and-its-ai-memory-is-already-sold-out-for-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:12:53 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "UK Construction Equipment Market Report 2026-2031 | AI, Electrification, and Infrastructure Investment Create Growth Opportunities",
+   "url": "https://finance.yahoo.com/energy/articles/uk-construction-equipment-market-report-140800196.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:08:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Anthropic Stock Is Down 11% in 2 Days, and Michael Burry Says a Short “Is Getting Close”",
+   "url": "https://247wallst.com/investing/2026/12/23/anthropic-stock-is-down-11-in-2-days-and-michael-burry-says-a-short-is-getting-close/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:22:46 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "What FDLO Investors Need to Watch Heading Into 2027 and the February Rebalance",
+   "url": "https://247wallst.com/investing/etf/2026/12/23/what-fdlo-investors-need-to-watch-heading-into-2027-and-the-february-rebalance/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:09:33 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Agentic Mail: Teamily AI Reinvents Email for Multi-User, Multi-Agent Collaboration in Business",
+   "url": "https://finance.yahoo.com/technology/ai/articles/agentic-mail-teamily-ai-reinvents-140000395.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:00:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Global Pharma 4.0 Market Forecast to Reach US$44.5 Billion by 2032 | Amazon Web Services, IBM, Oracle, Cisco, and GE Healthcare Accelerate Competition",
+   "url": "https://finance.yahoo.com/healthcare/articles/global-pharma-4-0-market-143800449.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:38:00 +0000",
+   "tickers": [
+    "AMZN",
+    "ORCL"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+   "url": "https://stocktwits.com/news-articles/markets/equity/china-risk-hangs-over-mrvl-lite-deal-says-rosenblatt-flags-cohr-as-most-exposed-to-optical-supply-curbs/cNdKocERaeN?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:10:26 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Panmnesia Collaborates with AMD to Advance CXL-Based AI Data Centers",
+   "url": "https://finance.yahoo.com/technology/ai/articles/panmnesia-collaborates-amd-advance-cxl-140000427.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:00:00 +0000",
+   "tickers": [
+    "AMD"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Why Is AMD Stock Falling?",
+   "url": "https://www.trefis.com/stock/amd/articles/638089/why-is-amd-stock-falling/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:50:12 +0000",
+   "tickers": [
+    "SPY",
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Phillip Securities’ $1,800 Target Says Micron’s Selloff Went Too Far",
+   "url": "https://www.tikr.com/blog/phillip-securities-1800-target-says-microns-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261223-77hv9phg&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:44:42 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Cathie Wood Dumps Nearly 8,000 More Palantir Shares",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-nearly-8-134107496.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:41:07 +0000",
+   "tickers": [
+    "PLTR"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Two Memory Cycles, One Verdict: Owning Micron or SanDisk Into Q2 2027",
+   "url": "https://247wallst.com/investing/2026/12/23/two-memory-cycles-one-verdict-owning-micron-or-sandisk-into-q2-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:37:20 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Wall Street Analysts Think Marvell (MRVL) Is a Good Investment: Is It?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-marvell-133003455.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:30:03 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Palantir Soars 16% in a Week as JPMorgan Picks It for 2027. Michael Burry Calls Its Valuation “Laughable.” Who’s Right?",
+   "url": "https://www.tikr.com/blog/palantir-soars-16-in-a-week-as-jpmorgan-picks-it-for-2027-michael-burry-calls-its-valuation-laughable-whos-right?ref=yahoofinance&tlnk=yf-261223-gxw986mp&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:20:37 +0000",
+   "tickers": [
+    "PLTR",
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Cathie Wood Just Dropped $2.8 Million on This Flying Taxi Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-dropped-2-141755391.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:17:55 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Rackspace’s $440 Million AI Bet Could Be Its Ticket to a Comeback",
+   "url": "https://www.marketbeat.com/articles/rackspaces-440-million-ai-bet-could-be-its-ticket-to-a-comeback/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:45:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Warning for Nvidia: Schumer Calls Its $13 Billion Hugging Face Deal a Bid to Be “the Singular Dominant Force”",
+   "url": "https://www.tikr.com/blog/warning-for-nvidia-schumer-calls-its-13-billion-hugging-face-deal-a-bid-to-be-the-singular-dominant-force?ref=yahoofinance&tlnk=yf-261223-v7jmv3p9&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:42:45 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Why Is Sandisk Stock Falling?",
+   "url": "https://www.trefis.com/stock/sndk/articles/638075/why-is-sandisk-stock-falling/2026-12-23?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:20:11 +0000",
+   "tickers": [
+    "SPY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders",
+   "url": "https://finance.yahoo.com/technology/ai/articles/palo-alto-networks-acquire-terra-140000671.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:00:00 +0000",
+   "tickers": [
+    "PANW"
+   ],
+   "cause": "deal",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130005753.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:00:05 +0000",
+   "tickers": [
+    "XOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "JPMorgan Chase & Co. (JPM) is Attracting Investor Attention: Here is What You Should Know",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-attracting-130004654.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:00:04 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Could Rocket Lab Actually Climb 78%? Or Is Bank of America Totally Wrong?",
+   "url": "https://www.tikr.com/blog/rocket-lab-stock-bank-of-america-price-target?ref=yahoofinance&tlnk=yf-261223-q555c4vf&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 12:51:40 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Crypto Stock Jumps as Anthropic AI Research Triggers Fresh Bitcoin Buying",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stock-jumps-anthropic-ai-141807936.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:18:07 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Lucid Just Gained 22% in a Month. Did December’s Record Low Mark the Bottom?",
+   "url": "https://www.tikr.com/blog/lucid-just-gained-22-in-a-month-did-decembers-record-low-mark-the-bottom?ref=yahoofinance&tlnk=yf-261223-pmr3pp2v&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:07:22 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Why lower-income shoppers are driving holiday spending",
+   "url": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:40:01 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Is Nike CEO Elliott Hill making the right moves?",
+   "url": "https://finance.yahoo.com/video/is-nike-ceo-elliott-hill-making-the-right-moves-142541937.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:25:41 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "He Moves His $800,000 IRA to a Big-Box Retailer’s New Robo-Advisor at 64 and Saves $150,000 in Fees. The Robot Skips the Tax Plan He Needs Most",
+   "url": "https://247wallst.com/personal-finance/2026/12/23/he-moves-his-800000-ira-to-a-big-box-retailers-new-robo-advisor-at-64-and-saves-150000-in-fees-the-robot-skips-the-tax-plan-he-needs-most/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 14:11:05 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "CAT vs DE: Caterpillar leads on value heading into 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/cat-vs-caterpillar-leads-value-134525003.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:45:25 +0000",
+   "tickers": [
+    "CAT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Amazon vs. Walmart holiday margins: AMZN leads on valuation and e-commerce growth",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-vs-walmart-holiday-margins-133915496.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:39:15 +0000",
+   "tickers": [
+    "AMZN",
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Down 49% in 2026, Can Nike Stock Rally in 2027, or Will a Dividend Cut Take It Lower?",
+   "url": "https://www.fool.com/investing/2026/12/23/down-49-2026-can-nike-stock-rally-2027-or-will-dividend-cut-take-it-lower/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:35:02 +0000",
+   "tickers": [
+    "SPY",
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Here is What to Know Beyond Why Eli Lilly and Company (LLY) is a Trending Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-eli-lilly-130006252.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:00:06 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:00:06 +0000",
+   "tickers": [
+    "HD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Peter Thiel, Seth Klarman and Another Famous Investor Each Have 14% or More of Their Stock Portfolios in Amazon",
+   "url": "https://www.tikr.com/blog/peter-thiel-seth-klarman-and-another-famous-investor-each-have-14-or-more-of-their-stock-portfolios-in-amazon?ref=yahoofinance&tlnk=yf-261223-rj239359&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:38:15 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "WMT vs. MELI: Which Retail Stock Offers Better Growth Prospects?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wmt-vs-meli-retail-stock-125600975.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 12:56:00 +0000",
+   "tickers": [
+    "WMT"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Dan Ives raises SpaceX price target to $250 after Starship breakthrough",
+   "url": "https://www.proactiveinvestors.com/companies/news/1104038/dan-ives-raises-spacex-price-target-to-250-after-starship-breakthrough-1104038.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:58:00 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "History Says the Biggest IPOs Struggle in Year 1. SpaceX Is Back Near Its $135 IPO Price -- Here's What I'd Do.",
+   "url": "https://www.fool.com/investing/2026/12/23/history-says-the-biggest-ipos-struggle-in-year-1-spacex-is-back-near-its-usd135-ipo-price-here-s-what-i-d-do/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:50:02 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Musk: SpaceX Will “Soon Exceed 2M Phased Array Starlink Terminals per Month.” Can Starlink Sign Up Buyers That Fast?",
+   "url": "https://www.tikr.com/blog/musk-spacex-will-soon-exceed-2m-phased-array-starlink-terminals-per-month-can-starlink-sign-up-buyers-that-fast?ref=yahoofinance&tlnk=yf-261223-34qxhhc6&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:48:23 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Analyst sees SpaceX, Anthropic benefiting from AI compute boom",
+   "url": "https://finance.yahoo.com/technology/ai/articles/analyst-sees-spacex-anthropic-benefiting-134820155.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:48:20 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Solar Stocks Are Surging Again. The Last Clean Energy Mania Offers a Lesson.",
+   "url": "https://247wallst.com/investing/2026/12/23/solar-stocks-are-surging-again-the-last-clean-energy-mania-offers-a-lesson/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:38:47 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Congress Sends the Match Act to Trump by a Veto-Proof Margin. That’s Bad News for ASML’s China Sales",
+   "url": "https://www.tikr.com/blog/congress-sends-the-match-act-to-trump-by-a-veto-proof-margin-thats-bad-news-for-asmls-china-sales?ref=yahoofinance&tlnk=yf-261223-frw2cp63&.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:38:01 +0000",
+   "tickers": [
+    "ASML"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Forget Nvidia. This Stock Could Surprise Investors in 2027",
+   "url": "https://247wallst.com/investing/2026/12/23/forget-nvidia-this-stock-could-surprise-investors-in-2027/?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:47:47 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "08:44",
+   "source": "Yahoo",
+   "title": "Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports?",
+   "url": "https://finance.yahoo.com/technology/ai/articles/semiconductor-etfs-risk-us-congress-130000243.html?.tsrc=rss",
+   "pub": "Wed, 23 Dec 2026 13:00:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
   }
  ],
- "asOf": "2026-12-23T13:52:34+00:00"
+ "asOf": "2026-12-23T14:44:49+00:00"
 }
