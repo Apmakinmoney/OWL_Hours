@@ -18,7 +18,7 @@ prices that existed on that day (signals on the last trading day of a month, tra
 
 Data: Twelve Data daily closes (TWELVEDATA_API_KEY), 8 calls a minute on the free plan.
 """
-import json, math, os, random, sys, time, urllib.parse, urllib.request
+import json, math, os, random, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -57,13 +57,23 @@ def fetch_window(sym, start, end, opener, sleep):
             f"&start_date={start}" + (f"&end_date={end}" if end else "") + f"&apikey={TD}")
     last = {}
     for url, label in ((base + "&adjust=all", "adjusted"), (base, "split-adjusted")):
-        for attempt in range(2):
+        d = {}
+        for attempt in range(5):
             req = urllib.request.Request(url, headers={"User-Agent": "owl-hours/1.0 (personal research)"})
-            with opener(req, timeout=60) as r:
-                d = json.loads(r.read())
-            sleep(8)
-            if "credits" in str(d.get("message", "")).lower(): sleep(62); continue
+            try:
+                with opener(req, timeout=60) as r:
+                    d = json.loads(r.read())
+            except urllib.error.HTTPError as e:
+                # Twelve Data answers rate limits (429) and pre-inception windows (400) as HTTP errors.
+                try: d = json.loads(e.read() or b"{}")
+                except Exception: d = {}
+                d.setdefault("status", "error"); d.setdefault("code", e.code)
+                d.setdefault("message", f"HTTP {e.code}")
+            sleep(9)
+            msg = str(d.get("message", "")).lower()
+            if d.get("code") == 429 or "credits" in msg or "too many" in msg: sleep(65); continue
             break
+        if d.get("code") == 400: return {}, label   # no bars in this window (fund not listed yet)
         last = d
         if d.get("status") != "error" and d.get("values"):
             return {v["datetime"][:10]: float(v["close"]) for v in d["values"]}, label
