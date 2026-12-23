@@ -736,6 +736,41 @@
    "compassOut": "TECH",
    "defensive": false,
    "live": 102.1
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:20",
+   "next": null,
+   "in": [
+    "ENGY",
+    "REIT",
+    "COMM"
+   ],
+   "out": [
+    "SEMI",
+    "TECH"
+   ],
+   "compass": "REIT",
+   "compassDay": "REIT",
+   "compassWave": "COMM",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "clock",
+    "trend"
+   ],
+   "compassOut": "TECH",
+   "defensive": false,
+   "live": 88.0
   }
  ],
  "intraday": [
@@ -3549,19 +3584,39 @@
    "compassAvg": null
   },
   "since": "2026-11-30",
-  "pending": 5,
+  "pending": 6,
+  "trust": {
+   "day": {
+    "n": 11,
+    "wins": 4,
+    "rate": 0.364,
+    "ready": false
+   },
+   "swing": {
+    "n": 7,
+    "wins": 2,
+    "rate": 0.286,
+    "ready": false
+   },
+   "wave": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "ready": false
+   }
+  },
   "rotation": {
-   "closed": 25,
-   "wins": 10,
-   "rate": 0.4,
-   "avgExcess": -0.22,
+   "closed": 24,
+   "wins": 9,
+   "rate": 0.375,
+   "avgExcess": -0.25,
    "avgDays": 2.8,
    "open": [
     {
      "sector": "CYB",
      "entry": "2026-12-15",
      "days": 5,
-     "excess": 3.7,
+     "excess": 4.05,
      "peakLead": 4.29,
      "calledNext": true
     },
@@ -3569,16 +3624,16 @@
      "sector": "ENGY",
      "entry": "2026-12-18",
      "days": 2,
-     "excess": 2.15,
-     "peakLead": 2.15,
+     "excess": 1.51,
+     "peakLead": 1.51,
      "calledNext": false
     },
     {
      "sector": "COMM",
      "entry": "2026-12-21",
      "days": 1,
-     "excess": 1.25,
-     "peakLead": 1.25,
+     "excess": 0.8,
+     "peakLead": 0.8,
      "calledNext": false
     },
     {
@@ -3899,7 +3954,7 @@
    "calledNext": true,
    "status": "open",
    "days": 5,
-   "excess": 3.7,
+   "excess": 4.05,
    "peakLead": 4.29
   },
   {
@@ -3923,10 +3978,9 @@
    "exit": "2026-12-22",
    "exitWhy": "money out",
    "status": "closed",
-   "days": 4,
-   "excess": 0.56,
-   "peakLead": 3.01,
-   "win": true
+   "days": 3,
+   "excess": null,
+   "peakLead": 3.01
   },
   {
    "sector": "ENGY",
@@ -3935,8 +3989,8 @@
    "calledNext": false,
    "status": "open",
    "days": 2,
-   "excess": 2.15,
-   "peakLead": 2.15
+   "excess": 1.51,
+   "peakLead": 1.51
   },
   {
    "sector": "COMM",
@@ -3945,8 +3999,8 @@
    "calledNext": false,
    "status": "open",
    "days": 1,
-   "excess": 1.25,
-   "peakLead": 1.25
+   "excess": 0.8,
+   "peakLead": 0.8
   },
   {
    "sector": "REIT",
