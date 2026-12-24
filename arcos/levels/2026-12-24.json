@@ -21,5 +21,5 @@
  },
  "asOf": "2026-12-23T22:56:19Z",
  "source": "Robinhood quotes + option chain OI \u00d7 gamma (est., expiries 12/24-12/29, strikes within ~2% of spot)",
- "note": "Dec 24 is a half day (1 pm ET close)."
+ "note": "Dec 24 is a half day (1 pm ET close). | 20:13 CT night-desk check: priorHigh/priorLow/priorClose confirmed vs Robinhood 5-min bars (SPY 734.81/726.95/734.46, QQQ 677.74/666.395/677.23); gamma levels kept from the earlier run (narrower expiry window than the 60-day scale)."
 }
