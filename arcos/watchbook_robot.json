@@ -339,6 +339,94 @@
    "setup": "open",
    "entry": "next open",
    "stop": 348.57
+  },
+  {
+   "id": "RW261223-1",
+   "made": "2026-12-23",
+   "forDate": "2026-12-24",
+   "status": "new",
+   "sym": "PLTR",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 206.25,
+   "stop": 202.22,
+   "target": 214.31
+  },
+  {
+   "id": "RW261223-2",
+   "made": "2026-12-23",
+   "forDate": "2026-12-24",
+   "status": "new",
+   "sym": "PANW",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 496.43,
+   "stop": 482.97,
+   "target": 523.35
+  },
+  {
+   "id": "RW261223-3",
+   "made": "2026-12-23",
+   "forDate": "2026-12-24",
+   "status": "new",
+   "sym": "META",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 735.86,
+   "stop": 723.06,
+   "target": 761.45
+  },
+  {
+   "id": "RW261223-4",
+   "made": "2026-12-23",
+   "forDate": "2026-12-24",
+   "status": "new",
+   "sym": "ABNB",
+   "type": "swing",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 176.39,
+   "target": 201.05
+  },
+  {
+   "id": "RW261223-5",
+   "made": "2026-12-23",
+   "forDate": "2026-12-24",
+   "status": "new",
+   "sym": "PANW",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 301.08
+  },
+  {
+   "id": "RW261223-6",
+   "made": "2026-12-23",
+   "forDate": "2026-12-24",
+   "status": "new",
+   "sym": "V",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 350.34
+  },
+  {
+   "id": "RW261223-7",
+   "made": "2026-12-23",
+   "forDate": "2026-12-24",
+   "status": "new",
+   "sym": "ABNB",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 151.46
   }
  ]
 }
