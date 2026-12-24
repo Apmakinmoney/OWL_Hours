@@ -565,6 +565,17 @@
     "cmpVsSpy": 5.02,
     "inOut": 4.8,
     "inWin": true
+   },
+   "d5": {
+    "to": "2026-12-23",
+    "next": 1.06,
+    "win": true,
+    "cmpRet": 4.49,
+    "cmpWin": true,
+    "cmpVsSpy": -1.01,
+    "inOut": 4.79,
+    "inWin": true,
+    "needleToward": false
    }
   },
   {
@@ -610,6 +621,16 @@
     "cmpVsSpy": 0.57,
     "inOut": 0.63,
     "inWin": true
+   },
+   "d5": {
+    "to": "2026-12-24",
+    "next": -7.12,
+    "win": false,
+    "cmpRet": -4.19,
+    "cmpWin": false,
+    "cmpVsSpy": -7.12,
+    "inOut": -3.75,
+    "inWin": false
    }
   },
   {
@@ -735,7 +756,15 @@
    ],
    "compassOut": "TECH",
    "defensive": false,
-   "live": 102.1
+   "live": 102.1,
+   "d1": {
+    "to": "2026-12-23",
+    "cmpRet": 0.34,
+    "cmpWin": true,
+    "cmpVsSpy": -0.45,
+    "inOut": -1.05,
+    "inWin": false
+   }
   },
   {
    "date": "2026-12-23",
@@ -770,7 +799,51 @@
    ],
    "compassOut": "TECH",
    "defensive": false,
-   "live": 88.0
+   "live": 88.0,
+   "d1": {
+    "to": "2026-12-24",
+    "cmpRet": 1.19,
+    "cmpWin": true,
+    "cmpVsSpy": 0.4,
+    "inOut": 1.2,
+    "inWin": true
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "time": "16:20",
+   "next": null,
+   "in": [
+    "REIT",
+    "COMM",
+    "ENGY"
+   ],
+   "out": [
+    "SEMI",
+    "IND",
+    "DISC"
+   ],
+   "compass": "ENGY",
+   "compassDay": "TECH",
+   "compassWave": "COMM",
+   "compassTop": [
+    "flow",
+    "money",
+    "trend"
+   ],
+   "compassDayTop": [
+    "flow",
+    "accel",
+    "money"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "clock"
+   ],
+   "compassOut": "SEMI",
+   "defensive": false,
+   "live": 106.8
   }
  ],
  "intraday": [
@@ -3796,23 +3869,23 @@
    "wins": 4,
    "rate": 0.4,
    "avgEdge": -0.21,
-   "inOutN": 16,
-   "inOutWins": 8,
-   "compassN": 11,
-   "compassWins": 4,
-   "compassAvg": 0.19
+   "inOutN": 18,
+   "inOutWins": 9,
+   "compassN": 13,
+   "compassWins": 6,
+   "compassAvg": 0.28
   },
   "d5": {
-   "n": 7,
-   "wins": 2,
-   "rate": 0.286,
-   "avgEdge": -0.74,
-   "inOutN": 12,
-   "inOutWins": 5,
-   "compassN": 7,
-   "compassWins": 2,
-   "compassAvg": 0.03,
-   "needleN": 0,
+   "n": 9,
+   "wins": 3,
+   "rate": 0.333,
+   "avgEdge": -1.25,
+   "inOutN": 14,
+   "inOutWins": 6,
+   "compassN": 9,
+   "compassWins": 3,
+   "compassAvg": 0.06,
+   "needleN": 1,
    "needleWins": 0
   },
   "d20": {
@@ -3827,44 +3900,56 @@
    "compassAvg": null
   },
   "since": "2026-11-30",
-  "pending": 6,
+  "pending": 5,
+  "trust": {
+   "day": {
+    "n": 13,
+    "wins": 6,
+    "rate": 0.462,
+    "ready": false
+   },
+   "swing": {
+    "n": 9,
+    "wins": 3,
+    "rate": 0.333,
+    "ready": false
+   },
+   "wave": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "ready": false
+   }
+  },
   "rotation": {
-   "closed": 24,
-   "wins": 9,
-   "rate": 0.375,
-   "avgExcess": -0.25,
-   "avgDays": 2.8,
+   "closed": 26,
+   "wins": 11,
+   "rate": 0.423,
+   "avgExcess": -0.05,
+   "avgDays": 3.0,
    "open": [
-    {
-     "sector": "CYB",
-     "entry": "2026-12-15",
-     "days": 5,
-     "excess": 4.05,
-     "peakLead": 4.29,
-     "calledNext": true
-    },
     {
      "sector": "ENGY",
      "entry": "2026-12-18",
-     "days": 2,
-     "excess": 1.51,
-     "peakLead": 1.51,
+     "days": 4,
+     "excess": 1.62,
+     "peakLead": 2.15,
      "calledNext": false
     },
     {
      "sector": "COMM",
      "entry": "2026-12-21",
-     "days": 1,
-     "excess": 0.8,
-     "peakLead": 0.8,
+     "days": 3,
+     "excess": 1.23,
+     "peakLead": 1.25,
      "calledNext": false
     },
     {
      "sector": "REIT",
      "entry": "2026-12-22",
-     "days": 0,
-     "excess": null,
-     "peakLead": null,
+     "days": 2,
+     "excess": 0.52,
+     "peakLead": 0.52,
      "calledNext": false
     }
    ]
@@ -4175,10 +4260,13 @@
    "etf": "CIBR",
    "entry": "2026-12-15",
    "calledNext": true,
-   "status": "open",
-   "days": 5,
-   "excess": 4.05,
-   "peakLead": 4.29
+   "exit": "2026-12-24",
+   "exitWhy": "left the money-in list",
+   "status": "closed",
+   "days": 7,
+   "excess": 4.14,
+   "peakLead": 4.29,
+   "win": true
   },
   {
    "sector": "SEMI",
@@ -4201,9 +4289,10 @@
    "exit": "2026-12-22",
    "exitWhy": "money out",
    "status": "closed",
-   "days": 3,
-   "excess": null,
-   "peakLead": 3.01
+   "days": 4,
+   "excess": 0.56,
+   "peakLead": 3.01,
+   "win": true
   },
   {
    "sector": "ENGY",
@@ -4211,9 +4300,9 @@
    "entry": "2026-12-18",
    "calledNext": false,
    "status": "open",
-   "days": 2,
-   "excess": 1.51,
-   "peakLead": 1.51
+   "days": 4,
+   "excess": 1.62,
+   "peakLead": 2.15
   },
   {
    "sector": "COMM",
@@ -4221,9 +4310,9 @@
    "entry": "2026-12-21",
    "calledNext": false,
    "status": "open",
-   "days": 1,
-   "excess": 0.8,
-   "peakLead": 0.8
+   "days": 3,
+   "excess": 1.23,
+   "peakLead": 1.25
   },
   {
    "sector": "REIT",
@@ -4231,9 +4320,9 @@
    "entry": "2026-12-22",
    "calledNext": false,
    "status": "open",
-   "days": 0,
-   "excess": null,
-   "peakLead": null
+   "days": 2,
+   "excess": 0.52,
+   "peakLead": 0.52
   }
  ]
 }

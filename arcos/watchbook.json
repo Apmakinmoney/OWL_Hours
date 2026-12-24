@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 280.08,
-   "ret": 5.69
+   "mark": 284.53,
+   "ret": 7.37
   },
   {
    "id": "W261202-6",
@@ -594,8 +594,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 131.09,
-   "ret": 9.7
+   "mark": 133.23,
+   "ret": 11.49
   },
   {
    "id": "W261209-7",
@@ -880,8 +880,8 @@
    "option": null,
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 399.65,
-   "ret": 13.2
+   "mark": 398.38,
+   "ret": 12.84
   },
   {
    "id": "W261213-8",
@@ -909,8 +909,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 687.0800170898438,
-   "mark": 730.22,
-   "ret": 6.28
+   "mark": 736.89,
+   "ret": 7.25
   },
   {
    "id": "W261216-1",
@@ -1067,8 +1067,8 @@
    "option": "CRM 12/24 155P (~0.42 delta), reference only",
    "earnings": "none in next 31 days",
    "fill": 157.16000366210938,
-   "mark": 153.8,
-   "ret": 2.14
+   "mark": 156.67,
+   "ret": 0.31
   },
   {
    "id": "W261216-6",
@@ -1096,14 +1096,14 @@
    "option": null,
    "earnings": "2027-02-11 (tentative)",
    "fill": 211.0,
-   "mark": 231.83,
-   "ret": 9.87
+   "mark": 234.54,
+   "ret": 11.16
   },
   {
    "id": "W261223-1",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "closed",
    "sym": "AMZN",
    "sector": "DISC",
    "side": "long",
@@ -1129,13 +1129,19 @@
     "delta": 0.44,
     "mark": 2.93
    },
-   "earnings": "2027-02-04 pm (tentative)"
+   "earnings": "2027-02-04 pm (tentative)",
+   "fill": 274.8299865722656,
+   "exit": 275.2,
+   "exit_reason": "target",
+   "ret": 0.13,
+   "win": true,
+   "day": "2026-12-24"
   },
   {
    "id": "W261223-2",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "closed",
    "sym": "RTX",
    "sector": "IND",
    "side": "long",
@@ -1161,13 +1167,19 @@
     "delta": 0.48,
     "mark": 2.2
    },
-   "earnings": "2027-01-26 am (tentative)"
+   "earnings": "2027-01-26 am (tentative)",
+   "fill": 209.97999572753906,
+   "exit": 210.0,
+   "exit_reason": "target",
+   "ret": 0.01,
+   "win": true,
+   "day": "2026-12-24"
   },
   {
    "id": "W261223-3",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "closed",
    "sym": "CAH",
    "sector": "HLTH",
    "side": "long",
@@ -1193,13 +1205,19 @@
     "delta": 0.43,
     "mark": 2.5
    },
-   "earnings": "2027-02-04 am (tentative)"
+   "earnings": "2027-02-04 am (tentative)",
+   "fill": 278.2699890136719,
+   "exit": 278.8,
+   "exit_reason": "target",
+   "ret": 0.19,
+   "win": true,
+   "day": "2026-12-24"
   },
   {
    "id": "W261223-4",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "open",
    "sym": "NUE",
    "sector": "MAT",
    "side": "long",
@@ -1220,13 +1238,16 @@
    "why": "steel leader: 5d +7.1% vs SPY, rvol 1.16, closed near high above all SMAs; room to 52w high 287.7",
    "option": null,
    "earnings": "2027-01-27 pm (confirmed)",
-   "optionNote": "no expiry within 10 DTE (monthlies only)"
+   "optionNote": "no expiry within 10 DTE (monthlies only)",
+   "fill": 274.20001220703125,
+   "mark": 275.76,
+   "ret": 0.57
   },
   {
    "id": "W261223-5",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "open",
    "sym": "ISRG",
    "sector": "HLTH",
    "side": "long",
@@ -1252,13 +1273,16 @@
     "delta": 0.38,
     "mark": 6.5
    },
-   "earnings": "2027-01-21 pm (tentative) - after the 10-day window"
+   "earnings": "2027-01-21 pm (tentative) - after the 10-day window",
+   "fill": 437.45001220703125,
+   "mark": 438.28,
+   "ret": 0.19
   },
   {
    "id": "W261223-6",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "open",
    "sym": "IRM",
    "sector": "REIT",
    "side": "long",
@@ -1284,13 +1308,16 @@
     "delta": 0.41,
     "mark": 1.83
    },
-   "earnings": "2027-02-11 am (tentative)"
+   "earnings": "2027-02-11 am (tentative)",
+   "fill": 115.41999816894531,
+   "mark": 115.56,
+   "ret": 0.12
   },
   {
    "id": "W261223-7",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "open",
    "sym": "AMZN",
    "sector": "DISC",
    "side": "long",
@@ -1310,13 +1337,16 @@
    "flow": "Robinhood est. 1-30 DTE: calls $37.5M vs puts $8.3M (4.5x); side unknown",
    "why": "above 20/50/200-day, heaviest call premium of the list; stop under put wall and 50-day (257)",
    "option": null,
-   "earnings": "2027-02-04 pm (tentative)"
+   "earnings": "2027-02-04 pm (tentative)",
+   "fill": 274.8299865722656,
+   "mark": 274.21,
+   "ret": -0.23
   },
   {
    "id": "W261223-8",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "open",
    "sym": "RTX",
    "sector": "IND",
    "side": "long",
@@ -1336,13 +1366,16 @@
    "flow": "Robinhood est. 1-30 DTE: calls $0.30M vs puts $0.06M (5x); side unknown",
    "why": "defense leader at 52w-high list, above rising 50/200-day; stop under 200 wall and 200-day (195)",
    "option": null,
-   "earnings": "2027-01-26 am (tentative)"
+   "earnings": "2027-01-26 am (tentative)",
+   "fill": 209.97999572753906,
+   "mark": 211.38,
+   "ret": 0.67
   },
   {
    "id": "W261223-9",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "new",
+   "status": "open",
    "sym": "CAH",
    "sector": "HLTH",
    "side": "long",
@@ -1362,14 +1395,17 @@
    "flow": "Robinhood est. 1-30 DTE: calls $0.10M vs puts $0.003M; side unknown",
    "why": "steady uptrend, new 52w high, 20% above 200-day; stop under flip 265 and 50-day (266)",
    "option": null,
-   "earnings": "2027-02-04 am (tentative)"
+   "earnings": "2027-02-04 am (tentative)",
+   "fill": 278.2699890136719,
+   "mark": 278.85,
+   "ret": 0.21
   }
  ],
  "summary": {
   "day": {
-   "closed": 8,
-   "wins": 1,
-   "avgRet": -1.85,
+   "closed": 11,
+   "wins": 4,
+   "avgRet": -1.32,
    "open": 0,
    "expired": 4
   },
@@ -1377,16 +1413,16 @@
    "closed": 11,
    "wins": 3,
    "avgRet": -0.61,
-   "open": 1,
+   "open": 4,
    "expired": 0
   },
   "long": {
    "closed": 7,
    "wins": 0,
    "avgRet": -6.65,
-   "open": 5,
+   "open": 8,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-23T22:20:45+00:00"
+ "scoredAt": "2026-12-24T22:20:25+00:00"
 }
