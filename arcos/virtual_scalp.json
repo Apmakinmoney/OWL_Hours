@@ -3,12 +3,30 @@
  "note": "CEO Dec 2 2026: separate $500 paper book for 8:45-9:30 CT momentum scalps on SPY/QQQ, ~30 trades a day target. Fills are ESTIMATES (Black-Scholes from live prices; no free real-time option quotes). Never real money. scalp_job.py.",
  "start": 500.0,
  "started": "2026-12-03",
- "cash": 316.0,
- "value": 316.0,
+ "cash": 258.0,
+ "value": 307.0,
  "high": 500.0,
- "asOf": "2026-12-23T15:30:05+00:00",
- "lastRun": "2026-12-23",
- "open": [],
+ "asOf": "2026-12-24T15:00:05+00:00",
+ "lastRun": "2026-12-24",
+ "open": [
+  {
+   "id": "S0009",
+   "sym": "QQQ",
+   "kind": "C",
+   "strike": 687,
+   "security": "QQQ 12/24 687C (0DTE)",
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 0.58,
+   "peak": 0.58,
+   "delta": 0.2,
+   "opened": "2026-12-24 08:55 CT",
+   "why": "retest of OR high 682.29 held, above VWAP 680.66",
+   "level": 682.29,
+   "iv": 0.1251,
+   "est": true
+  }
+ ],
  "closed": [
   {
    "id": "S0001",
@@ -179,6 +197,12 @@
    "trades": 1,
    "wins": 0,
    "pnl": -31.0
+  },
+  "2026-12-24": {
+   "entries": 1,
+   "trades": 0,
+   "wins": 0,
+   "pnl": 0.0
   }
  },
  "stats": {
