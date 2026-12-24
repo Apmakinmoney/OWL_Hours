@@ -1,9 +1,8 @@
 {
- "date": "2026-12-24",
  "stance": "BULL",
- "score": 3,
- "why": "Robot-method +4 (SPY above 20-day, 5-day +5.5%, VIX -8.5%, pre-market +0.3%; 6:45 file not written today) cut 1: SPY pre-market pinned at 200-day 736.7 and under 50-day 739.2 on the gamma flip ~737, core PCE 3-yr high with 10y >5%; US-China truce headline, call-heavy 1DTE flow and flat dollar keep it BULL",
- "src": "morning brief",
- "asOf": "2026-12-24T13:26:26+00:00",
- "robot_score": null
+ "score": 4,
+ "why": "SPY above 20-day avg, 5-day +5.5%, VIX -11%, S&P futures overnight +3.4%",
+ "date": "2026-12-24",
+ "src": "overnight read",
+ "asOf": "2026-12-24T13:43:00+00:00"
 }

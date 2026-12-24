@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-23T13:44:14+00:00",
- "date": "2026-12-23",
- "es_pct": 2.49,
+ "asOf": "2026-12-24T13:43:00+00:00",
+ "date": "2026-12-24",
+ "es_pct": 3.43,
  "gap": "BIG GAP UP",
  "quotes": {
   "ES": {
-   "price": 7394.5,
+   "price": 7462.5,
    "prev": 7215.06,
-   "pct": 2.49,
+   "pct": 3.43,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 27796.25,
+   "price": 28230.5,
    "prev": 27370.68,
-   "pct": 1.55,
+   "pct": 3.14,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 50351.0,
+   "price": 50649.0,
    "prev": 49524.0,
-   "pct": 1.67,
+   "pct": 2.27,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2701.1,
+   "price": 2715.7,
    "prev": 2651.13,
-   "pct": 1.88,
+   "pct": 2.44,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 81.95,
+   "price": 80.75,
    "prev": 81.25,
-   "pct": 0.86,
+   "pct": -0.62,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3613.0,
+   "price": 3663.4,
    "prev": 3677.9,
-   "pct": -1.76,
+   "pct": -0.39,
    "name": "Gold"
   },
   "SI": {
-   "price": 41.34,
+   "price": 42.96,
    "prev": 42.75,
-   "pct": -3.28,
+   "pct": 0.5,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.35,
+   "price": 106.17,
    "prev": 106.29,
-   "pct": 0.06,
+   "pct": -0.12,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 46876.0,
-   "prev": 47046.84,
-   "pct": -0.36,
+   "price": 48638.65,
+   "prev": 46406.33,
+   "pct": 4.81,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 17.07,
-   "prev": 20.38,
-   "pct": -16.24,
+   "price": 15.49,
+   "prev": 17.39,
+   "pct": -10.93,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 15.0,
-   "prev": 26.04,
-   "pct": -42.4,
+   "price": 12.75,
+   "prev": 23.25,
+   "pct": -45.16,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
    "NVDA",
-   128
-  ],
-  [
-   "SPY",
-   81
+   124
   ],
   [
    "SPCX",
-   80
+   89
+  ],
+  [
+   "SPY",
+   63
   ],
   [
    "MU",
-   49
+   45
+  ],
+  [
+   "TSLA",
+   33
   ],
   [
    "NKE",
-   41
-  ],
-  [
-   "AMZN",
-   36
+   31
   ]
  ],
  "headlines": [
-  "Propellant Market Forecast to Grow from $17.86 Billion (2026) to $23.78 Billion by 2031, Profiling Northrop Grumman, ArianeGroup, SpaceX & 11 Other Key Players",
-  "SpaceX shares hit Trump Accounts today",
-  "Musk\u2019s donated SpaceX shares distributed to US kids via Trump Accounts",
-  "UnitedHealth Group Announces Earnings Release Date",
-  "Is Coinbase Giving Up on Altcoins? CEO Hints at Major Business Shift"
+  "ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk",
+  "SpaceX completes 'double catch' of booster rocket, Starship vehicle",
+  "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
+  "Has IWD Kept Pace With The S&P 500?",
+  "Top Analyst Reports for JPMorgan Chase, Palantir & Caterpillar"
  ],
  "thesis": {
   "stance": "BULL",
   "score": 4,
-  "why": "SPY above 20-day avg, 5-day +4.9%, VIX -16%, S&P futures overnight +2.5%"
+  "why": "SPY above 20-day avg, 5-day +5.5%, VIX -11%, S&P futures overnight +3.4%"
  }
 }
