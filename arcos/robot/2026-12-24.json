@@ -984,34 +984,36 @@
   "ROBOT PAPER exit: SOLD 2 AXON 01/01 450C (8DTE) @ 10.15 (+12.2%, $+220) · Floor +15% · est. fill",
   "Movers list (24): AXON, IP, MOS, AVGO, FLEX, SPCX, HPE, CBOE, DELL, DLTR, GNRC, TPR…",
   "Movers list (24): UHS, INTC, AVGO, SNDK, AMD, OKTA, RL, STZ, MU, ALGN, GNRC, TPR…",
-  "⚠️ DATA LATE 12:05 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh."
+  "⚠️ DATA LATE 12:05 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
+  "Movers list (24): MRNA, LITE, ECHO, NBIS, MU, KMB, ULTA, BE, P, ALB, GNRC, TPR…",
+  "Movers list (24): STLD, CIEN, HAL, MRNA, BE, KEYS, COHR, LITE, MPWR, ECHO, GNRC, TPR…"
  ],
  "regime": "CALM",
  "vol": {
   "VIX1D": {
-   "price": 11.11,
+   "price": 11.19,
    "prev": 13.03,
-   "pct": -14.74
+   "pct": -14.12
   },
   "VIX9D": {
-   "price": 11.64,
+   "price": 11.71,
    "prev": 12.75,
-   "pct": -8.71
+   "pct": -8.16
   },
   "VIX": {
-   "price": 14.93,
+   "price": 14.82,
    "prev": 15.68,
-   "pct": -4.78
+   "pct": -5.48
   },
   "VIX3M": {
-   "price": 18.77,
+   "price": 18.71,
    "prev": 19.16,
-   "pct": -2.04
+   "pct": -2.35
   },
   "VIX6M": {
-   "price": 21.25,
+   "price": 21.14,
    "prev": 21.53,
-   "pct": -1.3
+   "pct": -1.81
   }
  },
  "day": {
@@ -1021,7 +1023,7 @@
   "pnl": 220.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 70,
-  "stale": 3
+  "checks": 81,
+  "stale": 14
  }
 }
