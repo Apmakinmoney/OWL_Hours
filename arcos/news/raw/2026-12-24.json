@@ -1904,7 +1904,456 @@
    ],
    "cause": "product",
    "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "CNBC",
+   "title": "Business is booming in the year-round Christmas town",
+   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "pub": "Thu, 24 Dec 2026 13:00:02 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "CNBC",
+   "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+   "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+   "pub": "Thu, 24 Dec 2026 13:15:01 GMT",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Bradley Tusk wants Nvidia CEO Jensen Huang out, and Mohamed El-Erian says he should stop talking",
+   "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-nvidia-ceo-jensen-huang-out-and-mohamed-el-erian-says-he-should-stop-talking-133253716.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:32:53 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+   "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
+   "url": "https://www.fool.com/investing/2026/12/24/alphabet-has-one-of-the-cheapest-ai-valuations-in-big-tech-heres-what-the-market-is-missing/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:38:01 +0000",
+   "tickers": [
+    "GOOGL"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Berkshire Hathaway Puts 60% of Its Stock Portfolio in Just 4 Companies. Here’s What $100,000 in Each Did Over 10 Years",
+   "url": "https://247wallst.com/investing/2026/12/24/berkshire-hathaway-puts-60-of-its-stock-portfolio-in-just-4-companies-heres-what-100000-in-each-did-over-10-years/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:33:09 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued",
+   "url": "https://finance.yahoo.com/energy/articles/louisiana-family-rejected-entergys-2k-133000878.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:30:00 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees ‘Little To No Impact’ On Meta, Apple",
+   "url": "https://stocktwits.com/news-articles/markets/equity/meta-ordered-to-halt-smart-glasses-sales-in-netherlands-gene-munster-sees-little-to-no-impact-on-meta-apple/cNdkHTMRaJJ?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:27:56 +0000",
+   "tickers": [
+    "AAPL",
+    "META"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:26:45 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Tesla Delivers Two Cybercabs, but Did Elon Musk Keep His $30,000 Promise?",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64428018/tesla-cybercab-polymarket-dispute?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:17:03 +0000",
+   "tickers": [
+    "TSLA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:08:16 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Meta Stock Is Having Its Best December Since 2013",
+   "url": "https://247wallst.com/investing/2026/12/24/meta-stock-is-having-its-best-december-since-2013/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:03:20 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "China Curbs Are “Economically Irrelevant for Nvidia at Worst,” per Gavin Baker. It Will Sell Every Rubin It Can Make",
+   "url": "https://www.tikr.com/blog/china-curbs-are-economically-irrelevant-for-nvidia-at-worst-per-gavin-baker-it-will-sell-every-rubin-it-can-make?ref=yahoofinance&tlnk=yf-261224-4543jp4j&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:01:09 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+   "url": "https://www.tikr.com/blog/coreweave-has-a-spacex-problem-same-1-7-gw-today-250-billion-of-nvidia-chips-reportedly-coming?ref=yahoofinance&tlnk=yf-261224-xjgxv3jf&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:00:47 +0000",
+   "tickers": [
+    "NVDA",
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "‘What can I say, I got had’: Jim Cramer admits he was duped by Jensen Huang, says the move now is to ‘get out of Nvidia’",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/got-had-jim-cramer-admits-130000323.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:00:00 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Colgate-Palmolive Hit a 52-Week High in November. Is It Still a Buy?",
+   "url": "https://www.fool.com/investing/2026/12/24/colgate-palmolive-hit-52-week-high-november-is-it-still-buy/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:20:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "A $90 Billion Computing Bill Could Push OpenAI Into Its IPO",
+   "url": "https://247wallst.com/investing/2026/12/24/a-90-billion-computing-bill-could-push-openai-into-its-ipo/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:13:18 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Can Ford Stock Reach an 8% Profit Margin by 2029?",
+   "url": "https://www.fool.com/investing/2026/12/24/can-ford-stock-reach-an-8-profit-margin-by-2029/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:05:02 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Is Owning Both VOO and VTI Actually Worth It? Here's My Honest Take.",
+   "url": "https://www.fool.com/investing/2026/12/24/is-owning-both-voo-and-vti-actually-worth-it-heres-my-honest-take/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:34:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Meta’s 10-Year Run Has Been Massive. Can AI Keep It Going?",
+   "url": "https://247wallst.com/investing/2026/12/24/metas-10-year-run-has-been-massive-can-ai-keep-it-going/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:05:15 +0000",
+   "tickers": [
+    "META"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Jim Cramer vs. Wall Street: 5 Stocks They Disagree On",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-vs-wall-street-125410113.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:54:10 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Could Anthropic Actually Climb 21%? Or Is Citi Totally Wrong?",
+   "url": "https://www.tikr.com/blog/could-anthropic-actually-climb-21-or-is-citi-totally-wrong?ref=yahoofinance&tlnk=yf-261224-jpr8rphw&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:56:51 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Qualcomm Pays More and Earns More. Nokia Has the Momentum. Which Stock Is Better for Retirees?",
+   "url": "https://247wallst.com/investing/2026/12/24/qualcomm-pays-more-and-earns-more-nokia-has-the-momentum-which-stock-is-better-for-retirees/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:55:54 +0000",
+   "tickers": [
+    "QCOM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Micron, Sandisk, or SK Hynix? Here's the 1 Memory Stock I'd Buy for 2027.",
+   "url": "https://www.fool.com/investing/2026/12/24/micron-sandisk-sk-hynix-memory-chip-stock-buy-2027/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:51:02 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Can Rising HBM Demand Strengthen Micron's Growth Outlook?",
+   "url": "https://finance.yahoo.com/technology/articles/rising-hbm-demand-strengthen-microns-122700924.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:27:00 +0000",
+   "tickers": [
+    "MU"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Is HPE Stock Paying You Enough For Its Swings?",
+   "url": "https://www.trefis.com/stock/hpe/articles/638266/is-hpe-stock-paying-you-enough-for-its-swings/2026-12-24?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:20:14 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
+   "url": "https://247wallst.com/investing/2026/12/24/nebius-eyes-pre-tax-breakeven-by-2027-the-funding-shift-bulls-watch/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:15:04 +0000",
+   "tickers": [
+    "NBIS"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Super Micro Just Gained 19% in a Week: Take Profits, or Buy More?",
+   "url": "https://www.tikr.com/blog/super-micro-just-gained-19-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261224-xxxx5ch7&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:17:31 +0000",
+   "tickers": [
+    "SMCI"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "3 Stocks That Deserve a Spot on Wall Street’s Nice List",
+   "url": "https://www.marketbeat.com/articles/3-stocks-that-deserve-a-spot-on-wall-streets-nice-list/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:10:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Robinhood Has Disappointed for Three Months. Mizuho Still Sees 45% Upside",
+   "url": "https://www.tikr.com/blog/robinhood-has-disappointed-for-three-months-mizuho-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261224-23jfrrjx&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:59:48 +0000",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Governments Warn of AI-Driven Disruption - Code Blue Urges Organizations to Prepare for the First 72 Minutes",
+   "url": "https://finance.yahoo.com/technology/ai/articles/governments-warn-ai-driven-disruption-133600101.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:36:00 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "IBM on Track to Rejoin the Dogs of the Dow. Is Its Dividend Worth Buying For?",
+   "url": "https://247wallst.com/investing/2026/12/24/ibm-on-track-to-rejoin-the-dogs-of-the-dow-is-its-dividend-worth-buying-for/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:23:59 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Tesla Has Registered 2,862 Robotaxis in Texas, Sawyer Merritt Says. Lucid’s Uber Program Has More Than 100",
+   "url": "https://www.tikr.com/blog/tesla-has-registered-2862-robotaxis-in-texas-sawyer-merritt-says-lucids-uber-program-has-more-than-100?ref=yahoofinance&tlnk=yf-261224-j363j59v&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:06:23 +0000",
+   "tickers": [
+    "TSLA",
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Make the Most of Your Retirement with These Top-Ranked Mutual Funds",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/most-retirement-top-ranked-mutual-120002062.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:00:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Chevron Is Up 39% in a Year. Mizuho Sees Another 26%",
+   "url": "https://www.tikr.com/blog/chevron-is-up-39-in-a-year-mizuho-sees-another-26?ref=yahoofinance&tlnk=yf-261224-5m98g7m3&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:59:08 +0000",
+   "tickers": [
+    "CVX"
+   ],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "What Could Still Lift Eli Lilly Stock?",
+   "url": "https://www.trefis.com/stock/lly/articles/638263/what-could-still-lift-eli-lilly-stock/2026-12-24?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:40:17 +0000",
+   "tickers": [
+    "LLY"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
+   "url": "https://247wallst.com/investing/2026/12/24/shareholder-lawsuit-alleges-jeff-bezos-sold-nearly-37-billion-of-amazon-stock-at-prices-inflated-by-prime-dark-patterns/?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:37:08 +0000",
+   "tickers": [
+    "AMZN"
+   ],
+   "cause": "legal",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "The Year Of The Biggest IPO Ever: How SpaceX, ANT And Others Look On Stocktwits",
+   "url": "https://stocktwits.com/news-articles/markets/equity/space-x-anthropic-and-bending-spoons-how-2026-s-biggest-ip-os-are-performing-on-stocktwits/cNdkupoRaJ7?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 13:14:46 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Cathie Wood Just Bought $9 Million of Taiwan Semiconductor Across 2 ARK Funds",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-bought-9-million-of-taiwan-semiconductor-across-2-ark-funds?ref=yahoofinance&tlnk=yf-261224-wwm7w864&.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 08:54:10 +0000",
+   "tickers": [
+    "TSM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "07:42",
+   "source": "Yahoo",
+   "title": "Can FuelCell Energy Turn Its $4B Backlog Into Revenue Growth?",
+   "url": "https://finance.yahoo.com/energy/articles/fuelcell-energy-turn-4b-backlog-121500639.html?.tsrc=rss",
+   "pub": "Thu, 24 Dec 2026 12:15:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
   }
  ],
- "asOf": "2026-12-24T12:45:39+00:00"
+ "asOf": "2026-12-24T13:42:57+00:00"
 }
