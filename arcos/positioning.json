@@ -1667,6 +1667,114 @@
    "flow": "LEAPS calls $19.3M vs puts $4.3M",
    "news": "no headline",
    "why": "Cyber strongest; review at earnings Feb 16"
+  },
+  {
+   "date": "2026-12-24",
+   "horizon": "short",
+   "sym": "META",
+   "side": "long",
+   "entry": "break 737.00 (prior-day high)",
+   "stop": 719,
+   "target": 750,
+   "level": {
+    "kind": "put wall (OI) + prior-day low",
+    "price": 720,
+    "size": "1.4K put OI; 12/23 low 722.76",
+    "distancePct": -1.5
+   },
+   "flow": "Robinhood est. 12/31: calls 8,550 vs puts 2,298 ($5.3M vs $2.1M), side unknown",
+   "news": "no headline",
+   "why": "Comm leader above 20/50/200-day; call wall 750 then 760; earnings 1/27"
+  },
+  {
+   "date": "2026-12-24",
+   "horizon": "short",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "break 503.50 (week high)",
+   "stop": 489,
+   "target": 540,
+   "level": {
+    "kind": "put strike OI + prior-day low",
+    "price": 490,
+    "size": "484 put OI; 12/23 low 490.01",
+    "distancePct": -2.0
+   },
+   "flow": "Robinhood est. 12/31 calls 2,001 vs puts 1,239; Feb-19 calls 612 vs 150 ($1.9M vs $0.6M)",
+   "news": "news: Palo Alto acquisition (CNBC Investing Club 12/23)",
+   "why": "Cyber leadership, above all MAs; call wall 540 (7.1K OI)"
+  },
+  {
+   "date": "2026-12-24",
+   "horizon": "mid",
+   "sym": "XOM",
+   "side": "long",
+   "entry": "157.5-159.5",
+   "stop": 154.5,
+   "target": 165,
+   "level": {
+    "kind": "20/200-day cluster + put strike OI",
+    "price": 157.7,
+    "size": "155P 852 OI",
+    "distancePct": -1.0
+   },
+   "flow": "Robinhood est. 12/31 calls 3,610 vs puts 1,125; Jan-22 calls 106 vs 11 (thin)",
+   "news": "no headline",
+   "why": "Energy rotating in; call wall 165; exit before 1/29 earnings"
+  },
+  {
+   "date": "2026-12-24",
+   "horizon": "mid",
+   "sym": "XLC",
+   "side": "long",
+   "entry": "114-116.6",
+   "stop": 109,
+   "target": 122,
+   "level": {
+    "kind": "200/20-day + week low",
+    "price": 111.3,
+    "size": "200d 111.3, 20d 110.6, week low 109.28",
+    "distancePct": -4.5
+   },
+   "flow": "no XLC chain pulled; proxy META Jan-22 calls 777 vs puts 108 ($1.4M vs $0.3M)",
+   "news": "no headline",
+   "why": "Comm leads the rotation wave (score 73)"
+  },
+  {
+   "date": "2026-12-24",
+   "horizon": "long",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "499.7 ref",
+   "stop": 444,
+   "target": null,
+   "level": {
+    "kind": "20-day avg",
+    "price": 444,
+    "size": "review on close below",
+    "distancePct": -11.1
+   },
+   "flow": "Feb-19 calls 612 vs puts 150",
+   "news": "news: acquisition",
+   "why": "Cyber leadership (+23% vs SPY 20d); clock in Expansion favors growth; earnings late Feb (unverified)"
+  },
+  {
+   "date": "2026-12-24",
+   "horizon": "long",
+   "sym": "META",
+   "side": "long",
+   "entry": "731 ref",
+   "stop": 687,
+   "target": null,
+   "level": {
+    "kind": "week low",
+    "price": 687.5,
+    "size": "50d 649 / 200d 629 below",
+    "distancePct": -6.0
+   },
+   "flow": "12/31 calls 8,550 vs puts 2,298; Jan-22 calls 777 vs 108",
+   "news": "no headline",
+   "why": "Comm leader; growth favored by the clock; earnings 1/27 pm (unverified)"
   }
  ]
 }
