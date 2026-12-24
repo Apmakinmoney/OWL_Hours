@@ -871,6 +871,75 @@
     "volume 0.4x (< 1.2x)",
     "eye rule 6 grind (Sal objection)"
    ]
+  },
+  {
+   "t": "11:11",
+   "sym": "QQQ",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 682.54,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 682.47
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "11:26",
+   "sym": "AVGO",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 400.78,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 400.35
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "11:29",
+   "sym": "AVGO",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 400.79,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 400.68
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "11:29",
+   "sym": "DLTR",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 148.43,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 148.2
+   },
+   "pass": false,
+   "why_not": [
+    "wrong side of VWAP",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -881,34 +950,35 @@
   "Movers list (24): CIEN, SMCI, COHR, ON, CMG, MRNA, ERIE, FSLR, NCLH, WYNN, GNRC, TPR…",
   "Movers list (24): GNRC, TPL, DLTR, WYNN, CMG, MOS, EBAY, MRNA, CDNS, SNPS, TPR, AXON…",
   "Movers list (24): FDS, FSLR, RDDT, TER, MRNA, NVDA, LVS, TXN, BE, PPG, GNRC, TPR…",
-  "ROBOT PAPER exit: SOLD 2 AXON 01/01 450C (8DTE) @ 10.15 (+12.2%, $+220) · Floor +15% · est. fill"
+  "ROBOT PAPER exit: SOLD 2 AXON 01/01 450C (8DTE) @ 10.15 (+12.2%, $+220) · Floor +15% · est. fill",
+  "Movers list (24): AXON, IP, MOS, AVGO, FLEX, SPCX, HPE, CBOE, DELL, DLTR, GNRC, TPR…"
  ],
  "regime": "CALM",
  "vol": {
   "VIX1D": {
-   "price": 11.06,
+   "price": 11.12,
    "prev": 13.03,
-   "pct": -15.12
+   "pct": -14.66
   },
   "VIX9D": {
-   "price": 11.93,
+   "price": 11.81,
    "prev": 12.75,
-   "pct": -6.43
+   "pct": -7.37
   },
   "VIX": {
-   "price": 15.01,
+   "price": 14.97,
    "prev": 15.68,
-   "pct": -4.27
+   "pct": -4.53
   },
   "VIX3M": {
-   "price": 18.75,
+   "price": 18.76,
    "prev": 19.16,
-   "pct": -2.14
+   "pct": -2.09
   },
   "VIX6M": {
-   "price": 21.33,
+   "price": 21.27,
    "prev": 21.53,
-   "pct": -0.93
+   "pct": -1.21
   }
  },
  "day": {
@@ -918,7 +988,7 @@
   "pnl": 220.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 48,
+  "checks": 59,
   "stale": 0
  }
 }
