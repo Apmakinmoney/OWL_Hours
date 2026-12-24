@@ -1,20 +1,6 @@
 {
- "asOf": "2026-12-23T22:52:33+00:00",
+ "asOf": "2026-12-24T22:54:49+00:00",
  "events": [
-  {
-   "date": "2026-12-23",
-   "kind": "gdp",
-   "title": "GDP",
-   "time": "8:30 am ET",
-   "checked": true
-  },
-  {
-   "date": "2026-12-23",
-   "kind": "pce",
-   "title": "PCE inflation (Fed's favorite)",
-   "time": "8:30 am ET",
-   "unconfirmed": true
-  },
   {
    "date": "2027-01-08",
    "kind": "jobs",
@@ -94,7 +80,6 @@
   }
  },
  "warnings": [
-  "Fact-check: PCE inflation (Fed's favorite) on 2026-12-23 is not on the official schedule (shown as unconfirmed)",
   "Fact-check: added CPI inflation report on 2027-01-13 from the official schedule",
   "Fact-check: added Jobs report on 2027-01-08 from the official schedule",
   "Fact-check: added Jobs report on 2027-02-05 from the official schedule",
