@@ -3580,6 +3580,41 @@
    ],
    "compassOut": "REIT",
    "defensive": false
+  },
+  {
+   "date": "2026-12-24",
+   "time": "09:51",
+   "next": null,
+   "in": [
+    "CYB",
+    "ENGY",
+    "COMM"
+   ],
+   "out": [
+    "SEMI",
+    "UTIL",
+    "STPL"
+   ],
+   "compass": "ENGY",
+   "compassDay": "TECH",
+   "compassWave": "ENGY",
+   "compassTop": [
+    "flow",
+    "money",
+    "trend"
+   ],
+   "compassDayTop": [
+    "flow",
+    "accel",
+    "money"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "flow",
+    "breadth"
+   ],
+   "compassOut": "UTIL",
+   "defensive": false
   }
  ],
  "summary": {
