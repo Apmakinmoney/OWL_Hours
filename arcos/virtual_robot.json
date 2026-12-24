@@ -4,9 +4,9 @@
  "start": 10000.0,
  "started": "2026-12-07",
  "cash": 6022.0,
- "value": 7772.0,
+ "value": 8054.0,
  "high": 10094.0,
- "asOf": "2026-12-24T15:26:31+00:00",
+ "asOf": "2026-12-24T15:59:31+00:00",
  "open": [
   {
    "id": "R025",
@@ -25,7 +25,7 @@
    "qty_open": 2,
    "entry": 9.05,
    "cost": 1810.0,
-   "peak": 9.05,
+   "peak": 10.62,
    "floor": null,
    "tp": 13.58,
    "stop": -35.0,
@@ -61,7 +61,10 @@
     "invalidation": "AXON closes two 5-min bars in a row below 437.70",
     "ceo_thesis": "supports"
    },
-   "est": true
+   "est": true,
+   "seen": "09:59",
+   "mark": 10.37,
+   "pct": 14.6
   }
  ],
  "closed": [
@@ -1091,7 +1094,7 @@
    "pnl": 0.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 15,
+   "checks": 26,
    "stale": 0
   }
  },
