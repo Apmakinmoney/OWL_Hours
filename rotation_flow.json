@@ -1,76 +1,77 @@
 {
- "asOf": "2026-12-23T22:56:19Z",
- "source": "Robinhood option volume \u00d7 mark, end of day (est.)",
+ "asOf": "2026-12-24T22:54:50Z",
+ "source": "Robinhood option volume × mark, end of day (est.)",
+ "note": "Dec 24 half day. Expiries 12/31, 1/8, 1/15 (expired 0DTE excluded); strikes within ~2.5% of spot. Side unknown.",
  "sectors": {
   "FIN": {
-   "net": 90134,
-   "ncp": 164049,
-   "npp": 73916
+   "net": 59974,
+   "ncp": 437362,
+   "npp": 377388
   },
   "REIT": {
-   "net": 6908,
-   "ncp": 9382,
-   "npp": 2475
+   "net": 1120,
+   "ncp": 1780,
+   "npp": 660
   },
   "DISC": {
-   "net": 117252,
-   "ncp": 167675,
-   "npp": 50422
+   "net": -232960,
+   "ncp": 39585,
+   "npp": 272545
   },
   "TECH": {
-   "net": 269626,
-   "ncp": 351610,
-   "npp": 81985
+   "net": 113138,
+   "ncp": 171540,
+   "npp": 58402
   },
   "CYB": {
-   "net": 35005,
-   "ncp": 52110,
-   "npp": 17105
+   "net": 10088,
+   "ncp": 24680,
+   "npp": 14592
   },
   "SEMI": {
-   "net": 11272028,
-   "ncp": 13006788,
-   "npp": 1734760
+   "net": -2707872,
+   "ncp": 880898,
+   "npp": 3588770
   },
   "COMM": {
-   "net": -35285,
-   "ncp": 16400,
-   "npp": 51685
+   "net": 15698,
+   "ncp": 26138,
+   "npp": 10440
   },
   "IND": {
-   "net": 98300,
-   "ncp": 237423,
-   "npp": 139123
+   "net": 430961,
+   "ncp": 458296,
+   "npp": 27335
   },
   "MAT": {
-   "net": -11610,
-   "ncp": 29870,
-   "npp": 41480
+   "net": -76759,
+   "ncp": 11968,
+   "npp": 88727
   },
   "ENGY": {
-   "net": 339985,
-   "ncp": 476457,
-   "npp": 136472
+   "net": 169773,
+   "ncp": 219607,
+   "npp": 49834
   },
   "GOLD": {
-   "net": 1953600,
-   "ncp": 2235230,
-   "npp": 281630
+   "net": 3410672,
+   "ncp": 3681874,
+   "npp": 271203
   },
   "STPL": {
-   "net": -6804,
-   "ncp": 211707,
-   "npp": 218510
+   "net": -84492,
+   "ncp": 52104,
+   "npp": 136596
   },
   "HLTH": {
-   "net": 515107,
-   "ncp": 531186,
-   "npp": 16079
+   "net": -591184,
+   "ncp": 422306,
+   "npp": 1013490
   },
   "UTIL": {
-   "net": 140347,
-   "ncp": 192982,
-   "npp": 52634
+   "net": 25400,
+   "ncp": 33964,
+   "npp": 8564
   }
  }
 }

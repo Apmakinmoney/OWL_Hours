@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-24",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "R025 AXON 01/01 450C ORB retest exited at the +15% floor, +$220 (est.): robot's first green day this week",
+    "Profit floor locked the gain at 11:05 CT; trade closed same day well before the 12:50 close-out"
+   ],
+   "weak": [
+    "Scalp book 1/9 wins all-time, $295 (-41%); S0009 QQQ 687C stopped -36% (still open)",
+    "Robot -$905 this week, -$1,948 all-time (8W/17L) (still open)",
+    "Robot data gate stale on 16 of 83 checks (arcos/robot/2026-12-24.json)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "All 59 robot signals logged with block reasons (eye rules 96, volume 43): data for the free filter test",
+    "No candidate forced trades in the half-day holiday tape"
+   ],
+   "weak": [
+    "v1.8 still 14/30 paper trades; no arcos/paper/2026-12-24.json shadow log (still open)",
+    "4 of the last 5 candidates failed (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "5.3.2 save fix held: robot entry 09:26, exit 11:05 and scalp commits all on main",
+    "Office report regenerated cleanly after the close"
+   ],
+   "weak": [
+    "Overnight read (7:43 CT, commit bf94937) overwrote the morning brief thesis (BULL 3 -> BULL 4) and the watchdog sent a false LATE at 9:25 (f959cbb)",
+    "pnl_history 12/21-22 real_value $78.82 from stale account.json (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Flow ring rebuilt excluding expired 0DTE (QQQ 0DTE put premium $168M at expiry marks would have skewed it)",
+    "CYB rotation trade closed as a win (+4.14% vs SPY over 7 days)"
+   ],
+   "weak": [
+    "Arrow 1-day 4/10, 5-day 3/9 (still open)",
+    "No next sector again; clock moved 0 deg (latest.json unchanged since 12/23)"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All Claude runs today succeeded (brief, robot starter x2, close-out, fills pull)",
+    "Evening PDF filed and Monday levels written"
+   ],
+   "weak": [
+    "20 review lists awaiting picks since Dec 8 (still open)",
+    "Friday exec meeting scheduled for Dec 25 with no holiday skip",
+    "Evening flow pull needed ~1,000 contract IDs (heavy usage) (still open)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Engineering",
+   "change": "Overnight-read robot never overwrites a thesis the morning brief already wrote; watchdog checks the brief itself",
+   "why": "Today's thesis BULL 3 became BULL 4 and a false LATE went out",
+   "cost": "Small code fix, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Operations",
+   "change": "Add a holiday skip to the Friday exec meeting (Dec 25, Jan 1)",
+   "why": "Avoids two wasted runs",
+   "cost": "One-line prompt edit",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Quant lab",
+   "change": "Free robot filter: rel volume >=1.2x + 3-bar momentum at entry",
+   "why": "Robot -$1,948, 32% wins, no flow check",
+   "cost": "No usage; 30 paper trades before live",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Market & clock",
+   "change": "Standard flow method: 1-30 DTE, no expired 0DTE, strikes within +/-2.5%",
+   "why": "0DTE expiry marks distort put/call premium",
+   "cost": "No extra usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Operations",
+   "change": "Trim the evening flow pull to the 2 nearest expiries per sector ETF",
+   "why": "~1,000 contract IDs tonight, heaviest step",
+   "cost": "About half the usage of that step; slightly less coverage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Engineering",
+   "change": "reports_job.py stops writing REAL from stale account.json",
+   "why": "Vision tab shows $78.82 for 12/21-22 vs $0.54",
+   "cost": "Small fix",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

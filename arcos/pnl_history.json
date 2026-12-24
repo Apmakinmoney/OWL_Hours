@@ -1,5 +1,5 @@
 {
- "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
  "days": [
   {
    "date": "2026-12-01",
@@ -171,6 +171,20 @@
    "scalp_value": 316.0,
    "creator_day": 0.0,
    "note": "Up day (SPY +0.79%, QQQ +1.20%), vol CALM (VIX 15.87). Robot book 1 close: R024 MMM 185P time stop -$264 (est.). Strict/explore 0 trades. Scalp S0008 QQQ 676C stop -$31 (est.). Real 7123 $0.54 (Robinhood; executor off). No CEO trades pulled.",
+   "source": "Morgan evening report"
+  },
+  {
+   "date": "2026-12-24",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "robot_day": 220.0,
+   "robot_value": 8052.0,
+   "scalp_day": -21.0,
+   "scalp_value": 295.0,
+   "creator_day": 0.0,
+   "note": "Half day (1 pm ET close). Up day (SPY +0.77%, QQQ +0.52%), vol CALM (VIX 14.82, -5.5%). Robot R025 AXON 01/01 450C ORB retest, floor +15% exit +$220 (est.). Strict/explore 0 trades. Scalp S0009 QQQ 687C stop -$21 (est.). Real 7123 $0.54 (Robinhood; executor off). No CEO trades pulled.",
    "source": "Morgan evening report"
   }
  ]

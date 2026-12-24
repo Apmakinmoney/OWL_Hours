@@ -1,0 +1,25 @@
+{
+ "SPY": {
+  "priorHigh": 740.47,
+  "priorLow": 736.25,
+  "priorClose": 740.11,
+  "heavySupport": 729.0,
+  "heavyResistance": 745.0,
+  "gammaFlip": 738.0,
+  "callWall": 750.0,
+  "putWall": 729.0
+ },
+ "QQQ": {
+  "priorHigh": 683.49,
+  "priorLow": 678.54,
+  "priorClose": 680.77,
+  "heavySupport": 670.0,
+  "heavyResistance": 685.0,
+  "gammaFlip": 679.0,
+  "callWall": 690.0,
+  "putWall": 670.0
+ },
+ "asOf": "2026-12-24T23:05:00Z",
+ "source": "Robinhood quotes + option chain OI × gamma (est., expiries 12/28-12/30, strikes within ~2% of spot)",
+ "note": "Next session after the Dec 25 holiday. Dec 24 was a half day; prior high/low/close are from the shortened session. SPY 741 strike carries the most +gamma just above the close (pin zone 739-741)."
+}
