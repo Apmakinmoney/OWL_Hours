@@ -4,9 +4,9 @@
  "start": 10000.0,
  "started": "2026-12-07",
  "cash": 6022.0,
- "value": 8054.0,
+ "value": 8204.0,
  "high": 10094.0,
- "asOf": "2026-12-24T15:59:31+00:00",
+ "asOf": "2026-12-24T16:32:32+00:00",
  "open": [
   {
    "id": "R025",
@@ -25,8 +25,8 @@
    "qty_open": 2,
    "entry": 9.05,
    "cost": 1810.0,
-   "peak": 10.62,
-   "floor": null,
+   "peak": 11.55,
+   "floor": 0.0,
    "tp": 13.58,
    "stop": -35.0,
    "scaled": false,
@@ -62,9 +62,9 @@
     "ceo_thesis": "supports"
    },
    "est": true,
-   "seen": "09:59",
-   "mark": 10.37,
-   "pct": 14.6
+   "seen": "10:31",
+   "mark": 11.13,
+   "pct": 23.0
   }
  ],
  "closed": [
@@ -1094,7 +1094,7 @@
    "pnl": 0.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 26,
+   "checks": 37,
    "stale": 0
   }
  },
