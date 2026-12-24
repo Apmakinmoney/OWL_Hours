@@ -364,49 +364,149 @@
     "volume 0.5x (< 1.2x)",
     "eye rule 6 grind (Sal objection)"
    ]
+  },
+  {
+   "t": "09:20",
+   "sym": "COIN",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 101.61,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 101.32
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum"
+   ]
+  },
+  {
+   "t": "09:20",
+   "sym": "COIN",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 101.61,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 101.11
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum"
+   ]
+  },
+  {
+   "t": "09:20",
+   "sym": "IT",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 173.91,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 173.75
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:20",
+   "sym": "GLW",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 107.61,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 107.99
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:26",
+   "sym": "AXON",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 442.9,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 437.7
+   },
+   "pass": true,
+   "why_not": []
+  },
+  {
+   "t": "09:26",
+   "sym": "AXON",
+   "side": "C",
+   "setup": "ORB retest",
+   "flag": "too_expensive: est $905 > real cash $79"
+  },
+  {
+   "t": "09:26",
+   "sym": "MRVL",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 162.8,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 162.85
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
   }
  ],
  "messages": [
   "Movers list (24): MMM, ABBV, AMD, ABT, ABNB, A, APD, ACN, ADBE, ALGN, TPR, SNDK…",
   "ARCOS thesis today: BULL (SPY above 20-day avg, 5-day +5.5%, VIX -11%, S&P futures overnight +3.4%)",
-  "Movers list (24): COIN, CSGP, SKYD, NTAP, AXON, SMCI, GNRC, HPQ, IT, TPR, SNDK, DELL…"
+  "Movers list (24): COIN, CSGP, SKYD, NTAP, AXON, SMCI, GNRC, HPQ, IT, TPR, SNDK, DELL…",
+  "ROBOT PAPER fill: BOUGHT 2 AXON 01/01 450C (8DTE) @ 9.05 (est) · ORB retest · level opening-range high (retest) 437.7 (1.17%) · regime CALM · eyes failed none · TP 13.58 · stop -35% · kills it: AXON closes two 5-min bars in a row below 437.70"
  ],
  "regime": "CALM",
  "vol": {
   "VIX1D": {
-   "price": 9.68,
+   "price": 9.84,
    "prev": 12.42,
-   "pct": -22.06
+   "pct": -20.77
   },
   "VIX9D": {
-   "price": 12.39,
+   "price": 12.28,
    "prev": 12.75,
-   "pct": -2.82
+   "pct": -3.69
   },
   "VIX": {
-   "price": 15.27,
+   "price": 15.23,
    "prev": 15.68,
-   "pct": -2.61
+   "pct": -2.87
   },
   "VIX3M": {
-   "price": 18.84,
+   "price": 18.85,
    "prev": 19.16,
-   "pct": -1.67
+   "pct": -1.62
   },
   "VIX6M": {
-   "price": 21.29,
+   "price": 21.3,
    "prev": 21.53,
-   "pct": -1.11
+   "pct": -1.07
   }
  },
  "day": {
-  "entries": 0,
+  "entries": 1,
   "trades": 0,
   "wins": 0,
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 11,
+  "checks": 15,
   "stale": 0
  }
 }

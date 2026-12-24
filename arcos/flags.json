@@ -606,6 +606,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261224-0926-AXON",
+   "date": "2026-12-24",
+   "created": "2026-12-24T09:26:30-06:00",
+   "expires": "2026-12-24T09:32:30-06:00",
+   "type": "entry",
+   "status": "too_expensive",
+   "note": "est $905 > real cash $79",
+   "sym": "AXON",
+   "side": "C",
+   "setup": "ORB retest",
+   "security": "AXON 01/01 450C (8DTE)",
+   "strike": 450.0,
+   "expiration": "2027-01-01",
+   "est_ask": 9.05,
+   "est_delta": 0.42,
+   "price": 442.9,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 437.7,
+    "distancePct": 1.17
+   },
+   "vwap": 435.67,
+   "volx": 3.7,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "CALM",
+    "vix": 15.23,
+    "vix9d": 12.28,
+    "vix1d": 9.84,
+    "curve": "upward (normal)"
+   },
+   "stop": -35.0,
+   "invalidation": "AXON closes two 5-min bars in a row below 437.70",
+   "why_now": "ORB retest at opening-range high (retest) 437.70 (1.17% away), above VWAP 435.67, volume 3.7x",
+   "thesis_fit": "supports",
+   "news": "no headline (flow only)",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }
