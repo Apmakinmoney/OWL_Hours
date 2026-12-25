@@ -4,9 +4,9 @@
  "start": 500.0,
  "started": "2026-12-03",
  "cash": 195.0,
- "value": 284.0,
+ "value": 295.0,
  "high": 500.0,
- "asOf": "2026-12-25T15:00:05+00:00",
+ "asOf": "2026-12-25T15:16:05+00:00",
  "lastRun": "2026-12-25",
  "open": [
   {
@@ -18,7 +18,7 @@
    "qty": 1,
    "qty_open": 1,
    "entry": 1.0,
-   "peak": 1.0,
+   "peak": 1.14,
    "delta": 0.3,
    "opened": "2026-12-25 08:55 CT",
    "why": "retest of OR high 682.29 held, above VWAP 681.07",
