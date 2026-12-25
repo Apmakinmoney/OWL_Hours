@@ -844,6 +844,42 @@
    "compassOut": "SEMI",
    "defensive": false,
    "live": 106.8
+  },
+  {
+   "date": "2026-12-25",
+   "time": "16:19",
+   "next": null,
+   "in": [
+    "REIT",
+    "COMM",
+    "ENGY"
+   ],
+   "out": [
+    "SEMI",
+    "IND",
+    "DISC"
+   ],
+   "compass": "COMM",
+   "compassDay": "TECH",
+   "compassWave": "COMM",
+   "compassTop": [
+    "money",
+    "trend",
+    "clock"
+   ],
+   "compassDayTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "clock"
+   ],
+   "compassOut": "STPL",
+   "defensive": false,
+   "live": 89.5
   }
  ],
  "intraday": [
@@ -4145,7 +4181,27 @@
    "compassAvg": null
   },
   "since": "2026-11-30",
-  "pending": 5,
+  "pending": 6,
+  "trust": {
+   "day": {
+    "n": 13,
+    "wins": 6,
+    "rate": 0.462,
+    "ready": false
+   },
+   "swing": {
+    "n": 9,
+    "wins": 3,
+    "rate": 0.333,
+    "ready": false
+   },
+   "wave": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "ready": false
+   }
+  },
   "rotation": {
    "closed": 26,
    "wins": 11,
