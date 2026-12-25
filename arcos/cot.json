@@ -1,59 +1,59 @@
 {
- "asOf": "2026-12-19T15:25:04+00:00",
+ "asOf": "2026-12-25T21:18:24+00:00",
  "source": "CFTC Commitments of Traders (public reporting API), weekly, positions as of Tuesday",
  "markets": {
   "Gold": {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "who": "managed money",
-   "net": 106910,
-   "week_change": -719,
+   "net": 105651,
+   "week_change": -1259,
    "cot_index_3y": 39,
-   "open_interest": 365321,
+   "open_interest": 370718,
    "extreme": ""
   },
   "Silver": {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "who": "managed money",
-   "net": -3259,
-   "week_change": 1169,
+   "net": -3097,
+   "week_change": 162,
    "cot_index_3y": 10,
-   "open_interest": 112728,
+   "open_interest": 113162,
    "extreme": "crowded SHORT"
   },
   "Crude oil (WTI)": {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "who": "managed money",
-   "net": -645,
-   "week_change": 7030,
-   "cot_index_3y": 13,
-   "open_interest": 1832155,
+   "net": 9680,
+   "week_change": 10325,
+   "cot_index_3y": 16,
+   "open_interest": 1826935,
    "extreme": ""
   },
   "S&P 500 (E-mini)": {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "who": "leveraged funds",
-   "net": -176284,
-   "week_change": -17907,
-   "cot_index_3y": 95,
-   "open_interest": 2648405,
-   "extreme": "crowded LONG"
+   "net": -376183,
+   "week_change": -199899,
+   "cot_index_3y": 39,
+   "open_interest": 1873642,
+   "extreme": ""
   },
   "Nasdaq 100 (E-mini)": {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "who": "leveraged funds",
-   "net": 6566,
-   "week_change": 9739,
-   "cot_index_3y": 90,
-   "open_interest": 327560,
-   "extreme": "crowded LONG"
+   "net": -9957,
+   "week_change": -16523,
+   "cot_index_3y": 74,
+   "open_interest": 259330,
+   "extreme": ""
   },
   "US dollar index": {
-   "date": "2026-12-16",
+   "date": "2026-12-21",
    "who": "leveraged funds",
-   "net": 1386,
-   "week_change": -1079,
-   "cot_index_3y": 51,
-   "open_interest": 53870,
+   "net": 5893,
+   "week_change": 4507,
+   "cot_index_3y": 60,
+   "open_interest": 50343,
    "extreme": ""
   }
  }
