@@ -3966,6 +3966,41 @@
    ],
    "compassOut": "STPL",
    "defensive": false
+  },
+  {
+   "date": "2026-12-25",
+   "time": "11:41",
+   "next": null,
+   "in": [
+    "REIT",
+    "COMM",
+    "ENGY"
+   ],
+   "out": [
+    "SEMI",
+    "IND",
+    "DISC"
+   ],
+   "compass": "COMM",
+   "compassDay": "TECH",
+   "compassWave": "COMM",
+   "compassTop": [
+    "money",
+    "trend",
+    "clock"
+   ],
+   "compassDayTop": [
+    "accel",
+    "money",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend20",
+    "trend",
+    "clock"
+   ],
+   "compassOut": "STPL",
+   "defensive": false
   }
  ],
  "summary": {
