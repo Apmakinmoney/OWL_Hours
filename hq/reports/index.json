@@ -1,6 +1,12 @@
 {
  "reports": [
   {
+   "file": "overnight-2026-12-25.json",
+   "mode": "overnight",
+   "date": "2026-12-25",
+   "name": "Overnight read"
+  },
+  {
    "file": "robotday-2026-12-24.json",
    "mode": "robotday",
    "date": "2026-12-24",

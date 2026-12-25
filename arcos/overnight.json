@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-24T13:43:00+00:00",
- "date": "2026-12-24",
- "es_pct": 3.43,
+ "asOf": "2026-12-25T13:38:11+00:00",
+ "date": "2026-12-25",
+ "es_pct": 1.07,
  "gap": "BIG GAP UP",
  "quotes": {
   "ES": {
-   "price": 7462.5,
-   "prev": 7215.06,
-   "pct": 3.43,
+   "price": 7494.25,
+   "prev": 7414.75,
+   "pct": 1.07,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 28230.5,
-   "prev": 27370.68,
-   "pct": 3.14,
+   "price": 28272.5,
+   "prev": 28177.5,
+   "pct": 0.34,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 50649.0,
-   "prev": 49524.0,
-   "pct": 2.27,
+   "price": 50880.0,
+   "prev": 50207.0,
+   "pct": 1.34,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2715.7,
-   "prev": 2651.13,
-   "pct": 2.44,
+   "price": 2719.5,
+   "prev": 2717.1,
+   "pct": 0.09,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 80.75,
-   "prev": 81.25,
-   "pct": -0.62,
+   "price": 80.93,
+   "prev": 81.94,
+   "pct": -1.23,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3663.4,
-   "prev": 3677.9,
-   "pct": -0.39,
+   "price": 3646.7,
+   "prev": 3635.9,
+   "pct": 0.3,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.96,
-   "prev": 42.75,
-   "pct": 0.5,
+   "price": 42.75,
+   "prev": 41.92,
+   "pct": 1.97,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.17,
-   "prev": 106.29,
-   "pct": -0.12,
+   "price": 106.06,
+   "prev": 106.16,
+   "pct": -0.09,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 48638.65,
-   "prev": 46406.33,
-   "pct": 4.81,
+   "price": 49606.01,
+   "prev": 44984.32,
+   "pct": 10.27,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 15.49,
-   "prev": 17.39,
-   "pct": -10.93,
+   "price": 14.82,
+   "prev": 17.0,
+   "pct": -12.82,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 12.75,
-   "prev": 23.25,
-   "pct": -45.16,
+   "price": 11.71,
+   "prev": 19.48,
+   "pct": -39.89,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
    "NVDA",
-   124
+   106
   ],
   [
    "SPCX",
-   89
-  ],
-  [
-   "SPY",
-   63
+   78
   ],
   [
    "MU",
-   45
+   46
+  ],
+  [
+   "SPY",
+   37
   ],
   [
    "TSLA",
-   33
+   31
   ],
   [
-   "NKE",
-   31
+   "AMZN",
+   27
   ]
  ],
  "headlines": [
-  "ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk",
-  "SpaceX completes 'double catch' of booster rocket, Starship vehicle",
-  "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
-  "Has IWD Kept Pace With The S&P 500?",
-  "Top Analyst Reports for JPMorgan Chase, Palantir & Caterpillar"
+  "Does Ten Year Typhoon Support Deal Change The Bull Case For BAE Systems (LSE:BA.)?",
+  "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027?",
+  "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
+  "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
+  "Alphabet's Waymo Faces $2.5 Million California Penalty"
  ],
  "thesis": {
   "stance": "BULL",
   "score": 4,
-  "why": "SPY above 20-day avg, 5-day +5.5%, VIX -11%, S&P futures overnight +3.4%"
+  "why": "SPY above 20-day avg, 5-day +2.9%, VIX -13%, S&P futures overnight +1.1%"
  }
 }
