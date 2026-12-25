@@ -3,30 +3,12 @@
  "note": "CEO Dec 2 2026: separate $500 paper book for 8:45-9:30 CT momentum scalps on SPY/QQQ, ~30 trades a day target. Fills are ESTIMATES (Black-Scholes from live prices; no free real-time option quotes). Never real money. scalp_job.py.",
  "start": 500.0,
  "started": "2026-12-03",
- "cash": 195.0,
- "value": 295.0,
+ "cash": 279.0,
+ "value": 279.0,
  "high": 500.0,
- "asOf": "2026-12-25T15:16:05+00:00",
+ "asOf": "2026-12-25T15:30:05+00:00",
  "lastRun": "2026-12-25",
- "open": [
-  {
-   "id": "S0010",
-   "sym": "QQQ",
-   "kind": "C",
-   "strike": 686,
-   "security": "QQQ 12/25 686C (0DTE)",
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 1.0,
-   "peak": 1.14,
-   "delta": 0.3,
-   "opened": "2026-12-25 08:55 CT",
-   "why": "retest of OR high 682.29 held, above VWAP 681.07",
-   "level": 682.29,
-   "iv": 0.1399,
-   "est": true
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "S0001",
@@ -162,6 +144,21 @@
    "pnl_pct": -36.2,
    "why": "retest of OR high 682.29 held, above VWAP 680.66",
    "est": true
+  },
+  {
+   "id": "S0010",
+   "security": "QQQ 12/25 686C (0DTE)",
+   "kind": "C",
+   "qty": 1,
+   "entry": 1.0,
+   "exit": 0.84,
+   "exit_reason": "Time stop 9:30",
+   "opened": "2026-12-25 08:55 CT",
+   "closed": "2026-12-25 09:30 CT",
+   "pnl": -16.0,
+   "pnl_pct": -16.0,
+   "why": "retest of OR high 682.29 held, above VWAP 681.07",
+   "est": true
   }
  ],
  "days": {
@@ -221,17 +218,17 @@
   },
   "2026-12-25": {
    "entries": 1,
-   "trades": 0,
+   "trades": 1,
    "wins": 0,
-   "pnl": 0.0
+   "pnl": -16.0
   }
  },
  "stats": {
-  "trades": 9,
+  "trades": 10,
   "wins": 1,
-  "losses": 8,
-  "win_rate": 11.1,
-  "pnl": -205.0,
-  "pnl_pct": -41.0
+  "losses": 9,
+  "win_rate": 10.0,
+  "pnl": -221.0,
+  "pnl_pct": -44.2
  }
 }
