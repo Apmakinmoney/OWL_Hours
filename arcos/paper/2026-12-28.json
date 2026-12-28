@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-28",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "09:45 CT",
+   "live_decision": "QQQ 676C VWAP reclaim",
+   "live_exit": "10:00 stop -41.3% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "-41.3% est.",
+   "counts_as_paper_trade": 15
+  },
+  {
+   "time": "10:20 CT",
+   "live_decision": "SPY 735P PDL first break",
+   "live_exit": "10:40 stop -42.2% est.",
+   "candidate_decision": "SPY 735P VWAP reject (same bar; PDL first break skipped)",
+   "candidate_exit": "-42.2% est.",
+   "counts_as_paper_trade": 16
+  }
+ ],
+ "day": {
+  "live_sim_pct": -83.5,
+  "candidate_sim_pct": -83.5
+ },
+ "note": "Identical result to live. Estimates only; no orders."
+}

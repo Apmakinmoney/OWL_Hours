@@ -56,7 +56,8 @@ CANDIDATES = {   # one change per candidate vs LIVE
     "v1.11": variant(id="v1.11", vwap_skip_first=True),  # Dec 14 2026: ignore the FIRST VWAP cross of the session (after entry_start); later crosses trade as live
     "v1.12": variant(id="v1.12", delta=0.50),
     "v1.13": variant(id="v1.13", entry_end="11:00"),
-    "v1.14": variant(id="v1.14", rvol_min=1.0),  # Dec 23 2026: skip entries when session relative volume at the signal bar < 1.0x (cum. volume to that bar vs 20 prior sessions' avg to the same bar); free robot-side stand-in for the flow check  # Dec 18 2026: no new 0DTE entries after 11:00 CT (last decision on the 10:55-11:00 bar close); exits unchanged  # Dec 16 2026: buy ~0.50-delta (ATM) 0DTE instead of ~0.35 so one noisy 5-min bar is less likely to hit the -40% stop
+    "v1.14": variant(id="v1.14", rvol_min=1.0),
+    "v1.15": variant(id="v1.15", or_atr_min=0.25),  # Dec 28 2026: skip a symbol's 0DTE entries for the day when its 15-min opening range < 0.25 x 14-day ATR (prior days only); OR is complete at 08:45 CT = first entry time, so no look-ahead  # Dec 23 2026: skip entries when session relative volume at the signal bar < 1.0x (cum. volume to that bar vs 20 prior sessions' avg to the same bar); free robot-side stand-in for the flow check  # Dec 18 2026: no new 0DTE entries after 11:00 CT (last decision on the 10:55-11:00 bar close); exits unchanged  # Dec 16 2026: buy ~0.50-delta (ATM) 0DTE instead of ~0.35 so one noisy 5-min bar is less likely to hit the -40% stop
 }
 
 
@@ -294,6 +295,23 @@ def realized_iv(intraday_sym, date):
     return max(0.06, IV_CAL * sd * math.sqrt(78 * 252))
 
 
+def atr14(daily, date, n=14):
+    """14-day average true range from PRIOR daily bars only."""
+    prior = [(h, l, c) for d, h, l, c in daily if d < date][-(n + 1):]
+    if len(prior) < n + 1:
+        return None
+    trs = [max(h - l, abs(h - prior[k - 1][2]), abs(l - prior[k - 1][2])) for k, (h, l, c) in enumerate(prior) if k > 0]
+    return sum(trs) / len(trs)
+
+
+def or_atr_ratio(bars, daily, date, or_minutes=15):
+    a = atr14(daily, date)
+    n = or_minutes // 5
+    if not a or len(bars) < n:
+        return None
+    return (max(b["h"] for b in bars[:n]) - min(b["l"] for b in bars[:n])) / a
+
+
 def prev_hl(daily, date):
     prior = [(h, l) for d, h, l, c in daily if d < date]
     return prior[-1] if prior else None
@@ -313,6 +331,10 @@ def run(cfg, intraday, daily, dates):
             if not prev:
                 continue
             prof = rvol_profile(intraday[sym], d) if cfg.get("rvol_min") else None
+            if cfg.get("or_atr_min"):   # v1.15: opening-range quality gate (OR bars end 08:45 CT, before any entry)
+                q = or_atr_ratio(bars, daily[sym], d, cfg["or_minutes"])
+                if q is not None and q < cfg["or_atr_min"]:
+                    continue
             for (i, kind, trig) in day_signals(bars, prev, cfg, prof):
                 day_cands.append((bars[i]["hm"], sym, i, kind, trig))
         day_cands.sort()

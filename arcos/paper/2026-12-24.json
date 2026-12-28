@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-24",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [],
+ "day": {
+  "live_sim_pct": 0.0,
+  "candidate_sim_pct": 0.0
+ },
+ "note": "Half day (close 12:00 CT): engine sim skips half sessions; no live or candidate index trades. Counts as a paper day, 0 trades."
+}

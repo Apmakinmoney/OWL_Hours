@@ -304,6 +304,51 @@
    "setup": "flow cross (NCP over NPP) + double bottom",
    "result": "-28% stopped at 2.05, then ran to 4.70",
    "lesson": "Enter on the retest of the double-bottom level, not the first bounce high; set the stop under the level (price-based), not a fixed option price."
+  },
+  {
+   "date": "2026-12-24",
+   "trade_id": "R025",
+   "version": "v1.7 (robot paper)",
+   "source": "Quant lab",
+   "setup": "AXON 01/01 450C (8DTE) x2 @9.05 est, ORB retest of 437.70 at 09:26 CT on a CALM half-day (VIX 15.2).",
+   "result": "Floor +15% hit 11:05 CT: +12.2%, +$220. Robot book $8,052 (25 trades, 8-17).",
+   "lesson": "The robot's only green trade in two weeks used an 8DTE contract, not 2-4DTE: the floor ladder had time to work. Same pattern as today's expiry study (7-10DTE beats 0DTE on the same signals)."
+  },
+  {
+   "date": "2026-12-24",
+   "trade_id": "S0009",
+   "version": "v1.7 (Scalp paper)",
+   "source": "ARCOS Scalp book",
+   "setup": "QQQ 687C 0DTE @0.58 est 08:55 CT, OR-high retest 682.29 above VWAP, half-day.",
+   "result": "Stop -35% at 09:23, -$21 (-36.2%).",
+   "lesson": "Half-day OR retest on a 0.35-delta 0DTE: no follow-through. Scalp book now 1-11."
+  },
+  {
+   "date": "2026-12-25",
+   "trade_id": "S0010",
+   "version": "v1.7 (Scalp paper)",
+   "source": "Quant lab (data check)",
+   "setup": "QQQ 12/25 686C logged on Christmas Day (market closed; 2026-12-25 is in arcos/holidays.json).",
+   "result": "-$16 (-16%) booked on stale prices.",
+   "lesson": "DATA ERROR: scalp_job.py ran and booked a fill on a market holiday. Exclude S0010 from stats; the scalp job needs the holidays.json check the robot uses."
+  },
+  {
+   "date": "2026-12-28",
+   "trade_id": "S0011",
+   "version": "v1.7 (Scalp paper)",
+   "source": "ARCOS Scalp book",
+   "setup": "QQQ 680C 0DTE @0.58 est 09:15 CT, OR-high retest 676.44 above VWAP 674.63.",
+   "result": "Stop -35% at 09:20 (5 min), -$21 (-36.2%). Book $258 (-48%).",
+   "lesson": "Sixth scalp stop within minutes on a 0.35-delta 0DTE OR retest. The scalp book is the clearest evidence for v1.12 (ATM) / longer expiry; stop scaling it until one of those is tested in paper."
+  },
+  {
+   "date": "2026-12-28",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "No real orders; robot 0 entries (56 signals, 0 passed: eye rule 4 trap x31, rule 1 x27, rule 6 x23, volume <1.2x). SPY 736.53 -> 738.72 (+0.3%), QQQ 676.11 -> 678.70 (+0.4%), dip to 672.19 then recovery; narrow open (OR/ATR SPY 0.22, QQQ 0.29).",
+   "result": "v1.7 index sim: QQQ 676C VWAP reclaim 09:50 stopped -41% at 10:00, SPY 735P PDL first break 10:25 stopped -42% (day -83). v1.8 same day (SPY put came as a VWAP reject on the same bar).",
+   "lesson": "Chop day after a holiday: both 0DTE entries died inside 15 min. Robot's eye-rule filters kept it flat, which was right."
   }
  ],
  "coach_ran": "2026-12-07"
