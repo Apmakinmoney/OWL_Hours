@@ -943,6 +943,21 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "12:05",
+   "sym": "TPL",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 280.07,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 279.51
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -953,34 +968,35 @@
   "Movers list (24): HPQ, SNDK, TPR, CHRW, MPC, NKE, MU, RDDT, COHR, DLTR, HSY, TGT…",
   "Movers list (24): IRM, BBY, CLX, RDDT, LEN, P, CDNS, SNDK, ERIE, JBL, DLTR, HSY…",
   "Movers list (24): TER, LRCX, FSLR, CIEN, AMAT, KLAC, ERIE, Q, DLTR, INTC, HSY, ASML…",
-  "Movers list (24): CHTR, EQT, TPL, ARE, FSLR, EXE, CRL, DVN, DLTR, CPAY, HSY, ASML…"
+  "Movers list (24): CHTR, EQT, TPL, ARE, FSLR, EXE, CRL, DVN, DLTR, CPAY, HSY, ASML…",
+  "Movers list (24): TGT, ULTA, CLX, MPWR, AZO, F, LULU, ORCL, ROP, AKAM, HSY, DLTR…"
  ],
  "regime": "CALM",
  "vol": {
   "VIX1D": {
-   "price": 8.53,
+   "price": 8.55,
    "prev": 11.19,
-   "pct": -23.77
+   "pct": -23.59
   },
   "VIX9D": {
-   "price": 13.97,
+   "price": 13.86,
    "prev": 11.71,
-   "pct": 19.3
+   "pct": 18.36
   },
   "VIX": {
-   "price": 15.88,
+   "price": 15.83,
    "prev": 14.82,
-   "pct": 7.15
+   "pct": 6.82
   },
   "VIX3M": {
-   "price": 18.65,
+   "price": 18.6,
    "prev": 18.71,
-   "pct": -0.32
+   "pct": -0.59
   },
   "VIX6M": {
-   "price": 21.27,
+   "price": 21.25,
    "prev": 21.14,
-   "pct": 0.61
+   "pct": 0.52
   }
  },
  "day": {
@@ -990,7 +1006,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 66,
+  "checks": 77,
   "stale": 0
  }
 }
