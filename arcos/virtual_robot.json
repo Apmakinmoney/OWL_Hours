@@ -6,7 +6,7 @@
  "cash": 8052.0,
  "value": 8052.0,
  "high": 10094.0,
- "asOf": "2026-12-24T18:50:32+00:00",
+ "asOf": "2026-12-28T15:14:33+00:00",
  "open": [],
  "closed": [
   {
@@ -1072,6 +1072,16 @@
    "fires": 0,
    "checks": 83,
    "stale": 16
+  },
+  "2026-12-28": {
+   "entries": 0,
+   "trades": 0,
+   "wins": 0,
+   "pnl": 0.0,
+   "big_win": 0.0,
+   "fires": 0,
+   "checks": 11,
+   "stale": 0
   }
  },
  "stats": {
@@ -1158,5 +1168,5 @@
    }
   }
  },
- "gate": "Data gate: stale data"
+ "gate": null
 }
