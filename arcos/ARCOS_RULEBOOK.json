@@ -3,7 +3,7 @@
  "version": "v1.7",
  "live_since": "2026-12-03",
  "approved_by": "CEO",
- "source_updated": "2026-12-08",
+ "source_updated": "2026-12-28",
  "mandate": "ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls and long puts only - never spreads, never selling options, no crypto. Every trade is logged with entry, exit, P&L and the reason.",
  "universe": {
   "etfs": [
@@ -701,6 +701,21 @@
    "n": 7,
    "name": "Time of day",
    "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday."
+  },
+  {
+   "n": 8,
+   "name": "Flow for bias, not timing",
+   "rule": "The net premium chart is cumulative and lags turns. Use it only for direction (calls or puts winning today). Time entries off net volume, price structure and SPY Level 2 / time & sales (SPX has no order book; use SPY or /ES)."
+  },
+  {
+   "n": 9,
+   "name": "Buy the retest, not the bounce top",
+   "rule": "After a double bottom (or any level break), wait for price to pull back to the level (the 'plate') and hold it. Entering at the top of the first bounce puts the stop too close and gets shaken out before the move."
+  },
+  {
+   "n": 10,
+   "name": "Stop under the level, by price",
+   "rule": "Place the stop just under the double-bottom / retest level on the underlying (SPX/SPY price), not at a fixed option price. 0DTE option prices whip; the level is what proves you wrong."
   }
  ],
  "scalp_book": "Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, floors +20%->breakeven, +35%->+15%, runners +35% floor / +100% cap, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.",

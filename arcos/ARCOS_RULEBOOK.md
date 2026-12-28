@@ -107,6 +107,9 @@ ARCOS is a rules-based options desk. Goal: a steady, repeatable edge. Long calls
 5. **VWAP is the line** - Above VWAP buyers control, below sellers do. The first pullback to VWAP that holds is the cleanest entry; losing VWAP on volume = exit.
 6. **Behaviour at the level** - At heavy support/resistance watch the reaction: a fast bounce on volume = take it; a slow grind through = stand aside. The reaction tells more than the level.
 7. **Time of day** - First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.
+8. **Flow for bias, not timing** - The net premium chart is cumulative and lags turns. Use it only for direction (calls or puts winning today). Time entries off net volume, price structure and SPY Level 2 / time & sales (SPX has no order book; use SPY or /ES).
+9. **Buy the retest, not the bounce top** - After a double bottom (or any level break), wait for price to pull back to the level (the 'plate') and hold it. Entering at the top of the first bounce puts the stop too close and gets shaken out before the move.
+10. **Stop under the level, by price** - Place the stop just under the double-bottom / retest level on the underlying (SPX/SPY price), not at a fixed option price. 0DTE option prices whip; the level is what proves you wrong.
 
 ## Scalp book (paper only)
 Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, floors +20%->breakeven, +35%->+15%, runners +35% floor / +100% cap, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.

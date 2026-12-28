@@ -1,7 +1,20 @@
 {
  "note": "The CEO's (creator's) setups distilled from arcos/ceo_trades.json by the Quant lab. ARCOS's explore book prioritizes these; a setup that keeps winning becomes a candidate for the strict rules (CEO approves).",
- "setups": [],
- "updated": null,
+ "setups": [
+  {
+   "name": "Flow cross + double bottom retest",
+   "from": "CEO SPX 0DTE, 2026-12-28",
+   "steps": [
+    "NCP crosses above NPP (bias = calls)",
+    "price prints a double bottom",
+    "wait for the pullback to the double-bottom level and a hold",
+    "enter on the retest; stop just under the level (underlying price)",
+    "target the prior high / next level"
+   ],
+   "result_so_far": "1 trade: entered early at the bounce top, stopped -28%, the setup then ran +65% from entry"
+  }
+ ],
+ "updated": "2026-12-28",
  "eye_rules_note": "CEO-taught 'eyes' (Dec 2 2026). Every ARCOS check, the close-out, the night watchlist and the morning brief read these and say which rule a candidate passes or fails. They sharpen judgment; the strict rulebook still decides what can be traded.",
  "eye_rules": [
   {
@@ -45,6 +58,27 @@
    "name": "Time of day",
    "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.",
    "check": "midday entries need every rule plus a clean level; flag midday breakouts as suspect"
+  },
+  {
+   "n": 8,
+   "name": "Flow for bias, not timing",
+   "rule": "The net premium chart is cumulative and lags turns. Use it only for direction (calls or puts winning today). Time entries off net volume, price structure and SPY Level 2 / time & sales (SPX has no order book; use SPY or /ES).",
+   "check": "bias = NCP vs NPP side; trigger = net volume turn + price level",
+   "source": "CEO SPX trade, 2026-12-28"
+  },
+  {
+   "n": 9,
+   "name": "Buy the retest, not the bounce top",
+   "rule": "After a double bottom (or any level break), wait for price to pull back to the level (the 'plate') and hold it. Entering at the top of the first bounce puts the stop too close and gets shaken out before the move.",
+   "check": "entry within ~0.1% of the level after a pullback; never at the bounce high",
+   "source": "CEO SPX trade, 2026-12-28"
+  },
+  {
+   "n": 10,
+   "name": "Stop under the level, by price",
+   "rule": "Place the stop just under the double-bottom / retest level on the underlying (SPX/SPY price), not at a fixed option price. 0DTE option prices whip; the level is what proves you wrong.",
+   "check": "stop = underlying level minus a small buffer; option stop only as the -50% kill line",
+   "source": "CEO SPX trade, 2026-12-28"
   }
  ],
  "creator_process": {
@@ -78,5 +112,6 @@
    }
   ],
   "summary_line": "Creator read: $ <up/down x%> · VIX <x, regime> · news <one line> · pre/post <one line> → lean <bull/bear/neutral>"
- }
+ },
+ "standing_order": "CEO, Dec 28 2026: every CEO trade gets distilled into this playbook (a new eye rule or setup), and every ARCOS run applies these rules on every trade it considers. ARCOS copies the fundamentals of the CEO's trades."
 }
