@@ -567,40 +567,212 @@
     "eye rule 4 trap (Sal objection)",
     "against the BULL thesis: index one side only"
    ]
+  },
+  {
+   "t": "09:50",
+   "sym": "SPY",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 736.6,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 736.77
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "against the BULL thesis: index one side only"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "LRCX",
+   "side": "C",
+   "setup": "Prior-day high retest",
+   "price": 182.18,
+   "level": {
+    "kind": "prior-day high (retest)",
+    "price": 181.7
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "COIN",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 98.06,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 97.89
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "09:56",
+   "sym": "SMCI",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 26.75,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 26.77
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:56",
+   "sym": "TER",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 224.29,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 224.24
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.4x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:59",
+   "sym": "SPY",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 735.9,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 736.27
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "against the BULL thesis: index one side only"
+   ]
+  },
+  {
+   "t": "09:59",
+   "sym": "TER",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 223.61,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 224.23
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:05",
+   "sym": "ACN",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 228.55,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 228.76
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:05",
+   "sym": "NBIS",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 90.96,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 91.05
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.6x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:14",
+   "sym": "COIN",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 97.46,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 97.88
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
   "Movers list (24): ALGN, APD, ABT, AMD, ADBE, ABNB, GOOGL, AFL, AOS, ACN, DLTR, TGT…",
   "ARCOS thesis today: BULL (SPY above 20-day avg, 5-day +2.9%, S&P futures overnight +1.0%)",
   "Movers list (24): TER, SNDK, ULTA, LRCX, GNRC, NVR, CMG, MSCI, INTC, MU, DLTR, TSCO…",
-  "Movers list (24): P, NCLH, DELL, RDDT, AKAM, NTAP, SMCI, ORCL, RCL, HPE, DLTR, TGT…"
+  "Movers list (24): P, NCLH, DELL, RDDT, AKAM, NTAP, SMCI, ORCL, RCL, HPE, DLTR, TGT…",
+  "Movers list (24): HPQ, SNDK, TPR, CHRW, MPC, NKE, MU, RDDT, COHR, DLTR, HSY, TGT…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 7.63,
+   "price": 8.16,
    "prev": 11.19,
-   "pct": -31.81
+   "pct": -27.08
   },
   "VIX9D": {
-   "price": 14.36,
+   "price": 14.59,
    "prev": 11.71,
-   "pct": 22.63
+   "pct": 24.59
   },
   "VIX": {
-   "price": 16.15,
+   "price": 16.35,
    "prev": 14.82,
-   "pct": 8.97
+   "pct": 10.32
   },
   "VIX3M": {
-   "price": 18.93,
+   "price": 19.05,
    "prev": 18.71,
-   "pct": 1.18
+   "pct": 1.82
   },
   "VIX6M": {
-   "price": 21.39,
+   "price": 21.49,
    "prev": 21.14,
-   "pct": 1.18
+   "pct": 1.66
   }
  },
  "day": {
@@ -610,7 +782,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 22,
+  "checks": 33,
   "stale": 0
  }
 }
