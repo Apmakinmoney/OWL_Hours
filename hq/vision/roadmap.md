@@ -1,12 +1,12 @@
 # Vision roadmap (The Architect) — HEDGE FUND FIRST
 
-Updated 2026-12-16 (Midweek check). Status: on track / moving / slipping / stuck / parked.
+Updated 2026-12-27 (Sunday plan). Note: no Architect memo ran 12/20 or 12/23. Status: on track / moving / slipping / stuck / parked.
 
 ## 90-day milestones
-- Hedge-fund proof (6-month paper record public 2027-05-27, 162 days) — SLIPPING (12/16: still no CEO pick on V-20261213-1/2; strict idle 9 sessions; robot -10.1%): no single official record; strict book 1 trade in 8 sessions; need ~100 trades in ONE book (~1/day). Fix: V-20261213-1 (robot book = Fund Record), V-20261213-2 (hard stops).
-- Owl Hours beta — MOVING, slowed (1 app ship 12/13-16, 5.1.23); UI freeze V-20261213-3 still unpicked.
-- Series 65 — STUCK: back-burnered, no exam date. Proposed: date by 12/31, target Apr 2027 (V-20261213-6).
-- Advisory practice — PARKED (right call). Target ~Jun 2027 collides with 5/27 proof; sequence fund proof → 65 → advisory.
+- Hedge-fund proof (6-month paper record public 2027-05-27, 151 days) — OFF TRACK (12/27): official strict book 1 trade, idle since 12/3; robot -19.5% (8W/17L, est. fills); 0/10 Vision picks answered. Need ~100 trades in ONE book. Fix: V-20261227-1 (v1.8 = Fund Record), -2 (coded -15% halt), -4 (real bid/ask fills).
+- Owl Hours beta — MOVING (5.3.1, 5.3.2 shipped 12/23; Kronos + Prime Suite cut).
+- Series 65 — STUCK: no exam date; deadline 12/31 (V-20261227-5).
+- Advisory practice — PARKED (right call). Sequence: fund proof → 65 → advisory (~Jun 2027).
 
 ## Proof of edge (paper books)
 - Retest-only ORB + data sit-out (V-20261202-1) — done
@@ -17,9 +17,16 @@ Updated 2026-12-16 (Midweek check). Status: on track / moving / slipping / stuck
 - Long-pick trend filter — re-posed V-20261213-4
 - Risk-off light, BTC + HY (V-20261209-2) — awaiting CEO; this-week version V-20261216-1
 - Hard stops (V-20261213-2) — moving: thesis exits cut 12/15 losers early; CRWD -58.8% vs -50% kill line; no-overnight rule shipped 12/14
-- Book drawdown limit (V-20261216-2) — proposed
+- Book drawdown limit (V-20261216-2) — superseded by V-20261227-2 (-15% coded halt); robot breached -12% 12/23
+- Kronos — cut 12/23 (45% over 202)
+- Scalp / long picks / explore — proposed close (V-20261227-3)
 - Stale data: Sage backtest 434h (limit 192h), 3/14 ETF tide blank, silver feed wrong — STUCK 10+ days; proposed STALE rule (V-20261216-3)
 - Registry: live v1.7; v1.8 paper (4/10 days); v1.9 research; v1.10 failed + closed
+
+## Scoreboard (12/24 close)
+- Strict $9,328 (0-1, idle 24 days) · Explore dup · Robot $8,052 (8-17, -19.5%; trough -21.7% 12/23) · Scalp $279 (1-10, -44%)
+- Arrow 1d 4/10 (edge -0.21) · 5d 3/9 (-1.25) · Rotation 11/26 (-0.05) · Watchlist day 4/11, swing 3/11, long 0/7 (-6.65%)
+- v1.8 shadow 14/30 paper trades; 4 of last 5 candidates failed · Model plans all ahead of SPY since 11/27 (Aggr +8.1% vs +1.6%)
 
 ## Scoreboard (12/15 close)
 - Strict $9,328 (0-1, idle since 12/3) · Explore dup · Robot $8,994 (7-14, -10.1%) · Scalp $352/$500 (1-5)

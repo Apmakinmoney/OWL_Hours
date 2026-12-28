@@ -193,6 +193,72 @@
    "why": "Long picks 0/7 closed winners, avg -6.65%",
    "risk": "Miss a rebound",
    "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261227-1",
+   "date": "2026-12-27",
+   "n": 1,
+   "memo": "sunday",
+   "decision": "v1.8 becomes the Fund Record at 30 paper trades; v1.7 robot drops to data-mode only now",
+   "change": "v1.8 becomes the Fund Record at 30 paper trades; v1.7 robot drops to data-mode only now",
+   "why": "Robot -19.5% (8W/17L); v1.8 +41 pts vs live in shadow, 14/30",
+   "risk": "Slower trade count",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261227-2",
+   "date": "2026-12-27",
+   "n": 2,
+   "memo": "sunday",
+   "decision": "Install a -15% book drawdown halt in code (entries stop, logging continues, review to restart)",
+   "change": "Install a -15% book drawdown halt in code (entries stop, logging continues, review to restart)",
+   "why": "No installed limit; robot reached -21.7%",
+   "risk": "Fewer trades",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261227-3",
+   "date": "2026-12-27",
+   "n": 3,
+   "memo": "sunday",
+   "decision": "Close scalp book, long watchlist picks and explore duplicate; archive records",
+   "change": "Close scalp book, long watchlist picks and explore duplicate; archive records",
+   "why": "Scalp 1/10 -44%, long 0/7 avg -6.65%, explore = strict duplicate",
+   "risk": "Lose samples",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261227-4",
+   "date": "2026-12-27",
+   "n": 4,
+   "memo": "sunday",
+   "decision": "Fund Record fills use real option bid/ask quotes, not Black-Scholes estimates",
+   "change": "Fund Record fills use real option bid/ask quotes, not Black-Scholes estimates",
+   "why": "Estimated fills won't survive allocator diligence",
+   "risk": "Build time / data cost",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261227-5",
+   "date": "2026-12-27",
+   "n": 5,
+   "memo": "sunday",
+   "decision": "Book Series 65 exam by 12/31, target Apr 2027",
+   "change": "Book Series 65 exam by 12/31, target Apr 2027",
+   "why": "Advisory practice depends on it; still no date",
+   "risk": "Study hours compete with fund build",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261227-6",
+   "date": "2026-12-27",
+   "n": 6,
+   "memo": "sunday",
+   "decision": "Vision items unanswered 7 days expire; this list supersedes V-20261213 and V-20261216 items",
+   "change": "Vision items unanswered 7 days expire; this list supersedes V-20261213 and V-20261216 items",
+   "why": "10 picks open 11-14 days, zero answered",
+   "risk": "Dropping useful ideas",
+   "status": "awaiting CEO"
   }
  ]
 }
