@@ -3,7 +3,7 @@ name: Report robots (plain-number reports that never miss)
 on:
   schedule:
     # Central winter time = UTC-6. Each cron maps to one report (see the case below).
-    - cron: "22 13 * * 1-5"   # 7:22 CT  brief      -> #ceo-desk
+    - cron: "35 13 * * 1-5"   # 7:35 CT  brief backup -> #ceo-desk (the 7:30 Claude brief dispatches it on time)
     - cron: "45 22 * * 1-5"   # 4:45 CT  evening    -> #morgan-reports
     - cron: "0 2 * * 1,4"     # 8:00 PM CT Sun + Wed watchlist -> #arcos-trading
     - cron: "10 23 * * 5"     # 5:10 CT Fri exec    -> #exec-meeting
@@ -34,7 +34,7 @@ jobs:
         run: |
           MODE="${{ github.event.inputs.mode }}"
           case "${{ github.event.schedule }}" in
-            "22 13 * * 1-5") MODE=brief ;;
+            "35 13 * * 1-5") MODE=brief ;;
             "45 22 * * 1-5") MODE=evening ;;
             "0 2 * * 1,4") MODE=watchlist ;;
             "10 23 * * 5") MODE=exec ;;
