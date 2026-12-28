@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 284.53,
-   "ret": 7.37
+   "mark": 281.79,
+   "ret": 6.34
   },
   {
    "id": "W261202-6",
@@ -594,8 +594,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 133.23,
-   "ret": 11.49
+   "mark": 132.2,
+   "ret": 10.63
   },
   {
    "id": "W261209-7",
@@ -880,8 +880,8 @@
    "option": null,
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 398.38,
-   "ret": 12.84
+   "mark": 404.12,
+   "ret": 14.47
   },
   {
    "id": "W261213-8",
@@ -909,8 +909,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 687.0800170898438,
-   "mark": 736.89,
-   "ret": 7.25
+   "mark": 729.11,
+   "ret": 6.12
   },
   {
    "id": "W261216-1",
@@ -1067,8 +1067,8 @@
    "option": "CRM 12/24 155P (~0.42 delta), reference only",
    "earnings": "none in next 31 days",
    "fill": 157.16000366210938,
-   "mark": 156.67,
-   "ret": 0.31
+   "mark": 156.03,
+   "ret": 0.72
   },
   {
    "id": "W261216-6",
@@ -1096,8 +1096,8 @@
    "option": null,
    "earnings": "2027-02-11 (tentative)",
    "fill": 211.0,
-   "mark": 234.54,
-   "ret": 11.16
+   "mark": 234.69,
+   "ret": 11.23
   },
   {
    "id": "W261223-1",
@@ -1240,8 +1240,8 @@
    "earnings": "2027-01-27 pm (confirmed)",
    "optionNote": "no expiry within 10 DTE (monthlies only)",
    "fill": 274.20001220703125,
-   "mark": 275.76,
-   "ret": 0.57
+   "mark": 278.66,
+   "ret": 1.63
   },
   {
    "id": "W261223-5",
@@ -1275,8 +1275,8 @@
    },
    "earnings": "2027-01-21 pm (tentative) - after the 10-day window",
    "fill": 437.45001220703125,
-   "mark": 438.28,
-   "ret": 0.19
+   "mark": 436.4,
+   "ret": -0.24
   },
   {
    "id": "W261223-6",
@@ -1310,8 +1310,8 @@
    },
    "earnings": "2027-02-11 am (tentative)",
    "fill": 115.41999816894531,
-   "mark": 115.56,
-   "ret": 0.12
+   "mark": 115.87,
+   "ret": 0.39
   },
   {
    "id": "W261223-7",
@@ -1339,8 +1339,8 @@
    "option": null,
    "earnings": "2027-02-04 pm (tentative)",
    "fill": 274.8299865722656,
-   "mark": 274.21,
-   "ret": -0.23
+   "mark": 274.04,
+   "ret": -0.29
   },
   {
    "id": "W261223-8",
@@ -1368,8 +1368,8 @@
    "option": null,
    "earnings": "2027-01-26 am (tentative)",
    "fill": 209.97999572753906,
-   "mark": 211.38,
-   "ret": 0.67
+   "mark": 210.25,
+   "ret": 0.13
   },
   {
    "id": "W261223-9",
@@ -1397,14 +1397,14 @@
    "option": null,
    "earnings": "2027-02-04 am (tentative)",
    "fill": 278.2699890136719,
-   "mark": 278.85,
-   "ret": 0.21
+   "mark": 279.77,
+   "ret": 0.54
   },
   {
    "id": "W261227-1",
    "made": "2026-12-27",
    "forDate": "2026-12-28",
-   "status": "new",
+   "status": "expired",
    "sym": "APP",
    "sector": "COMM",
    "side": "long",
@@ -1424,13 +1424,15 @@
    "flow": "Robinhood est. 1-30 DTE (12/31, 1/15): calls $3.76M (2,551 vol) vs puts $0.77M (689 vol), 4.9x; unusual 12/31 510C vol 460 vs OI 125; side unknown",
    "why": "above 20/50/200-day, +9.4% vs SPY over 5 days, Comm money flowing in; call wall 560 overhead",
    "option": "12/31 510C, delta 0.46, mark ~9.20 (reference only)",
-   "earnings": "none before 2027-01-27 (Robinhood calendar)"
+   "earnings": "none before 2027-01-27 (Robinhood calendar)",
+   "result": "entry never triggered",
+   "day": "2026-12-28"
   },
   {
    "id": "W261227-2",
    "made": "2026-12-27",
    "forDate": "2026-12-28",
-   "status": "new",
+   "status": "closed",
    "sym": "KMI",
    "sector": "ENGY",
    "side": "long",
@@ -1450,13 +1452,19 @@
    "flow": "Robinhood est. 1-30 DTE: calls $0.10M (1,273 vol) vs puts $0.02M (513 vol), 4.9x; no unusual strikes; side unknown",
    "why": "near 52w high, above 20/50/200-day, Energy in the 'money in' group; call wall 35 (15,825 OI) is the ceiling",
    "option": "1/15 35C, delta 0.31, mark ~0.30 (no 1-10 DTE strike in delta range checked; reference only)",
-   "earnings": "2027-01-20 pm (tentative)"
+   "earnings": "2027-01-20 pm (tentative)",
+   "fill": 34.150001525878906,
+   "exit": 33.85,
+   "exit_reason": "stop",
+   "ret": -0.88,
+   "win": false,
+   "day": "2026-12-28"
   },
   {
    "id": "W261227-3",
    "made": "2026-12-27",
    "forDate": "2026-12-28",
-   "status": "new",
+   "status": "open",
    "sym": "OKE",
    "sector": "ENGY",
    "side": "long",
@@ -1476,13 +1484,16 @@
    "flow": "Robinhood est. 1-30 DTE (1/15): calls $0.08M (333 vol) vs puts $0.02M (289 vol), 4.5x; side unknown",
    "why": "above 20/50/200-day, +4.2% vs SPY over 5 days; stop under 92.5 gamma and prior low 93.07; 95 call OI (9,549) is first resistance",
    "option": "1/15 97.5C, delta 0.34, mark ~1.13 (no weekly expiry; 18 DTE; reference only)",
-   "earnings": "none before 2027-01-27 (Robinhood calendar)"
+   "earnings": "none before 2027-01-27 (Robinhood calendar)",
+   "fill": 95.26000213623047,
+   "mark": 94.57,
+   "ret": -0.72
   },
   {
    "id": "W261227-4",
    "made": "2026-12-27",
    "forDate": "2026-12-28",
-   "status": "new",
+   "status": "open",
    "sym": "T",
    "sector": "COMM",
    "side": "long",
@@ -1502,13 +1513,16 @@
    "flow": "Robinhood est. 1-30 DTE: calls $0.27M (4,660 vol) vs puts $0.04M (1,004 vol), 7.2x; side unknown",
    "why": "back above 200-day (24.19), +4.5% vs SPY over 5 days; call wall 25 (45,539 OI) is the hurdle",
    "option": "1/15 25C, delta 0.34, mark ~0.23 (reference only)",
-   "earnings": "2027-01-27 am (after the swing window)"
+   "earnings": "2027-01-27 am (after the swing window)",
+   "fill": 24.46500015258789,
+   "mark": 24.48,
+   "ret": 0.06
   },
   {
    "id": "W261227-5",
    "made": "2026-12-27",
    "forDate": "2026-12-28",
-   "status": "new",
+   "status": "open",
    "sym": "FOXA",
    "sector": "COMM",
    "side": "long",
@@ -1528,31 +1542,34 @@
    "flow": "Robinhood est. 1-30 DTE: calls $0.03M (102 vol) vs puts $0.003M (10 vol); thin; side unknown",
    "why": "above rising 20/50/200-day, 3% under 52w high, Comm sector money in; stop under 70 put wall",
    "option": null,
-   "earnings": "not in Robinhood calendar through 2027-01-27"
+   "earnings": "not in Robinhood calendar through 2027-01-27",
+   "fill": 74.12999725341797,
+   "mark": 73.84,
+   "ret": -0.39
   }
  ],
  "summary": {
   "day": {
-   "closed": 11,
+   "closed": 12,
    "wins": 4,
-   "avgRet": -1.32,
+   "avgRet": -1.28,
    "open": 0,
-   "expired": 4
+   "expired": 5
   },
   "swing": {
    "closed": 11,
    "wins": 3,
    "avgRet": -0.61,
-   "open": 4,
+   "open": 6,
    "expired": 0
   },
   "long": {
    "closed": 7,
    "wins": 0,
    "avgRet": -6.65,
-   "open": 8,
+   "open": 9,
    "expired": 0
   }
  },
- "scoredAt": "2026-12-25T22:19:10+00:00"
+ "scoredAt": "2026-12-28T22:21:35+00:00"
 }
