@@ -79,6 +79,13 @@
    "rule": "Place the stop just under the double-bottom / retest level on the underlying (SPX/SPY price), not at a fixed option price. 0DTE option prices whip; the level is what proves you wrong.",
    "check": "stop = underlying level minus a small buffer; option stop only as the -50% kill line",
    "source": "CEO SPX trade, 2026-12-28"
+  },
+  {
+   "n": 11,
+   "name": "Big volume plus catalyst: buy time",
+   "rule": "When heavy volume lines up with a catalyst or seasonal play (e.g. the Santa rally window), skip 0DTE and use a 1–2 week expiry, so time decay doesn't eat the trade and it can catch the whole move.",
+   "check": "net volume well above normal + named catalyst/season → expiry 5–14 trading days out, strike at or slightly in the money",
+   "source": "CEO, 2026-12-28 (SPX / Santa rally)"
   }
  ],
  "creator_process": {
