@@ -1567,6 +1567,78 @@
    "mark": 481.1,
    "ret": -4.99,
    "vsSPY": -6.19
+  },
+  {
+   "date": "2026-12-28",
+   "horizon": "short",
+   "sym": "T",
+   "side": "long",
+   "entry": "hold 24.40 (12/24 close) / 24.19 200-day after 8:45 CT, then take 24.65",
+   "stop": 23.9,
+   "target": 25.0,
+   "level": {
+    "kind": "largest positive gamma strike below",
+    "price": 24.0,
+    "size": "net GEX +$17.5M est. (Robinhood, 12/24 OI); flip 24",
+    "distancePct": 2.2
+   },
+   "flow": "Robinhood est. 1-30 DTE (12/24): calls $0.27M (4,660) vs puts $0.04M (1,004), 7.2x; side unknown",
+   "news": "no headline (defensive rotation)",
+   "why": "Back above 200-day, +7.4% 5-day, Comm sector money in; call wall 25 is the hurdle (25.55 stretch). Also on the watchlist. Earnings 2027-01-27 am."
+  },
+  {
+   "date": "2026-12-28",
+   "horizon": "short",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "hold 255 after 8:45 CT, then reclaim 262.80 (12/24 high)",
+   "stop": 249.0,
+   "target": 270.0,
+   "level": {
+    "kind": "positive gamma / OI strike",
+    "price": 250.0,
+    "size": "1/15 call OI 4,575 + put OI 2,206; net GEX +$0.86M est.",
+    "distancePct": 2.8
+   },
+   "flow": "Robinhood est. 1/15 expiry (12/24): calls $1.63M (1,423) vs puts $0.33M (349), 4.9x premium; side unknown",
+   "news": "soft: CNBC 12/24 piece names cyber a 2027 top play; no company news",
+   "why": "Cyber leads the clock (+22% vs SPY over 20 days), above 20/50/200-day; risk-off winner. No earnings before March."
+  },
+  {
+   "date": "2026-12-28",
+   "horizon": "mid",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "480-495 zone",
+   "stop": 468.0,
+   "target": 540.0,
+   "level": {
+    "kind": "OI / positive gamma shelf",
+    "price": 480.0,
+    "size": "480-500 strikes net GEX +$2.4M est.; 500 call OI 3,914 (1/15)",
+    "distancePct": 3.8
+   },
+   "flow": "Robinhood est. 2/19 expiry (12/24): calls $0.64M (150) vs puts $0.35M (120), 1.8x; 1/15 calls $0.74M vs puts $0.39M",
+   "news": "no headline",
+   "why": "Cyber leadership, above rising 20/50/200-day, at a new high since Feb. Exit before 2027-02-16 earnings (tentative)."
+  },
+  {
+   "date": "2026-12-28",
+   "horizon": "mid",
+   "sym": "TMUS",
+   "side": "long",
+   "entry": "168-172 zone",
+   "stop": 164.0,
+   "target": 179.4,
+   "level": {
+    "kind": "put OI wall",
+    "price": 165.0,
+    "size": "1/15 put OI 2,559; 170 strike net GEX +$0.21M est.",
+    "distancePct": 4.8
+   },
+   "flow": "Robinhood est. 2/19 (12/24): calls $16.6K vs puts $2.8K (thin); 1/15 calls $47.6K vs puts $4.4K",
+   "news": "no headline",
+   "why": "Comm is the compass leader (swing/wave); +10.5% 5-day, above 20/50-day, 200-day 179.4 is the target. Thin flow = lower conviction. Exit by 2027-01-27 (earnings 01-28 pm)."
   }
  ],
  "summary": {

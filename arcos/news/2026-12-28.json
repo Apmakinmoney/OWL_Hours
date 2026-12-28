@@ -1,5 +1,68 @@
 [
  {
+  "time": "07:30",
+  "headline": "Trump lets the chip export-control bill become law without signing it; chipmakers slide pre-market",
+  "tickers": [
+   "NVDA",
+   "MU",
+   "AMD",
+   "INTC",
+   "SMCI",
+   "MRVL"
+  ],
+  "cause": "macro/policy",
+  "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "US military strike on Cuba adds geopolitical risk; S&P futures about -0.5%, Nasdaq-100 about -0.9%",
+  "tickers": [
+   "SPY",
+   "QQQ"
+  ],
+  "cause": "macro/geopolitics",
+  "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
+  "source": "morning brief (non-CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Trump calls the Fed the country's 'most dangerous enemy' and presses for lower rates",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Singapore charges former Nvidia customer Megaspeed over $162M tied to diverted servers",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "legal",
+  "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Report that OpenAI missed an internal Q4 target hits AI suppliers pre-market (Nebius, CoreWeave, Oracle)",
+  "tickers": [
+   "NBIS",
+   "ORCL"
+  ],
+  "cause": "earnings/guidance (report)",
+  "url": "https://marketspeaker.com/coreweave-nebius-openai-q4-targets-13-billion-cash-burn/",
+  "source": "morning brief (non-CNBC)"
+ },
+ {
+  "time": "07:30",
+  "headline": "Core PCE inflation at a three-year high keeps the Fed's hiking bias alive into Wednesday's minutes",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+  "source": "morning brief (CNBC)"
+ },
+ {
   "time": "06:48",
   "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
   "tickers": [],
