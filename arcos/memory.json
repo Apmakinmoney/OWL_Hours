@@ -296,6 +296,14 @@
    "setup": "No real orders. Trend-up day: SPY 728.48 -> 734.46 (+0.8%), QQQ 668.00 -> 677.23 (+1.2%) on light volume.",
    "result": "v1.7 index sim: SPY 732C PDH first break 08:50 CT stopped -41% at 08:55, then QQQ 669P VWAP reject 09:20 stopped -50% (day -91). v1.8 skipped the PDH first break (day -50).",
    "lesson": "PDH first breaks failed again at 08:50 (third time in paper: Dec 8, Dec 18, Dec 23); v1.8's retest rule saved 41 pts. The 2nd trade was a counter-trend put on an up day."
+  },
+  {
+   "date": "2026-12-28",
+   "trade_id": "CEO SPX 0DTE",
+   "version": "creator",
+   "setup": "flow cross (NCP over NPP) + double bottom",
+   "result": "-28% stopped at 2.05, then ran to 4.70",
+   "lesson": "Enter on the retest of the double-bottom level, not the first bounce high; set the stop under the level (price-based), not a fixed option price."
   }
  ],
  "coach_ran": "2026-12-07"
