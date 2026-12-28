@@ -81,13 +81,34 @@
    "account": "••0204",
    "why": "",
    "context": "GOOGL opened 279.5, ran to 282.29 by 8:40 CT, then faded ~2.7% to new day lows ~274.6 at entry; chopped 273.5–275.6 and was ~274.3 at exit (stock -0.1% over the hold, put lost to decay)."
+  },
+  {
+   "id": "CEO-004",
+   "date": "2026-12-28",
+   "symbol": "SPX",
+   "contract": "SPX 12/28 7410C (0DTE)",
+   "qty": 1,
+   "entry": 2.85,
+   "exit": 2.1,
+   "entry_time_ct": "10:34",
+   "exit_time_ct": "10:39",
+   "pnl": -75.0,
+   "pnl_pct": -26.3,
+   "source": "robinhood-pull",
+   "order_ids": [
+    "6b328f8f-afae-4917-ac64-3a33db245e72",
+    "6b329006-8f4b-4894-8743-954a51f9fb80"
+   ],
+   "account": "••0204",
+   "why": "CEO teaching note, SPX 0DTE (strike/qty to confirm; fills pull adds the exact contract): bought 2.85, stop-limit 2.10, filled 2.05 (-$80/contract, -28%); option later 4.70. Setup: watch net call premium cross net put premium on the flow chart, then a double bottom in price. Mistake: entered at the top of the bounce instead of waiting for the pullback to the level (the 'plate'), so the stop sat too close and got hit before the move.",
+   "context": "SPX double-bottomed ~7387-7389 (10:00-10:05 CT) and bounced; entry ~7399 at the bounce high, stop hit on the pullback ~7395.6 (still above the low). SPX then ran to 7408 by 10:55, 7417 by 12:40, high 7422.6 at 2:20 and closed ~7419: the 7410C finished ~$9 ITM."
   }
  ],
  "raw": [
   {
    "date": "2026-12-28",
    "time_ct": "11:01",
-   "status": "new",
+   "status": "done",
    "source": "ARCOS Prime chat",
    "text": "CEO teaching note, SPX 0DTE (strike/qty to confirm; fills pull adds the exact contract): bought 2.85, stop-limit 2.10, filled 2.05 (-$80/contract, -28%); option later 4.70. Setup: watch net call premium cross net put premium on the flow chart, then a double bottom in price. Mistake: entered at the top of the bounce instead of waiting for the pullback to the level (the 'plate'), so the stop sat too close and got hit before the move."
   }

@@ -1,0 +1,28 @@
+{
+ "date": "2026-12-28",
+ "asOf": "2026-12-28T22:13:20Z",
+ "accounts": {
+  "ARCOS ••7123": [],
+  "CREATOR ••0204": [
+   {
+    "order_id": "6b328f8f-afae-4917-ac64-3a33db245e72",
+    "side": "buy",
+    "contract": "SPX 12/28 7410C (0DTE)",
+    "qty": 1,
+    "price": 2.85,
+    "time_ct": "10:34",
+    "tag": "CREATOR"
+   },
+   {
+    "order_id": "6b329006-8f4b-4894-8743-954a51f9fb80",
+    "side": "sell",
+    "contract": "SPX 12/28 7410C (0DTE)",
+    "qty": 1,
+    "price": 2.1,
+    "time_ct": "10:39",
+    "tag": "CREATOR",
+    "note": "stop-limit stop 2.10 / limit 2.00, filled 2.10"
+   }
+  ]
+ }
+}

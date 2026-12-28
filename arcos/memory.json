@@ -299,11 +299,11 @@
   },
   {
    "date": "2026-12-28",
-   "trade_id": "CEO SPX 0DTE",
+   "trade_id": "CEO-004",
    "version": "creator",
-   "setup": "flow cross (NCP over NPP) + double bottom",
-   "result": "-28% stopped at 2.05, then ran to 4.70",
-   "lesson": "Enter on the retest of the double-bottom level, not the first bounce high; set the stop under the level (price-based), not a fixed option price."
+   "setup": "Flow cross + double bottom retest",
+   "result": "-$75 (-26%): stop-limit filled 2.10 (not 2.05); SPX held the 7387 low and ran to 7422, option later 4.70",
+   "lesson": "Enter on the retest of the double-bottom level, not the first bounce high; set the stop under the level on SPX price (here ~7385), not a fixed option price: the option stop fired 8 pts above a level that held."
   },
   {
    "date": "2026-12-24",

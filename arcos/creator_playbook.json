@@ -11,7 +11,10 @@
     "enter on the retest; stop just under the level (underlying price)",
     "target the prior high / next level"
    ],
-   "result_so_far": "1 trade: entered early at the bounce top, stopped -28%, the setup then ran +65% from entry"
+   "result_so_far": "1 trade (CEO-004): bought 2.85 at the bounce top (~SPX 7399), stop-limit filled 2.10 on the pullback to ~7395.6 (-$75, -26%) while the double-bottom low (~7387) held; SPX then ran to 7422 and the option traded 4.70 (+65% from entry)",
+   "evidence": [
+    "CEO-004"
+   ]
   }
  ],
  "updated": "2026-12-28",
@@ -71,14 +74,20 @@
    "name": "Buy the retest, not the bounce top",
    "rule": "After a double bottom (or any level break), wait for price to pull back to the level (the 'plate') and hold it. Entering at the top of the first bounce puts the stop too close and gets shaken out before the move.",
    "check": "entry within ~0.1% of the level after a pullback; never at the bounce high",
-   "source": "CEO SPX trade, 2026-12-28"
+   "source": "CEO SPX trade, 2026-12-28",
+   "evidence": [
+    "CEO-004: stop at 2.10 option price hit at SPX ~7395.6, ~8 pts above the 7387 double-bottom low that held"
+   ]
   },
   {
    "n": 10,
    "name": "Stop under the level, by price",
    "rule": "Place the stop just under the double-bottom / retest level on the underlying (SPX/SPY price), not at a fixed option price. 0DTE option prices whip; the level is what proves you wrong.",
    "check": "stop = underlying level minus a small buffer; option stop only as the -50% kill line",
-   "source": "CEO SPX trade, 2026-12-28"
+   "source": "CEO SPX trade, 2026-12-28",
+   "evidence": [
+    "CEO-004: stop at 2.10 option price hit at SPX ~7395.6, ~8 pts above the 7387 double-bottom low that held"
+   ]
   },
   {
    "n": 11,
