@@ -1,6 +1,18 @@
 {
  "reports": [
   {
+   "file": "cio-2026-12-27.json",
+   "mode": "cio",
+   "date": "2026-12-27",
+   "name": "Cio"
+  },
+  {
+   "file": "cot-2026-12-26.json",
+   "mode": "cot",
+   "date": "2026-12-26",
+   "name": "COT positioning"
+  },
+  {
    "file": "overnight-2026-12-25.json",
    "mode": "overnight",
    "date": "2026-12-25",
