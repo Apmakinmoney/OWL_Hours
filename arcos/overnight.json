@@ -1,61 +1,61 @@
 {
- "asOf": "2026-12-25T13:38:11+00:00",
- "date": "2026-12-25",
- "es_pct": 1.07,
- "gap": "BIG GAP UP",
+ "asOf": "2026-12-28T02:22:08+00:00",
+ "date": "2026-12-27",
+ "es_pct": 0.72,
+ "gap": "gap up",
  "quotes": {
   "ES": {
-   "price": 7494.25,
+   "price": 7468.25,
    "prev": 7414.75,
-   "pct": 1.07,
+   "pct": 0.72,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 28272.5,
+   "price": 28055.75,
    "prev": 28177.5,
-   "pct": 0.34,
+   "pct": -0.43,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 50880.0,
+   "price": 50848.0,
    "prev": 50207.0,
-   "pct": 1.34,
+   "pct": 1.28,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2719.5,
+   "price": 2715.1,
    "prev": 2717.1,
-   "pct": 0.09,
+   "pct": -0.07,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 80.93,
+   "price": 80.52,
    "prev": 81.94,
-   "pct": -1.23,
+   "pct": -1.73,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3646.7,
+   "price": 3623.3,
    "prev": 3635.9,
-   "pct": 0.3,
+   "pct": -0.35,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.75,
+   "price": 42.22,
    "prev": 41.92,
-   "pct": 1.97,
+   "pct": 0.69,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.06,
+   "price": 106.24,
    "prev": 106.16,
-   "pct": -0.09,
+   "pct": 0.08,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 49606.01,
-   "prev": 44984.32,
-   "pct": 10.27,
+   "price": 48604.48,
+   "prev": 49187.5,
+   "pct": -1.19,
    "name": "Bitcoin"
   },
   "VIX": {
@@ -74,39 +74,39 @@
  "tickers": [
   [
    "NVDA",
-   106
+   34
   ],
   [
    "SPCX",
-   78
-  ],
-  [
-   "MU",
-   46
-  ],
-  [
-   "SPY",
-   37
-  ],
-  [
-   "TSLA",
    31
   ],
   [
-   "AMZN",
-   27
+   "GOOGL",
+   12
+  ],
+  [
+   "MU",
+   12
+  ],
+  [
+   "SPY",
+   11
+  ],
+  [
+   "JPM",
+   10
   ]
  ],
  "headlines": [
-  "Does Ten Year Typhoon Support Deal Change The Bull Case For BAE Systems (LSE:BA.)?",
-  "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027?",
-  "Goldman Sachs Flags a Hidden Opportunity in Steel Stocks",
-  "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
-  "Alphabet's Waymo Faces $2.5 Million California Penalty"
+  "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027",
+  "What Eli Lilly (LLY) Bulls Got Right",
+  "Every S&P 500 Sector Is Up This Quarter Except Tech, and It\u2019s Dragging the Whole Market Down",
+  "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+  "Opinion: AI\u2019s Capex Boom Will Probably \u201cCrest\u201d by End of 2027, per Gary Gensler. That\u2019s a Warning for Nvidia Holders"
  ],
  "thesis": {
   "stance": "BULL",
   "score": 4,
-  "why": "SPY above 20-day avg, 5-day +2.9%, VIX -13%, S&P futures overnight +1.1%"
+  "why": "SPY above 20-day avg, 5-day +2.9%, VIX -13%, S&P futures overnight +0.7%"
  }
 }
