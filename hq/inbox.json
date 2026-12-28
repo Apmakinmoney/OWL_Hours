@@ -219,6 +219,14 @@
    "status": "new",
    "date": "2026-12-28",
    "text": "Test CEO eye rule 11 on the paper robot: when net volume is well above normal and a catalyst/season is in play, use a 1-2 week expiry instead of 0DTE/2-4DTE. Backtest vs current expiry choice; report before any code change."
+  },
+  {
+   "type": "task",
+   "route": "Quant lab",
+   "assignee": "Iris",
+   "status": "new",
+   "date": "2026-12-28",
+   "text": "CEO eye rule 12 (CEO swing = ~2 weeks out, ~$2 OTM): add a 10-trading-day grade to the Golden Compass swing picks next to the 5-day one, and test 2-week ~$2-OTM contracts vs the robot's 2-4 DTE choice. Report before any code change."
   }
  ]
 }

@@ -86,6 +86,13 @@
    "rule": "When heavy volume lines up with a catalyst or seasonal play (e.g. the Santa rally window), skip 0DTE and use a 1–2 week expiry, so time decay doesn't eat the trade and it can catch the whole move.",
    "check": "net volume well above normal + named catalyst/season → expiry 5–14 trading days out, strike at or slightly in the money",
    "source": "CEO, 2026-12-28 (SPX / Santa rally)"
+  },
+  {
+   "n": 12,
+   "name": "CEO swing contract",
+   "rule": "A CEO swing is about 2 weeks to expiry, a little out of the money (about $2 OTM on a stock or sector ETF): low premium on the way in, high upside, and enough time that decay doesn't drain it. ARCOS's 2-4 day 'swings' are not the same trade.",
+   "check": "swing idea → expiry ~10 trading days out, strike ~$2 OTM (delta ~0.30-0.40), premium small vs the expected move; skip if the move needed to break even is bigger than the sector's typical 2-week range",
+   "source": "CEO, 2026-12-28"
   }
  ],
  "creator_process": {

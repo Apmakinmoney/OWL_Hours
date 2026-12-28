@@ -721,6 +721,11 @@
    "n": 11,
    "name": "Big volume plus catalyst: buy time",
    "rule": "When heavy volume lines up with a catalyst or seasonal play (e.g. the Santa rally window), skip 0DTE and use a 1–2 week expiry, so time decay doesn't eat the trade and it can catch the whole move."
+  },
+  {
+   "n": 12,
+   "name": "CEO swing contract",
+   "rule": "A CEO swing is about 2 weeks to expiry, a little out of the money (about $2 OTM on a stock or sector ETF): low premium on the way in, high upside, and enough time that decay doesn't drain it. ARCOS's 2-4 day 'swings' are not the same trade."
   }
  ],
  "scalp_book": "Separate $500 paper book. SPY/QQQ 0DTE momentum scalps every minute 8:45-9:30 CT, up to 30 entries a day: call when the 1-min close is above VWAP and the 8:30-8:45 opening-range high, higher than 3 bars ago, on 1.2x volume (put = mirror). Same exits (+50% / -40% stop, -20% and half size on jobs/CPI mornings, floors +20%->breakeven, +35%->+15%, runners +35% floor / +100% cap, 25% max), thesis exit after two 1-min closes back through VWAP, all closed by 9:30. Fills are estimates (model-priced). Code: scalp_job.py.",
