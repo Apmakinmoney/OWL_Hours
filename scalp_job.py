@@ -389,6 +389,14 @@ def run():
     if book.get("lastRun") == today:
         print("Already ran today (a backup copy steps aside)."); return
     if now > end:
+        try:  # Dec 28 2026 fix: a queued backup copy saw an old checkout; re-read the saved book before crying LATE
+            subprocess.run(["git", "pull", "-q", "--rebase"], cwd=os.path.dirname(os.path.abspath(__file__)),
+                           capture_output=True, timeout=60)
+            fresh = load_book()
+            if fresh.get("lastRun") == today or (fresh.get("days") or {}).get(today):
+                print("Scalp window already ran today (backup copy steps aside)."); return
+        except Exception as e:
+            print(f"warning: re-check failed: {e}")
         try:
             import late_notice
             late_notice.notify("Scalp book", start.replace(second=0), "the whole 8:45-9:30 Scalp window (no scalps today)")

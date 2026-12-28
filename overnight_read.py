@@ -121,12 +121,28 @@ def build(opener=urllib.request.urlopen, now=None):
     return data, "\n".join(lines)
 
 
+def _load(*a):
+    try:
+        return json.load(open(P(*a)))
+    except Exception:
+        return {}
+
+
 def main():
+    now = datetime.now(CT); today = now.date().isoformat()
+    # Dec 28 2026 fix: the 6:40 data starter now runs this read on time; GitHub's late 6:45 copy (it ran at 7:49 on
+    # Dec 28) steps aside instead of re-posting. Set FORCE=1 to run anyway.
+    if now.weekday() < 5 and not os.environ.get("FORCE") and (_load("arcos", "overnight.json").get("date") == today):
+        print("Overnight read already done today (a late backup copy steps aside)."); return
     data, text = build()
     json.dump(data, open(P("arcos", "overnight.json"), "w"), indent=1)
-    if datetime.now(CT).weekday() < 5:     # the trading-day thesis both robots read (arcos/thesis.json)
+    th_now = _load("arcos", "thesis.json")
+    brief_owns = th_now.get("date") == data["date"] and "brief" in str(th_now.get("src", ""))
+    if now.weekday() < 5 and not brief_owns:   # the trading-day thesis both robots read (arcos/thesis.json)
         json.dump(dict(data["thesis"], date=data["date"], src="overnight read", asOf=data["asOf"]),
                   open(P("arcos", "thesis.json"), "w"), indent=1)
+    elif brief_owns:
+        print("Morning brief already wrote today's thesis; keeping it (Dec 24/28 fix: never overwrite the brief).")
     os.makedirs(P("hq", "reports"), exist_ok=True); os.makedirs(P("hq", "outbox"), exist_ok=True)
     json.dump({"mode": "overnight", "date": data["date"], "channel": "arcos-trading", "asOf": data["asOf"], "text": text,
                "ai_take": None}, open(P("hq", "reports", f"overnight-{data['date']}.json"), "w"), indent=1)

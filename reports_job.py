@@ -434,6 +434,9 @@ def main(mode, dry=False):
         print("Market closed today."); return
     if (load(P("control.json"), {}) or {}).get("shutdown"):
         print("Shutdown switch on."); return
+    if mode == "brief" and os.path.exists(P("hq", "reports", f"brief-{TODAY}.json")) and not os.environ.get("FORCE"):
+        print("Robot brief already posted today (the 6:40 data starter runs it on time; late backup copy steps aside).")
+        return
     ch, lines = MODES[mode]()
     text = "\n".join(lines)
     print(text)

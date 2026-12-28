@@ -2,8 +2,8 @@ name: Watchdog (Claude reports landed?)
 
 on:
   schedule:
-    # Winter CT = UTC-6: 8:40 am, 4:45 pm, 5:20 pm CT on weekdays (summer runs an hour early; the deadlines still hold).
-    - cron: "40 14 * * 1-5"
+    # Winter CT = UTC-6: 8:02 am, 4:45 pm, 5:20 pm CT on weekdays (summer runs an hour early; the deadlines still hold).
+    - cron: "2 14 * * 1-5"     # 8:02 CT brief deadline check (the Claude 8:02 robot starter also checks)
     - cron: "45 22 * * 1-5"
     - cron: "20 23 * * 1-5"
   workflow_dispatch:

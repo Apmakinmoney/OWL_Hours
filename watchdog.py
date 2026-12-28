@@ -16,8 +16,10 @@ def load(p, d=None):
 
 
 def brief_ok(today):
+    # Dec 28 2026: the brief's own files prove it landed (the thesis alone could be overwritten by a late robot)
     t = load("arcos/thesis.json", {}) or {}
-    return t.get("date") == today and "brief" in str(t.get("src", ""))
+    return (t.get("date") == today and "brief" in str(t.get("src", ""))) or \
+        os.path.exists(os.path.join(HERE, "arcos", "news", f"{today}.json"))
 
 
 def fills_ok(today):
@@ -30,7 +32,7 @@ def morgan_ok(today):
 
 
 CHECKS = [  # name, deadline (CT), check, what the CEO is missing
-    ("Morning brief (7:22)", time(8, 30), brief_ok, "today's PDF brief and the Claude thesis (robot uses the 6:45 overnight read instead)"),
+    ("Morning brief (7:30)", time(8, 0), brief_ok, "today's PDF brief and the Claude thesis (robot uses the 6:45 overnight read instead)"),
     ("Fills pull (4:12)", time(16, 35), fills_ok, "today's Robinhood fills log"),
     ("Morgan report (4:45)", time(17, 10), morgan_ok, "the nightly P&L snapshot"),
 ]
