@@ -1,0 +1,34 @@
+name: ARCOS Swing book (paper, daily after the close)
+
+on:
+  schedule:
+    # Winter CT = UTC-6: 3:20 pm CT, with a backup at 4:05 pm CT (the job is safe to run twice: it only acts once per day's close).
+    - cron: "20 21 * * 1-5"
+    - cron: "5 22 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: { group: arcos-swing, cancel-in-progress: false }
+
+jobs:
+  swing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: CEO kill switch (control.json)
+        id: ctl
+        run: python3 -c "import json;print('off=1' if json.load(open('control.json')).get('shutdown') else 'off=0')" >> "$GITHUB_OUTPUT" || echo "off=0" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.ctl.outputs.off != '1'
+        with: { python-version: "3.12" }
+      - name: Swing book
+        if: steps.ctl.outputs.off != '1'
+        run: |
+          python3 swing_job.py --selftest
+          python3 -c "import json,datetime,zoneinfo;b=json.load(open('arcos/virtual_swing.json')) if __import__('os').path.exists('arcos/virtual_swing.json') else {};t=datetime.datetime.now(zoneinfo.ZoneInfo('America/Chicago')).date().isoformat();import sys;sys.exit(3 if (b.get('asOf') or '').startswith(t) else 0)" && python3 swing_job.py || echo "already ran today"
+      - name: Save
+        if: steps.ctl.outputs.off != '1'
+        run: bash .github/push.sh "ARCOS swing book" arcos/virtual_swing.json hq/outbox || true
