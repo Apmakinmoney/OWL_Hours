@@ -1,9 +1,8 @@
 {
+ "stance": "BULL",
+ "score": 3,
+ "why": "SPY above 20-day avg, 5-day +2.9%, S&P futures overnight +1.0%",
  "date": "2026-12-28",
- "stance": "NEUTRAL",
- "score": -1,
- "why": "Robot checks on live 7:25 CT data = 0 (SPY above 20-day +1, 5-day +1.2% +1, VIX +15% to 17.1 -1, SPY pre-mkt -0.6% -1); -1 for news/flow: US strike on Cuba, chip export-control law, OpenAI miss hitting AI suppliers, dollar firm, SPY below est. gamma flip 750. Sunday-night robot read (+4) is stale; no 6:45 read posted today.",
- "src": "morning brief",
- "asOf": "2026-12-28T13:33:52+00:00",
- "robot_score": null
+ "src": "overnight read",
+ "asOf": "2026-12-28T13:49:09+00:00"
 }
