@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-28",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Build the CEO flow-cross + double-bottom 'wait for the plate' entry (eye rules 8-10 added today); his SPX 7410C finished ~$9 ITM",
+    "Scalp now honors a NEUTRAL brief thesis after the 11:27 overwrite fix; would have skipped S0011 (-$21)",
+    "Require the OR-high retest to hold 2 bars before a scalp entry"
+   ],
+   "weak": [
+    "Scalp 1/11 wins, book $258 (-48%); S0008-S0011 all the same QQQ OR-high retest, all stopped",
+    "Strict/explore books idle since Dec 3 (still open)",
+    "Phantom scalp trade S0010 on Dec 25 (market closed)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.15 OR-quality filter tested and failed cleanly: narrow opens are the best days",
+    "v1.8 paper at 16/30 trades",
+    "Next test: the scalp OR-high retest (4 straight losses)"
+   ],
+   "weak": [
+    "v1.8 shadow identical to live today (-83.5% sim both): no edge shown yet",
+    "Free robot filter (Dec 24 #3) still awaiting (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Thesis-overwrite fix, no-false-LATE fix and readiness check shipped 11:27 (Dec 24 #1 built)",
+    "6:40 data starter added so morning data is fresh before the brief"
+   ],
+   "weak": [
+    "Scalp robot ran on Dec 25 (no holiday check): phantom S0010 -$16",
+    "Overnight read ran 7:49 (GitHub timer late) and overwrote the 7:33 brief thesis BULL +3 vs NEUTRAL -1",
+    "reports_job REAL from stale account.json (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Flow ring uses 4 expiries after today, no expired 0DTE, strikes +/-7%",
+    "SEMI only sector with price + money + flow agreeing (net calls +$3.4M)"
+   ],
+   "weak": [
+    "Arrow 4/10 at 1-day and 5-day (below a coin flip)",
+    "No next sector called; light volume (0.4-0.7x) holiday tape",
+    "SPY call wall 775 set by one cheap far contract"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All 8 Claude runs succeeded today",
+    "Flow pull split into 2 parallel helpers"
+   ],
+   "weak": [
+    "Flow pull still the heaviest step (~3,200 contracts) (still open)",
+    "Two false LATE alarms reached the CEO (9:22 brief, 9:30 scalp)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Engineering",
+   "change": "Holiday guard in the scalp + robot jobs (read arcos/holidays.json) and strike phantom S0010 from the scalp book",
+   "why": "Scalp robot booked S0010 on Dec 25 with the market closed (-$16)",
+   "cost": "Small fix, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Quant lab",
+   "change": "Code the CEO flow-cross + double-bottom 'plate' entry as a paper robot setup",
+   "why": "CEO SPX 7410C (Dec 28) stopped early, finished ~$9 ITM; ARCOS has no such setup",
+   "cost": "No live risk; 30 paper trades first; small usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "ARCOS desk",
+   "change": "Scalp OR-high retest needs 2 one-minute closes holding the level before entry",
+   "why": "S0008-S0011: 4 straight -35% stops on the same setup; book 1/11 wins, -48%",
+   "cost": "Rule change, defaults to B; no usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Operations",
+   "change": "Trim the evening flow pull to 2 nearest expiries, strikes +/-5%",
+   "why": "Heaviest Claude step (~3,200 contracts tonight)",
+   "cost": "About half the usage of that step; slightly less coverage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Market & clock",
+   "change": "Gamma walls need real size (ignore strikes where OI x mark < $50K)",
+   "why": "SPY call wall 775 set by one cheap 12/31 775C OI block",
+   "cost": "No extra usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Engineering",
+   "change": "reports_job.py stops writing REAL from stale account.json",
+   "why": "Vision tab showed $78.82 for 12/21-22 vs $0.54 (still open)",
+   "cost": "Small fix",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

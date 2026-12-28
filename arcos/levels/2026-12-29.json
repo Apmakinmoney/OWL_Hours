@@ -1,0 +1,25 @@
+{
+ "asOf": "2026-12-28T23:01:35+00:00",
+ "source": "Robinhood est. (Dec 28 session; gamma from 4 nearest expiries, strikes \u00b15%)",
+ "SPY": {
+  "priorHigh": 739.12,
+  "priorLow": 734.78,
+  "priorClose": 738.72,
+  "heavySupport": 730.0,
+  "heavyResistance": 775.0,
+  "gammaFlip": 740.0,
+  "callWall": 775.0,
+  "putWall": 730.0
+ },
+ "QQQ": {
+  "priorHigh": 679.38,
+  "priorLow": 672.19,
+  "priorClose": 678.7,
+  "heavySupport": 665.0,
+  "heavyResistance": 680.0,
+  "gammaFlip": 680.0,
+  "callWall": 700.0,
+  "putWall": 665.0
+ },
+ "note": "SPY callWall/heavyResistance 775 comes from one cheap 12/31 775C OI block at the window edge; next call-OI strikes 745 and 755."
+}
