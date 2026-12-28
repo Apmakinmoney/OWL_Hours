@@ -427,6 +427,107 @@
    "setup": "open",
    "entry": "next open",
    "stop": 151.46
+  },
+  {
+   "id": "RW261227-1",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "PLTR",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 209.55,
+   "stop": 205.65,
+   "target": 217.34
+  },
+  {
+   "id": "RW261227-2",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "AMZN",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 275.6,
+   "stop": 272.54,
+   "target": 281.73
+  },
+  {
+   "id": "RW261227-3",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "V",
+   "type": "day",
+   "side": "long",
+   "setup": "retest",
+   "entry": 447.54,
+   "stop": 443.86,
+   "target": 454.89
+  },
+  {
+   "id": "RW261227-4",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "WMT",
+   "type": "swing",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 123.28,
+   "target": 127.57
+  },
+  {
+   "id": "RW261227-5",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "ABNB",
+   "type": "swing",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 177.1,
+   "target": 199.66
+  },
+  {
+   "id": "RW261227-6",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "PANW",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 304.31
+  },
+  {
+   "id": "RW261227-7",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "V",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 351.01
+  },
+  {
+   "id": "RW261227-8",
+   "made": "2026-12-27",
+   "forDate": "2026-12-28",
+   "status": "new",
+   "sym": "WMT",
+   "type": "long",
+   "side": "long",
+   "setup": "open",
+   "entry": "next open",
+   "stop": 115.26
   }
  ]
 }
