@@ -20,6 +20,7 @@
   "putWall": 670.0
  },
  "asOf": "2026-12-24T23:05:00Z",
- "source": "Robinhood quotes + option chain OI × gamma (est., expiries 12/28-12/30, strikes within ~2% of spot)",
- "note": "Next session after the Dec 25 holiday. Dec 24 was a half day; prior high/low/close are from the shortened session. SPY 741 strike carries the most +gamma just above the close (pin zone 739-741)."
+ "source": "Robinhood quotes + option chain OI \u00d7 gamma (est., expiries 12/28-12/30, strikes within ~2% of spot)",
+ "note": "Next session after the Dec 25 holiday. Dec 24 was a half day; prior high/low/close are from the shortened session. SPY 741 strike carries the most +gamma just above the close (pin zone 739-741).",
+ "confirm": "2026-12-27 night run: confirmed from the clean Robinhood daily series (Dec 24 half day is the prior session): SPY H 740.47 / L 736.27 / C 740.23, QQQ H 683.49 / L 678.54 / C 680.84 (closes differ by ~0.1 from the quote used); gamma levels kept, no session since Dec 24."
 }
