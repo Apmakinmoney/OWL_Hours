@@ -1,0 +1,24 @@
+{
+ "SPY": {
+  "priorHigh": 738.67,
+  "priorLow": 734.55,
+  "priorClose": 736.25,
+  "heavySupport": 733.0,
+  "heavyResistance": 740.0,
+  "gammaFlip": 740.0,
+  "callWall": 775.0,
+  "putWall": 730.0
+ },
+ "QQQ": {
+  "priorHigh": 679.33,
+  "priorLow": 673.295,
+  "priorClose": 674.69,
+  "heavySupport": 674.0,
+  "heavyResistance": 680.0,
+  "gammaFlip": 685.0,
+  "callWall": 700.0,
+  "putWall": 630.0
+ },
+ "asOf": "2026-12-29T22:57:15+00:00",
+ "source": "Robinhood est. (Dec 29 close; gamma from OI x gamma x 100 x spot, 4 expiries Dec 30-Jan 5, strikes +/-7%)"
+}

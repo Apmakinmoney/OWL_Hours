@@ -1,5 +1,5 @@
 {
- "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = ••7123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
+ "note": "Nightly P&L snapshot written by Morgan's 4:45 report. REAL = \u2022\u20227123 only; PAPER = strict + explore; CREATOR = the CEO's logged trades. Never mixed.",
  "days": [
   {
    "date": "2026-12-01",
@@ -199,6 +199,20 @@
    "scalp_value": 258.0,
    "creator_day": -75.0,
    "note": "Small down day (SPY -0.20%, QQQ -0.31%), vol CALM (VIX 15.65, +5.6%). Brief thesis NEUTRAL -1, but the 7:49 overnight robot overwrote it with BULL +3 (fixed 11:27). Robot book 0 entries (83 checks). Strict/explore 0 trades. Scalp S0011 QQQ 680C stop -$21 (est.). Real 7123 $0.54 (executor off). CEO-004 SPX 7410C 0DTE -$75.",
+   "source": "Morgan evening report"
+  },
+  {
+   "date": "2026-12-29",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "robot_day": 302.0,
+   "robot_value": 8354.0,
+   "scalp_day": 0.0,
+   "scalp_value": 258.0,
+   "creator_day": -40.0,
+   "note": "Small down day (SPY -0.32%, QQQ -0.59%), vol CALM (VIX 15.57). Thesis NEUTRAL +1. Robot R026 MU 715P prior-day-low retest +$302 (est.). Strict/explore 0 trades. Scalp 0 trades. Real 7123 $0.54 (executor off). CEO-005 PLTR 210C -$40.",
    "source": "Morgan evening report"
   }
  ]

@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-29",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Robot prior-day-low retest R026 MU 715P +$302 (entry/exit 4/5): retest style works",
+    "Strict/explore could mirror the robot's retest entries to end the idle streak"
+   ],
+   "weak": [
+    "Scalp 1/11 wins, book $258 (-48%), 0 trades today",
+    "Strict/explore books idle since Dec 3 (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "R026 is a clean template for the CEO 'plate' entry paper setup",
+    "Tag robot trades by setup to build the 30-trade sample faster"
+   ],
+   "weak": [
+    "Robot 'eye rule 4 trap' trades 1/8 wins (-$270)",
+    "Free robot filter (Dec 24 #3) still awaiting (still open)"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "6:40 starter dispatched office report at 6:41 on time",
+    "Office report builds locally as a fallback"
+   ],
+   "weak": [
+    "GitHub cron ~7.5h late: morning.yml 12:30 UTC fired 20:15, office 12:00 fired 19:34; dailyread.json still Dec 28",
+    "daily.yml (22:15) and office (22:30) not run by 22:56 UTC",
+    "Scalp holiday guard (Dec 28 #1) still open (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Cyber the one sector with price + money + flow agreeing (CIBR net +$301K)",
+    "SPY/QQQ gamma levels for Dec 30 written from Robinhood chain"
+   ],
+   "weak": [
+    "Arrow 4/10 at 1-day and 5-day (still open)",
+    "No next sector; volume 0.3-0.7x",
+    "XLRE/CIBR monthly-only expiries stretch flow window to Aug"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All 6 Claude runs today succeeded",
+    "Flow pull in 3 parallel helpers (~3,600 contracts)"
+   ],
+   "weak": [
+    "5 reviews (Dec 17-28) still awaiting picks",
+    "Gold XAU spot feed a day old (+0.1% vs GLD -1.5%)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Engineering",
+   "change": "Add morning.yml (daily read) to the 6:40 starter; 4:45 run dispatches daily.yml + office report if not fired",
+   "why": "GitHub timers 7.5h late today; Dec 7 pick #3 still unbuilt",
+   "cost": "Small; a few API calls, ~no usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Engineering",
+   "change": "Holiday guard in scalp + robot jobs; strike phantom S0010",
+   "why": "Scalp booked -$16 on Dec 25 with market closed",
+   "cost": "Small fix, no usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Quant lab",
+   "change": "Code the CEO 'plate' entry (flow cross + double bottom, wait for pullback) as a paper robot setup",
+   "why": "R026 retest +$302 vs CEO-004/005 early entries -$115",
+   "cost": "No live risk; 30 paper trades first; small usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "ARCOS desk",
+   "change": "Scalp OR-high retest needs 2 one-minute closes holding the level",
+   "why": "S0008-S0011: 4 straight stops",
+   "cost": "Rule change, defaults to B; no usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Market & clock",
+   "change": "Flow ring counts only expiries within 30 days",
+   "why": "XLRE/CIBR monthlies reach Aug vs ~1 week for others",
+   "cost": "Small; less usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Operations",
+   "change": "Gold: fall back to futures when XAU spot feed is a day old",
+   "why": "Gold +0.1% vs GLD -1.5% today",
+   "cost": "Small, no usage",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

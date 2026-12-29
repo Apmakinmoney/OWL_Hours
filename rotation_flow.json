@@ -1,77 +1,77 @@
 {
- "asOf": "2026-12-28T23:01:35+00:00",
+ "asOf": "2026-12-29T22:57:15+00:00",
  "source": "Robinhood option volume \u00d7 mark, end of day (est.)",
- "note": "4 nearest expiries after today (0DTE excluded), strikes within \u00b17% of spot; side unknown",
+ "note": "4 nearest expiries after today (0DTE excluded), strikes within \u00b17% of spot; side unknown. XLF/SMH/XLE/GDX list daily expiries (window to Jan 6); XLRE/CIBR monthly only (window to Aug 20).",
  "sectors": {
   "FIN": {
-   "net": 189167,
-   "ncp": 241561,
-   "npp": 52394
+   "net": -1252788,
+   "ncp": 62880,
+   "npp": 1315668
   },
   "REIT": {
-   "net": 21403,
-   "ncp": 25135,
-   "npp": 3732
+   "net": -365818,
+   "ncp": 19600,
+   "npp": 385418
   },
   "DISC": {
-   "net": 18150,
-   "ncp": 282870,
-   "npp": 264720
+   "net": 1258,
+   "ncp": 82500,
+   "npp": 81242
   },
   "TECH": {
-   "net": 200512,
-   "ncp": 774422,
-   "npp": 573910
+   "net": 523408,
+   "ncp": 819432,
+   "npp": 296025
   },
   "CYB": {
-   "net": 191243,
-   "ncp": 256005,
-   "npp": 64762
+   "net": 300580,
+   "ncp": 743242,
+   "npp": 442662
   },
   "SEMI": {
-   "net": 3388400,
-   "ncp": 8542454,
-   "npp": 5154054
+   "net": -1461920,
+   "ncp": 1326026,
+   "npp": 2787946
   },
   "COMM": {
-   "net": 24740,
-   "ncp": 70128,
-   "npp": 45388
+   "net": -591590,
+   "ncp": 31115,
+   "npp": 622705
   },
   "IND": {
-   "net": -208680,
-   "ncp": 78748,
-   "npp": 287428
+   "net": 15907,
+   "ncp": 263590,
+   "npp": 247684
   },
   "MAT": {
-   "net": 70,
-   "ncp": 35324,
-   "npp": 35254
+   "net": -12913,
+   "ncp": 5586,
+   "npp": 18499
   },
   "ENGY": {
-   "net": -10416,
-   "ncp": 63636,
-   "npp": 74052
+   "net": -84484,
+   "ncp": 142442,
+   "npp": 226926
   },
   "GOLD": {
-   "net": 226649,
-   "ncp": 412453,
-   "npp": 185804
+   "net": -106421,
+   "ncp": 112544,
+   "npp": 218964
   },
   "STPL": {
-   "net": -935166,
-   "ncp": 194475,
-   "npp": 1129641
+   "net": -226026,
+   "ncp": 116590,
+   "npp": 342616
   },
   "HLTH": {
-   "net": -2330642,
-   "ncp": 310684,
-   "npp": 2641326
+   "net": 619970,
+   "ncp": 923080,
+   "npp": 303110
   },
   "UTIL": {
-   "net": 282649,
-   "ncp": 361570,
-   "npp": 78921
+   "net": -204898,
+   "ncp": 124388,
+   "npp": 329286
   }
  }
 }
