@@ -887,7 +887,8 @@
   "Movers list (24): NBIS, AXON, COHR, MU, P, NVDA, AMAT, LITE, STX, ANET, MRNA, OKTA…",
   "Movers list (24): FLEX, MPC, ECHO, TER, INTC, TTWO, VLO, STLD, ALB, HPE, MRNA, OKTA…",
   "Movers list (24): CBOE, COIN, BE, MOS, COHR, MPWR, SNPS, SPCX, LITE, MU, MRNA, OKTA…",
-  "Movers list (24): FLEX, BE, FISV, FICO, DVA, ON, HPE, NXPI, EQT, HAS, MRNA, OKTA…"
+  "Movers list (24): FLEX, BE, FISV, FICO, DVA, ON, HPE, NXPI, EQT, HAS, MRNA, OKTA…",
+  "ROBOT PAPER exit: SOLD 1 MU 01/01 715P (3DTE) @ 20.72 (+17.1%, $+302) · Day trade out 12:45 (no overnight holds) · est. fill"
  ],
  "regime": "CALM",
  "vol": {
@@ -919,12 +920,12 @@
  },
  "day": {
   "entries": 1,
-  "trades": 0,
-  "wins": 0,
-  "pnl": 0.0,
+  "trades": 1,
+  "wins": 1,
+  "pnl": 302.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 81,
+  "checks": 82,
   "stale": 0
  }
 }

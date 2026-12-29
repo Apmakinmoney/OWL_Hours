@@ -3,71 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 6282.0,
- "value": 8373.0,
+ "cash": 8354.0,
+ "value": 8354.0,
  "high": 10094.0,
- "asOf": "2026-12-29T18:44:33+00:00",
- "open": [
-  {
-   "id": "R026",
-   "opened": "2026-12-29 11:05 CT",
-   "opened_t": "11:05",
-   "opened_slot": "11:05",
-   "security": "MU 01/01 715P (3DTE)",
-   "underlying": "MU",
-   "kind": "P",
-   "side": "put",
-   "setup": "Prior-day low retest",
-   "strike": 715.0,
-   "expiration": "2027-01-01",
-   "iv": 0.627,
-   "qty": 1,
-   "qty_open": 1,
-   "entry": 17.7,
-   "cost": 1770.0,
-   "peak": 21.35,
-   "floor": 0.0,
-   "tp": 26.55,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "prior-day low (retest)",
-    "price": 725.32,
-    "distancePct": 0.2
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5,
-     6
-    ],
-    "failed": [
-     7
-    ]
-   },
-   "vol": {
-    "regime": "CALM",
-    "vix": 15.67,
-    "vix9d": 13.26,
-    "vix1d": 7.71,
-    "curve": "upward (normal)"
-   },
-   "news": "not checked (robot)",
-   "flow": "unconfirmed (robot)",
-   "news_line": "no headline (flow only)",
-   "thesis": {
-    "why_now": "Prior-day low retest at prior-day low (retest) 725.32 (0.20% away), below VWAP 732.63, volume 1.3x",
-    "invalidation": "MU closes two 5-min bars in a row above 725.32",
-    "ceo_thesis": "none"
-   },
-   "est": true,
-   "seen": "12:44",
-   "mark": 21.34,
-   "pct": 20.5
-  }
- ],
+ "asOf": "2026-12-29T18:47:32+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -997,6 +937,41 @@
     "exit_score": 3,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "R026",
+   "security": "MU 01/01 715P (3DTE)",
+   "underlying": "MU",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "qty": 1,
+   "entry": 17.7,
+   "exit": 20.72,
+   "exit_reason": "Day trade out 12:45 (no overnight holds)",
+   "opened": "2026-12-29 11:05 CT",
+   "closed": "2026-12-29 12:47 CT",
+   "pnl": 302.0,
+   "pnl_pct": 17.1,
+   "vol": {
+    "regime": "CALM",
+    "vix": 15.67,
+    "vix9d": 13.26,
+    "vix1d": 7.71,
+    "curve": "upward (normal)"
+   },
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 725.32,
+    "distancePct": 0.2
+   },
+   "est": true,
+   "mode": "strict",
+   "failed": [],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 4,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -1145,23 +1120,23 @@
   },
   "2026-12-29": {
    "entries": 1,
-   "trades": 0,
-   "wins": 0,
-   "pnl": 0.0,
+   "trades": 1,
+   "wins": 1,
+   "pnl": 302.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 81,
+   "checks": 82,
    "stale": 0
   }
  },
  "stats": {
-  "trades": 25,
-  "wins": 8,
+  "trades": 26,
+  "wins": 9,
   "losses": 17,
-  "win_rate": 32.0,
-  "pnl": -1948.0,
-  "pnl_pct": -19.48,
-  "avg_win_pct": 31.4,
+  "win_rate": 34.6,
+  "pnl": -1646.0,
+  "pnl_pct": -16.46,
+  "avg_win_pct": 29.8,
   "avg_loss_pct": -22.7,
   "by_mode": {
    "data": {
@@ -1170,9 +1145,9 @@
     "pnl": -448.0
    },
    "strict": {
-    "trades": 9,
-    "wins": 4,
-    "pnl": -1500.0
+    "trades": 10,
+    "wins": 5,
+    "pnl": -1198.0
    }
   },
   "by_failed_test": {
