@@ -3,11 +3,68 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 8052.0,
- "value": 8052.0,
+ "cash": 6282.0,
+ "value": 7986.0,
  "high": 10094.0,
- "asOf": "2026-12-29T16:53:32+00:00",
- "open": [],
+ "asOf": "2026-12-29T17:05:31+00:00",
+ "open": [
+  {
+   "id": "R026",
+   "opened": "2026-12-29 11:05 CT",
+   "opened_t": "11:05",
+   "opened_slot": "11:05",
+   "security": "MU 01/01 715P (3DTE)",
+   "underlying": "MU",
+   "kind": "P",
+   "side": "put",
+   "setup": "Prior-day low retest",
+   "strike": 715.0,
+   "expiration": "2027-01-01",
+   "iv": 0.627,
+   "qty": 1,
+   "qty_open": 1,
+   "entry": 17.7,
+   "cost": 1770.0,
+   "peak": 17.7,
+   "floor": null,
+   "tp": 26.55,
+   "stop": -35.0,
+   "scaled": false,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 725.32,
+    "distancePct": 0.2
+   },
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ],
+    "failed": [
+     7
+    ]
+   },
+   "vol": {
+    "regime": "CALM",
+    "vix": 15.67,
+    "vix9d": 13.26,
+    "vix1d": 7.71,
+    "curve": "upward (normal)"
+   },
+   "news": "not checked (robot)",
+   "flow": "unconfirmed (robot)",
+   "news_line": "no headline (flow only)",
+   "thesis": {
+    "why_now": "Prior-day low retest at prior-day low (retest) 725.32 (0.20% away), below VWAP 732.63, volume 1.3x",
+    "invalidation": "MU closes two 5-min bars in a row above 725.32",
+    "ceo_thesis": "none"
+   },
+   "est": true
+  }
+ ],
  "closed": [
   {
    "id": "D002",
@@ -1084,13 +1141,13 @@
    "stale": 0
   },
   "2026-12-29": {
-   "entries": 0,
+   "entries": 1,
    "trades": 0,
    "wins": 0,
    "pnl": 0.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 44,
+   "checks": 48,
    "stale": 0
   }
  },
