@@ -1639,6 +1639,32 @@
    "flow": "Robinhood est. 2/19 (12/24): calls $16.6K vs puts $2.8K (thin); 1/15 calls $47.6K vs puts $4.4K",
    "news": "no headline",
    "why": "Comm is the compass leader (swing/wave); +10.5% 5-day, above 20/50-day, 200-day 179.4 is the target. Thin flow = lower conviction. Exit by 2027-01-27 (earnings 01-28 pm)."
+  },
+  {
+   "date": "2026-12-29",
+   "horizon": "short",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": 264.0,
+   "stop": 255.0,
+   "target": 275.0,
+   "level": "prior close 259.3 (-1.8%); 50d 239.3",
+   "flow": "CYB sector calls $256K vs puts $65K (Dec 28, Robinhood est., side unknown)",
+   "news": "no headline (flow/rotation)",
+   "why": "cyber leadership +20.5% vs SPY 20d; +1.8% pre-mkt; trigger hold 259.3 then break 264"
+  },
+  {
+   "date": "2026-12-29",
+   "horizon": "mid",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "480-490",
+   "stop": 465.0,
+   "target": 540.0,
+   "level": "500 prior close shelf; 50d 392",
+   "flow": "CYB sector calls > puts ~4:1 (Dec 28); 30-90d expiries not checked",
+   "news": "no headline",
+   "why": "cyber the only sector with price and flow aligned; RSI 72 so wait for pullback"
   }
  ],
  "summary": {
