@@ -773,6 +773,40 @@
    "side": "P",
    "setup": "Prior-day low retest",
    "flag": "too_expensive: est $1770 > real cash $79"
+  },
+  {
+   "t": "11:14",
+   "sym": "QQQ",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 676.34,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 676.38
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "NEUTRAL thesis: no index trade"
+   ]
+  },
+  {
+   "t": "11:29",
+   "sym": "ANET",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 233.41,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 233.86
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -782,34 +816,35 @@
   "Movers list (24): MRNA, ERIE, OKTA, TER, VTRS, NVR, BG, CF, MPWR, DOW, AKAM, LYB…",
   "Movers list (24): VLO, MPC, OKTA, AKAM, PSX, CRWD, DDOG, NBIS, FFIV, FTNT, MRNA, PANW…",
   "Movers list (24): MRNA, FISV, NOW, VST, FFIV, KMB, FDS, SPCX, FLEX, OKTA, AKAM, FTNT…",
-  "ROBOT PAPER fill: BOUGHT 1 MU 01/01 715P (3DTE) @ 17.70 (est) · Prior-day low retest · level prior-day low (retest) 725.32 (0.2%) · regime CALM · eyes failed [7] · TP 26.55 · stop -35% · kills it: MU closes two 5-min bars in a row above 725.32"
+  "ROBOT PAPER fill: BOUGHT 1 MU 01/01 715P (3DTE) @ 17.70 (est) · Prior-day low retest · level prior-day low (retest) 725.32 (0.2%) · regime CALM · eyes failed [7] · TP 26.55 · stop -35% · kills it: MU closes two 5-min bars in a row above 725.32",
+  "Movers list (24): NBIS, AXON, COHR, MU, P, NVDA, AMAT, LITE, STX, ANET, MRNA, OKTA…"
  ],
  "regime": "CALM",
  "vol": {
   "VIX1D": {
-   "price": 7.71,
+   "price": 8.04,
    "prev": 10.33,
-   "pct": -25.36
+   "pct": -22.17
   },
   "VIX9D": {
-   "price": 13.26,
+   "price": 13.32,
    "prev": 13.37,
-   "pct": -0.82
+   "pct": -0.37
   },
   "VIX": {
-   "price": 15.67,
+   "price": 15.81,
    "prev": 15.43,
-   "pct": 1.56
+   "pct": 2.46
   },
   "VIX3M": {
-   "price": 18.45,
+   "price": 18.55,
    "prev": 18.25,
-   "pct": 1.1
+   "pct": 1.64
   },
   "VIX6M": {
-   "price": 21.01,
+   "price": 21.08,
    "prev": 20.95,
-   "pct": 0.29
+   "pct": 0.62
   }
  },
  "day": {
@@ -819,7 +854,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 48,
+  "checks": 59,
   "stale": 0
  }
 }
