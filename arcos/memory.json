@@ -349,6 +349,14 @@
    "setup": "No real orders; robot 0 entries (56 signals, 0 passed: eye rule 4 trap x31, rule 1 x27, rule 6 x23, volume <1.2x). SPY 736.53 -> 738.72 (+0.3%), QQQ 676.11 -> 678.70 (+0.4%), dip to 672.19 then recovery; narrow open (OR/ATR SPY 0.22, QQQ 0.29).",
    "result": "v1.7 index sim: QQQ 676C VWAP reclaim 09:50 stopped -41% at 10:00, SPY 735P PDL first break 10:25 stopped -42% (day -83). v1.8 same day (SPY put came as a VWAP reject on the same bar).",
    "lesson": "Chop day after a holiday: both 0DTE entries died inside 15 min. Robot's eye-rule filters kept it flat, which was right."
+  },
+  {
+   "date": "2026-12-29",
+   "trade_id": "CEO-005",
+   "version": "creator",
+   "setup": "PLTR 12/31 210C 2DTE @2.18 10:02 CT, bought near the 209.92 day high after a +1.3% opening drive.",
+   "result": "Stop-limit filled 1.78 at 11:01 CT (-$40, -18.3%, 59 min). PLTR faded to 206.86, closed 208.51 below the entry price.",
+   "lesson": "Second CEO trade in a row entered at the top of the first move with no pullback (eye rule 9). This time the stop was right: the move never came. Wait for the retest of the level before buying."
   }
  ],
  "coach_ran": "2026-12-07"

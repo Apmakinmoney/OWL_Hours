@@ -15,9 +15,23 @@
    "evidence": [
     "CEO-004"
    ]
+  },
+  {
+   "name": "Opening-drive continuation call (why pending)",
+   "from": "CEO PLTR 2DTE, 2026-12-29",
+   "steps": [
+    "name drives up off the open and makes a new day high in the first hour",
+    "buy a near-the-money call with a few days to expiry",
+    "stop-limit on the option (~-18%)",
+    "CEO's why still to confirm: entry trigger and target"
+   ],
+   "result_so_far": "1 trade (CEO-005): bought 2.18 at ~PLTR 209.4 just under the 209.92 high, stop-limit filled 1.78 at ~208.5 (-$40, -18%); PLTR faded to 206.86 and closed 208.51, so the move never came. Eye rule 9 (no retest) and 7 (end of first hour) both flagged it.",
+   "evidence": [
+    "CEO-005"
+   ]
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "eye_rules_note": "CEO-taught 'eyes' (Dec 2 2026). Every ARCOS check, the close-out, the night watchlist and the morning brief read these and say which rule a candidate passes or fails. They sharpen judgment; the strict rulebook still decides what can be traded.",
  "eye_rules": [
   {
@@ -60,7 +74,10 @@
    "n": 7,
    "name": "Time of day",
    "rule": "First hour sets direction; 11:00-1:30 CT is chop where most false breakouts happen; the last hour shows the big players. Fewer, stricter trades midday.",
-   "check": "midday entries need every rule plus a clean level; flag midday breakouts as suspect"
+   "check": "midday entries need every rule plus a clean level; flag midday breakouts as suspect",
+   "evidence": [
+    "CEO-005: 10:02 CT entry at the end of the first hour, near the morning high; PLTR faded into the 11:00-1:30 chop."
+   ]
   },
   {
    "n": 8,
@@ -76,7 +93,8 @@
    "check": "entry within ~0.1% of the level after a pullback; never at the bounce high",
    "source": "CEO SPX trade, 2026-12-28",
    "evidence": [
-    "CEO-004: stop at 2.10 option price hit at SPX ~7395.6, ~8 pts above the 7387 double-bottom low that held"
+    "CEO-004: stop at 2.10 option price hit at SPX ~7395.6, ~8 pts above the 7387 double-bottom low that held",
+    "CEO-005 (PLTR 12/31 210C, 2026-12-29): bought near the 209.92 day high after a +1.3% run with no pullback; stopped -18% on the slide, PLTR never revisited the entry (closed 208.51). Stop was right; the entry had no level under it."
    ]
   },
   {

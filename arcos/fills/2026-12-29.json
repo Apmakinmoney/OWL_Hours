@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-29",
+ "asOf": "2026-12-29T22:13:18Z",
+ "accounts": {
+  "ARCOS ••7123": [],
+  "CREATOR ••0204": [
+   {
+    "order_id": "6b33d99a-6f52-40de-8398-1c14dae1f75f",
+    "side": "buy",
+    "contract": "PLTR 12/31 210C (2DTE)",
+    "qty": 1,
+    "price": 2.18,
+    "time_ct": "10:02",
+    "tag": "CREATOR",
+    "note": "market order"
+   },
+   {
+    "order_id": "6b33e59b-440f-41e9-951e-28825b01cc7b",
+    "side": "sell",
+    "contract": "PLTR 12/31 210C (2DTE)",
+    "qty": 1,
+    "price": 1.78,
+    "time_ct": "11:01",
+    "tag": "CREATOR",
+    "note": "stop-limit stop 1.77 / limit 1.71, filled 1.78"
+   }
+  ]
+ }
+}
