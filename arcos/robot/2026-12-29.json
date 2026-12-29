@@ -619,40 +619,126 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 2: not beating SPY"
    ]
+  },
+  {
+   "t": "09:50",
+   "sym": "TER",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 221.58,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 222.14
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.3x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "VTRS",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 19.05,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 19.03
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.4x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "09:50",
+   "sym": "DOW",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 27.03,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 27.04
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.0x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:05",
+   "sym": "NCLH",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 17.44,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 17.46
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:17",
+   "sym": "FFIV",
+   "side": "C",
+   "setup": "ORB retest",
+   "price": 455.77,
+   "level": {
+    "kind": "opening-range high (retest)",
+    "price": 455.68
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
   "Movers list (24): ABBV, ALGN, MMM, AOS, ADBE, ABT, AFL, ALB, AMD, ARE, MRNA, OKTA…",
   "ARCOS thesis today: NEUTRAL (Robot +2 (SPY>20d, 5d +1.5%) cut -1: SPY pre flat/QQQ -0.2%, dollar firmer, SPY/QQQ below gamma flip (740/680), China chip-export headline on semis)",
   "Movers list (24): VTRS, NBIS, TER, COIN, DOW, BE, SMCI, VRT, IT, SPCX, MRNA, LYB…",
-  "Movers list (24): MRNA, ERIE, OKTA, TER, VTRS, NVR, BG, CF, MPWR, DOW, AKAM, LYB…"
+  "Movers list (24): MRNA, ERIE, OKTA, TER, VTRS, NVR, BG, CF, MPWR, DOW, AKAM, LYB…",
+  "Movers list (24): VLO, MPC, OKTA, AKAM, PSX, CRWD, DDOG, NBIS, FFIV, FTNT, MRNA, PANW…"
  ],
  "regime": "CALM",
  "vol": {
   "VIX1D": {
-   "price": 6.72,
+   "price": 7.34,
    "prev": 10.33,
-   "pct": -34.95
+   "pct": -28.94
   },
   "VIX9D": {
-   "price": 13.29,
+   "price": 13.44,
    "prev": 13.37,
-   "pct": -0.6
+   "pct": 0.52
   },
   "VIX": {
-   "price": 15.59,
+   "price": 15.74,
    "prev": 15.43,
-   "pct": 1.04
+   "pct": 2.01
   },
   "VIX3M": {
-   "price": 18.4,
+   "price": 18.47,
    "prev": 18.25,
-   "pct": 0.82
+   "pct": 1.21
   },
   "VIX6M": {
-   "price": 21.0,
+   "price": 21.02,
    "prev": 20.95,
-   "pct": 0.24
+   "pct": 0.33
   }
  },
  "day": {
@@ -662,7 +748,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 22,
+  "checks": 33,
   "stale": 0
  }
 }
