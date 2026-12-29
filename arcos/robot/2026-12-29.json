@@ -704,6 +704,38 @@
     "eye rule 6 grind (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "10:32",
+   "sym": "DDOG",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 195.7,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 195.88
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 2: not beating SPY"
+   ]
+  },
+  {
+   "t": "10:50",
+   "sym": "FISV",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 49.97,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 50.01
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -711,34 +743,35 @@
   "ARCOS thesis today: NEUTRAL (Robot +2 (SPY>20d, 5d +1.5%) cut -1: SPY pre flat/QQQ -0.2%, dollar firmer, SPY/QQQ below gamma flip (740/680), China chip-export headline on semis)",
   "Movers list (24): VTRS, NBIS, TER, COIN, DOW, BE, SMCI, VRT, IT, SPCX, MRNA, LYB…",
   "Movers list (24): MRNA, ERIE, OKTA, TER, VTRS, NVR, BG, CF, MPWR, DOW, AKAM, LYB…",
-  "Movers list (24): VLO, MPC, OKTA, AKAM, PSX, CRWD, DDOG, NBIS, FFIV, FTNT, MRNA, PANW…"
+  "Movers list (24): VLO, MPC, OKTA, AKAM, PSX, CRWD, DDOG, NBIS, FFIV, FTNT, MRNA, PANW…",
+  "Movers list (24): MRNA, FISV, NOW, VST, FFIV, KMB, FDS, SPCX, FLEX, OKTA, AKAM, FTNT…"
  ],
  "regime": "CALM",
  "vol": {
   "VIX1D": {
-   "price": 7.34,
+   "price": 7.55,
    "prev": 10.33,
-   "pct": -28.94
+   "pct": -26.91
   },
   "VIX9D": {
-   "price": 13.44,
+   "price": 13.22,
    "prev": 13.37,
-   "pct": 0.52
+   "pct": -1.12
   },
   "VIX": {
-   "price": 15.74,
+   "price": 15.62,
    "prev": 15.43,
-   "pct": 2.01
+   "pct": 1.23
   },
   "VIX3M": {
-   "price": 18.47,
+   "price": 18.41,
    "prev": 18.25,
-   "pct": 1.21
+   "pct": 0.88
   },
   "VIX6M": {
-   "price": 21.02,
+   "price": 20.98,
    "prev": 20.95,
-   "pct": 0.33
+   "pct": 0.14
   }
  },
  "day": {
@@ -748,7 +781,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 33,
+  "checks": 44,
   "stale": 0
  }
 }
