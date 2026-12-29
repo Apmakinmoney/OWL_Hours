@@ -901,7 +901,7 @@
   },
   {
    "date": "2026-12-28",
-   "time": "16:21",
+   "time": "18:09",
    "next": null,
    "in": [
     "SEMI",
@@ -914,25 +914,25 @@
    ],
    "compass": "SEMI",
    "compassDay": "SEMI",
-   "compassWave": "IND",
+   "compassWave": "SEMI",
    "compassTop": [
+    "flow",
     "money",
-    "accel",
-    "flow"
+    "accel"
    ],
    "compassDayTop": [
+    "flow",
     "money",
-    "accel",
-    "flow"
+    "accel"
    ],
    "compassWaveTop": [
-    "trend",
-    "clock",
-    "trend20"
+    "flow",
+    "trend20",
+    "clock"
    ],
-   "compassOut": "TECH",
+   "compassOut": "COMM",
    "defensive": false,
-   "live": 84.0
+   "live": 69.7
   }
  ],
  "intraday": [
