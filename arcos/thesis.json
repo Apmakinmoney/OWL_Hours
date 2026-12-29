@@ -1,8 +1,9 @@
 {
- "stance": "BULL",
- "score": 2,
- "why": "SPY above 20-day avg, 5-day +1.5%",
  "date": "2026-12-29",
- "src": "overnight read",
- "asOf": "2026-12-29T12:41:17+00:00"
+ "stance": "NEUTRAL",
+ "score": 1,
+ "why": "Robot +2 (SPY>20d, 5d +1.5%) cut -1: SPY pre flat/QQQ -0.2%, dollar firmer, SPY/QQQ below gamma flip (740/680), China chip-export headline on semis",
+ "src": "morning brief",
+ "asOf": "2026-12-29T13:31:43+00:00",
+ "robot_score": 2
 }
