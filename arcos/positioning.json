@@ -915,9 +915,9 @@
    "why": "Rotation next = Utilities; defensive mode; falling 10y.",
    "fill": 42.04,
    "status": "open",
-   "mark": 43.63,
-   "ret": 3.78,
-   "vsSPY": -2.12
+   "mark": 43.6,
+   "ret": 3.72,
+   "vsSPY": -1.84
   },
   {
    "date": "2026-12-11",
@@ -1044,9 +1044,9 @@
    "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist.",
    "fill": 673.6,
    "status": "open",
-   "mark": 729.11,
-   "ret": 8.24,
-   "vsSPY": 0.98
+   "mark": 722.07,
+   "ret": 7.2,
+   "vsSPY": 0.28
   },
   {
    "date": "2026-12-14",
@@ -1067,9 +1067,9 @@
    "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist.",
    "fill": 351.97,
    "status": "open",
-   "mark": 404.12,
-   "ret": 14.82,
-   "vsSPY": 7.56
+   "mark": 397.98,
+   "ret": 13.07,
+   "vsSPY": 6.15
   },
   {
    "date": "2026-12-15",
@@ -1143,9 +1143,9 @@
    "why": "Clock at Night/Dawn turn (contraction) favors hard assets; LEAPS call buying after 20d flush; ETF, no earnings",
    "fill": 333.76,
    "status": "open",
-   "mark": 329.02,
-   "ret": -1.42,
-   "vsSPY": -7.51
+   "mark": 324.29,
+   "ret": -2.84,
+   "vsSPY": -8.6
   },
   {
    "date": "2026-12-15",
@@ -1272,9 +1272,9 @@
    "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings",
    "fill": 335.74,
    "status": "open",
-   "mark": 329.02,
-   "ret": -2.0,
-   "vsSPY": -4.7
+   "mark": 324.29,
+   "ret": -3.41,
+   "vsSPY": -5.79
   },
   {
    "date": "2026-12-16",
@@ -1295,9 +1295,9 @@
    "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)",
    "fill": 461.37,
    "status": "open",
-   "mark": 500.11,
-   "ret": 8.4,
-   "vsSPY": 5.7
+   "mark": 507.71,
+   "ret": 10.04,
+   "vsSPY": 7.66
   },
   {
    "date": "2026-12-17",
@@ -1369,10 +1369,14 @@
    "news": "no headline",
    "why": "Rotation: Cyber wave lead 75; earnings Mar 2",
    "fill": 247.12,
-   "status": "open",
+   "status": "closed",
    "mark": 259.28,
-   "ret": 4.92,
-   "vsSPY": 3.38
+   "ret": 7.24,
+   "vsSPY": 6.02,
+   "exit": 265.0,
+   "exit_reason": "target",
+   "win": true,
+   "closed": "2026-12-29"
   },
   {
    "date": "2026-12-17",
@@ -1419,9 +1423,9 @@
    "why": "Clock Dawn/Recovery favors early-cycle growth; review at earnings Feb 2",
    "fill": 502.21,
    "status": "open",
-   "mark": 484.13,
-   "ret": -3.6,
-   "vsSPY": -5.14
+   "mark": 476.95,
+   "ret": -5.03,
+   "vsSPY": -6.25
   },
   {
    "date": "2026-12-17",
@@ -1442,9 +1446,9 @@
    "why": "Cyber leader above all MAs; carried from Dec 16; review at earnings Feb 16 (est.)",
    "fill": 480.9,
    "status": "open",
-   "mark": 500.11,
-   "ret": 3.99,
-   "vsSPY": 2.45
+   "mark": 507.71,
+   "ret": 5.57,
+   "vsSPY": 4.35
   },
   {
    "date": "2026-12-18",
@@ -1518,9 +1522,9 @@
    "why": "SEMI money-in leader; above 200-day; earnings Mar 3 (after window)",
    "fill": 393.8,
    "status": "open",
-   "mark": 404.12,
-   "ret": 2.62,
-   "vsSPY": 1.65
+   "mark": 397.98,
+   "ret": 1.06,
+   "vsSPY": 0.41
   },
   {
    "date": "2026-12-18",
@@ -1540,10 +1544,14 @@
    "news": "news: Wells Fargo raised target (cyber 2027 winners)",
    "why": "Cyber leadership; reclaimed 50-day 239.6; earnings Mar 2",
    "fill": 257.08,
-   "status": "open",
+   "status": "closed",
    "mark": 259.28,
-   "ret": 0.86,
-   "vsSPY": -0.11
+   "ret": 3.08,
+   "vsSPY": 2.43,
+   "exit": 265.0,
+   "exit_reason": "target",
+   "win": true,
+   "closed": "2026-12-29"
   },
   {
    "date": "2026-12-18",
@@ -1564,9 +1572,9 @@
    "why": "Clock in Expansion pointing at semis; review at earnings Feb 2 (est.)",
    "fill": 506.38,
    "status": "open",
-   "mark": 484.13,
-   "ret": -4.39,
-   "vsSPY": -5.36
+   "mark": 476.95,
+   "ret": -5.81,
+   "vsSPY": -6.46
   },
   {
    "date": "2026-12-28",
@@ -1584,7 +1592,12 @@
    },
    "flow": "Robinhood est. 1-30 DTE (12/24): calls $0.27M (4,660) vs puts $0.04M (1,004), 7.2x; side unknown",
    "news": "no headline (defensive rotation)",
-   "why": "Back above 200-day, +7.4% 5-day, Comm sector money in; call wall 25 is the hurdle (25.55 stretch). Also on the watchlist. Earnings 2027-01-27 am."
+   "why": "Back above 200-day, +7.4% 5-day, Comm sector money in; call wall 25 is the hurdle (25.55 stretch). Also on the watchlist. Earnings 2027-01-27 am.",
+   "fill": 24.5,
+   "status": "open",
+   "mark": 24.42,
+   "ret": -0.33,
+   "vsSPY": -0.33
   },
   {
    "date": "2026-12-28",
@@ -1602,7 +1615,12 @@
    },
    "flow": "Robinhood est. 1/15 expiry (12/24): calls $1.63M (1,423) vs puts $0.33M (349), 4.9x premium; side unknown",
    "news": "soft: CNBC 12/24 piece names cyber a 2027 top play; no company news",
-   "why": "Cyber leads the clock (+22% vs SPY over 20 days), above 20/50/200-day; risk-off winner. No earnings before March."
+   "why": "Cyber leads the clock (+22% vs SPY over 20 days), above 20/50/200-day; risk-off winner. No earnings before March.",
+   "fill": 263.33,
+   "status": "open",
+   "mark": 263.13,
+   "ret": -0.08,
+   "vsSPY": -0.08
   },
   {
    "date": "2026-12-28",
@@ -1620,7 +1638,12 @@
    },
    "flow": "Robinhood est. 2/19 expiry (12/24): calls $0.64M (150) vs puts $0.35M (120), 1.8x; 1/15 calls $0.74M vs puts $0.39M",
    "news": "no headline",
-   "why": "Cyber leadership, above rising 20/50/200-day, at a new high since Feb. Exit before 2027-02-16 earnings (tentative)."
+   "why": "Cyber leadership, above rising 20/50/200-day, at a new high since Feb. Exit before 2027-02-16 earnings (tentative).",
+   "fill": 502.95,
+   "status": "open",
+   "mark": 507.71,
+   "ret": 0.95,
+   "vsSPY": 0.95
   },
   {
    "date": "2026-12-28",
@@ -1638,7 +1661,12 @@
    },
    "flow": "Robinhood est. 2/19 (12/24): calls $16.6K vs puts $2.8K (thin); 1/15 calls $47.6K vs puts $4.4K",
    "news": "no headline",
-   "why": "Comm is the compass leader (swing/wave); +10.5% 5-day, above 20/50-day, 200-day 179.4 is the target. Thin flow = lower conviction. Exit by 2027-01-27 (earnings 01-28 pm)."
+   "why": "Comm is the compass leader (swing/wave); +10.5% 5-day, above 20/50-day, 200-day 179.4 is the target. Thin flow = lower conviction. Exit by 2027-01-27 (earnings 01-28 pm).",
+   "fill": 171.84,
+   "status": "open",
+   "mark": 171.6,
+   "ret": -0.14,
+   "vsSPY": -0.14
   },
   {
    "date": "2026-12-29",
@@ -1673,13 +1701,13 @@
    "wins": 7,
    "avgRet": -0.89,
    "avgVsSPY": -0.6,
-   "open": 0
+   "open": 2
   },
   "mid": {
-   "closed": 16,
-   "wins": 5,
-   "avgRet": -0.22,
-   "avgVsSPY": 0.01,
+   "closed": 18,
+   "wins": 7,
+   "avgRet": 0.38,
+   "avgVsSPY": 0.48,
    "open": 4
   },
   "long": {
@@ -1690,7 +1718,7 @@
    "open": 8
   }
  },
- "scoredAt": "2026-12-29T00:09:49+00:00",
+ "scoredAt": "2026-12-29T21:10:06+00:00",
  "items": [
   {
    "date": "2026-12-23",
