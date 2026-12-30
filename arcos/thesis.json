@@ -1,8 +1,9 @@
 {
+ "date": "2026-12-30",
  "stance": "NEUTRAL",
  "score": 1,
- "why": "SPY above 20-day avg, 5-day +0.7%, VIX +5%",
- "date": "2026-12-30",
- "src": "overnight read",
- "asOf": "2026-12-30T12:41:48+00:00"
+ "why": "Robot +1 (SPY > 20d, 5d +0.7%, VIX +5%); ES +0.3% offset by dollar +0.5% and oil -5.5%: no edge, no index trades",
+ "src": "morning brief",
+ "asOf": "2026-12-30T13:33:00Z",
+ "robot_score": 1
 }
