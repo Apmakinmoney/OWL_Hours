@@ -2821,7 +2821,320 @@
    "tickers": [],
    "cause": "deal",
    "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "CNBC",
+   "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+   "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+   "pub": "Wed, 30 Dec 2026 19:43:41 GMT",
+   "tickers": [],
+   "cause": "macro",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "CNBC",
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "pub": "Wed, 30 Dec 2026 19:47:49 GMT",
+   "tickers": [],
+   "cause": "guidance",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "CNBC",
+   "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+   "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+   "pub": "Wed, 30 Dec 2026 19:43:26 GMT",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Tesla Is Out, SpaceX Is In. Meet the Top 5 Newcomers to Hedge Funds’ Top 30 Heading Into 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-meet-top-5-194738864.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:47:38 +0000",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+   "url": "https://www.fool.com/investing/2026/12/30/amd-stock-has-beaten-nvidia-stock-this-year-can-it-crush-its-rival-once-again-in-2027/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:42:00 +0000",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "This AI Infrastructure Company Is Betting on Light to Solve a Growing Data Center Problem",
+   "url": "https://www.fool.com/investing/2026/12/30/this-ai-infrastructure-company-is-betting-on-light-to-solve-a-growing-data-center-problem/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:42:00 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Nvidia (NVDA) Rose $39.52 a Share When Jensen Huang Returned as CEO, Then Gave Back $30.12",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-rose-39-52-190036802.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:00:36 +0000",
+   "tickers": [
+    "NVDA"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "AI’s Build-Out Is “a Credit Problem, Not the Underlying Rate Problem.” Oracle and Meta Holders Should Watch Spreads",
+   "url": "https://www.tikr.com/blog/ais-build-out-is-a-credit-problem-not-the-underlying-rate-problem-oracle-and-meta-holders-should-watch-spreads?ref=yahoofinance&tlnk=yf-261230-p8744586&.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 18:54:43 +0000",
+   "tickers": [
+    "META",
+    "ORCL"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Why Okta Stock Rallied on Wednesday",
+   "url": "https://www.fool.com/investing/2026/12/30/why-okta-stock-rallied-on-wednesday/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:51:49 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "This Fund Manager Says UBER, LYFT Are Being ‘Disrupted’ Amid Rise In Autonomous Driving",
+   "url": "https://stocktwits.com/news-articles/markets/equity/this-fund-manager-says-uber-lyft-are-being-disrupted-amid-rise-in-autonomous-driving/cNdzBflRaQz?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:19:38 +0000",
+   "tickers": [
+    "UBER"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Biggest AI takeaways from 2026 and a 2027 look-ahead for pharma and industrial stocks",
+   "url": "https://finance.yahoo.com/video/biggest-ai-takeaways-from-2026-and-a-2027-look-ahead-for-pharma-and-industrial-stocks-184335608.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 18:43:35 +0000",
+   "tickers": [],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "UPS Stock Is Up 9 Straight Days While It Fights to Get Its Packages Back",
+   "url": "https://247wallst.com/investing/2026/12/30/ups-stock-is-up-9-straight-days-while-it-fights-to-get-its-packages-back/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:32:04 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
+   "url": "https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:11:55 +0000",
+   "tickers": [
+    "CRWD"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Teradyne Is Down 55% From Its June High. What Will It Take to Get Back to $480?",
+   "url": "https://www.tikr.com/blog/teradyne-is-down-53-from-its-june-high-what-will-it-take-to-get-back-to-480?ref=yahoofinance&tlnk=yf-261230-vhw442r7&.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:06:43 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Berkshire Sold These 5 Stocks After Warren Buffett Stepped Down as CEO. Each Beat Its 22.73% Return",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-sold-5-stocks-warren-190521671.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:05:21 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Why Fortinet Stock Rallied on Wednesday",
+   "url": "https://www.fool.com/investing/2026/12/30/why-fortinet-stock-rallied-on-wednesday/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:20:36 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-gained-11-hedge-194236036.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:42:36 +0000",
+   "tickers": [
+    "MRVL"
+   ],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "2 Stocks to Buy Before They Soar in 2027",
+   "url": "https://www.fool.com/investing/2026/12/30/2-stocks-to-buy-before-they-soar-in-2027/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:20:02 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Fabrinet Is Down 54% From Its May High. What Will It Take to Get Back to $740?",
+   "url": "https://www.tikr.com/blog/fabrinet-is-down-54-from-its-may-high-what-will-it-take-to-get-back-to-740?ref=yahoofinance&tlnk=yf-261230-7pvh3xg3&.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:06:51 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Will AI Security Demand Change Palo Alto Networks Stock Narrative",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-security-demand-change-palo-190659613.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:06:59 +0000",
+   "tickers": [
+    "PANW"
+   ],
+   "cause": "product",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "A-Rod’s ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute: report",
+   "url": "https://nypost.com/2026/12/30/business/a-rods-ex-financial-adviser-killed-herself-after-turning-down-tens-of-millions-from-jpmorgan-in-poaching-dispute-report/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:02:52 +0000",
+   "tickers": [
+    "JPM"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "A Bank Of America Recovery Once Took 13 Years",
+   "url": "https://www.trefis.com/stock/bac/articles/640401/a-bank-of-america-recovery-once-took-13-years/2026-12-30?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 18:45:05 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "The Final Frontier: Bank of America Says Buy These 2 Space Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/final-frontier-bank-america-says-191527360.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:15:27 +0000",
+   "tickers": [
+    "BAC"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "A 65-Year-Old With $500,000 in Portland General Electric, Regions Financial and Nike Collects $2,090 a Month in Dividends. How Safe Is Each Check?",
+   "url": "https://www.tikr.com/blog/a-65-year-old-with-500000-in-portland-general-electric-regions-financial-and-nike-collects-2041-a-month-in-dividends-how-safe-is-each-check?ref=yahoofinancedividend&tlnk=yf-261230-f6g85pq7&.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:00:33 +0000",
+   "tickers": [
+    "NKE"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Better Dividend Stock: AT&T vs. Chevron",
+   "url": "https://www.tikr.com/blog/better-dividend-stock-att-vs-chevron?ref=yahoofinancedividend&tlnk=yf-261230-7pwqmfv2&.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 18:37:36 +0000",
+   "tickers": [
+    "CVX"
+   ],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Circle Internet vs. Strategy: Which Cryptoccurrency Business Has the Better Revenue Trend?",
+   "url": "https://www.fool.com/coverage/charts/2026/12/30/circle-internet-vs-strategy-which-cryptoccurrency-business-has-the-better-revenue-trend/?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:42:00 +0000",
+   "tickers": [],
+   "cause": "earnings",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "5 Stocks From Warren Buffett’s Final Portfolio as CEO That Beat Coca-Cola on Dividend Growth",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-warren-buffett-final-193812791.html?.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:38:12 +0000",
+   "tickers": [],
+   "cause": "other",
+   "ai": null
+  },
+  {
+   "seen": "13:55",
+   "source": "Yahoo",
+   "title": "Not Good: UBS’s Bullish SpaceX Model Shows “Only a 14% Pre-Tax” Return on Capital in 2030, per Jim Chanos",
+   "url": "https://www.tikr.com/blog/not-good-ubss-bullish-spacex-model-shows-only-a-14-pre-tax-return-on-capital-in-2030-per-jim-chanos?ref=yahoofinance&tlnk=yf-261230-66vc625p&.tsrc=rss",
+   "pub": "Wed, 30 Dec 2026 19:12:33 +0000",
+   "tickers": [
+    "SPCX"
+   ],
+   "cause": "product",
+   "ai": null
   }
  ],
- "asOf": "2026-12-30T19:07:57+00:00"
+ "asOf": "2026-12-30T19:55:51+00:00"
 }
