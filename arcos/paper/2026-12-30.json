@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-30",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "09:30 CT",
+   "live_decision": "SPY 734P VWAP reject",
+   "live_exit": "09:35 TP +49.9% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "+49.9% est.",
+   "counts_as_paper_trade": 19
+  },
+  {
+   "time": "09:40-09:45 CT",
+   "live_decision": "QQQ 671P PDL first break 09:45",
+   "live_exit": "09:50 stop -61.0% est. (gapped through the -20% post-win stop)",
+   "candidate_decision": "SPY 733P PDL retest 09:40 (QQQ first break skipped)",
+   "candidate_exit": "09:45 TP +49.9% est.",
+   "counts_as_paper_trade": 20
+  }
+ ],
+ "day": {
+  "live_sim_pct": -11.1,
+  "candidate_sim_pct": 99.9
+ },
+ "note": "v1.8 better by 111 pts. Real robot/scalp books took no index trade. Estimates only; no orders."
+}

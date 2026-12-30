@@ -1,0 +1,29 @@
+{
+ "date": "2026-12-29",
+ "candidate": "v1.8",
+ "parent": "v1.7",
+ "mode": "engine shadow (decisions from the engine sim on 5-min bars, Black-Scholes est. fills)",
+ "decisions": [
+  {
+   "time": "09:10 CT",
+   "live_decision": "SPY 737P VWAP reject",
+   "live_exit": "09:20 floor +13.6% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "+13.6% est.",
+   "counts_as_paper_trade": 17
+  },
+  {
+   "time": "11:15 CT",
+   "live_decision": "QQQ 675P ORB retest",
+   "live_exit": "11:25 stop -42.5% est.",
+   "candidate_decision": "same",
+   "candidate_exit": "-42.5% est.",
+   "counts_as_paper_trade": 18
+  }
+ ],
+ "day": {
+  "live_sim_pct": -28.9,
+  "candidate_sim_pct": -28.9
+ },
+ "note": "Identical to live (no PDH/PDL signal). Logged Dec 30 (Dec 29 engine run missed). Estimates only; no orders."
+}

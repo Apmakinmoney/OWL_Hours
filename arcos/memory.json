@@ -357,6 +357,33 @@
    "setup": "PLTR 12/31 210C 2DTE @2.18 10:02 CT, bought near the 209.92 day high after a +1.3% opening drive.",
    "result": "Stop-limit filled 1.78 at 11:01 CT (-$40, -18.3%, 59 min). PLTR faded to 206.86, closed 208.51 below the entry price.",
    "lesson": "Second CEO trade in a row entered at the top of the first move with no pullback (eye rule 9). This time the stop was right: the move never came. Wait for the retest of the level before buying."
+  },
+  {
+   "date": "2026-12-29",
+   "trade_id": "R026",
+   "version": "v1.7 (Robot paper)",
+   "source": "ARCOS Robot book",
+   "setup": "MU 01/01 715P (3DTE) @17.70 11:05 CT, prior-day low retest (strict mode, no failed tests), CALM regime (VIX 15.7).",
+   "result": "+$302 (+17.1%), day-trade exit 12:47 CT. Book $8,354 (-16.5%).",
+   "lesson": "Clean retest of a prior-day low with every filter passing paid even in a calm tape; supports the retest-only rule (v1.8) on single names too. The 12:45 forced exit capped it while still green."
+  },
+  {
+   "date": "2026-12-29",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "Index: robot 0 index entries (53 signals, 1 passed = R026). SPY 737.67 -> 736.25 (-0.2%), QQQ 676.47 -> 674.69 (-0.3%).",
+   "result": "v1.7 index sim: SPY 737P VWAP reject 09:10 +13.6% (floor), QQQ 675P ORB retest 11:15 stopped -42.5% (day -28.9). v1.8 identical.",
+   "lesson": "Late-morning ORB retest (11:15) on a drifting day failed again; the first trade's floor exit was the only green. Dec 29 engine run was missed; logged Dec 30."
+  },
+  {
+   "date": "2026-12-30",
+   "trade_id": "NO-TRADE",
+   "version": "v1.7",
+   "source": "Quant lab",
+   "setup": "Robot 0 entries (50 signals, 0 passed: volume <1.2x x42, eye rule 4 trap x28). Scalp book no trade. SPY 736.42 -> 729.59 (-0.9%), QQQ 676.37 -> 669.55 (-1.0%); VIX1D +21%.",
+   "result": "v1.7 index sim: SPY 734P VWAP reject 09:30 TP +49.9%, then QQQ 671P PDL FIRST break 09:45 stopped -61% (gap through the -20% post-win stop) = day -11.1. v1.8 skipped the first break and took SPY 733P PDL retest 09:40 TP +49.9% = day +99.9.",
+   "lesson": "Best v1.8 paper day yet (+111 pts vs live): on a real down day the PDL first break whipsawed while the retest paid. Robot sat out a trend day on volume/eye-rule filters - the 0.4-1.1x volume gate may be too tight on index names."
   }
  ],
  "coach_ran": "2026-12-07"

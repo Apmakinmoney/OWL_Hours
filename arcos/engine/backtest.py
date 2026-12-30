@@ -57,6 +57,7 @@ CANDIDATES = {   # one change per candidate vs LIVE
     "v1.12": variant(id="v1.12", delta=0.50),
     "v1.13": variant(id="v1.13", entry_end="11:00"),
     "v1.14": variant(id="v1.14", rvol_min=1.0),
+    "v1.17": variant(id="v1.17", trend_sma=20),  # Dec 30 2026: daily-trend alignment (free robot-side flow stand-in): calls only when the prior close > 20-day SMA of prior closes, puts only when below; pre-stated, no tuning
     "v1.15": variant(id="v1.15", or_atr_min=0.25),  # Dec 28 2026: skip a symbol's 0DTE entries for the day when its 15-min opening range < 0.25 x 14-day ATR (prior days only); OR is complete at 08:45 CT = first entry time, so no look-ahead  # Dec 23 2026: skip entries when session relative volume at the signal bar < 1.0x (cum. volume to that bar vs 20 prior sessions' avg to the same bar); free robot-side stand-in for the flow check  # Dec 18 2026: no new 0DTE entries after 11:00 CT (last decision on the 10:55-11:00 bar close); exits unchanged  # Dec 16 2026: buy ~0.50-delta (ATM) 0DTE instead of ~0.35 so one noisy 5-min bar is less likely to hit the -40% stop
 }
 
@@ -312,6 +313,14 @@ def or_atr_ratio(bars, daily, date, or_minutes=15):
     return (max(b["h"] for b in bars[:n]) - min(b["l"] for b in bars[:n])) / a
 
 
+def trend_side(daily, date, n=20):
+    """v1.17: 'C' if the PRIOR close is above the n-day SMA of prior closes, 'P' if below (prior days only)."""
+    closes = [c for d, h, l, c in daily if d < date][-n:]
+    if len(closes) < n:
+        return None
+    return "C" if closes[-1] > sum(closes) / n else "P"
+
+
 def prev_hl(daily, date):
     prior = [(h, l) for d, h, l, c in daily if d < date]
     return prior[-1] if prior else None
@@ -335,7 +344,10 @@ def run(cfg, intraday, daily, dates):
                 q = or_atr_ratio(bars, daily[sym], d, cfg["or_minutes"])
                 if q is not None and q < cfg["or_atr_min"]:
                     continue
+            side = trend_side(daily[sym], d, cfg["trend_sma"]) if cfg.get("trend_sma") else None
             for (i, kind, trig) in day_signals(bars, prev, cfg, prof):
+                if side and kind != side:   # v1.17: trade only with the daily trend
+                    continue
                 day_cands.append((bars[i]["hm"], sym, i, kind, trig))
         day_cands.sort()
         n = 0; day_ret = 0.0; busy_until = "00:00"; big_win = False
