@@ -259,6 +259,50 @@
    "why": "10 picks open 11-14 days, zero answered",
    "risk": "Dropping useful ideas",
    "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261230-1",
+   "date": "2026-12-30",
+   "n": 1,
+   "memo": "midweek",
+   "decision": "Holiday guard in scalp + robot jobs before 1/1; strike phantom S0010",
+   "change": "Holiday guard in scalp + robot jobs before 1/1; strike phantom S0010",
+   "why": "Dec 25 phantom trade on a closed market; Jan 1 repeats it",
+   "risk": "None, small fix",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261230-2",
+   "date": "2026-12-30",
+   "n": 2,
+   "memo": "midweek",
+   "decision": "Robot strict entries paused 12/30-12/31 (data-mode only) until the -15% halt is coded",
+   "change": "Robot strict entries paused 12/30-12/31 (data-mode only) until the -15% halt is coded",
+   "why": "Robot -16.5%, past the -15% line, no halt installed",
+   "risk": "Lose 2 thin-tape samples",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261230-3",
+   "date": "2026-12-30",
+   "n": 3,
+   "memo": "midweek",
+   "decision": "Fund Record seed setup = prior-day high/low retest only, tagged per trade; strict book mirrors it",
+   "change": "Fund Record seed setup = prior-day high/low retest only, tagged per trade; strict book mirrors it",
+   "why": "R026 +$302, shadow 2/2 +$861; ends 27-day strict idle",
+   "risk": "Small sample",
+   "status": "awaiting CEO"
+  },
+  {
+   "id": "V-20261230-4",
+   "date": "2026-12-30",
+   "n": 4,
+   "memo": "midweek",
+   "decision": "Clear the backlog: answer Sunday items V-20261227-1..6 as a block",
+   "change": "Clear the backlog: answer Sunday items V-20261227-1..6 as a block",
+   "why": "0/17 Vision items answered; 5/27 proof needs ~100 trades in one book",
+   "risk": "Rushing calls",
+   "status": "awaiting CEO"
   }
  ]
 }

@@ -1,11 +1,11 @@
 # Vision roadmap (The Architect) — HEDGE FUND FIRST
 
-Updated 2026-12-27 (Sunday plan). Note: no Architect memo ran 12/20 or 12/23. Status: on track / moving / slipping / stuck / parked.
+Updated 2026-12-30 (Midweek). 12/30: all 4 Sunday builds STUCK; 0/6 Sunday picks answered (0/17 open). Note: no Architect memo ran 12/20 or 12/23. Status: on track / moving / slipping / stuck / parked.
 
 ## 90-day milestones
-- Hedge-fund proof (6-month paper record public 2027-05-27, 151 days) — OFF TRACK (12/27): official strict book 1 trade, idle since 12/3; robot -19.5% (8W/17L, est. fills); 0/10 Vision picks answered. Need ~100 trades in ONE book. Fix: V-20261227-1 (v1.8 = Fund Record), -2 (coded -15% halt), -4 (real bid/ask fills).
+- Hedge-fund proof (6-month paper record public 2027-05-27, 148 days) — OFF TRACK (12/30: robot -16.5%, past -15% line, no halt; v1.8 16/30; strict idle 27 days) (12/27): official strict book 1 trade, idle since 12/3; robot -19.5% (8W/17L, est. fills); 0/10 Vision picks answered. Need ~100 trades in ONE book. Fix: V-20261227-1 (v1.8 = Fund Record), -2 (coded -15% halt), -4 (real bid/ask fills).
 - Owl Hours beta — MOVING (5.3.1, 5.3.2 shipped 12/23; Kronos + Prime Suite cut).
-- Series 65 — STUCK: no exam date; deadline 12/31 (V-20261227-5).
+- Series 65 — STUCK: no exam date; deadline 12/31 (V-20261227-5); 1 day left at 12/30.
 - Advisory practice — PARKED (right call). Sequence: fund proof → 65 → advisory (~Jun 2027).
 
 ## Proof of edge (paper books)
@@ -22,6 +22,11 @@ Updated 2026-12-27 (Sunday plan). Note: no Architect memo ran 12/20 or 12/23. St
 - Scalp / long picks / explore — proposed close (V-20261227-3)
 - Stale data: Sage backtest 434h (limit 192h), 3/14 ETF tide blank, silver feed wrong — STUCK 10+ days; proposed STALE rule (V-20261216-3)
 - Registry: live v1.7; v1.8 paper (4/10 days); v1.9 research; v1.10 failed + closed
+
+## Scoreboard (12/29 close)
+- Strict $9,328 (0-1, idle 27 days) · Explore dup · Robot $8,354 (9-17, -16.5%; R026 MU retest +$302) · Scalp $258 (1-11, -48%)
+- Arrow 1d 4/10 (edge -0.21) · 5d 4/10 (-1.05) · Watchlist day 4/12, swing 3/11, long 0/7 (-6.65%) · v1.8 16/30 paper
+- New 12/30: V-20261230-1 holiday guard before 1/1, -2 pause robot strict entries, -3 retest-only Fund Record seed, -4 clear backlog
 
 ## Scoreboard (12/24 close)
 - Strict $9,328 (0-1, idle 24 days) · Explore dup · Robot $8,052 (8-17, -19.5%; trough -21.7% 12/23) · Scalp $279 (1-10, -44%)
