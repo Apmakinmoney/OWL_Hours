@@ -816,14 +816,15 @@
   "✅ DATA BACK 09:47 CT (stale since 09:38).",
   "Movers list (24): SKYD, MRNA, ANET, STLD, CSCO, FFIV, GNRC, BIIB, CRWD, LITE, OKTA, DDOG…",
   "Movers list (24): DDOG, CRWD, BE, CHTR, COIN, SKYD, VLO, OKTA, STZ, TGT, AKAM, FTNT…",
-  "Movers list (24): AXON, GNRC, SNDK, COIN, NOW, TPL, EQIX, NBIS, FIX, BE, OKTA, DDOG…"
+  "Movers list (24): AXON, GNRC, SNDK, COIN, NOW, TPL, EQIX, NBIS, FIX, BE, OKTA, DDOG…",
+  "Movers list (24): FTNT, OKTA, P, LDOS, DELL, SPCX, HPE, TER, CSCO, DLTR, CRWD, AKAM…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 10.84,
+   "price": 11.42,
    "prev": 10.46,
-   "pct": 3.63
+   "pct": 9.18
   },
   "VIX9D": {
    "price": 14.19,
@@ -831,19 +832,19 @@
    "pct": 8.49
   },
   "VIX": {
-   "price": 16.41,
+   "price": 16.48,
    "prev": 15.55,
-   "pct": 5.53
+   "pct": 5.98
   },
   "VIX3M": {
-   "price": 18.96,
+   "price": 19.02,
    "prev": 18.45,
-   "pct": 2.76
+   "pct": 3.09
   },
   "VIX6M": {
-   "price": 21.27,
+   "price": 21.29,
    "prev": 20.96,
-   "pct": 1.48
+   "pct": 1.57
   }
  },
  "day": {
@@ -853,7 +854,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 55,
+  "checks": 66,
   "stale": 3
  }
 }
