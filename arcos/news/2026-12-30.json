@@ -34,5 +34,492 @@
   ],
   "cause": "unknown (dollar firm)",
   "url": null
+ },
+ {
+  "time": "13:07",
+  "headline": "Google says the Gemini hack was material. It hasn’t said why",
+  "tickers": [
+   "GOOGL"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Sector Update: Tech Stocks Fall Wednesday Afternoon",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-wednesday-183700935.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
+  "tickers": [
+   "AMZN",
+   "GOOGL"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/30/i-own-alphabet-and-amazon-stock-do-i-really-need-to-own-anthropic-too/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Nvidia Just Hit a Reality Check: Backlog vs. Circular AI Funding in 2027",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/videos/nvidia-just-hit-a-reality-check-backlog-vs-circular-ai-funding-in-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
+  "tickers": [
+   "NVDA",
+   "AMD"
+  ],
+  "cause": "product",
+  "url": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
+  "tickers": [
+   "SPY",
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64513545/big-tech-sp500-spending-2027?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
+  "tickers": [
+   "AVGO",
+   "ORCL"
+  ],
+  "cause": "product",
+  "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
+  "tickers": [
+   "NVDA",
+   "AVGO",
+   "ORCL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Nvidia’s AI dominance will be tested as Jensen Huang battles mounting political troubles",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://nypost.com/2026/12/30/business/nvidias-ai-dominance-will-be-tested-as-jensen-huang-battles-mounting-political-troubles/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Oracle Eyes $15.7 Billion Broadcom Loan for OpenAI Chips",
+  "tickers": [
+   "AVGO",
+   "ORCL"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/oracle-eyes-15-7-billion-181105679.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Update: Market Chatter: SpaceX Covertly Used Anthropic AI Models to Train Grok",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-spacex-covertly-used-183512607.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://247wallst.com/investing/2026/12/30/the-10-year-treasury-yield-is-above-5-and-morgan-stanley-has-a-warning-for-stock-investors/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "SpaceX shares fall over 3% after Anthropic blocks access to AI models",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://www.proactiveinvestors.com/companies/news/1104153/spacex-shares-fall-over-3-after-anthropic-blocks-access-to-ai-models-1104153.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Micron (MU) Sold Out of High-Bandwidth Memory for 2027. What If Prices Keep Rising?",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-sold-high-bandwidth-190207457.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Netflix (NFLX) Cut Its 2026 Ad Revenue Forecast. Can 15 New Markets Help in 2027?",
+  "tickers": [
+   "NFLX"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-nflx-cut-2026-ad-190119149.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Lumentum (LITE) Hit $1,133.40 in October. Could Marvell’s Offer Match That Price?",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-hit-1-133-190001634.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Did The Market Get Marvell Stock Right?",
+  "tickers": [
+   "MRVL"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/mrvl/articles/640161/did-the-market-get-marvell-stock-right/2026-12-30?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Missed Intel (INTC)'s Run? What Holders Had To Believe",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/missed-intel-intc-run-holders-180748663.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Intel Reportedly Eyes Acquiring Chip Startup RosaicLabs To Boost CPU Sales",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "earnings",
+  "url": "https://stocktwits.com/news-articles/markets/equity/intel-reportedly-eyes-acquiring-chip-startup-rosaic-labs-to-boost-cpu-sales/cNdzehiRaQx?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Oracle borrowing up to $16B to buy OpenAI’s Jalapeño chips: report",
+  "tickers": [
+   "ORCL"
+  ],
+  "cause": "product",
+  "url": "https://nypost.com/2026/12/30/business/oracle-borrowing-up-to-16b-to-buy-openais-jalapeno-chips-report/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Hold Intel at $57: Even Warren Buffett Would Demand One Specific Cash-Flow Signal Before Turning This Turnaround Into a Core Position",
+  "tickers": [
+   "INTC"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/30/hold-intel-at-57-even-warren-buffett-would-demand-one-specific-cash-flow-signal-before-turning-this-turnaround-into-a-core-position/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "‘We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,’ Says Elon Musk. NVIDIA Is Down 26% This Year. Here’s What It Means for a 62-Year-Old With $200,000 in NVIDIA",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/30/we-now-have-over-1-2m-blackwells-of-which-1m-are-gb300s-operational-says-elon-musk-nvidia-is-down-26-this-year-heres-what-it-means-for-a-62-year-old-with-200000-in-nvidia/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "CrowdStrike sent an early warning before four state emergencies",
+  "tickers": [
+   "CRWD"
+  ],
+  "cause": "other",
+  "url": "https://www.thestreet.com/investing/crowdstrike-warning-wyoming-cyberattack-machine-keys?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "ANT Stock Gets Price Target Hike At Rosenblatt: Firm Names Amazon, Xometry, Airbnb, Wayfair Top 2027 Picks",
+  "tickers": [
+   "AMZN",
+   "ABNB"
+  ],
+  "cause": "analyst",
+  "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-gets-price-target-hike-at-rosenblatt-firm-names-amazon-xometry-airbnb-wayfair-top-2027-picks/cNdz4xVRaQD?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "TAO Token Drops After Coinbase, Upbit, Bithumb Suspend TAO Deposits, Withdrawals Following $36M Hack",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "other",
+  "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/tao-token-drops-after-coinbase-upbit-bithumb-suspend-tao-deposits-withdrawals-over-suspected-36-m-hack/cNdz4ruRaQw?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "CrowdStrike Is Up 128.7% in 2026 and Michael Burry Is Short: Take Profits, or Buy More?",
+  "tickers": [
+   "CRWD"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/crowdstrike-is-up-128-7-in-2026-and-michael-burry-is-short-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261230-37cgxxcj&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Uber Stock Is Near a 52-Week Low. Is It Time to Buy?",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/30/uber-stock-is-near-a-52-week-low-is-it-time-to-buy/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Why CrowdStrike Stock Was Climbing Today",
+  "tickers": [
+   "CRWD"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/30/why-crowdstrike-stock-was-climbing-today/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "other",
+  "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Oklo Is Down 5% Today and 73% This Year as NuScale and Other Nuclear Stocks Slide. Can OKLO Stock Hit $25 by 2027?",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/30/oklo-is-down-5-today-and-73-this-year-as-nuscale-and-other-nuclear-stocks-slide-can-oklo-stock-hit-25-by-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Target Pays Nearly 4 Times Walmart’s Dividend Yield but Walmart Is Growing Its Payout Faster",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "macro",
+  "url": "https://247wallst.com/investing/2026/12/30/target-pays-nearly-4-times-walmarts-dividend-yield-but-walmart-is-growing-its-payout-faster/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Merck, Lilly, Teva and United Therapeutics emerge as BofA's top picks for 2027",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://www.proactiveinvestors.com/companies/news/1104151/merck-lilly-teva-and-united-therapeutics-emerge-as-bofa-s-top-picks-for-2027-1104151.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Costco’s Hot Dog Combo Still Costs $1.50, but $1,000 in the Stock a Decade Ago Has Grown to More Than $7,000",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/30/costcos-hot-dog-combo-still-costs-1-50-but-1000-in-the-stock-a-decade-ago-has-grown-to-more-than-7000/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Home Depot (HD) Detracted in Q3 Amid Frozen Housing Market Conditions",
+  "tickers": [
+   "HD"
+  ],
+  "cause": "earnings",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-detracted-q3-162232107.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Company-Specific Catalysts Drive Chevron Corp. (CVX) Outperformance",
+  "tickers": [
+   "CVX"
+  ],
+  "cause": "analyst",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/company-specific-catalysts-drive-chevron-161847616.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "$1 Million In Costco Once Fell To About $466,000",
+  "tickers": [
+   "COST"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/cost/articles/640386/1-million-in-costco-shares-once-fell-to-about-466-000/2026-12-30?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Is Boeing Stock Still Worth Holding? $100,000 Became $79,000",
+  "tickers": [
+   "BA"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/ba/articles/640335/is-boeing-stock-still-worth-holding-100-000-became-79-000/2026-12-30?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Wall Street's year-end momentum loss, Cyber risks afoot, Meta's AI Chief in hot water",
+  "tickers": [
+   "META"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/video/wall-streets-year-end-momentum-loss-cyber-risks-afoot-metas-ai-chief-in-hot-water-150510316.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Texas Gov.-Elect Gina Hinojosa Will Take Office in 3 Weeks. Here's Why That's Good News for SpaceX Stock.",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/30/texas-gov-elect-gina-hinojosa-will-take-office-in-3-weeks-here-s-why-that-s-good-news-for-spacex-stock/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Musk: All Academic Aerospace Research Is “Less Relevant to the Future” Than SpaceX’s. Does Its R&D Back Him Up?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/musk-all-academic-aerospace-research-is-less-relevant-to-the-future-than-spacexs-does-its-rd-back-him-up?ref=yahoofinance&tlnk=yf-261230-9h4wvg6x&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "How Much ASML Do You Really Get Through 3 ETFs?",
+  "tickers": [
+   "ASML"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/much-asml-really-3-etfs-180755467.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "What Is SpaceX (SPCX) Planning With Its Lunarlink Moon Internet FCC Filing?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/articles/spacex-spcx-planning-lunarlink-moon-180722040.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "SpaceX Reportedly Cut Off From Anthropic AI Models After Using Claude To Train Grok",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://stocktwits.com/news-articles/markets/equity/space-x-reportedly-cut-off-from-anthropic-ai-models-after-using-claude-to-train-grok/cNdz43FRaQt?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "SpaceX Is Down 32% From Its June High. What Will It Take to Get Back to $220?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/spacex-is-down-32-from-its-june-high-what-will-it-take-to-get-back-to-220?ref=yahoofinance&tlnk=yf-261230-j7c3x25w&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Elon Musk Called AI ‘Labs’ ‘Extremely Pretentious’ This Morning. Now SpaceX Is Sliding 3% on a Report It Used Anthropic’s AI to Train Grok",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://247wallst.com/investing/2026/12/30/elon-musk-called-ai-labs-extremely-pretentious-this-morning-now-spacex-is-sliding-3-on-a-report-it-used-anthropics-ai-to-train-grok/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "Intuitive Machines Stock Is Down 43% in 2026, and SpaceX Just Moved Onto Its Turf",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/30/intuitive-machines-stock-is-down-43-in-2026-and-spacex-just-moved-onto-its-turf/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:07",
+  "headline": "SpaceX Stock Falls 3% After Embarrassing Grok Scandal",
+  "tickers": [
+   "SPY",
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://beincrypto.com/spacex-stock-falls-grok-scandal-anthropic-ai/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
