@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-30",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Robot stayed flat on a -0.9% trend day: 50 signals, 0 bad entries; live v1.7 index sim lost 11.1% (arcos/paper/2026-12-30.json)",
+    "v1.8 prior-day-low retest (SPY 733P 09:40) hit +49.9% sim: retest style keeps working (R026 Dec 29)"
+   ],
+   "weak": [
+    "Robot blocked every signal (volume <1.2x x42, eye rule 4 x28) and missed SPY 734P VWAP reject +49.9% sim at 09:30",
+    "Scalp 1/11 wins, book $258 (-48%); 0 trades Dec 29 and Dec 30 (still open)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.8 best paper day: +99.9% sim vs live -11.1% (+111 pts); paper count 20/30",
+    "v1.17 daily-trend filter tested and failed cleanly (registry)"
+   ],
+   "weak": [
+    "Index volume gate (0.4-1.1x blocked) may be too tight: 42 blocks on a real trend day",
+    "v1.8 edge rests on Black-Scholes estimated fills; 10 paper trades still to go"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "Every GitHub robot workflow run today succeeded (only duplicate pages builds cancelled)",
+    "Nightly fills pull + creator playbook committed on time (16:12 CT)"
+   ],
+   "weak": [
+    "Wren daily read stale since Dec 28: morning.yml fired 13:47 and 14:20 CT, read_job.py skipped 'outside the 7-11 am window' (still open)",
+    "Coco crypto.json 4.4h old (limit 3h); scalp holiday guard + phantom S0010 still unbuilt (still open)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Flow ring rebuilt on Robinhood: CIBR +$223K and XLV +$271K the only notable net-call sectors; SMH -$4.5M, XLF -$2.3M",
+    "Cyber confirmed again: OKTA +4.9%, GEN +4.0%, CRWD +3.4%; compass lead CYB 86"
+   ],
+   "weak": [
+    "Arrow 4/10 at 1-day and 5-day; no next sector called (still open)",
+    "SPY/QQQ gamma window (+/-2%) showed no flip (SPY net -$188M est.): levels file flip = null"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All 8 Claude runs today succeeded (Architect, 6:40 starter, brief 7:30-7:38, starter 8:02/11:02, close-out, engine, fills); no usage-limit failures",
+    "Evening flow pull trimmed to ~650 contracts (vs ~3,200)"
+   ],
+   "weak": [
+    "6 reviews (Dec 17-29) still awaiting picks (still open)",
+    "4 review-2026-12-07 build tasks for ARCOS Prime still 'new' in hq/inbox.json since Dec 8"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Engineering",
+   "change": "6:40 starter also dispatches morning.yml (daily read)",
+   "why": "Wren stale 2 days: GitHub cron runs it hours late and read_job skips outside 7-11 am",
+   "cost": "Tiny: 1 extra API call in an existing run, no extra Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Quant lab",
+   "change": "Test a looser index volume gate (0.8x vs 1.2x) as the next candidate after v1.8",
+   "why": "42 volume blocks on a -0.9% trend day",
+   "cost": "Paper only; 30 trades before live; uses the existing engine run",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "Engineering",
+   "change": "Holiday guard in scalp + robot jobs (arcos/holidays.json); strike phantom S0010",
+   "why": "Scalp traded on Dec 25",
+   "cost": "Small code change",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Quant lab",
+   "change": "Code the CEO 'plate' entry (flow cross + double bottom, wait for pullback) as a paper robot setup",
+   "why": "Retest entries are the only consistent winners (R026, v1.8 Dec 30)",
+   "cost": "Paper only; one Prime build session",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Market & clock",
+   "change": "Standard lean flow pull (2 expiries, +/-3%; SPY/QQQ +/-2%) with the gamma read widened to +/-4% for the flip",
+   "why": "~75% less evening usage; flip visible again",
+   "cost": "Lower Claude usage; slightly less complete flow totals",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "ARCOS desk",
+   "change": "Scalp OR-high retest needs 2 one-minute closes holding the level",
+   "why": "10 of 11 scalps stopped",
+   "cost": "Paper only",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

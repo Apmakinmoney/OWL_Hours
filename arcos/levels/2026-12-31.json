@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 736.98,
+  "priorLow": 726.93,
+  "priorClose": 729.59,
+  "heavySupport": 720.0,
+  "heavyResistance": 740.0,
+  "gammaFlip": null,
+  "callWall": 740.0,
+  "putWall": 720.0,
+  "note": "net gamma negative across 716-744 (biggest negative strike 730, -$147M est.); no flip inside the window, so flip sits above 744"
+ },
+ "QQQ": {
+  "priorHigh": 677.92,
+  "priorLow": 665.42,
+  "priorClose": 669.55,
+  "heavySupport": 660.0,
+  "heavyResistance": 675.0,
+  "gammaFlip": null,
+  "callWall": 675.0,
+  "putWall": 660.0,
+  "note": "net gamma negative across 660-680 (biggest negative strike 670); no flip inside the window"
+ },
+ "asOf": "2026-12-30T22:54:02+00:00",
+ "source": "Robinhood est. (Dec 30 close; gamma from OI x gamma x 100 x spot, expiries Dec 31 + Jan 4, strikes +/-2%)"
+}
