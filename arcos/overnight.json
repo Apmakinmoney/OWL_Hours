@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-29T12:41:17+00:00",
- "date": "2026-12-29",
- "es_pct": 0.44,
- "gap": "gap up",
+ "asOf": "2026-12-30T12:41:48+00:00",
+ "date": "2026-12-30",
+ "es_pct": 0.32,
+ "gap": "flat open",
  "quotes": {
   "ES": {
-   "price": 7474.25,
+   "price": 7465.25,
    "prev": 7441.5,
-   "pct": 0.44,
+   "pct": 0.32,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 28111.5,
+   "price": 28161.5,
    "prev": 28142.5,
-   "pct": -0.11,
+   "pct": 0.07,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 50808.0,
+   "price": 50841.0,
    "prev": 50484.0,
-   "pct": 0.64,
+   "pct": 0.71,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2704.1,
+   "price": 2709.1,
    "prev": 2709.1,
-   "pct": -0.18,
+   "pct": 0.0,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 79.9,
+   "price": 76.82,
    "prev": 81.29,
-   "pct": -1.71,
+   "pct": -5.5,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3603.4,
+   "price": 3540.0,
    "prev": 3618.6,
-   "pct": -0.42,
+   "pct": -2.17,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.69,
+   "price": 41.02,
    "prev": 41.46,
-   "pct": 2.96,
+   "pct": -1.05,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.42,
+   "price": 106.92,
    "prev": 106.37,
-   "pct": 0.04,
+   "pct": 0.51,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 48283.21,
-   "prev": 49856.13,
-   "pct": -3.15,
+   "price": 48672.59,
+   "prev": 49297.64,
+   "pct": -1.27,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 15.97,
-   "prev": 15.68,
-   "pct": 1.85,
+   "price": 15.58,
+   "prev": 14.82,
+   "pct": 5.13,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 13.37,
-   "prev": 14.29,
-   "pct": -6.44,
+   "price": 13.08,
+   "prev": 14.83,
+   "pct": -11.8,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
    "NVDA",
-   53
+   62
   ],
   [
    "SPCX",
-   37
+   41
   ],
   [
    "SPY",
-   32
+   40
   ],
   [
    "MU",
-   28
+   30
   ],
   [
-   "JPM",
-   15
+   "COIN",
+   19
   ],
   [
    "TSLA",
-   13
+   17
   ]
  ],
  "headlines": [
-  "How Investors Are Reacting To ASML (ENXTAM:ASML) Tighter China Chip Export Rules",
-  "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside From Here",
-  "I Own Alphabet Stock. Do I Really Need to Buy SpaceX and Anthropic in 2027?",
-  "Forget Anthropic: SpaceX Has $1.25 Billion a Month Riding on Its Slowdown",
-  "Billionaire Carl Icahn Slashed His Stake in a Company With a $20 Billion SpaceX Deal by 64%"
+  "3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 6%",
+  "Elon Musk Says SpaceX Starship Could Soon Outlaunch The World In A Day: Analyst Calls Cost Cuts Key To Unlocking Space Economy Scale",
+  "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
+  "Musk: AI\u2019s \u201cIntelligence Density Potential Is Vastly Greater.\u201d That Makes SpaceX\u2019s Reported $250 Billion Nvidia Order Go Further",
+  "Amazon Has 285 Ways to Get to Orbit"
  ],
  "thesis": {
-  "stance": "BULL",
-  "score": 2,
-  "why": "SPY above 20-day avg, 5-day +1.5%"
+  "stance": "NEUTRAL",
+  "score": 1,
+  "why": "SPY above 20-day avg, 5-day +0.7%, VIX +5%"
  }
 }
