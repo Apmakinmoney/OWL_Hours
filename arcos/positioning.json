@@ -1693,6 +1693,63 @@
    "flow": "CYB sector calls > puts ~4:1 (Dec 28); 30-90d expiries not checked",
    "news": "no headline",
    "why": "cyber the only sector with price and flow aligned; RSI 72 so wait for pullback"
+  },
+  {
+   "date": "2026-12-30",
+   "horizon": "short",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "273 trigger (hold after 8:45)",
+   "stop": 263.0,
+   "target": 290.0,
+   "level": {
+    "kind": "Dec 29 close / gap-fill shelf",
+    "price": 263.13,
+    "size": "50d 240 below",
+    "distancePct": -3.3
+   },
+   "flow": "CYB sector calls $0.74M vs puts $0.44M (Dec 29, Robinhood est., side unknown)",
+   "news": "no confirmed headline (CNBC unavailable)",
+   "why": "cyber leads clock; +3.4% pre-market; only sector with price+flow aligned"
+  },
+  {
+   "date": "2026-12-30",
+   "horizon": "mid",
+   "sym": "PANW",
+   "side": "long",
+   "entry": "500-510",
+   "stop": 485.0,
+   "target": 560.0,
+   "level": "507.7 prior close shelf; 50d 396",
+   "flow": "CYB sector calls > puts; 30-90d not checked",
+   "news": "no confirmed headline",
+   "why": "cyber trend; RSI 73 so pullback entry only"
+  },
+  {
+   "date": "2026-12-30",
+   "horizon": "long",
+   "sym": "AMZN",
+   "side": "long",
+   "entry": "ref",
+   "stop": 258.0,
+   "target": null,
+   "level": "put-OI wall 260",
+   "flow": "1-30 DTE calls $37.5M vs puts $8.3M (Dec 24 watchlist)",
+   "news": "none",
+   "why": "Recovery phase favors growth; earnings Feb 4 tentative; also on watchlist"
+  },
+  {
+   "date": "2026-12-30",
+   "horizon": "long",
+   "sym": "RTX",
+   "side": "long",
+   "entry": "ref",
+   "stop": 194.0,
+   "target": null,
+   "level": "put-OI wall / +gamma 200",
+   "flow": "1-30 DTE calls $0.30M vs puts $0.06M (Dec 24 watchlist)",
+   "news": "none",
+   "why": "industrials in compass top 3; earnings Jan 26 tentative; also on watchlist"
   }
  ],
  "summary": {
