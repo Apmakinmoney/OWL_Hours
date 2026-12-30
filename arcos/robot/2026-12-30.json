@@ -651,6 +651,56 @@
     "volume 0.5x (< 1.2x)",
     "eye rule 6 grind (Sal objection)"
    ]
+  },
+  {
+   "t": "10:35",
+   "sym": "FFIV",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 474.59,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 474.47
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.3x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:50",
+   "sym": "CHTR",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 182.55,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 182.24
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.9x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
+  },
+  {
+   "t": "10:50",
+   "sym": "MOS",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 21.51,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 21.52
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 1.2x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
   }
  ],
  "messages": [
@@ -660,34 +710,35 @@
   "⚠️ DATA LATE 09:38 CT: 1-min bars or vol regime stale. Robot opens no new trades until fresh.",
   "Movers list (24): SPCX, EME, COHR, FLEX, INTC, STX, HPE, TEL, SKYD, DELL, OKTA, DDOG…",
   "✅ DATA BACK 09:47 CT (stale since 09:38).",
-  "Movers list (24): SKYD, MRNA, ANET, STLD, CSCO, FFIV, GNRC, BIIB, CRWD, LITE, OKTA, DDOG…"
+  "Movers list (24): SKYD, MRNA, ANET, STLD, CSCO, FFIV, GNRC, BIIB, CRWD, LITE, OKTA, DDOG…",
+  "Movers list (24): DDOG, CRWD, BE, CHTR, COIN, SKYD, VLO, OKTA, STZ, TGT, AKAM, FTNT…"
  ],
- "regime": "CALM",
+ "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 8.93,
+   "price": 9.92,
    "prev": 10.46,
-   "pct": -14.63
+   "pct": -5.16
   },
   "VIX9D": {
-   "price": 13.27,
+   "price": 13.89,
    "prev": 13.08,
-   "pct": 1.45
+   "pct": 6.19
   },
   "VIX": {
-   "price": 15.93,
+   "price": 16.29,
    "prev": 15.55,
-   "pct": 2.44
+   "pct": 4.76
   },
   "VIX3M": {
-   "price": 18.69,
+   "price": 18.91,
    "prev": 18.45,
-   "pct": 1.3
+   "pct": 2.49
   },
   "VIX6M": {
-   "price": 21.09,
+   "price": 21.2,
    "prev": 20.96,
-   "pct": 0.62
+   "pct": 1.15
   }
  },
  "day": {
@@ -697,7 +748,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 33,
+  "checks": 44,
   "stale": 3
  }
 }
