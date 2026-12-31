@@ -913,6 +913,107 @@
     "eye rule 4 trap (Sal objection)",
     "eye rule 1: one-day bounce"
    ]
+  },
+  {
+   "t": "10:59",
+   "sym": "TSLA",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 387.05,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 386.9
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.5x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "10:59",
+   "sym": "MOS",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 21.52,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 21.46
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:05",
+   "sym": "CF",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 111.31,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 111.26
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.7x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:14",
+   "sym": "NOW",
+   "side": "P",
+   "setup": "VWAP rejection retest",
+   "price": 80.09,
+   "level": {
+    "kind": "VWAP (lost, retested)",
+    "price": 80.13
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.4x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)",
+    "eye rule 2: not beating SPY",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:20",
+   "sym": "UAL",
+   "side": "P",
+   "setup": "ORB retest",
+   "price": 104.65,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 104.74
+   },
+   "pass": false,
+   "why_not": [
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "11:26",
+   "sym": "NOW",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 80.3,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 80.13
+   },
+   "pass": false,
+   "why_not": [
+    "volume 1.1x (< 1.2x)",
+    "eye rule 4 trap (Sal objection)"
+   ]
   }
  ],
  "messages": [
@@ -923,34 +1024,35 @@
   "ROBOT PAPER fill: BOUGHT 50 NCLH 01/08 17P (8DTE) @ 0.41 (est) · ORB retest · level opening-range low (retest) 17.17 (0.12%) · regime NORMAL · eyes failed none · TP 0.61 · stop -35% · kills it: NCLH closes two 5-min bars in a row above 17.17",
   "🚩 FLAG F261231-0950-NCLH: PUT NCLH · ORB retest · ~NCLH 01/08 17P (8DTE) est 0.41 · ORB retest at opening-range low (retest) 17.17 (0.12% away), below VWAP 17.25, volume 2.0x",
   "Movers list (24): CHRW, COIN, ERIE, TPL, APA, RDDT, INTC, OKE, SKYD, BKR, FCX, BG…",
-  "Movers list (24): ERIE, TSLA, NOW, DVA, GNRC, COIN, SKYD, MOS, FCX, NKE, BG, CHRW…"
+  "Movers list (24): ERIE, TSLA, NOW, DVA, GNRC, COIN, SKYD, MOS, FCX, NKE, BG, CHRW…",
+  "Movers list (24): ERIE, NTAP, NVR, NOW, ARE, STX, TWLO, ILMN, COIN, DDOG, FCX, BG…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 14.43,
+   "price": 14.54,
    "prev": 14.69,
-   "pct": -1.77
+   "pct": -1.02
   },
   "VIX9D": {
-   "price": 16.96,
+   "price": 16.69,
    "prev": 14.8,
-   "pct": 14.59
+   "pct": 12.77
   },
   "VIX": {
-   "price": 18.7,
+   "price": 18.5,
    "prev": 16.82,
-   "pct": 11.18
+   "pct": 9.99
   },
   "VIX3M": {
-   "price": 20.2,
+   "price": 20.03,
    "prev": 19.12,
-   "pct": 5.65
+   "pct": 4.76
   },
   "VIX6M": {
-   "price": 22.02,
+   "price": 21.94,
    "prev": 21.38,
-   "pct": 2.99
+   "pct": 2.62
   }
  },
  "day": {
@@ -960,7 +1062,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 45,
+  "checks": 56,
   "stale": 0
  }
 }
