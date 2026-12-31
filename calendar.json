@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T02:44:30+00:00",
+ "asOf": "2026-12-31T02:44:02+00:00",
  "events": [
   {
    "date": "2027-01-08",
@@ -21,6 +21,38 @@
    "title": "PPI (wholesale inflation)",
    "time": "8:30 am ET",
    "checked": true
+  },
+  {
+   "date": "2027-01-14",
+   "kind": "earnings",
+   "title": "C earnings",
+   "symbol": "C",
+   "time": "after close",
+   "eps": 2.303
+  },
+  {
+   "date": "2027-01-14",
+   "kind": "earnings",
+   "title": "JPM earnings",
+   "symbol": "JPM",
+   "time": "after close",
+   "eps": 5.8682
+  },
+  {
+   "date": "2027-01-14",
+   "kind": "earnings",
+   "title": "MS earnings",
+   "symbol": "MS",
+   "time": "before open",
+   "eps": 2.9263
+  },
+  {
+   "date": "2027-01-14",
+   "kind": "earnings",
+   "title": "WFC earnings",
+   "symbol": "WFC",
+   "time": "after close",
+   "eps": 1.8734
   },
   {
    "date": "2027-01-15",
