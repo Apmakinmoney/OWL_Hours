@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 281.79,
-   "ret": 6.34
+   "mark": 284.51,
+   "ret": 7.36
   },
   {
    "id": "W261202-6",
@@ -594,8 +594,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 132.2,
-   "ret": 10.63
+   "mark": 134.95,
+   "ret": 12.93
   },
   {
    "id": "W261209-7",
@@ -880,8 +880,8 @@
    "option": null,
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 404.12,
-   "ret": 14.47
+   "mark": 397.98,
+   "ret": 12.73
   },
   {
    "id": "W261213-8",
@@ -909,8 +909,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 687.0800170898438,
-   "mark": 729.11,
-   "ret": 6.12
+   "mark": 722.07,
+   "ret": 5.09
   },
   {
    "id": "W261216-1",
@@ -1067,8 +1067,8 @@
    "option": "CRM 12/24 155P (~0.42 delta), reference only",
    "earnings": "none in next 31 days",
    "fill": 157.16000366210938,
-   "mark": 156.03,
-   "ret": 0.72
+   "mark": 156.29,
+   "ret": 0.55
   },
   {
    "id": "W261216-6",
@@ -1096,8 +1096,8 @@
    "option": null,
    "earnings": "2027-02-11 (tentative)",
    "fill": 211.0,
-   "mark": 234.69,
-   "ret": 11.23
+   "mark": 232.72,
+   "ret": 10.29
   },
   {
    "id": "W261223-1",
@@ -1240,8 +1240,8 @@
    "earnings": "2027-01-27 pm (confirmed)",
    "optionNote": "no expiry within 10 DTE (monthlies only)",
    "fill": 274.20001220703125,
-   "mark": 278.66,
-   "ret": 1.63
+   "mark": 283.85,
+   "ret": 3.52
   },
   {
    "id": "W261223-5",
@@ -1275,8 +1275,8 @@
    },
    "earnings": "2027-01-21 pm (tentative) - after the 10-day window",
    "fill": 437.45001220703125,
-   "mark": 436.4,
-   "ret": -0.24
+   "mark": 432.49,
+   "ret": -1.13
   },
   {
    "id": "W261223-6",
@@ -1310,8 +1310,8 @@
    },
    "earnings": "2027-02-11 am (tentative)",
    "fill": 115.41999816894531,
-   "mark": 115.87,
-   "ret": 0.39
+   "mark": 114.44,
+   "ret": -0.85
   },
   {
    "id": "W261223-7",
@@ -1339,8 +1339,8 @@
    "option": null,
    "earnings": "2027-02-04 pm (tentative)",
    "fill": 274.8299865722656,
-   "mark": 274.04,
-   "ret": -0.29
+   "mark": 273.99,
+   "ret": -0.31
   },
   {
    "id": "W261223-8",
@@ -1368,8 +1368,8 @@
    "option": null,
    "earnings": "2027-01-26 am (tentative)",
    "fill": 209.97999572753906,
-   "mark": 210.25,
-   "ret": 0.13
+   "mark": 208.96,
+   "ret": -0.49
   },
   {
    "id": "W261223-9",
@@ -1397,8 +1397,8 @@
    "option": null,
    "earnings": "2027-02-04 am (tentative)",
    "fill": 278.2699890136719,
-   "mark": 279.77,
-   "ret": 0.54
+   "mark": 282.1,
+   "ret": 1.38
   },
   {
    "id": "W261227-1",
@@ -1486,8 +1486,8 @@
    "option": "1/15 97.5C, delta 0.34, mark ~1.13 (no weekly expiry; 18 DTE; reference only)",
    "earnings": "none before 2027-01-27 (Robinhood calendar)",
    "fill": 95.26000213623047,
-   "mark": 94.57,
-   "ret": -0.72
+   "mark": 95.4,
+   "ret": 0.15
   },
   {
    "id": "W261227-4",
@@ -1515,8 +1515,8 @@
    "option": "1/15 25C, delta 0.34, mark ~0.23 (reference only)",
    "earnings": "2027-01-27 am (after the swing window)",
    "fill": 24.46500015258789,
-   "mark": 24.48,
-   "ret": 0.06
+   "mark": 24.41,
+   "ret": -0.22
   },
   {
    "id": "W261227-5",
@@ -1544,8 +1544,8 @@
    "option": null,
    "earnings": "not in Robinhood calendar through 2027-01-27",
    "fill": 74.12999725341797,
-   "mark": 73.84,
-   "ret": -0.39
+   "mark": 74.25,
+   "ret": 0.16
   }
  ],
  "summary": {
@@ -1571,5 +1571,5 @@
    "expired": 0
   }
  },
- "scoredAt": "2026-12-30T02:15:43+00:00"
+ "scoredAt": "2026-12-31T01:58:01+00:00"
 }
