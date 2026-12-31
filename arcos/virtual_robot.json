@@ -3,70 +3,11 @@
  "note": "CEO Dec 7 2026: the GitHub robot's own paper book, run fully by the v1.7 rules every 3 minutes. Fills are ESTIMATES (Black-Scholes from live prices, IV from the VIX curve). Flow (Unusual Whales) is NOT checked by the robot; Claude checks it before any real order. Side-by-side test week vs the Claude books.",
  "start": 10000.0,
  "started": "2026-12-07",
- "cash": 6304.0,
- "value": 8654.0,
+ "cash": 8454.0,
+ "value": 8454.0,
  "high": 10094.0,
- "asOf": "2026-12-31T18:35:32+00:00",
- "open": [
-  {
-   "id": "R027",
-   "opened": "2026-12-31 09:50 CT",
-   "opened_t": "09:50",
-   "opened_slot": "09:50",
-   "security": "NCLH 01/08 17P (8DTE)",
-   "underlying": "NCLH",
-   "kind": "P",
-   "side": "put",
-   "setup": "ORB retest",
-   "strike": 17.0,
-   "expiration": "2027-01-08",
-   "iv": 0.406,
-   "qty": 50,
-   "qty_open": 50,
-   "entry": 0.41,
-   "cost": 2050.0,
-   "peak": 0.53,
-   "floor": 0.0,
-   "tp": 0.61,
-   "stop": -35.0,
-   "scaled": false,
-   "level": {
-    "kind": "opening-range low (retest)",
-    "price": 17.17,
-    "distancePct": 0.12
-   },
-   "eyes": {
-    "passed": [
-     1,
-     2,
-     4,
-     5,
-     6,
-     7
-    ],
-    "failed": []
-   },
-   "vol": {
-    "regime": "NORMAL",
-    "vix": 17.9,
-    "vix9d": 16.34,
-    "vix1d": 12.6,
-    "curve": "upward (normal)"
-   },
-   "news": "not checked (robot)",
-   "flow": "unconfirmed (robot)",
-   "news_line": "no headline (flow only)",
-   "thesis": {
-    "why_now": "ORB retest at opening-range low (retest) 17.17 (0.12% away), below VWAP 17.25, volume 2.0x",
-    "invalidation": "NCLH closes two 5-min bars in a row above 17.17",
-    "ceo_thesis": "none"
-   },
-   "est": true,
-   "seen": "12:35",
-   "mark": 0.5,
-   "pct": 21.7
-  }
- ],
+ "asOf": "2026-12-31T18:47:31+00:00",
+ "open": [],
  "closed": [
   {
    "id": "D002",
@@ -1031,6 +972,41 @@
     "exit_score": 4,
     "note": "robot auto-score"
    }
+  },
+  {
+   "id": "R027",
+   "security": "NCLH 01/08 17P (8DTE)",
+   "underlying": "NCLH",
+   "side": "put",
+   "setup": "ORB retest",
+   "qty": 50,
+   "entry": 0.41,
+   "exit": 0.43,
+   "exit_reason": "Day trade out 12:45 (no overnight holds)",
+   "opened": "2026-12-31 09:50 CT",
+   "closed": "2026-12-31 12:47 CT",
+   "pnl": 100.0,
+   "pnl_pct": 4.9,
+   "vol": {
+    "regime": "NORMAL",
+    "vix": 17.9,
+    "vix9d": 16.34,
+    "vix1d": 12.6,
+    "curve": "upward (normal)"
+   },
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 17.17,
+    "distancePct": 0.12
+   },
+   "est": true,
+   "mode": "strict",
+   "failed": [],
+   "review": {
+    "entry_score": 4,
+    "exit_score": 3,
+    "note": "robot auto-score"
+   }
   }
  ],
  "days": {
@@ -1199,23 +1175,23 @@
   },
   "2026-12-31": {
    "entries": 1,
-   "trades": 0,
-   "wins": 0,
-   "pnl": 0.0,
+   "trades": 1,
+   "wins": 1,
+   "pnl": 100.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 78,
+   "checks": 82,
    "stale": 0
   }
  },
  "stats": {
-  "trades": 26,
-  "wins": 9,
+  "trades": 27,
+  "wins": 10,
   "losses": 17,
-  "win_rate": 34.6,
-  "pnl": -1646.0,
-  "pnl_pct": -16.46,
-  "avg_win_pct": 29.8,
+  "win_rate": 37.0,
+  "pnl": -1546.0,
+  "pnl_pct": -15.46,
+  "avg_win_pct": 27.3,
   "avg_loss_pct": -22.7,
   "by_mode": {
    "data": {
@@ -1224,9 +1200,9 @@
     "pnl": -448.0
    },
    "strict": {
-    "trades": 10,
-    "wins": 5,
-    "pnl": -1198.0
+    "trades": 11,
+    "wins": 6,
+    "pnl": -1098.0
    }
   },
   "by_failed_test": {
