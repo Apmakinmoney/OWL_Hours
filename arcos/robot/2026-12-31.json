@@ -1014,6 +1014,22 @@
     "volume 1.1x (< 1.2x)",
     "eye rule 4 trap (Sal objection)"
    ]
+  },
+  {
+   "t": "11:56",
+   "sym": "ADM",
+   "side": "C",
+   "setup": "VWAP reclaim retest",
+   "price": 62.71,
+   "level": {
+    "kind": "VWAP (reclaimed, retested)",
+    "price": 62.66
+   },
+   "pass": false,
+   "why_not": [
+    "volume 0.8x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)"
+   ]
   }
  ],
  "messages": [
@@ -1025,34 +1041,35 @@
   "🚩 FLAG F261231-0950-NCLH: PUT NCLH · ORB retest · ~NCLH 01/08 17P (8DTE) est 0.41 · ORB retest at opening-range low (retest) 17.17 (0.12% away), below VWAP 17.25, volume 2.0x",
   "Movers list (24): CHRW, COIN, ERIE, TPL, APA, RDDT, INTC, OKE, SKYD, BKR, FCX, BG…",
   "Movers list (24): ERIE, TSLA, NOW, DVA, GNRC, COIN, SKYD, MOS, FCX, NKE, BG, CHRW…",
-  "Movers list (24): ERIE, NTAP, NVR, NOW, ARE, STX, TWLO, ILMN, COIN, DDOG, FCX, BG…"
+  "Movers list (24): ERIE, NTAP, NVR, NOW, ARE, STX, TWLO, ILMN, COIN, DDOG, FCX, BG…",
+  "Movers list (24): DDOG, SNDK, STX, ERIE, PLTR, SMCI, SW, URI, TTWO, TER, FCX, BG…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 14.54,
+   "price": 16.14,
    "prev": 14.69,
-   "pct": -1.02
+   "pct": 9.87
   },
   "VIX9D": {
-   "price": 16.69,
+   "price": 17.58,
    "prev": 14.8,
-   "pct": 12.77
+   "pct": 18.78
   },
   "VIX": {
-   "price": 18.5,
+   "price": 19.14,
    "prev": 16.82,
-   "pct": 9.99
+   "pct": 13.79
   },
   "VIX3M": {
-   "price": 20.03,
+   "price": 20.37,
    "prev": 19.12,
-   "pct": 4.76
+   "pct": 6.54
   },
   "VIX6M": {
-   "price": 21.94,
+   "price": 22.14,
    "prev": 21.38,
-   "pct": 2.62
+   "pct": 3.55
   }
  },
  "day": {
@@ -1062,7 +1079,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 56,
+  "checks": 67,
   "stale": 0
  }
 }
