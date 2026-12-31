@@ -4,9 +4,9 @@
  "start": 10000.0,
  "started": "2026-12-07",
  "cash": 6304.0,
- "value": 8054.0,
+ "value": 8304.0,
  "high": 10094.0,
- "asOf": "2026-12-31T15:50:31+00:00",
+ "asOf": "2026-12-31T16:23:31+00:00",
  "open": [
   {
    "id": "R027",
@@ -25,7 +25,7 @@
    "qty_open": 50,
    "entry": 0.41,
    "cost": 2050.0,
-   "peak": 0.41,
+   "peak": 0.43,
    "floor": null,
    "tp": 0.61,
    "stop": -35.0,
@@ -61,7 +61,10 @@
     "invalidation": "NCLH closes two 5-min bars in a row above 17.17",
     "ceo_thesis": "none"
    },
-   "est": true
+   "est": true,
+   "seen": "10:23",
+   "mark": 0.43,
+   "pct": 4.9
   }
  ],
  "closed": [
@@ -1201,7 +1204,7 @@
    "pnl": 0.0,
    "big_win": 0.0,
    "fires": 0,
-   "checks": 23,
+   "checks": 34,
    "stale": 0
   }
  },
