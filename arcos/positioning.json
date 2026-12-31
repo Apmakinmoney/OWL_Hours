@@ -1750,6 +1750,114 @@
    "flow": "1-30 DTE calls $0.30M vs puts $0.06M (Dec 24 watchlist)",
    "news": "none",
    "why": "industrials in compass top 3; earnings Jan 26 tentative; also on watchlist"
+  },
+  {
+   "horizon": "short",
+   "sym": "CRWD",
+   "side": "long",
+   "entry": "hold >272.1, reclaim 276",
+   "stop": 266,
+   "target": 288,
+   "level": {
+    "kind": "prior-day low",
+    "price": 269.85,
+    "size": "20d 250 (no OI check)",
+    "distancePct": -1.6
+   },
+   "flow": "CYB net calls $384K vs puts $161K (Robinhood est. Dec 30)",
+   "news": "no headline",
+   "why": "Cyber leads clock and compass (88); pre +0.8%",
+   "date": "2026-12-31"
+  },
+  {
+   "horizon": "short",
+   "sym": "SMH",
+   "side": "short",
+   "entry": "break 433.95",
+   "stop": 448,
+   "target": 420,
+   "level": {
+    "kind": "20d / prior high resistance",
+    "price": 441.33,
+    "size": "prior high 447.84",
+    "distancePct": 1.0
+   },
+   "flow": "SEMI puts $6.25M vs calls $1.79M",
+   "news": "US chip-access law on China effective Jan 1 (BNN Bloomberg/AP)",
+   "why": "Weakest clock sector, put-heavy",
+   "date": "2026-12-31"
+  },
+  {
+   "horizon": "mid",
+   "sym": "FTNT",
+   "side": "long",
+   "entry": "205-210",
+   "stop": 199,
+   "target": 235,
+   "level": {
+    "kind": "week low",
+    "price": 199.22,
+    "size": "20d 183",
+    "distancePct": -7.3
+   },
+   "flow": "Cyber call lead (compass 88)",
+   "news": "no headline",
+   "why": "Cyber rotation; exit before Feb earnings; on watchlist",
+   "date": "2026-12-31"
+  },
+  {
+   "horizon": "mid",
+   "sym": "XLE",
+   "side": "long",
+   "entry": "61.5-62.5",
+   "stop": 60.8,
+   "target": 65,
+   "level": {
+    "kind": "week low",
+    "price": 61.47,
+    "size": "20d 61.14",
+    "distancePct": -1.9
+   },
+   "flow": "ENGY calls $139K; compass 76",
+   "news": "Cuba strikes, oil risk premium",
+   "why": "Energy #2 on compass",
+   "date": "2026-12-31"
+  },
+  {
+   "horizon": "long",
+   "sym": "CVX",
+   "side": "long",
+   "entry": "213 ref",
+   "stop": 205,
+   "target": null,
+   "level": {
+    "kind": "week low",
+    "price": 208.43,
+    "size": "20d 206.8",
+    "distancePct": -2.2
+   },
+   "flow": "ENGY compass 76",
+   "news": "no headline",
+   "why": "Hard-asset tilt with 10y >5%; on watchlist",
+   "date": "2026-12-31"
+  },
+  {
+   "horizon": "long",
+   "sym": "XLV",
+   "side": "long",
+   "entry": "180.7 ref",
+   "stop": 176,
+   "target": null,
+   "level": {
+    "kind": "week low",
+    "price": 180.09,
+    "size": "month low 173.55",
+    "distancePct": -0.3
+   },
+   "flow": "HLTH net calls $326K vs $55K",
+   "news": "no headline",
+   "why": "Defensive; compass #3",
+   "date": "2026-12-31"
   }
  ],
  "summary": {
