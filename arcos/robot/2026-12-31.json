@@ -1030,6 +1030,42 @@
     "volume 0.8x (< 1.2x)",
     "eye rule 6 grind (Sal objection)"
    ]
+  },
+  {
+   "t": "12:11",
+   "sym": "DDOG",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 196.75,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 197.06
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.3x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
+  },
+  {
+   "t": "12:11",
+   "sym": "PLTR",
+   "side": "P",
+   "setup": "Prior-day low retest",
+   "price": 207.8,
+   "level": {
+    "kind": "prior-day low (retest)",
+    "price": 208.2
+   },
+   "pass": false,
+   "why_not": [
+    "no 3-bar momentum",
+    "volume 0.5x (< 1.2x)",
+    "eye rule 6 grind (Sal objection)",
+    "eye rule 1: one-day bounce"
+   ]
   }
  ],
  "messages": [
@@ -1042,34 +1078,35 @@
   "Movers list (24): CHRW, COIN, ERIE, TPL, APA, RDDT, INTC, OKE, SKYD, BKR, FCX, BG…",
   "Movers list (24): ERIE, TSLA, NOW, DVA, GNRC, COIN, SKYD, MOS, FCX, NKE, BG, CHRW…",
   "Movers list (24): ERIE, NTAP, NVR, NOW, ARE, STX, TWLO, ILMN, COIN, DDOG, FCX, BG…",
-  "Movers list (24): DDOG, SNDK, STX, ERIE, PLTR, SMCI, SW, URI, TTWO, TER, FCX, BG…"
+  "Movers list (24): DDOG, SNDK, STX, ERIE, PLTR, SMCI, SW, URI, TTWO, TER, FCX, BG…",
+  "Movers list (24): DDOG, COHR, MPWR, SNDK, MRNA, SKYD, NBIS, INTC, LRCX, BE, FCX, BG…"
  ],
  "regime": "NORMAL",
  "vol": {
   "VIX1D": {
-   "price": 16.14,
+   "price": 16.79,
    "prev": 14.69,
-   "pct": 9.87
+   "pct": 14.3
   },
   "VIX9D": {
-   "price": 17.58,
+   "price": 17.78,
    "prev": 14.8,
-   "pct": 18.78
+   "pct": 20.14
   },
   "VIX": {
-   "price": 19.14,
+   "price": 19.22,
    "prev": 16.82,
-   "pct": 13.79
+   "pct": 14.27
   },
   "VIX3M": {
-   "price": 20.37,
+   "price": 20.46,
    "prev": 19.12,
-   "pct": 6.54
+   "pct": 7.01
   },
   "VIX6M": {
-   "price": 22.14,
+   "price": 22.23,
    "prev": 21.38,
-   "pct": 3.55
+   "pct": 3.98
   }
  },
  "day": {
@@ -1079,7 +1116,7 @@
   "pnl": 0.0,
   "big_win": 0.0,
   "fires": 0,
-  "checks": 67,
+  "checks": 78,
   "stale": 0
  }
 }
