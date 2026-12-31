@@ -49,5 +49,556 @@
   ],
   "cause": "no headline (rotation)",
   "url": null
+ },
+ {
+  "time": "13:36",
+  "headline": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+  "tickers": [],
+  "cause": "macro",
+  "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Nike: Just buy it — for less, says Mike Khouw",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
+  "source": "robot (CNBC)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Tesla debuts Optimus V3 in action",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "NexusTek Earns Microsoft Secure AI Productivity Advanced Specialization",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/nexustek-earns-microsoft-secure-ai-192300307.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Wall Street veteran warns Anthropic stock investors about Nvidia",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://www.thestreet.com/investing/stocks/wall-street-veteran-warns-anthropic-stock-investors-about-nvidia?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Prediction: The 1 Energy Stock That SpaceX's AI Spending Will Make a Winner By 2030.",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/investing/2026/12/31/prediction-the-1-energy-stock-that-spacexs-ai-spending-will-make-a-winner-by-2030/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Is Nvidia Still the Best AI Stock to Own?",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/investing/2026/12/31/is-nvidia-still-the-best-ai-stock-to-own/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Epoch AI Ranks SpaceX’s Colossus 2 No. 1, 45% Ahead of OpenAI’s Stargate. Musk Says the Count Is Too Low",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://www.tikr.com/blog/epoch-ai-ranks-spacexs-colossus-2-no-1-45-ahead-of-openais-stargate-musk-says-the-count-is-too-low?ref=yahoofinance&tlnk=yf-261231-f6hjx432&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Is SpaceX Stock a Buy for 2027?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/31/is-spacex-stock-a-buy-for-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Netflix Stock At Half Off Was Never The Bottom",
+  "tickers": [
+   "NFLX"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
+  "tickers": [
+   "PLTR"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "House Democrat has 3 blunt words for SpaceX and Anthropic",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.thestreet.com/technology/spacex-anthropic-3-blunt-words-house-democrat?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/31/berkshire-is-beating-the-sp-500-by-23-points-since-september/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Accenture vs. Adobe: Which Tech Stock Is a Better Buy for 2027?",
+  "tickers": [
+   "ADBE"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/coverage/better-buy/2026/12/31/accenture-vs-adobe-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron’s Tight-Supply Story Just Got Harder",
+  "tickers": [
+   "MU",
+   "ASML"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
+  "tickers": [
+   "MU"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/31/micron-s-next-growth-opportunity-may-have-nothing-to-do-with-data-centers/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs",
+  "tickers": [
+   "AVGO"
+  ],
+  "cause": "product",
+  "url": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Salesforce (CRM) Stock Gets Fair Value Trim As Analysts Question FY28 Growth Story",
+  "tickers": [
+   "CRM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-stock-gets-fair-171043551.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+  "tickers": [
+   "PLTR"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/coverage/better-buy/2026/12/31/figma-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+  "tickers": [
+   "AAPL"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/apple-will-reportedly-pay-samsung-about-30-more-for-phone-dram-so-much-for-cheap-chinese-memory-rescuing-apple?ref=yahoofinance&tlnk=yf-261231-m44pfm6w&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+  "tickers": [
+   "NVDA",
+   "AVGO",
+   "ORCL"
+  ],
+  "cause": "deal",
+  "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Hedge Funds Bought AMD’s Dip While Retail Fled—Why 2027 Forces a Re-Rating",
+  "tickers": [
+   "AMD"
+  ],
+  "cause": "analyst",
+  "url": "https://247wallst.com/investing/2026/12/31/hedge-funds-bought-amds-dip-while-retail-fled-why-2027-forces-a-re-rating/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "SK hynix’s $15 Billion of ASML Orders This Year Says Korea Isn’t Planning for a Memory Peak",
+  "tickers": [
+   "ASML"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/sk-hynixs-15-billion-of-asml-orders-this-year-says-korea-isnt-planning-for-a-memory-peak?ref=yahoofinance&tlnk=yf-261231-p7h5728c&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Why Amazon.com (AMZN) Remains a Top Conviction Bet in Cloud Computing",
+  "tickers": [
+   "AMZN"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/why-amazon-com-amzn-remains-162453063.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
+  "tickers": [
+   "TSM"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
+  "tickers": [
+   "QQQ"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Super Micro Computer (SMCI) Unveiled New AI Storage Hardware, Where Does Fair Value Sit?",
+  "tickers": [
+   "SMCI"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-unveiled-180701153.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "94% Upside for SK hynix? Bank of America Thinks So, and Here’s How",
+  "tickers": [
+   "BAC"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/94-upside-for-sk-hynix-bank-of-america-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261231-qw6jr84g&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
+  "tickers": [
+   "SPY"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "A Judge Halts Stock Perpetuals, Finding Trump’s CFTC Likely Overstepped. That’s a Setback for Coinbase",
+  "tickers": [
+   "COIN"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/a-judge-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-thats-a-setback-for-coinbase?ref=yahoofinance&tlnk=yf-261231-682qcxrf&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Uber Stock: The Driverless Story Has Changed",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/uber/articles/640646/uber-stock-the-driverless-story-has-changed/2026-12-31?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Exxon Stock At $162: America's Oil Reserve Is At A Record Low. Buy?",
+  "tickers": [
+   "XOM"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/xom/articles/637776/exxon-stock-at-159-america-s-oil-reserve-is-at-a-record-low-buy/2026-12-31?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Investors Are “Way Too Optimistic About Per Mile Economics” on Tesla’s Robotaxi, Warns Jim Chanos",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/investors-are-way-too-optimistic-about-per-mile-economics-on-teslas-robotaxi-warns-jim-chanos?ref=yahoofinance&tlnk=yf-261231-mm5xmfj5&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
+  "tickers": [
+   "UBER"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/31/the-road-ahead-for-uber-stock-looks-more-interesting-than-ever/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman’s GPIX",
+  "tickers": [
+   "GS"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/personal-finance/2026/12/31/how-much-does-a-couple-need-invested-to-live-on-7000-a-month-after-social-security-about-800000-split-between-a-vanguard-dividend-fund-and-goldmans-gpix/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "What Is Walmart (WMT) Doing With AI To Predict Your Next Shopping Trip?",
+  "tickers": [
+   "WMT"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/technology/ai/articles/walmart-wmt-doing-ai-predict-180702789.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Visa (V) Unveils Stablecoin Platform to Co-Opt Emerging Cross-Border Payment Rails",
+  "tickers": [
+   "V"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-unveils-stablecoin-platform-170126381.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Caterpillar Stock Is Down About 45% From Its High. Here's the Price Where I'd Start Buying.",
+  "tickers": [
+   "CAT"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/31/caterpillar-stock-is-down-about-45-from-its-high-heres-the-price-where-id-start-buying/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Nike Stock Is Still Waiting On One Answer",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/nke/articles/640779/nike-stock-is-still-waiting-on-one-answer/2026-12-31?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Is Nike Stock Finally Cheap Enough?",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/nke/articles/640795/is-nike-stock-finally-cheap-enough/2026-12-31?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Is Now The Right Time For Eli Lilly Stock?",
+  "tickers": [
+   "LLY"
+  ],
+  "cause": "other",
+  "url": "https://www.trefis.com/stock/lly/articles/640793/is-now-the-right-time-for-eli-lilly-stock/2026-12-31?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Nike, Birkenstock, On, Kith and More Footwear Companies Opening New Stores in 2027",
+  "tickers": [
+   "NKE"
+  ],
+  "cause": "other",
+  "url": "https://wwd.com/footwear-news/shoe-industry-news/shoe-store-openings-2027-1239516696/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Fund Highlights Nvidia’s (NVDA) Unappreciated Free Cash Flow Growth Potential",
+  "tickers": [
+   "NVDA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
+  "tickers": [
+   "MSFT"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Tesla’s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Meta Platforms’ (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
+  "tickers": [
+   "META"
+  ],
+  "cause": "product",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "If Starship Launches Every 5 Days Like Morgan Stanley Predicts, Here's What a $10,000 Investment in SpaceX Could Be Worth by 2030",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "product",
+  "url": "https://www.fool.com/investing/2026/12/31/if-starship-launches-every-5-days-like-morgan-stanley-predicts-heres-what-a-10000-investment-in-spacex-could-be-worth-by-2030/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Texas’s Governor-Elect Vows to Block Data Center Permits. That’s a Risk for SpaceX’s $24 Billion Starbase Campus",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
+  "tickers": [
+   "ASML"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/31/sk-hynix-just-ordered-another-6-9-billion-of-asml-machines/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Musk: “SpaceX Will Build a Civilization on the Moon.” Critics Say SpaceX Is Why the US Is Losing. Who’s Right?",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.tikr.com/blog/musk-spacex-will-build-a-civilization-on-the-moon-critics-say-spacex-is-why-the-us-is-losing-whos-right?ref=yahoofinance&tlnk=yf-261231-wfjvjv6p&.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "SpaceX Has Been Paying Its Rival Anthropic to Help Run Grok Bot",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/31/spacex-has-been-paying-its-rival-anthropic-to-help-run-grok-bot/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "SpaceX (SPCX) Stock Looks Fully Valued After Its 9% Rise",
+  "tickers": [
+   "SPCX"
+  ],
+  "cause": "other",
+  "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-stock-looks-fully-160729611.html?.tsrc=rss",
+  "source": "robot (Yahoo)"
+ },
+ {
+  "time": "13:36",
+  "headline": "Tesla Could Be Closer to Its Next Big Move Than Investors Realize",
+  "tickers": [
+   "TSLA"
+  ],
+  "cause": "other",
+  "url": "https://247wallst.com/investing/2026/12/31/tesla-could-be-closer-to-its-next-big-move-than-investors-realize/?.tsrc=rss",
+  "source": "robot (Yahoo)"
  }
 ]
