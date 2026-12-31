@@ -717,6 +717,61 @@
     "••7123 open positions + second-position rule + settled cash",
     "news today (arcos/news/<date>.json)"
    ]
+  },
+  {
+   "id": "F261231-0950-NCLH",
+   "date": "2026-12-31",
+   "created": "2026-12-31T09:50:30-06:00",
+   "expires": "2026-12-31T09:56:30-06:00",
+   "type": "entry",
+   "status": "new (no wake-up: fire secrets not set; poll mode)",
+   "note": "",
+   "sym": "NCLH",
+   "side": "P",
+   "setup": "ORB retest",
+   "security": "NCLH 01/08 17P (8DTE)",
+   "strike": 17.0,
+   "expiration": "2027-01-08",
+   "est_ask": 0.41,
+   "est_delta": 0.43,
+   "price": 17.15,
+   "level": {
+    "kind": "opening-range low (retest)",
+    "price": 17.17,
+    "distancePct": 0.12
+   },
+   "vwap": 17.25,
+   "volx": 2.0,
+   "eyes": {
+    "passed": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7
+    ],
+    "failed": []
+   },
+   "vol": {
+    "regime": "NORMAL",
+    "vix": 17.9,
+    "vix9d": 16.34,
+    "vix1d": 12.6,
+    "curve": "upward (normal)"
+   },
+   "stop": -35.0,
+   "invalidation": "NCLH closes two 5-min bars in a row above 17.17",
+   "why_now": "ORB retest at opening-range low (retest) 17.17 (0.12% away), below VWAP 17.25, volume 2.0x",
+   "thesis_fit": "none",
+   "news": "no headline (flow only)",
+   "claude_must_check": [
+    "UW 6b flow on this name (last 15-30 min, ask-side %, NCP/NPP trend)",
+    "live Robinhood option quote: spread <= 10% of mid, OI >= 500 (stocks)",
+    "dealer gamma: no wall within 0.2% in the trade's direction",
+    "••7123 open positions + second-position rule + settled cash",
+    "news today (arcos/news/<date>.json)"
+   ]
   }
  ]
 }
