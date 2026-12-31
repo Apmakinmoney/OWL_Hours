@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-30T12:41:48+00:00",
- "date": "2026-12-30",
- "es_pct": 0.32,
- "gap": "flat open",
+ "asOf": "2026-12-31T12:41:16+00:00",
+ "date": "2026-12-31",
+ "es_pct": -1.64,
+ "gap": "BIG GAP DOWN",
  "quotes": {
   "ES": {
-   "price": 7465.25,
-   "prev": 7441.5,
-   "pct": 0.32,
+   "price": 7357.5,
+   "prev": 7480.25,
+   "pct": -1.64,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 28161.5,
-   "prev": 28142.5,
-   "pct": 0.07,
+   "price": 27662.5,
+   "prev": 28184.75,
+   "pct": -1.85,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 50841.0,
-   "prev": 50484.0,
-   "pct": 0.71,
+   "price": 50057.0,
+   "prev": 50840.0,
+   "pct": -1.54,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2709.1,
-   "prev": 2709.1,
-   "pct": 0.0,
+   "price": 2652.8,
+   "prev": 2712.0,
+   "pct": -2.18,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 76.82,
-   "prev": 81.29,
-   "pct": -5.5,
+   "price": 80.69,
+   "prev": 79.89,
+   "pct": 1.0,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3540.0,
-   "prev": 3618.6,
-   "pct": -2.17,
+   "price": 3567.0,
+   "prev": 3603.1,
+   "pct": -1.0,
    "name": "Gold"
   },
   "SI": {
-   "price": 41.02,
-   "prev": 41.46,
-   "pct": -1.05,
+   "price": 42.24,
+   "prev": 41.55,
+   "pct": 1.67,
    "name": "Silver"
   },
   "DXY": {
-   "price": 106.92,
-   "prev": 106.37,
-   "pct": 0.51,
+   "price": 107.06,
+   "prev": 106.4,
+   "pct": 0.62,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 48672.59,
-   "prev": 49297.64,
-   "pct": -1.27,
+   "price": 50934.76,
+   "prev": 49236.99,
+   "pct": 3.45,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 15.58,
-   "prev": 14.82,
-   "pct": 5.13,
+   "price": 17.97,
+   "prev": 15.43,
+   "pct": 16.46,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 13.08,
-   "prev": 14.83,
-   "pct": -11.8,
+   "price": 14.8,
+   "prev": 15.0,
+   "pct": -1.33,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
-   "NVDA",
-   62
+   "SPCX",
+   47
   ],
   [
-   "SPCX",
-   41
+   "NVDA",
+   43
   ],
   [
    "SPY",
-   40
+   25
   ],
   [
-   "MU",
-   30
+   "GOOGL",
+   17
   ],
   [
    "COIN",
-   19
+   15
   ],
   [
-   "TSLA",
-   17
+   "ORCL",
+   14
   ]
  ],
  "headlines": [
-  "3 Utility Dividend Stocks to Buy in January Including One Yielding Nearly 6%",
-  "Elon Musk Says SpaceX Starship Could Soon Outlaunch The World In A Day: Analyst Calls Cost Cuts Key To Unlocking Space Economy Scale",
-  "Amazon Trails Musk's Starlink as Satellite Launch Delays Mount",
-  "Musk: AI\u2019s \u201cIntelligence Density Potential Is Vastly Greater.\u201d That Makes SpaceX\u2019s Reported $250 Billion Nvidia Order Go Further",
-  "Amazon Has 285 Ways to Get to Orbit"
+  "Nvidia Is \u201ca True Show Me Story.\u201d Its Low Multiple Won\u2019t Lift Until Next Year\u2019s Estimates Show Up in Earnings",
+  "Veteran Bank Names SpaceX Its Top 2027 AI Power Play",
+  "Sector Update: Tech Stocks Fall Late Afternoon",
+  "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+  "SpaceX Seeks FCC Approval for 605 Satellite \"Lunarlink\" Network Around the Moon"
  ],
  "thesis": {
   "stance": "NEUTRAL",
-  "score": 1,
-  "why": "SPY above 20-day avg, 5-day +0.7%, VIX +5%"
+  "score": 0,
+  "why": "SPY above 20-day avg, 5-day +0.1%, VIX +16%, S&P futures overnight -1.6%"
  }
 }
