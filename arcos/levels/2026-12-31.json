@@ -22,5 +22,6 @@
   "note": "net gamma negative across 660-680 (biggest negative strike 670); no flip inside the window"
  },
  "asOf": "2026-12-30T22:54:02+00:00",
- "source": "Robinhood est. (Dec 30 close; gamma from OI x gamma x 100 x spot, expiries Dec 31 + Jan 4, strikes +/-2%)"
+ "source": "Robinhood est. (Dec 30 close; gamma from OI x gamma x 100 x spot, expiries Dec 31 + Jan 4, strikes +/-2%)",
+ "confirm": "Night desk 2026-12-30 20:14 CT: prior high/low/close re-checked vs Robinhood daily+5m bars (SPY 736.98/726.93/729.59, QQQ 677.92/665.42/669.63 official close); gamma levels unchanged, no rewrite."
 }

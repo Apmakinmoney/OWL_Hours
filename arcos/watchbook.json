@@ -1546,6 +1546,98 @@
    "fill": 74.12999725341797,
    "mark": 74.25,
    "ret": 0.16
+  },
+  {
+   "id": "W261230-1",
+   "made": "2026-12-30",
+   "forDate": "2026-12-31",
+   "status": "new",
+   "sym": "OKTA",
+   "sector": "CYB",
+   "side": "long",
+   "type": "day",
+   "setup": "retest",
+   "entry": 255.0,
+   "entryRule": "retest of 255 after the break of 255",
+   "stop": 249.0,
+   "target": 267.0,
+   "horizon": 1,
+   "level": {
+    "kind": "largest positive gamma strike below",
+    "price": 250.0,
+    "size": "net GEX +1.16M (call 1.21M / put -50.2K) est.",
+    "distancePct": 1.59
+   },
+   "flow": "Robinhood est. 1-30 DTE (strikes 230-285): calls $11.97M (15.7K vol) vs puts $8.87M (9.6K vol); unusual 275C 12/31 1,451 vol vs 10 OI, 250C 1/15 3,207 vs 1,247 OI; side unknown",
+   "why": "CYB is the lead sector (compass 88, money in); OKTA +5% vs SPY today, +7.5% 5-day, closed 254 off a 264 high, 258 after hours; far above 20/50/200-day",
+   "option": {
+    "strike": 260,
+    "type": "call",
+    "expiry": "2027-01-08",
+    "delta": 0.43,
+    "mark": 7.65,
+    "note": "reference only"
+   },
+   "earnings": "none before 2027-01-31 (Robinhood calendar)"
+  },
+  {
+   "id": "W261230-2",
+   "made": "2026-12-30",
+   "forDate": "2026-12-31",
+   "status": "new",
+   "sym": "FTNT",
+   "sector": "CYB",
+   "side": "long",
+   "type": "swing",
+   "setup": "open",
+   "entry": "next open",
+   "entryRule": "next open",
+   "stop": 209.5,
+   "target": 226.0,
+   "horizon": 10,
+   "level": {
+    "kind": "largest positive gamma strike below",
+    "price": 210.0,
+    "size": "net GEX +1.05M (call 1.10M / put -53.5K) est.; 212.5 also +1.02M",
+    "distancePct": 2.24
+   },
+   "flow": "Robinhood est. 1-30 DTE (strikes 195-240): calls $4.84M (10.1K vol) vs puts $1.64M (4.5K vol), 2.9x; unusual 230C 1/8 945 vol vs 256 OI, 217.5C 12/31 772 vs 13; side unknown",
+   "why": "new 52-week high 219, +2.6% vs SPY today and +6% 5-day, CYB money in; call wall 220 (3,091 OI) is the first hurdle, 230 next",
+   "option": {
+    "strike": 220,
+    "type": "call",
+    "expiry": "2027-01-08",
+    "delta": 0.39,
+    "mark": 4.18,
+    "note": "reference only"
+   },
+   "earnings": "none before 2027-01-31 (Robinhood calendar)"
+  },
+  {
+   "id": "W261230-3",
+   "made": "2026-12-30",
+   "forDate": "2026-12-31",
+   "status": "new",
+   "sym": "CVX",
+   "sector": "ENGY",
+   "side": "long",
+   "type": "long",
+   "setup": "open",
+   "entry": "next open",
+   "entryRule": "next open",
+   "stop": 206.0,
+   "target": 236.0,
+   "horizon": 180,
+   "level": {
+    "kind": "largest positive gamma strike below",
+    "price": 210.0,
+    "size": "net GEX +10.02M (call 16.16M / put -6.14M) est.",
+    "distancePct": 1.46
+   },
+   "flow": "Robinhood est. 1-30 DTE (strikes 200-230): calls $3.34M (14.5K vol) vs puts $0.70M (6.0K vol), 4.8x; unusual 222.5C 1/15 2,365 vol vs 391 OI, 217.5C 1/15 2,353 vs 812; side unknown",
+   "why": "Energy money in (+3.8% vs SPY 5-day, breadth 100%); CVX above 20/200-day, at the 50-day, gamma flip ~210 just below; stop under 210 and the weekly low 206.66",
+   "option": null,
+   "earnings": "2027-01-29 am (tentative)"
   }
  ],
  "summary": {
