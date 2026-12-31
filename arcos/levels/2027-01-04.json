@@ -1,0 +1,26 @@
+{
+ "SPY": {
+  "priorHigh": 729.18,
+  "priorLow": 718.71,
+  "priorClose": 723.11,
+  "heavySupport": 720.0,
+  "heavyResistance": 730.0,
+  "gammaFlip": null,
+  "callWall": 735.0,
+  "putWall": 705.0,
+  "note": "net gamma negative across 702-744 (most negative strike 720, about -$67M est.); no flip inside the window. Jan 4 720P traded 74K vs 3K OI on Dec 31."
+ },
+ "QQQ": {
+  "priorHigh": 669.53,
+  "priorLow": 656.97,
+  "priorClose": 662.47,
+  "heavySupport": 660.0,
+  "heavyResistance": 670.0,
+  "gammaFlip": null,
+  "callWall": 680.0,
+  "putWall": 650.0,
+  "note": "net gamma negative across 644-682 (most negative strike 650); no flip inside the window."
+ },
+ "asOf": "2026-12-31T22:55:34+00:00",
+ "source": "Robinhood est. (Dec 31 close; gamma from OI x gamma x 100 x spot, expiries Jan 4 + Jan 15, strikes +/-3%). Jan 1 is a market holiday, so the next session is Mon Jan 4."
+}

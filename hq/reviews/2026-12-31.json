@@ -1,0 +1,109 @@
+{
+ "date": "2026-12-31",
+ "departments": {
+  "ARCOS desk": {
+   "improvements": [
+    "Robot R027 NCLH 01/08 17P ORB retest +$100 (est.); 3rd green trade in 4 days, +$402 week",
+    "0 bad entries out of 63 signals; the one pass matched the CEO's 'plate' retest idea"
+   ],
+   "weak": [
+    "Volume gate (<1.2x) blocked 51 of 63 signals (still open)",
+    "Scalp 0 trades again; 1/11 all-time, book $258 (-48%)",
+    "R027 day-trade exit at 12:45 kept only +4.9% (exit score 3)"
+   ]
+  },
+  "Quant lab": {
+   "improvements": [
+    "v1.8 at 20/30 paper trades after a +100% sim day on Dec 30",
+    "v1.14/v1.15/v1.17 failures agree: volume/RVOL filters remove the best days"
+   ],
+   "weak": [
+    "No v1.8 shadow log for Dec 31 (engine runs Mon/Wed/Fri only)",
+    "Both live and v1.8 still negative expectancy in the price-only proxy"
+   ]
+  },
+  "Engineering": {
+   "improvements": [
+    "All ~50 GitHub Actions runs succeeded, 0 failures",
+    "Secret scan of the last day's commits clean"
+   ],
+   "weak": [
+    "Wren daily read ran 2:03 and 2:37 pm CT but dailyread.json still 81h old (still open)",
+    "No 4:30 office report by 4:47 (last office run 2:22 pm CT)",
+    "Coco crypto 4.8h old at the morning check (limit 3h)"
+   ]
+  },
+  "Market & clock": {
+   "improvements": [
+    "Flow ring rebuilt for all 14 sectors from Robinhood (Jan 4 + Jan 15 expiries)",
+    "Energy and Gold miners agree on price, money and net calls (XLE +$376K, GDX +$518K)"
+   ],
+   "weak": [
+    "Arrow 4/10 at 1-day and 5-day (still open)",
+    "No next sector two sessions running",
+    "No gamma flip inside +/-3% for SPY/QQQ; levels lean on OI walls"
+   ]
+  },
+  "Operations": {
+   "improvements": [
+    "All 6 Claude runs today succeeded, no usage-limit failures",
+    "Morning brief delivered 7:39 CT, before the 8:00 deadline"
+   ],
+   "weak": [
+    "16 daily reviews still awaiting picks (still open)",
+    "Evening flow pull ~640 contracts in 7 quote calls (heavy usage)"
+   ]
+  }
+ },
+ "items": [
+  {
+   "n": 1,
+   "dept": "Engineering",
+   "change": "6:40 starter also starts the daily read (morning.yml) and checks dailyread.json updated",
+   "why": "Wren stale 81h; GitHub ran it 2:03/2:37 pm CT without a fresh file (still open from Dec 30)",
+   "cost": "tiny code change, no Claude usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 2,
+   "dept": "Operations",
+   "change": "Mark daily-review items 'expired' after 5 trading days unanswered",
+   "why": "16 reviews (Dec 1-30) still awaiting picks",
+   "cost": "no usage cost",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 3,
+   "dept": "ARCOS desk",
+   "change": "Pause the scalp book after 10 losses in last 11 trades until a new entry rule passes testing",
+   "why": "scalp 1/11 wins, -48%, book $258",
+   "cost": "paper only; rule change, default B",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 4,
+   "dept": "Quant lab",
+   "change": "Log v1.8 shadow decisions on Tue/Thu too (lean log-only run)",
+   "why": "engine runs Mon/Wed/Fri only; no Dec 31 shadow log; v1.8 at 20/30",
+   "cost": "~2 extra short Claude runs a week",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 5,
+   "dept": "Market & clock",
+   "change": "Widen only the SPY/QQQ gamma read to +/-5% so the flip shows",
+   "why": "no flip inside +/-3% on Dec 30 or Dec 31 (net gamma negative)",
+   "cost": "2 extra chain calls, ~+10% evening usage",
+   "status": "awaiting CEO"
+  },
+  {
+   "n": 6,
+   "dept": "Engineering",
+   "change": "4:12 fills-pull run dispatches the office report so it is ready by 4:45",
+   "why": "last office run 2:22 pm CT; evening report built it locally",
+   "cost": "tiny",
+   "status": "awaiting CEO"
+  }
+ ],
+ "picks": null
+}

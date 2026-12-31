@@ -228,6 +228,20 @@
    "creator_day": 0.0,
    "note": "Down day (SPY -0.91%, QQQ -0.77%), vol NORMAL (VIX 16.84 +8.3%, VIX1D +35%). Robot book 0 entries (50 signals, 0 passed: volume <1.2x, eye rule 4). Strict/explore 0 trades. Scalp ran, 0 trades. Real 7123 $0.54 (executor off). No CEO trades pulled. v1.8 shadow +99.9% sim vs live -11.1%.",
    "source": "Morgan evening report"
+  },
+  {
+   "date": "2026-12-31",
+   "real_day": 0.0,
+   "real_value": 0.54,
+   "paper_day": 0.0,
+   "paper_value": 18656.0,
+   "robot_day": 100.0,
+   "robot_value": 8454.0,
+   "scalp_day": 0.0,
+   "scalp_value": 258.0,
+   "creator_day": 0.0,
+   "note": "Down day into the holiday (SPY -0.89%, QQQ -1.07%), vol NORMAL (VIX 17.91 +6.5%). Thesis NEUTRAL -1. Robot R027 NCLH 01/08 17P ORB retest +$100 (est.), 1 of 63 signals passed. Strict/explore 0 trades. Scalp ran, 0 trades. Real 7123 $0.54 (executor off). No CEO trades pulled.",
+   "source": "Morgan evening report"
   }
  ]
 }
