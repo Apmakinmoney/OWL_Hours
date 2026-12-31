@@ -2,7 +2,7 @@
  "name": "ARCOS SWING book (paper, CEO swing style: ~2 weeks out, ~$2 OTM)",
  "start": "2026-12-28",
  "cash": 9247.0,
- "value": 9916.0,
+ "value": 9769.0,
  "high": 10000.0,
  "open": [
   {
@@ -15,7 +15,7 @@
    "expiry": "2027-01-08",
    "qty": 3,
    "entry": 2.51,
-   "mark": 2.23,
+   "mark": 1.74,
    "peak": 2.51,
    "iv": 0.76,
    "delta": 0.4,
@@ -36,6 +36,6 @@
   "avg_loss_pct": null
  },
  "note": "CEO Dec 28 2026 swing test. Estimated prices (Black-Scholes, IV = 20-day realized vol x 1.15, 4% spread). Paper only; no orders. Holds overnight by design.",
- "asOf": "2026-12-29T19:55-06:00",
+ "asOf": "2026-12-30T19:45-06:00",
  "last_why_not": "no compass name passed (trend/earnings/held)"
 }
