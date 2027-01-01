@@ -383,8 +383,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 265.0,
-   "mark": 284.51,
-   "ret": 7.36
+   "mark": 285.59,
+   "ret": 7.77
   },
   {
    "id": "W261202-6",
@@ -594,8 +594,8 @@
    "option": null,
    "earnings": "2027-02-10",
    "fill": 119.5,
-   "mark": 134.95,
-   "ret": 12.93
+   "mark": 137.38,
+   "ret": 14.96
   },
   {
    "id": "W261209-7",
@@ -880,8 +880,8 @@
    "option": null,
    "earnings": "2027-03-03",
    "fill": 353.04998779296875,
-   "mark": 397.98,
-   "ret": 12.73
+   "mark": 393.69,
+   "ret": 11.51
   },
   {
    "id": "W261213-8",
@@ -909,8 +909,8 @@
    "option": null,
    "earnings": "2027-01-27",
    "fill": 687.0800170898438,
-   "mark": 722.07,
-   "ret": 5.09
+   "mark": 705.19,
+   "ret": 2.64
   },
   {
    "id": "W261216-1",
@@ -1067,8 +1067,8 @@
    "option": "CRM 12/24 155P (~0.42 delta), reference only",
    "earnings": "none in next 31 days",
    "fill": 157.16000366210938,
-   "mark": 156.29,
-   "ret": 0.55
+   "mark": 152.95,
+   "ret": 2.68
   },
   {
    "id": "W261216-6",
@@ -1096,8 +1096,8 @@
    "option": null,
    "earnings": "2027-02-11 (tentative)",
    "fill": 211.0,
-   "mark": 232.72,
-   "ret": 10.29
+   "mark": 233.24,
+   "ret": 10.54
   },
   {
    "id": "W261223-1",
@@ -1240,14 +1240,14 @@
    "earnings": "2027-01-27 pm (confirmed)",
    "optionNote": "no expiry within 10 DTE (monthlies only)",
    "fill": 274.20001220703125,
-   "mark": 283.85,
-   "ret": 3.52
+   "mark": 278.15,
+   "ret": 1.44
   },
   {
    "id": "W261223-5",
    "made": "2026-12-23",
    "forDate": "2026-12-24",
-   "status": "open",
+   "status": "closed",
    "sym": "ISRG",
    "sector": "HLTH",
    "side": "long",
@@ -1276,7 +1276,11 @@
    "earnings": "2027-01-21 pm (tentative) - after the 10-day window",
    "fill": 437.45001220703125,
    "mark": 432.49,
-   "ret": -1.13
+   "ret": -2.39,
+   "exit": 427.0,
+   "exit_reason": "stop",
+   "win": false,
+   "closed": "2026-12-30"
   },
   {
    "id": "W261223-6",
@@ -1310,8 +1314,8 @@
    },
    "earnings": "2027-02-11 am (tentative)",
    "fill": 115.41999816894531,
-   "mark": 114.44,
-   "ret": -0.85
+   "mark": 114.96,
+   "ret": -0.4
   },
   {
    "id": "W261223-7",
@@ -1339,8 +1343,8 @@
    "option": null,
    "earnings": "2027-02-04 pm (tentative)",
    "fill": 274.8299865722656,
-   "mark": 273.99,
-   "ret": -0.31
+   "mark": 271.84,
+   "ret": -1.09
   },
   {
    "id": "W261223-8",
@@ -1368,8 +1372,8 @@
    "option": null,
    "earnings": "2027-01-26 am (tentative)",
    "fill": 209.97999572753906,
-   "mark": 208.96,
-   "ret": -0.49
+   "mark": 209.3,
+   "ret": -0.32
   },
   {
    "id": "W261223-9",
@@ -1397,8 +1401,8 @@
    "option": null,
    "earnings": "2027-02-04 am (tentative)",
    "fill": 278.2699890136719,
-   "mark": 282.1,
-   "ret": 1.38
+   "mark": 282.94,
+   "ret": 1.68
   },
   {
    "id": "W261227-1",
@@ -1486,8 +1490,8 @@
    "option": "1/15 97.5C, delta 0.34, mark ~1.13 (no weekly expiry; 18 DTE; reference only)",
    "earnings": "none before 2027-01-27 (Robinhood calendar)",
    "fill": 95.26000213623047,
-   "mark": 95.4,
-   "ret": 0.15
+   "mark": 94.9,
+   "ret": -0.38
   },
   {
    "id": "W261227-4",
@@ -1515,8 +1519,8 @@
    "option": "1/15 25C, delta 0.34, mark ~0.23 (reference only)",
    "earnings": "2027-01-27 am (after the swing window)",
    "fill": 24.46500015258789,
-   "mark": 24.41,
-   "ret": -0.22
+   "mark": 24.21,
+   "ret": -1.04
   },
   {
    "id": "W261227-5",
@@ -1544,8 +1548,8 @@
    "option": null,
    "earnings": "not in Robinhood calendar through 2027-01-27",
    "fill": 74.12999725341797,
-   "mark": 74.25,
-   "ret": 0.16
+   "mark": 74.18,
+   "ret": 0.07
   },
   {
    "id": "W261230-1",
@@ -1649,10 +1653,10 @@
    "expired": 5
   },
   "swing": {
-   "closed": 11,
+   "closed": 12,
    "wins": 3,
-   "avgRet": -0.61,
-   "open": 6,
+   "avgRet": -0.76,
+   "open": 5,
    "expired": 0
   },
   "long": {
@@ -1663,5 +1667,5 @@
    "expired": 0
   }
  },
- "scoredAt": "2026-12-31T01:58:01+00:00"
+ "scoredAt": "2027-01-01T02:10:19+00:00"
 }

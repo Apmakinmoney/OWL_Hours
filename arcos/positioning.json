@@ -915,9 +915,9 @@
    "why": "Rotation next = Utilities; defensive mode; falling 10y.",
    "fill": 42.04,
    "status": "open",
-   "mark": 43.59,
-   "ret": 3.69,
-   "vsSPY": -1.88
+   "mark": 43.0,
+   "ret": 2.28,
+   "vsSPY": -2.33
   },
   {
    "date": "2026-12-11",
@@ -1044,9 +1044,9 @@
    "why": "Quality growth for a mixed Dawn clock; review before Jan 27 earnings. Also on the watchlist.",
    "fill": 673.6,
    "status": "open",
-   "mark": 722.07,
-   "ret": 7.2,
-   "vsSPY": 0.27
+   "mark": 705.19,
+   "ret": 4.69,
+   "vsSPY": -1.27
   },
   {
    "date": "2026-12-14",
@@ -1067,9 +1067,9 @@
    "why": "AI-capex leader; review at 318 or Mar 3 earnings. Also on the watchlist.",
    "fill": 351.97,
    "status": "open",
-   "mark": 397.98,
-   "ret": 13.07,
-   "vsSPY": 6.14
+   "mark": 393.69,
+   "ret": 11.85,
+   "vsSPY": 5.89
   },
   {
    "date": "2026-12-15",
@@ -1143,9 +1143,9 @@
    "why": "Clock at Night/Dawn turn (contraction) favors hard assets; LEAPS call buying after 20d flush; ETF, no earnings",
    "fill": 333.76,
    "status": "open",
-   "mark": 324.24,
-   "ret": -2.85,
-   "vsSPY": -8.61
+   "mark": 322.23,
+   "ret": -3.45,
+   "vsSPY": -8.26
   },
   {
    "date": "2026-12-15",
@@ -1272,9 +1272,9 @@
    "why": "Clock turning Night->Dawn favors hard assets; compass lead GOLD 89 high conviction; ETF, no earnings",
    "fill": 335.74,
    "status": "open",
-   "mark": 324.24,
-   "ret": -3.43,
-   "vsSPY": -5.81
+   "mark": 322.23,
+   "ret": -4.02,
+   "vsSPY": -5.48
   },
   {
    "date": "2026-12-16",
@@ -1295,9 +1295,9 @@
    "why": "Defensive growth: cyber risk-off winner; LEAPS call buying; review at earnings Feb 16 (est.)",
    "fill": 461.37,
    "status": "open",
-   "mark": 507.71,
-   "ret": 10.04,
-   "vsSPY": 7.66
+   "mark": 522.92,
+   "ret": 13.34,
+   "vsSPY": 11.88
   },
   {
    "date": "2026-12-17",
@@ -1423,9 +1423,9 @@
    "why": "Clock Dawn/Recovery favors early-cycle growth; review at earnings Feb 2",
    "fill": 502.21,
    "status": "open",
-   "mark": 476.95,
-   "ret": -5.03,
-   "vsSPY": -6.25
+   "mark": 473.05,
+   "ret": -5.81,
+   "vsSPY": -6.12
   },
   {
    "date": "2026-12-17",
@@ -1446,9 +1446,9 @@
    "why": "Cyber leader above all MAs; carried from Dec 16; review at earnings Feb 16 (est.)",
    "fill": 480.9,
    "status": "open",
-   "mark": 507.71,
-   "ret": 5.57,
-   "vsSPY": 4.35
+   "mark": 522.92,
+   "ret": 8.74,
+   "vsSPY": 8.43
   },
   {
    "date": "2026-12-18",
@@ -1522,9 +1522,9 @@
    "why": "SEMI money-in leader; above 200-day; earnings Mar 3 (after window)",
    "fill": 393.8,
    "status": "open",
-   "mark": 397.98,
-   "ret": 1.06,
-   "vsSPY": 0.41
+   "mark": 393.69,
+   "ret": -0.03,
+   "vsSPY": 0.23
   },
   {
    "date": "2026-12-18",
@@ -1572,9 +1572,9 @@
    "why": "Clock in Expansion pointing at semis; review at earnings Feb 2 (est.)",
    "fill": 506.38,
    "status": "open",
-   "mark": 476.95,
-   "ret": -5.81,
-   "vsSPY": -6.46
+   "mark": 473.05,
+   "ret": -6.58,
+   "vsSPY": -6.32
   },
   {
    "date": "2026-12-28",
@@ -1595,9 +1595,9 @@
    "why": "Back above 200-day, +7.4% 5-day, Comm sector money in; call wall 25 is the hurdle (25.55 stretch). Also on the watchlist. Earnings 2027-01-27 am.",
    "fill": 24.5,
    "status": "open",
-   "mark": 24.41,
-   "ret": -0.37,
-   "vsSPY": -0.37
+   "mark": 24.21,
+   "ret": -1.18,
+   "vsSPY": -0.28
   },
   {
    "date": "2026-12-28",
@@ -1617,10 +1617,14 @@
    "news": "soft: CNBC 12/24 piece names cyber a 2027 top play; no company news",
    "why": "Cyber leads the clock (+22% vs SPY over 20 days), above 20/50/200-day; risk-off winner. No earnings before March.",
    "fill": 263.33,
-   "status": "open",
+   "status": "closed",
    "mark": 263.13,
-   "ret": -0.08,
-   "vsSPY": -0.08
+   "ret": 2.53,
+   "vsSPY": 3.43,
+   "exit": 270.0,
+   "exit_reason": "target",
+   "win": true,
+   "closed": "2026-12-30"
   },
   {
    "date": "2026-12-28",
@@ -1641,9 +1645,9 @@
    "why": "Cyber leadership, above rising 20/50/200-day, at a new high since Feb. Exit before 2027-02-16 earnings (tentative).",
    "fill": 502.95,
    "status": "open",
-   "mark": 507.71,
-   "ret": 0.95,
-   "vsSPY": 0.95
+   "mark": 522.92,
+   "ret": 3.97,
+   "vsSPY": 4.87
   },
   {
    "date": "2026-12-28",
@@ -1664,9 +1668,9 @@
    "why": "Comm is the compass leader (swing/wave); +10.5% 5-day, above 20/50-day, 200-day 179.4 is the target. Thin flow = lower conviction. Exit by 2027-01-27 (earnings 01-28 pm).",
    "fill": 171.84,
    "status": "open",
-   "mark": 171.6,
-   "ret": -0.14,
-   "vsSPY": -0.14
+   "mark": 168.08,
+   "ret": -2.19,
+   "vsSPY": -1.29
   },
   {
    "date": "2026-12-29",
@@ -1679,7 +1683,15 @@
    "level": "prior close 259.3 (-1.8%); 50d 239.3",
    "flow": "CYB sector calls $256K vs puts $65K (Dec 28, Robinhood est., side unknown)",
    "news": "no headline (flow/rotation)",
-   "why": "cyber leadership +20.5% vs SPY 20d; +1.8% pre-mkt; trigger hold 259.3 then break 264"
+   "why": "cyber leadership +20.5% vs SPY 20d; +1.8% pre-mkt; trigger hold 259.3 then break 264",
+   "fill": 271.44,
+   "status": "closed",
+   "exit": 275.0,
+   "exit_reason": "target",
+   "ret": 1.31,
+   "vsSPY": 1.31,
+   "win": true,
+   "closed": "2026-12-30"
   },
   {
    "date": "2026-12-29",
@@ -1692,7 +1704,12 @@
    "level": "500 prior close shelf; 50d 392",
    "flow": "CYB sector calls > puts ~4:1 (Dec 28); 30-90d expiries not checked",
    "news": "no headline",
-   "why": "cyber the only sector with price and flow aligned; RSI 72 so wait for pullback"
+   "why": "cyber the only sector with price and flow aligned; RSI 72 so wait for pullback",
+   "fill": 517.0,
+   "status": "open",
+   "mark": 522.92,
+   "ret": 1.15,
+   "vsSPY": 1.15
   },
   {
    "date": "2026-12-30",
@@ -1862,18 +1879,18 @@
  ],
  "summary": {
   "short": {
-   "closed": 22,
-   "wins": 7,
-   "avgRet": -0.89,
-   "avgVsSPY": -0.6,
-   "open": 2
+   "closed": 24,
+   "wins": 9,
+   "avgRet": -0.65,
+   "avgVsSPY": -0.35,
+   "open": 1
   },
   "mid": {
    "closed": 18,
    "wins": 7,
    "avgRet": 0.38,
    "avgVsSPY": 0.48,
-   "open": 4
+   "open": 5
   },
   "long": {
    "closed": 11,
@@ -1883,7 +1900,7 @@
    "open": 8
   }
  },
- "scoredAt": "2026-12-31T01:58:05+00:00",
+ "scoredAt": "2027-01-01T02:10:22+00:00",
  "items": [
   {
    "date": "2026-12-23",

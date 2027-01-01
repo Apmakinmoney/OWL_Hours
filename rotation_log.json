@@ -62,6 +62,11 @@
     "to": "2026-12-08",
     "inOut": -4.74,
     "inWin": false
+   },
+   "d20": {
+    "to": "2026-12-30",
+    "inOut": 0.08,
+    "inWin": true
    }
   },
   {
@@ -789,6 +794,14 @@
     "cmpVsSpy": -0.45,
     "inOut": -1.05,
     "inWin": false
+   },
+   "d5": {
+    "to": "2026-12-30",
+    "cmpRet": -1.49,
+    "cmpWin": false,
+    "cmpVsSpy": -1.61,
+    "inOut": 0.8,
+    "inWin": true
    }
   },
   {
@@ -990,7 +1003,15 @@
    ],
    "compassOut": "COMM",
    "defensive": false,
-   "live": 66.8
+   "live": 66.8,
+   "d1": {
+    "to": "2026-12-30",
+    "cmpRet": -1.55,
+    "cmpWin": false,
+    "cmpVsSpy": -0.65,
+    "inOut": -0.54,
+    "inWin": false
+   }
   },
   {
    "date": "2026-12-30",
@@ -1027,6 +1048,42 @@
    "compassOut": "COMM",
    "defensive": false,
    "live": 53.6
+  },
+  {
+   "date": "2026-12-31",
+   "time": "20:10",
+   "next": "CYB",
+   "in": [
+    "CYB",
+    "TECH",
+    "ENGY"
+   ],
+   "out": [
+    "MAT",
+    "REIT",
+    "SEMI"
+   ],
+   "compass": "CYB",
+   "compassDay": "CYB",
+   "compassWave": "CYB",
+   "compassTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassDayTop": [
+    "money",
+    "accel",
+    "flow"
+   ],
+   "compassWaveTop": [
+    "trend",
+    "trend20",
+    "clock"
+   ],
+   "compassOut": "MAT",
+   "defensive": false,
+   "live": 42.8
   }
  ],
  "intraday": [
@@ -4402,22 +4459,22 @@
    "wins": 4,
    "rate": 0.4,
    "avgEdge": -0.21,
-   "inOutN": 20,
+   "inOutN": 21,
    "inOutWins": 10,
-   "compassN": 15,
+   "compassN": 16,
    "compassWins": 6,
-   "compassAvg": 0.12
+   "compassAvg": 0.01
   },
   "d5": {
    "n": 10,
    "wins": 4,
    "rate": 0.4,
    "avgEdge": -1.05,
-   "inOutN": 16,
-   "inOutWins": 8,
-   "compassN": 11,
+   "inOutN": 17,
+   "inOutWins": 9,
+   "compassN": 12,
    "compassWins": 4,
-   "compassAvg": 0.06,
+   "compassAvg": -0.07,
    "needleN": 1,
    "needleWins": 0
   },
@@ -4426,48 +4483,68 @@
    "wins": 1,
    "rate": 1.0,
    "avgEdge": 18.76,
-   "inOutN": 1,
-   "inOutWins": 1,
+   "inOutN": 2,
+   "inOutWins": 2,
    "compassN": 0,
    "compassWins": 0,
    "compassAvg": null
   },
   "since": "2026-11-30",
   "pending": 7,
+  "trust": {
+   "day": {
+    "n": 16,
+    "wins": 6,
+    "rate": 0.375,
+    "ready": false
+   },
+   "swing": {
+    "n": 12,
+    "wins": 4,
+    "rate": 0.333,
+    "ready": false
+   },
+   "wave": {
+    "n": 0,
+    "wins": 0,
+    "rate": null,
+    "ready": false
+   }
+  },
   "rotation": {
-   "closed": 27,
+   "closed": 29,
    "wins": 12,
-   "rate": 0.444,
-   "avgExcess": -0.03,
-   "avgDays": 3.0,
+   "rate": 0.414,
+   "avgExcess": -0.1,
+   "avgDays": 3.1,
    "open": [
     {
      "sector": "ENGY",
      "entry": "2026-12-18",
-     "days": 6,
-     "excess": 3.87,
-     "peakLead": 3.87,
-     "calledNext": false
-    },
-    {
-     "sector": "MAT",
-     "entry": "2026-12-28",
-     "days": 1,
-     "excess": 0.53,
-     "peakLead": 0.53,
+     "days": 7,
+     "excess": 4.06,
+     "peakLead": 4.06,
      "calledNext": false
     },
     {
      "sector": "STPL",
      "entry": "2026-12-28",
-     "days": 1,
-     "excess": 0.26,
+     "days": 2,
+     "excess": -0.12,
      "peakLead": 0.26,
      "calledNext": false
     },
     {
      "sector": "CYB",
      "entry": "2026-12-30",
+     "days": 0,
+     "excess": null,
+     "peakLead": null,
+     "calledNext": true
+    },
+    {
+     "sector": "TECH",
+     "entry": "2026-12-31",
      "days": 0,
      "excess": null,
      "peakLead": null,
@@ -4821,9 +4898,9 @@
    "entry": "2026-12-18",
    "calledNext": false,
    "status": "open",
-   "days": 6,
-   "excess": 3.87,
-   "peakLead": 3.87
+   "days": 7,
+   "excess": 4.06,
+   "peakLead": 4.06
   },
   {
    "sector": "COMM",
@@ -4846,18 +4923,21 @@
    "exit": "2026-12-30",
    "exitWhy": "money out",
    "status": "closed",
-   "days": 4,
-   "excess": null,
-   "peakLead": 0.77
+   "days": 5,
+   "excess": -0.01,
+   "peakLead": 0.77,
+   "win": false
   },
   {
    "sector": "MAT",
    "etf": "XLB",
    "entry": "2026-12-28",
    "calledNext": false,
-   "status": "open",
-   "days": 1,
-   "excess": 0.53,
+   "exit": "2026-12-31",
+   "exitWhy": "money out",
+   "status": "closed",
+   "days": 2,
+   "excess": null,
    "peakLead": 0.53
   },
   {
@@ -4868,9 +4948,10 @@
    "exit": "2026-12-30",
    "exitWhy": "money out",
    "status": "closed",
-   "days": 1,
-   "excess": null,
-   "peakLead": -1.42
+   "days": 2,
+   "excess": -2.05,
+   "peakLead": -1.42,
+   "win": false
   },
   {
    "sector": "STPL",
@@ -4878,14 +4959,24 @@
    "entry": "2026-12-28",
    "calledNext": false,
    "status": "open",
-   "days": 1,
-   "excess": 0.26,
+   "days": 2,
+   "excess": -0.12,
    "peakLead": 0.26
   },
   {
    "sector": "CYB",
    "etf": "CIBR",
    "entry": "2026-12-30",
+   "calledNext": true,
+   "status": "open",
+   "days": 0,
+   "excess": null,
+   "peakLead": null
+  },
+  {
+   "sector": "TECH",
+   "etf": "XLK",
+   "entry": "2026-12-31",
    "calledNext": false,
    "status": "open",
    "days": 0,
