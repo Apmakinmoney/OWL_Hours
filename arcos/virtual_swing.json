@@ -1,10 +1,11 @@
 {
  "name": "ARCOS SWING book (paper, CEO swing style: ~2 weeks out, ~$2 OTM)",
  "start": "2026-12-28",
- "cash": 9247.0,
- "value": 9769.0,
+ "cash": 9556.0,
+ "value": 9556.0,
  "high": 10000.0,
- "open": [
+ "open": [],
+ "closed": [
   {
    "id": "W001",
    "opened": "2026-12-28",
@@ -15,27 +16,32 @@
    "expiry": "2027-01-08",
    "qty": 3,
    "entry": 2.51,
-   "mark": 1.74,
+   "mark": 1.05,
    "peak": 2.51,
    "iv": 0.76,
    "delta": 0.4,
    "stock_entry": 68.04,
    "level": 66.28,
    "why": "Golden Compass swing pick Semiconductors (score 79, high): big call buying, money flowing in, speeding up; MCHP +3.93% vs SPY over 5 days, above its 20-day avg",
-   "est": true
+   "est": true,
+   "closed": "2026-12-31",
+   "exit": 1.03,
+   "exit_reason": "Stop -50%",
+   "pnl": -444.0,
+   "pnl_pct": -59.0,
+   "stock_exit": 65.9
   }
  ],
- "closed": [],
  "stats": {
-  "trades": 0,
+  "trades": 1,
   "wins": 0,
-  "losses": 0,
-  "win_rate": null,
-  "pnl": 0,
+  "losses": 1,
+  "win_rate": 0.0,
+  "pnl": -444.0,
   "avg_win_pct": null,
-  "avg_loss_pct": null
+  "avg_loss_pct": -59.0
  },
  "note": "CEO Dec 28 2026 swing test. Estimated prices (Black-Scholes, IV = 20-day realized vol x 1.15, 4% spread). Paper only; no orders. Holds overnight by design.",
- "asOf": "2026-12-30T19:45-06:00",
+ "asOf": "2026-12-31T19:56-06:00",
  "last_why_not": "no compass name passed (trend/earnings/held)"
 }
