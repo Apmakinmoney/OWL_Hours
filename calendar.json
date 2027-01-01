@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-31T02:44:02+00:00",
+ "asOf": "2027-01-01T02:47:16+00:00",
  "events": [
   {
    "date": "2027-01-08",
@@ -60,6 +60,14 @@
    "title": "Retail sales",
    "time": "8:30 am ET",
    "checked": true
+  },
+  {
+   "date": "2027-01-15",
+   "kind": "earnings",
+   "title": "BAC earnings",
+   "symbol": "BAC",
+   "time": "before open",
+   "eps": 1.0998
   },
   {
    "date": "2027-01-27",
