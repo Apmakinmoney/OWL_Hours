@@ -1,112 +1,112 @@
 {
- "asOf": "2026-12-31T12:41:16+00:00",
- "date": "2026-12-31",
- "es_pct": -1.64,
+ "asOf": "2027-01-01T20:32:17+00:00",
+ "date": "2027-01-01",
+ "es_pct": -2.33,
  "gap": "BIG GAP DOWN",
  "quotes": {
   "ES": {
-   "price": 7357.5,
+   "price": 7306.0,
    "prev": 7480.25,
-   "pct": -1.64,
+   "pct": -2.33,
    "name": "S&P 500 futures"
   },
   "NQ": {
-   "price": 27662.5,
+   "price": 27471.0,
    "prev": 28184.75,
-   "pct": -1.85,
+   "pct": -2.53,
    "name": "Nasdaq 100 futures"
   },
   "YM": {
-   "price": 50057.0,
+   "price": 49730.0,
    "prev": 50840.0,
-   "pct": -1.54,
+   "pct": -2.18,
    "name": "Dow futures"
   },
   "RTY": {
-   "price": 2652.8,
+   "price": 2629.3,
    "prev": 2712.0,
-   "pct": -2.18,
+   "pct": -3.05,
    "name": "Russell 2000 futures"
   },
   "CL": {
-   "price": 80.69,
+   "price": 80.64,
    "prev": 79.89,
-   "pct": 1.0,
+   "pct": 0.94,
    "name": "Oil (WTI)"
   },
   "GC": {
-   "price": 3567.0,
+   "price": 3588.9,
    "prev": 3603.1,
-   "pct": -1.0,
+   "pct": -0.39,
    "name": "Gold"
   },
   "SI": {
-   "price": 42.24,
+   "price": 42.54,
    "prev": 41.55,
-   "pct": 1.67,
+   "pct": 2.38,
    "name": "Silver"
   },
   "DXY": {
-   "price": 107.06,
+   "price": 107.45,
    "prev": 106.4,
-   "pct": 0.62,
+   "pct": 0.98,
    "name": "Dollar index"
   },
   "BTC": {
-   "price": 50934.76,
-   "prev": 49236.99,
-   "pct": 3.45,
+   "price": 48881.19,
+   "prev": 48965.03,
+   "pct": -0.17,
    "name": "Bitcoin"
   },
   "VIX": {
-   "price": 17.97,
+   "price": 17.69,
    "prev": 15.43,
-   "pct": 16.46,
+   "pct": 14.65,
    "name": "VIX (last close)"
   },
   "VIX9D": {
-   "price": 14.8,
-   "prev": 15.0,
-   "pct": -1.33,
+   "price": 15.28,
+   "prev": 12.75,
+   "pct": 19.84,
    "name": "VIX 9-day"
   }
  },
  "tickers": [
   [
    "SPCX",
-   47
+   42
   ],
   [
    "NVDA",
-   43
+   32
   ],
   [
    "SPY",
-   25
+   23
   ],
   [
-   "GOOGL",
-   17
-  ],
-  [
-   "COIN",
+   "TSLA",
    15
   ],
   [
-   "ORCL",
+   "MU",
    14
+  ],
+  [
+   "AVGO",
+   13
   ]
  ],
  "headlines": [
-  "Nvidia Is \u201ca True Show Me Story.\u201d Its Low Multiple Won\u2019t Lift Until Next Year\u2019s Estimates Show Up in Earnings",
-  "Veteran Bank Names SpaceX Its Top 2027 AI Power Play",
-  "Sector Update: Tech Stocks Fall Late Afternoon",
-  "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-  "SpaceX Seeks FCC Approval for 605 Satellite \"Lunarlink\" Network Around the Moon"
+  "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+  "Cathie Wood's ARK Raises TSMC Stake 29% While Halving Nvidia",
+  "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
+  "Musk: SpaceX\u2019s Smaller Grok Is \u201cInsanely Fast.\u201d Anthropic\u2019s Cheaper Sonnet Is the Obvious Target",
+  "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over \u2018Tainted Data\u2019"
  ],
  "thesis": {
-  "stance": "NEUTRAL",
-  "score": 0,
-  "why": "SPY above 20-day avg, 5-day +0.1%, VIX +16%, S&P futures overnight -1.6%"
+  "stance": "BEAR",
+  "score": -2,
+  "why": "SPY above 20-day avg, 5-day -1.5%, VIX +15%, S&P futures overnight -2.3%"
  }
 }

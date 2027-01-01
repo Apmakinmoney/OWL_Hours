@@ -1,9 +1,8 @@
 {
- "date": "2026-12-31",
- "stance": "NEUTRAL",
- "score": -1,
- "why": "Robot 0; -1 for news/flow: dollar up (DXY +0.6%), yields up (TLT -1% pre), SPY/QQQ -0.4%/-0.6% pre-mkt below prior low, dealer gamma negative 716-744. Not enough for -2.",
- "src": "morning brief",
- "asOf": "2026-12-31T13:31:57+00:00",
- "robot_score": 0
+ "stance": "BEAR",
+ "score": -2,
+ "why": "SPY above 20-day avg, 5-day -1.5%, VIX +15%, S&P futures overnight -2.3%",
+ "date": "2027-01-01",
+ "src": "overnight read",
+ "asOf": "2027-01-01T20:32:17+00:00"
 }
