@@ -19,6 +19,12 @@
    "name": "Overnight read"
   },
   {
+   "file": "evening-2026-12-31.json",
+   "mode": "evening",
+   "date": "2026-12-31",
+   "name": "Evening report"
+  },
+  {
    "file": "brief-2026-12-31.json",
    "mode": "brief",
    "date": "2026-12-31",
@@ -533,12 +539,6 @@
    "mode": "brief",
    "date": "2026-12-09",
    "name": "Morning brief"
-  },
-  {
-   "file": "architect-2026-12-09.json",
-   "mode": "architect",
-   "date": "2026-12-09",
-   "name": "Architect"
   }
  ]
 }
