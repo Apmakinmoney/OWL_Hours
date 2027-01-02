@@ -1,109 +1,109 @@
 {
- "asOf": "2027-01-02T02:09:09+00:00",
+ "asOf": "2027-01-02T02:46:25+00:00",
  "robots": [
   {
    "n": "Quinn",
    "job": "prices",
    "file": "quotes.json",
-   "ageH": 5.2,
+   "ageH": 5.8,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 5.2h old"
+   "note": "fresh, 5.8h old"
   },
   {
    "n": "Dana",
    "job": "sector scores",
    "file": "latest.json",
-   "ageH": 23.4,
+   "ageH": 0.1,
    "ok": true,
    "warn": 3,
-   "note": "fresh, 23.4h old, 3 warnings"
+   "note": "fresh, 0.1h old, 3 warnings"
   },
   {
    "n": "Cal",
    "job": "calendar",
    "file": "calendar.json",
-   "ageH": 23.4,
+   "ageH": 0.0,
    "ok": true,
    "warn": 9,
-   "note": "fresh, 23.4h old, 9 warnings"
+   "note": "fresh, 0.0h old, 9 warnings"
   },
   {
    "n": "Penny",
    "job": "paper portfolios",
    "file": "paper.json",
-   "ageH": 23.4,
+   "ageH": 0.0,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 23.4h old"
+   "note": "fresh, 0.0h old"
   },
   {
    "n": "Coco",
    "job": "crypto",
    "file": "crypto.json",
-   "ageH": 0.2,
+   "ageH": 0.8,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.2h old"
+   "note": "fresh, 0.8h old"
   },
   {
    "n": "Rex",
    "job": "company research",
    "file": "companies.json",
-   "ageH": 0.9,
+   "ageH": 1.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 0.9h old"
+   "note": "fresh, 1.5h old"
   },
   {
    "n": "Wren",
    "job": "daily read",
    "file": "dailyread.json",
-   "ageH": 108.5,
+   "ageH": 109.2,
    "ok": false,
    "warn": 0,
-   "note": "109h old (limit 13.7h)"
+   "note": "109h old (limit 14.3h)"
   },
   {
    "n": "Sage",
    "job": "backtest",
    "file": "backtest.json",
-   "ageH": 154.4,
+   "ageH": 155.0,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 154.4h old"
+   "note": "fresh, 155.0h old"
   },
   {
    "n": "Rotation",
    "job": "S&P 500 money flow",
    "file": "rotation.json",
-   "ageH": 4.9,
+   "ageH": 0.5,
    "ok": true,
    "warn": 0,
-   "note": "fresh, 4.9h old"
+   "note": "fresh, 0.5h old"
   }
  ],
  "clock": {
-  "angle": 71.7,
+  "angle": 68.6,
   "phase": "Recovery",
   "hour": "Dawn",
-  "clarity": 0.3,
+  "clarity": 0.29,
   "word": "mixed",
   "strong": [
    "Cybersecurity",
    "Communication",
-   "Energy"
+   "Real estate"
   ],
   "weak": [
    "Semiconductors",
    "Materials",
    "Utilities"
   ],
-  "moved": 39.6,
-  "movedTxt": "forward 40\u00b0"
+  "moved": -3.1,
+  "movedTxt": "back 3\u00b0"
  },
  "watch": {
-  "asOf": "2027-01-02T02:09:09+00:00",
+  "asOf": "2027-01-02T02:46:25+00:00",
   "line": "5 of 13 names up last session. Biggest move: SLV +4.5%.",
   "rows": [
    {
@@ -197,109 +197,109 @@
   "near": []
  },
  "metals": {
-  "asOf": "2027-01-02T02:09:09+00:00",
-  "line": "Gold $3,576, -2.9% over 20 days, below both its 50- and 200-day averages.",
+  "asOf": "2027-01-02T02:46:25+00:00",
+  "line": "Gold $3,576, -4.1% over 20 days, below both its 50- and 200-day averages.",
   "rows": [
    {
     "name": "Gold",
     "src": "XAU/USD",
-    "price": 3575.88,
-    "chg1": -0.02,
-    "chg20": -2.9,
+    "price": 3576.24,
+    "chg1": 0.01,
+    "chg20": -4.14,
     "trend": "below both"
    },
    {
     "name": "Silver",
     "src": "SI=F",
-    "price": 42.54,
-    "chg1": 5.63,
-    "chg20": -3.84,
+    "price": 42.44,
+    "chg1": 5.38,
+    "chg20": -4.06,
     "trend": "below both"
    },
    {
     "name": "Platinum",
     "src": "PL=F",
-    "price": 1450.9,
-    "chg1": 5.2,
-    "chg20": 9.71,
+    "price": 1465.4,
+    "chg1": 6.25,
+    "chg20": 10.81,
     "trend": "between"
    },
    {
     "name": "Palladium",
     "src": "PA=F",
-    "price": 951.5,
-    "chg1": 7.48,
-    "chg20": -1.11,
-    "trend": "between"
+    "price": 945.4,
+    "chg1": 6.79,
+    "chg20": -1.75,
+    "trend": "below both"
    }
   ]
  },
  "risk": {
-  "asOf": "2027-01-02T02:09:09+00:00",
-  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.68%, Owl B +1.80%, Conservative +1.06%, Moderate +3.65%, Aggressive +7.44%",
+  "asOf": "2027-01-02T02:46:25+00:00",
+  "line": "Since 2026-11-27: SPY buy and hold (benchmark) -0.67%, Owl B +1.82%, Conservative +1.07%, Moderate +3.66%, Aggressive +7.47%",
   "rows": [
    {
     "id": "spy",
     "name": "SPY buy and hold (benchmark)",
-    "nav": 99322,
-    "ret": -0.68,
-    "dd": -2.28,
+    "nav": 99331,
+    "ret": -0.67,
+    "dd": -2.27,
     "guard": false
    },
    {
     "id": "B",
     "name": "Owl B: default client plan",
-    "nav": 101802,
-    "ret": 1.8,
-    "dd": -1.26,
+    "nav": 101820,
+    "ret": 1.82,
+    "dd": -1.24,
     "guard": false
    },
    {
     "id": "t6",
     "name": "Conservative",
-    "nav": 101062,
-    "ret": 1.06,
-    "dd": -0.81,
+    "nav": 101071,
+    "ret": 1.07,
+    "dd": -0.8,
     "guard": false
    },
    {
     "id": "t4",
     "name": "Moderate",
-    "nav": 103646,
-    "ret": 3.65,
-    "dd": -0.84,
+    "nav": 103664,
+    "ret": 3.66,
+    "dd": -0.83,
     "guard": false
    },
    {
     "id": "t2",
     "name": "Aggressive",
-    "nav": 107441,
-    "ret": 7.44,
-    "dd": -0.85,
+    "nav": 107468,
+    "ret": 7.47,
+    "dd": -0.82,
     "guard": false
    }
   ],
   "warn": []
  },
  "site": {
-  "asOf": "2027-01-02T02:09:09+00:00",
+  "asOf": "2027-01-02T02:46:25+00:00",
   "checks": [
    {
     "name": "home page",
     "ok": true,
-    "ms": 170,
+    "ms": 129,
     "note": "loads"
    },
    {
     "name": "latest.json",
     "ok": true,
-    "ms": 203,
+    "ms": 44,
     "note": "loads"
    },
    {
     "name": "manifest.webmanifest",
     "ok": true,
-    "ms": 82,
+    "ms": 60,
     "note": "loads"
    }
   ],
@@ -307,7 +307,7 @@
   "line": "Website is up, data files load."
  },
  "qa": {
-  "asOf": "2027-01-02T02:09:09+00:00",
+  "asOf": "2027-01-02T02:46:25+00:00",
   "ok": false,
   "checks": [
    {
@@ -339,7 +339,7 @@
   "line": "Data issues: robot warnings."
  },
  "eng": {
-  "asOf": "2027-01-02T02:09:09+00:00",
+  "asOf": "2027-01-02T02:46:25+00:00",
   "pending": 0,
   "pendingTitles": [],
   "last": {
@@ -350,16 +350,16 @@
   "line": "No requests waiting. Last shipped: 5.3.2 Cut Kronos and the Prime Suite; robot save fix."
  },
  "cos": {
-  "asOf": "2027-01-02T02:09:09+00:00",
+  "asOf": "2027-01-02T02:46:25+00:00",
   "slot": "weekly",
   "headline": "Saturday review, CEO. 2 thing(s) need your eyes.",
   "lines": [
-   "Clock: Dawn (recovery), mixed signals, moved forward 40\u00b0 since last report.",
-   "Strongest: Cybersecurity, Communication, Energy. Weakest: Semiconductors, Materials, Utilities.",
-   "Robots: 8 of 9 on schedule. Late: Wren (109h old (limit 13.7h))",
+   "Clock: Dawn (recovery), mixed signals, moved back 3\u00b0 since last report.",
+   "Strongest: Cybersecurity, Communication, Real estate. Weakest: Semiconductors, Materials, Utilities.",
+   "Robots: 8 of 9 on schedule. Late: Wren (109h old (limit 14.3h))",
    "5 of 13 names up last session. Biggest move: SLV +4.5%.",
-   "Gold $3,576, -2.9% over 20 days, below both its 50- and 200-day averages.",
-   "Since 2026-11-27: SPY buy and hold (benchmark) -0.68%, Owl B +1.80%, Conservative +1.06%, Moderate +3.65%, Aggressive +7.44%",
+   "Gold $3,576, -4.1% over 20 days, below both its 50- and 200-day averages.",
+   "Since 2026-11-27: SPY buy and hold (benchmark) -0.67%, Owl B +1.82%, Conservative +1.07%, Moderate +3.66%, Aggressive +7.47%",
    "Website is up, data files load.",
    "Data issues: robot warnings.",
    "No requests waiting. Last shipped: 5.3.2 Cut Kronos and the Prime Suite; robot save fix."
@@ -370,16 +370,16 @@
   ]
  },
  "hr": {
-  "asOf": "2027-01-02T02:09:09+00:00",
+  "asOf": "2027-01-02T02:46:25+00:00",
   "rows": [
    {
     "workflow": "ARCOS - Scalp book (8:45-9:30 CT paper scalps)",
     "person": "ARCOS - Scalp book (8:45-9:30 CT paper scalps)",
-    "runs": 23,
-    "ok": 21,
-    "fail": 2,
-    "rate": 91,
-    "grade": "B"
+    "runs": 20,
+    "ok": 20,
+    "fail": 0,
+    "rate": 100,
+    "grade": "A"
    },
    {
     "workflow": "ARCOS - portable rulebook",
@@ -402,17 +402,17 @@
    {
     "workflow": "ARCOS Robot (3-min rules engine, paper book + real-trade flags)",
     "person": "ARCOS Robot (3-min rules engine, paper book + real-trade flags)",
-    "runs": 27,
+    "runs": 26,
     "ok": 24,
-    "fail": 3,
-    "rate": 89,
-    "grade": "C"
+    "fail": 2,
+    "rate": 92,
+    "grade": "B"
    },
    {
     "workflow": "ARCOS Swing book (paper, daily after the close)",
     "person": "ARCOS Swing book (paper, daily after the close)",
-    "runs": 9,
-    "ok": 9,
+    "runs": 10,
+    "ok": 10,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -429,8 +429,8 @@
    {
     "workflow": "Daily data and draft",
     "person": "Daily data and draft",
-    "runs": 4,
-    "ok": 4,
+    "runs": 5,
+    "ok": 5,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -474,8 +474,8 @@
    {
     "workflow": "Owl office",
     "person": "Morgan",
-    "runs": 19,
-    "ok": 19,
+    "runs": 20,
+    "ok": 20,
     "fail": 0,
     "rate": 100,
     "grade": "A"
@@ -546,17 +546,17 @@
    {
     "workflow": "pages build and deployment",
     "person": "pages build and deployment",
-    "runs": 250,
-    "ok": 212,
+    "runs": 251,
+    "ok": 213,
     "fail": 38,
     "rate": 85,
     "grade": "C"
    }
   ],
-  "line": "499 robot runs this week, 43 failed. Needs a look: ARCOS Robot (3-min rules engine, paper book + real-trade flags) (89%), pages build and deployment (85%)"
+  "line": "499 robot runs this week, 40 failed. Needs a look: pages build and deployment (85%)"
  },
  "innovation": {
-  "asOf": "2027-01-02T02:09:09+00:00",
+  "asOf": "2027-01-02T02:46:25+00:00",
   "lines": [
    "Best tested model: Owl D: needle direction. It beat SPY, equal-weight, momentum on risk-adjusted return and ranked in the top 2% vs 200 random pickers.",
    "Luck test (SPA) p = 0.35: can't rule out luck yet.",
