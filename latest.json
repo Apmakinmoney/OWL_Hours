@@ -1,24 +1,24 @@
 {
-  "asOf": "2027-01-01T02:43:48+00:00",
+  "asOf": "2027-01-02T02:41:22+00:00",
   "note": "Auto-generated suggestions. The author reviews and approves everything before publishing.",
   "macro": {
     "btc": {
-      "level": 49235,
-      "dir": 0,
+      "level": 47262,
+      "dir": -1,
       "source": "CoinGecko"
     },
     "eth": {
-      "level": 1591.41,
-      "dir": 0,
+      "level": 1545.85,
+      "dir": -1,
       "source": "CoinGecko"
     },
     "xrp": {
-      "level": 0.740641,
+      "level": 0.723578,
       "dir": -1,
       "source": "CoinGecko"
     },
     "gold": {
-      "level": 3575.88,
+      "level": 3576.24,
       "dir": -1,
       "source": "XAU/USD spot"
     },
@@ -43,10 +43,6 @@
       "dir": 1,
       "source": "FRED DGS10",
       "spark": [
-        [
-          "2026-10-23",
-          5.0
-        ],
         [
           "2026-10-26",
           5.0
@@ -236,10 +232,6 @@
       "source": "FRED DGS2",
       "spark": [
         [
-          "2026-10-23",
-          4.69
-        ],
-        [
           "2026-10-26",
           4.68
         ],
@@ -427,10 +419,6 @@
       "dir": 1,
       "source": "FRED T10Y2Y",
       "spark": [
-        [
-          "2026-10-23",
-          0.31
-        ],
         [
           "2026-10-26",
           0.32
@@ -623,10 +611,6 @@
       "dir": 0,
       "source": "FRED BAMLH0A0HYM2",
       "spark": [
-        [
-          "2026-10-23",
-          3.38
-        ],
         [
           "2026-10-26",
           3.3
@@ -824,10 +808,6 @@
       "source": "FRED DCOILWTICO",
       "spark": [
         [
-          "2026-10-23",
-          109.72
-        ],
-        [
           "2026-10-26",
           105.25
         ],
@@ -1016,10 +996,6 @@
       "source": "FRED DCOILBRENTEU",
       "spark": [
         [
-          "2026-10-23",
-          128.3
-        ],
-        [
           "2026-10-26",
           128.12
         ],
@@ -1207,10 +1183,6 @@
       "dir": -1,
       "source": "FRED VIXCLS",
       "spark": [
-        [
-          "2026-10-23",
-          19.45
-        ],
         [
           "2026-10-26",
           18.39
@@ -1405,10 +1377,10 @@
   "etf": {
     "SPY": {
       "date": "2026-12-31",
-      "c": 723.09,
-      "m50": 735.75,
-      "m200": 738.33,
-      "chg5Pct": -1.55,
+      "c": 723.41,
+      "m50": 735.76,
+      "m200": 738.34,
+      "chg5Pct": -1.5,
       "s1": 687.26,
       "s2": null,
       "r1": 736.74,
@@ -1672,13 +1644,13 @@
         ],
         [
           "2026-12-31",
-          723.09
+          723.41
         ]
       ]
     },
     "QQQ": {
       "date": "2026-12-31",
-      "c": 662.47,
+      "c": 662.52,
       "m50": 669.08,
       "m200": 690.01,
       "chg5Pct": -2.18,
@@ -1945,7 +1917,7 @@
         ],
         [
           "2026-12-31",
-          662.47
+          662.52
         ]
       ]
     },
@@ -2224,13 +2196,13 @@
     },
     "IWM": {
       "date": "2026-12-31",
-      "c": 259.96,
-      "m50": 271.63,
+      "c": 259.94,
+      "m50": 271.62,
       "m200": 280.7,
-      "chg5Pct": -2.55,
+      "chg5Pct": -2.56,
       "s1": 255.89,
       "s2": null,
-      "r1": 270.16,
+      "r1": 270.15,
       "r2": 275.45,
       "h": [
         [
@@ -2491,7 +2463,7 @@
         ],
         [
           "2026-12-31",
-          259.96
+          259.94
         ]
       ]
     }
@@ -2499,121 +2471,121 @@
   "sectors": {
     "FIN": {
       "proxy": "XLF",
-      "relReturnPct": 0.45,
+      "relReturnPct": 0.39,
       "suggested": 0,
-      "rel1": -0.04,
-      "rel20": -1.89,
+      "rel1": -0.11,
+      "rel20": -1.95,
       "blend": -1
     },
     "REIT": {
       "proxy": "XLRE",
-      "relReturnPct": -0.61,
+      "relReturnPct": -0.6,
       "suggested": 0,
       "rel1": -0.48,
-      "rel20": 1.88,
+      "rel20": 1.89,
       "blend": 1
     },
     "DISC": {
       "proxy": "XLY",
-      "relReturnPct": 0.25,
+      "relReturnPct": 0.18,
       "suggested": 0,
-      "rel1": 0.2,
-      "rel20": -1.57,
-      "blend": 0
+      "rel1": 0.13,
+      "rel20": -1.64,
+      "blend": -1
     },
     "TECH": {
       "proxy": "XLK",
-      "relReturnPct": -0.77,
+      "relReturnPct": -0.79,
       "suggested": 0,
-      "rel1": -0.5,
-      "rel20": 1.45,
+      "rel1": -0.52,
+      "rel20": 1.43,
       "blend": 0
     },
     "CYB": {
       "proxy": "CIBR",
-      "relReturnPct": 5.47,
+      "relReturnPct": 5.36,
       "suggested": 2,
-      "rel1": -0.28,
-      "rel20": 22.31,
+      "rel1": -0.38,
+      "rel20": 22.19,
       "blend": 2
     },
     "SEMI": {
       "proxy": "SMH",
-      "relReturnPct": -2.99,
-      "suggested": -1,
-      "rel1": -0.47,
-      "rel20": -3.18,
+      "relReturnPct": -3.07,
+      "suggested": -2,
+      "rel1": -0.55,
+      "rel20": -3.26,
       "blend": -1
     },
     "COMM": {
       "proxy": "XLC",
-      "relReturnPct": -0.71,
+      "relReturnPct": -0.81,
       "suggested": 0,
-      "rel1": 0.45,
-      "rel20": 5.23,
+      "rel1": 0.34,
+      "rel20": 5.12,
       "blend": 2
     },
     "IND": {
       "proxy": "XLI",
-      "relReturnPct": -0.34,
+      "relReturnPct": -0.38,
       "suggested": 0,
-      "rel1": -0.59,
-      "rel20": -1.07,
+      "rel1": -0.64,
+      "rel20": -1.12,
       "blend": -1
     },
     "MAT": {
       "proxy": "XLB",
-      "relReturnPct": 0.76,
+      "relReturnPct": 0.71,
       "suggested": 0,
-      "rel1": 0.48,
-      "rel20": -2.98,
+      "rel1": 0.42,
+      "rel20": -3.03,
       "blend": -1
     },
     "ENGY": {
       "proxy": "XLE",
-      "relReturnPct": 3.54,
+      "relReturnPct": 3.45,
       "suggested": 2,
-      "rel1": 1.05,
-      "rel20": 0.77,
-      "blend": 1
+      "rel1": 0.96,
+      "rel20": 0.68,
+      "blend": 0
     },
     "GOLD": {
       "proxy": "GDX",
-      "relReturnPct": -1.21,
+      "relReturnPct": -1.24,
       "suggested": -1,
-      "rel1": 2.2,
-      "rel20": -3.56,
+      "rel1": 2.17,
+      "rel20": -3.59,
       "blend": -1
     },
     "STPL": {
       "proxy": "XLP",
-      "relReturnPct": 0.99,
+      "relReturnPct": 0.95,
       "suggested": 0,
-      "rel1": 0.64,
-      "rel20": -2.0,
+      "rel1": 0.6,
+      "rel20": -2.04,
       "blend": -1
     },
     "HLTH": {
       "proxy": "XLV",
-      "relReturnPct": 1.5,
+      "relReturnPct": 1.45,
       "suggested": 1,
-      "rel1": 0.33,
-      "rel20": -0.13,
+      "rel1": 0.27,
+      "rel20": -0.18,
       "blend": 0
     },
     "UTIL": {
       "proxy": "XLU",
-      "relReturnPct": -0.13,
+      "relReturnPct": -0.18,
       "suggested": 0,
-      "rel1": 0.02,
-      "rel20": -2.08,
+      "rel1": -0.03,
+      "rel20": -2.13,
       "blend": -1
     }
   },
   "metals": {
     "gold": {
       "proxy": "GLD",
-      "level": 326.91,
+      "level": 326.88,
       "dir": -1,
       "note": "ETF price, not spot"
     },
@@ -2625,49 +2597,45 @@
     },
     "platinum": {
       "proxy": "PPLT",
-      "level": 13.07,
+      "level": 13.05,
       "dir": 1,
       "note": "ETF price, not spot"
     },
     "palladium": {
       "proxy": "PALL",
-      "level": 17.11,
+      "level": 17.13,
       "dir": 1,
       "note": "ETF price, not spot"
     }
   },
   "crypto": {
     "btc": {
-      "level": 49235,
-      "dir": 0,
-      "chg7dPct": -0.36
+      "level": 47262,
+      "dir": -1,
+      "chg7dPct": -5.48
     },
     "eth": {
-      "level": 1591.41,
-      "dir": 0,
-      "chg7dPct": 1.73
+      "level": 1545.85,
+      "dir": -1,
+      "chg7dPct": -2.55
     },
     "xrp": {
-      "level": 0.740641,
+      "level": 0.723578,
       "dir": -1,
-      "chg7dPct": -8.86
+      "chg7dPct": -11.77
     }
   },
   "metals2": {
     "gold": {
       "src": "spot",
       "sym": "XAU/USD",
-      "price": 3575.88,
-      "date": "2027-01-01",
-      "chg1": -0.02,
-      "chg20": -2.9,
-      "m50": 3730.63,
-      "m200": 4190.39,
+      "price": 3576.24,
+      "date": "2027-01-02",
+      "chg1": 0.01,
+      "chg20": -4.14,
+      "m50": 3724.65,
+      "m200": 4184.89,
       "h": [
-        [
-          "2026-10-09",
-          4194.46
-        ],
         [
           "2026-10-12",
           4171.69
@@ -2923,17 +2891,21 @@
         [
           "2027-01-01",
           3575.88
+        ],
+        [
+          "2027-01-02",
+          3576.24
         ]
       ]
     },
     "silver": {
       "src": "futures",
       "sym": "SI=F",
-      "price": 42.54,
+      "price": 42.44,
       "date": "2026-12-31",
-      "chg1": 5.63,
-      "chg20": -3.84,
-      "m50": 46.4,
+      "chg1": 5.38,
+      "chg20": -4.06,
+      "m50": 46.39,
       "m200": 62.11,
       "h": [
         [
@@ -3194,19 +3166,19 @@
         ],
         [
           "2026-12-31",
-          42.54
+          42.44
         ]
       ]
     },
     "platinum": {
       "src": "futures",
       "sym": "PL=F",
-      "price": 1450.9,
+      "price": 1465.4,
       "date": "2026-12-31",
-      "chg1": 5.2,
-      "chg20": 9.71,
-      "m50": 1401.12,
-      "m200": 1707.9,
+      "chg1": 6.25,
+      "chg20": 10.81,
+      "m50": 1401.41,
+      "m200": 1707.97,
       "h": [
         [
           "2026-09-30",
@@ -3466,19 +3438,19 @@
         ],
         [
           "2026-12-31",
-          1450.9
+          1465.4
         ]
       ]
     },
     "palladium": {
       "src": "futures",
       "sym": "PA=F",
-      "price": 951.5,
+      "price": 945.4,
       "date": "2026-12-31",
-      "chg1": 7.48,
-      "chg20": -1.11,
-      "m50": 947.26,
-      "m200": 1240.93,
+      "chg1": 6.79,
+      "chg20": -1.75,
+      "m50": 947.14,
+      "m200": 1240.9,
       "h": [
         [
           "2026-09-30",
@@ -3738,14 +3710,14 @@
         ],
         [
           "2026-12-31",
-          951.5
+          945.4
         ]
       ]
     },
     "miners": {
       "sym": "GDX",
-      "chg20": -5.69,
-      "vsGold20": -2.79
+      "chg20": -5.68,
+      "vsGold20": -1.54
     }
   },
   "warnings": [
@@ -3754,7 +3726,7 @@
     "Twelve Data XPD/USD: HTTP Error 404: Not Found"
   ],
   "fg": {
-    "asOf": "2027-01-01T02:47:15+00:00",
+    "asOf": "2027-01-02T02:44:48+00:00",
     "date": "2026-12-31",
     "score": 35,
     "band": "Fear",

@@ -2377,20 +2377,20 @@
   "m": {
    "FIN": -1,
    "REIT": 1,
-   "DISC": 0,
+   "DISC": -1,
    "TECH": 0,
    "CYB": 2,
    "SEMI": -1,
    "COMM": 2,
    "IND": -1,
    "MAT": -1,
-   "ENGY": 1,
+   "ENGY": 0,
    "GOLD": -1,
    "STPL": -1,
    "HLTH": 0,
    "UTIL": -1
   },
-  "angle": 71.7,
-  "clarity": 0.304
+  "angle": 68.6,
+  "clarity": 0.29
  }
 ]
